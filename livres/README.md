@@ -32,6 +32,12 @@ Pour découvrir les réseaux : initiation → guide mathématique → intelligen
 
 Les PDF comportent des sommaires et des liens entre volumes. Pour suivre ces renvois hors ligne, téléchargez les six PDF dans le même dossier.
 
+## Complément visuel sur l’apprentissage automatique
+
+[**ML Solution — les notations expliquées** (SVG en anglais)](ml_solution_notation_en.svg) compare cinq formes d’apprentissage. La quatrième colonne distingue le jeton candidat $x$, l’action disponible $y$ et la notation $\min_F \mathcal{J}$, qui demande de choisir le modèle donnant le score le plus faible pour des entrées fixées.
+
+Schéma de Jean-Pierre Morard, adapté du [schéma AGILAB](https://github.com/ThalesGroup/agilab/blob/da89b431024b550306845fb6b0235532b2e5e464/docs/source/diagrams/learning-y-from-x.svg). La licence BSD 3-Clause est reproduite dans le fichier SVG.
+
 [Travaux pratiques, notebooks et code source](../README.md) · [Empreintes SHA-256 des PDF](les_grandes_idees_des_reseaux_publication_fr.json).
 
 © Jean-Pierre Morard. Les livres sont diffusés sous [licence Creative Commons CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr), selon les mentions présentes dans chaque PDF. Les ressources citées conservent leurs propres licences.
