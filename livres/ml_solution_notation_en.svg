@@ -173,7 +173,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
         <tspan x="1550" y="503"><tspan class="notation-symbol">X</tspan> — observed inputs</tspan>
         <tspan x="1550" y="528"><tspan class="notation-symbol">Z</tspan> — structure learned from X</tspan>
         <tspan x="1550" y="553"><tspan class="notation-symbol">𝒥</tspan> — score for the learned structure</tspan>
-        <tspan x="1550" y="578"><tspan class="notation-symbol">min<tspan baseline-shift="sub" font-size="75%">F</tspan> 𝒥</tspan> — choose F with lowest score</tspan>
+        <tspan x="1550" y="578"><tspan class="notation-symbol">min<tspan baseline-shift="sub" font-size="75%">F</tspan> 𝒥</tspan> — lowest score over F</tspan>
         <tspan x="1550" y="603"><tspan class="notation-symbol">x₁, …, x<tspan baseline-shift="sub" font-size="75%">n</tspan></tspan> — inputs that stay fixed</tspan>
       </text>
     </g>
