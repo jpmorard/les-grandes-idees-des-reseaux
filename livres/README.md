@@ -23,7 +23,7 @@ Quatre livres composent le parcours principal. Le guide mathématique et le comp
 |---|---|---:|---|
 | La passion avant la carrière — Parcours d’un ingénieur | Récit, rencontres et choix de formation | 45 | [Télécharger le PDF](La_passion_avant_la_carriere_Parcours_d_un_ingenieur_fr.pdf?raw=true) |
 | Treize idées pour comprendre les réseaux | Découverte des réseaux | 52 | [Télécharger le PDF](Treize_idees_pour_comprendre_les_reseaux_fr.pdf?raw=true) |
-| Réseaux — Concevoir, expérimenter et vérifier | Ingénierie des réseaux et des systèmes | 476 | [Télécharger le PDF](Reseaux_Concevoir_experimenter_et_verifier_fr.pdf?raw=true) |
+| Réseaux — Concevoir, expérimenter et vérifier | Ingénierie des réseaux et des systèmes | 479 | [Télécharger le PDF](Reseaux_Concevoir_experimenter_et_verifier_fr.pdf?raw=true) |
 | IA pour les réseaux — De la question à la solution | Pratique de l’intelligence artificielle | 224 | [Télécharger le PDF](IA_pour_les_reseaux_De_la_question_a_la_solution_fr.pdf?raw=true) |
 | Mathématiques ENSI 1986, option TA — Sujets et corrigés | Complément mathématique facultatif | 31 | [Télécharger le PDF](Mathematiques_ENSI_1986_option_TA_Sujets_et_corriges_fr.pdf?raw=true) |
 | Lire les mathématiques de l’IA | Reprendre les mathématiques et lire des articles | 71 | [Télécharger le PDF](Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf?raw=true) |
@@ -50,6 +50,9 @@ Schéma de Jean-Pierre Morard, adapté du [schéma AGILAB](https://github.com/Th
 - **Incertitude par affirmation.** Trois façons de repérer un détail à vérifier dans une réponse. *IA pour les réseaux*, p. 223, avec un renvoi depuis la p. 126. [Voir la figure](spanuq_incertitude_par_affirmation_fr.svg). Adaptation française de la figure 1 de Yimeng Zhang et al., [*SpanUQ*](https://arxiv.org/abs/2607.05721v3), sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr).
 - **5G non autonome et autonome.** Le rôle de la station principale et du cœur dans les options 3 et 2. *Réseaux*, p. 474, avec un renvoi depuis la p. 112. [Voir le schéma](architecture_5g_nsa_sa_fr.svg).
 - **Du Doppler à la décision de routage.** Un exemple chiffré relie le décalage de fréquence à la préparation d’un chemin de secours. *Réseaux*, p. 475, avec un renvoi depuis la p. 283. [Lire la fiche](doppler_prevision_et_decision_de_routage_fr.md).
+- **Reprise après panne.** Une chronologie distingue l’avis de panne, l’activation du secours et l’arrivée du premier paquet. *Réseaux*, p. 476, avec un renvoi depuis la p. 117. [Lire la fiche](panne_basculement_et_reprise_du_service_fr.md).
+- **Capacité partagée.** Deux chemins qui empruntent un même lien doivent partager son débit disponible. *Réseaux*, p. 477, avec des renvois depuis les p. 99 et 170. [Lire la fiche](capacite_partagee_et_admission_des_flux_fr.md).
+- **Couverture et erreur d’une prévision.** La couverture porte sur toutes les cibles et l’erreur compare les méthodes sur les mêmes cas. *Réseaux*, p. 478, avec un renvoi depuis la p. 359. [Lire la fiche](couverture_et_erreur_d_une_prevision_fr.md).
 
 [Travaux pratiques, notebooks et code source](../README.md) · [Empreintes SHA-256 des PDF](les_grandes_idees_des_reseaux_publication_fr.json).
 

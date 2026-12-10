@@ -46,9 +46,9 @@
     },
     {
       "pdf": "Reseaux_Concevoir_experimenter_et_verifier_fr.pdf",
-      "pages": 476,
-      "bytes": 4988690,
-      "sha256": "d3ea5c368064bbf76a65f484c752b6cfcf87854d37e4c366c4cbbd98967a77ab",
+      "pages": 479,
+      "bytes": 5870740,
+      "sha256": "f078a99db491282f93a3fc645e3678784a051a8f74755e6e1572daadfbef450b",
       "source_sha256": "7c91e0f81807464f512d41998b6b7494dea689e633bd576bbd67160849e8367e",
       "relative_pdf_links": 37,
       "embedded_files": 0,
@@ -86,6 +86,46 @@
           "path": "doppler_prevision_et_decision_de_routage_fr.md",
           "sha256": "2cbef8744a09af467058d3900b7b6daa245d61f995ed3f3fb3e1b2a34069e4e7"
         }
+      },
+      "routing_evaluation_supplements": {
+        "base_commit": "b1aca002daa7df31e4709fdbe3c0edab24b190a2",
+        "base_pdf_sha256": "d3ea5c368064bbf76a65f484c752b6cfcf87854d37e4c366c4cbbd98967a77ab",
+        "pages": [
+          {
+            "page": 476,
+            "pdf_page": 477,
+            "anchor_pages": [
+              117
+            ],
+            "source": {
+              "path": "panne_basculement_et_reprise_du_service_fr.md",
+              "sha256": "79e00a2b48ac821110f46af011fbf3f422f3f2a5f59ae53d7d54ad56190dc043"
+            }
+          },
+          {
+            "page": 477,
+            "pdf_page": 478,
+            "anchor_pages": [
+              99,
+              170
+            ],
+            "source": {
+              "path": "capacite_partagee_et_admission_des_flux_fr.md",
+              "sha256": "d4e3da03d2b27a9f561b31a8dfeb6bcf794741da46ffd38cc219c78da39688d3"
+            }
+          },
+          {
+            "page": 478,
+            "pdf_page": 479,
+            "anchor_pages": [
+              359
+            ],
+            "source": {
+              "path": "couverture_et_erreur_d_une_prevision_fr.md",
+              "sha256": "74e79020393745108d2b5b3b07bc426af88c7be979fa0a7113ddcc5b4ef03c61"
+            }
+          }
+        ]
       }
     },
     {
