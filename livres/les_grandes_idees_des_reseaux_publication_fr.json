@@ -1,6 +1,6 @@
 {
   "schema": "les-grandes-idees-des-reseaux.publication-pdf.v1",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-10",
   "author": "Jean-Pierre Morard",
   "language": "fr",
   "books": [
@@ -106,9 +106,9 @@
     },
     {
       "pdf": "Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf",
-      "pages": 68,
-      "bytes": 3078257,
-      "sha256": "8a7e141154b6d1dcfd987653644c08d059ac9db2980fa88943e5cf29751a3b13",
+      "pages": 69,
+      "bytes": 2006318,
+      "sha256": "db8c05ac4eb9703e364dff6e9cb4eb8c5057caeb886416ea3fd93980ca9a30a5",
       "source_sha256": "4add291a7556142c35c94052d7a375b3184192e6585329f35fb55153597c9a73",
       "relative_pdf_links": 17,
       "embedded_files": 0,
@@ -116,12 +116,27 @@
       "public": "Reprendre les mathématiques et lire des articles",
       "preview": {
         "path": "couvertures/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr_apercu_premiere_page_fr.png",
-        "sha256": "cac472dfbbc5fc5a9580ca084294d04e423ac4531f89ad2c183860a534ef9839",
-        "bytes": 102714,
+        "sha256": "cbc35e0a8fa09cf5f4c5f395fcce9fdce8aca00b64a380195c9f4c6beb4e1529",
+        "bytes": 133012,
         "width": 745,
         "height": 1053,
         "pdf_page": 1,
         "role": "premiere_page"
+      },
+      "edition": "1.13",
+      "supplement": {
+        "page": 69,
+        "base_commit": "1b8fc111554e56c795558f65d2a53633103e6bb3",
+        "base_pdf_sha256": "8a7e141154b6d1dcfd987653644c08d059ac9db2980fa88943e5cf29751a3b13",
+        "source": {
+          "path": "independance_et_correlation_de_pearson_fr.md",
+          "sha256": "8405246e7378ef8397b25651002af17b85c98346cda1d5bce40d374d3e722121"
+        },
+        "figure": {
+          "path": "independance_et_correlation_de_pearson_fr.svg",
+          "sha256": "878a8056d3e291c057a14c6ba34c2483d7f9f565bc19bd7dce81de340093783c",
+          "source_svg_sha256": "2c3d77f85a33f7109d8045d15a227d91984c90b6fd4afb62e1cdd8c5b568a726"
+        }
       }
     }
   ],

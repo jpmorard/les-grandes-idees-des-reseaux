@@ -26,7 +26,7 @@ Quatre livres composent le parcours principal. Le guide mathématique et le comp
 | Réseaux — Concevoir, expérimenter et vérifier | Ingénierie des réseaux et des systèmes | 474 | [Télécharger le PDF](Reseaux_Concevoir_experimenter_et_verifier_fr.pdf?raw=true) |
 | IA pour les réseaux — De la question à la solution | Pratique de l’intelligence artificielle | 223 | [Télécharger le PDF](IA_pour_les_reseaux_De_la_question_a_la_solution_fr.pdf?raw=true) |
 | Mathématiques ENSI 1986, option TA — Sujets et corrigés | Complément mathématique facultatif | 31 | [Télécharger le PDF](Mathematiques_ENSI_1986_option_TA_Sujets_et_corriges_fr.pdf?raw=true) |
-| Lire les mathématiques de l’IA | Reprendre les mathématiques et lire des articles | 68 | [Télécharger le PDF](Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf?raw=true) |
+| Lire les mathématiques de l’IA | Reprendre les mathématiques et lire des articles | 69 | [Télécharger le PDF](Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf?raw=true) |
 
 Pour découvrir les réseaux : initiation → guide mathématique → intelligence artificielle. Pour concevoir : ingénierie, puis intelligence artificielle selon la question. Pour reprendre une formation : récit → initiation → guide.
 
@@ -37,6 +37,8 @@ Les PDF comportent des sommaires et des liens entre volumes. Pour suivre ces ren
 [**ML Solution — les notations expliquées** (SVG en anglais)](ml_solution_notation_en.svg) compare cinq formes d’apprentissage. La quatrième colonne distingue le jeton candidat $x$, l’action disponible $y$ et la notation $\min_F \mathcal{J}$, qui donne la plus petite valeur du score pour des entrées fixées. $\arg\min_F \mathcal{J}$ désigne les modèles qui atteignent cette valeur.
 
 Le guide présente les cinq formes et leurs critères à la page 45.
+
+Le guide présente l’indépendance et la corrélation de Pearson à la page 69. [Voir le schéma](independance_et_correlation_de_pearson_fr.svg) · [Lire le complément](independance_et_correlation_de_pearson_fr.md).
 
 Schéma de Jean-Pierre Morard, adapté du [schéma AGILAB](https://github.com/ThalesGroup/agilab/blob/da89b431024b550306845fb6b0235532b2e5e464/docs/source/diagrams/learning-y-from-x.svg). La licence BSD 3-Clause est reproduite dans le fichier SVG.
 
