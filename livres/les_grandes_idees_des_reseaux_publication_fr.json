@@ -106,9 +106,9 @@
     },
     {
       "pdf": "Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf",
-      "pages": 69,
-      "bytes": 2017748,
-      "sha256": "c5b17b4e2721e5b5e61eb1f23e2003b28188a173888485c6f06312f8e8c768af",
+      "pages": 70,
+      "bytes": 2061970,
+      "sha256": "42336ddecfe55495c895b798ca7fb14d35eb79f9b0eacb93fc4e58dc7e2dca96",
       "source_sha256": "4add291a7556142c35c94052d7a375b3184192e6585329f35fb55153597c9a73",
       "relative_pdf_links": 17,
       "embedded_files": 0,
@@ -116,14 +116,14 @@
       "public": "Reprendre les mathématiques et lire des articles",
       "preview": {
         "path": "couvertures/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr_apercu_premiere_page_fr.png",
-        "sha256": "67d1ed22108b6bc1f75c380227aa80577b5b40c0a8a60b490c0c76aae38f35f0",
-        "bytes": 132917,
+        "sha256": "10c8d632607d05ec525cc2a356fd95f4800916dfe6f7307a28a7ce36896387a4",
+        "bytes": 132958,
         "width": 745,
         "height": 1053,
         "pdf_page": 1,
         "role": "premiere_page"
       },
-      "edition": "1.14",
+      "edition": "1.15",
       "supplement": {
         "page": 69,
         "base_commit": "1b8fc111554e56c795558f65d2a53633103e6bb3",
@@ -136,6 +136,15 @@
           "path": "independance_et_correlation_de_pearson_fr.svg",
           "sha256": "a3d66edcd101d417bcbab1be95e4f196ca7d8f3bbbf3e2004b2df5662c10981d",
           "source_svg_sha256": "2c3d77f85a33f7109d8045d15a227d91984c90b6fd4afb62e1cdd8c5b568a726"
+        }
+      },
+      "statistics_supplement": {
+        "page": 70,
+        "base_commit": "2414df964453b237c3e17cba7208c5b5e960d59f",
+        "base_pdf_sha256": "c5b17b4e2721e5b5e61eb1f23e2003b28188a173888485c6f06312f8e8c768af",
+        "source": {
+          "path": "statistiques_des_mesures_reseau_fr.md",
+          "sha256": "6f073059a0b96ddc8b830e7f3116f7f0d802057412eaddbba24b95e5a4270416"
         }
       }
     }
