@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="940" height="534" viewBox="0 0 940 534" role="img" aria-labelledby="titre description" xml:lang="fr">
+  <title id="titre">SpanUQ, comparaison de trois niveaux d’estimation de l’incertitude</title>
+  <desc id="description">Une réponse attribue à tort le prix Nobel de physique de Marie Curie à 1901. Les scores par jeton fragmentent le texte. Le score de toute la réponse vaut 0,52. Au niveau des segments, les scores de l’exemple sont 0,08 pour « physicienne polonaise », 0,12 pour « le prix Nobel » et 0,81 pour « 1901 ».</desc>
+  <metadata>Adaptation française de la figure 1 de Yimeng Zhang et al., SpanUQ: Span-Level Uncertainty Quantification for Large Language Model Generation (2026), https://arxiv.org/abs/2607.05721v3. Traduction et mise en page remaniée. Licence Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/</metadata>
+  <rect width="940" height="534" fill="#ffffff"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" fill="#163249">
+    <rect x="24" y="19" width="892" height="95" rx="14" fill="#f1f5f7" stroke="#cfdce3"/>
+    <text x="45" y="50" font-size="18" font-weight="bold" fill="#365667">Réponse produite par le modèle</text>
+    <text x="892" y="50" font-size="17" text-anchor="end" fill="#496475">Score élevé = incertitude élevée</text>
+    <text x="45" y="86" font-size="21">« Marie Curie était une physicienne polonaise qui a reçu le prix Nobel en 1901. »</text>
+
+    <rect x="24" y="134" width="892" height="98" rx="14" fill="#f7fafb" stroke="#cfdce3"/>
+    <text x="45" y="172" font-size="21" font-weight="bold">Par jeton</text>
+    <text x="45" y="203" font-size="17" fill="#496475">Un score par fragment</text>
+    <g fill="#e5edf1">
+      <rect x="293" y="159" width="91" height="48" rx="8"/>
+      <rect x="395" y="159" width="81" height="48" rx="8"/>
+      <rect x="487" y="159" width="143" height="48" rx="8"/>
+      <rect x="641" y="159" width="68" height="48" rx="8"/>
+      <rect x="720" y="159" width="132" height="48" rx="8"/>
+    </g>
+    <g font-size="20" text-anchor="middle">
+      <text x="338" y="190">était</text><text x="436" y="190">une</text>
+      <text x="558" y="190">physicienne</text><text x="675" y="190">…</text><text x="786" y="190">1901</text>
+    </g>
+
+    <rect x="24" y="246" width="892" height="99" rx="14" fill="#f7fafb" stroke="#cfdce3"/>
+    <text x="45" y="284" font-size="21" font-weight="bold">Par réponse</text>
+    <text x="45" y="315" font-size="17" fill="#496475">Un score global</text>
+    <rect x="293" y="271" width="559" height="49" rx="8" fill="#e5edf1"/>
+    <text x="573" y="303" text-anchor="middle" font-size="22" font-weight="bold">Toute la phrase · 0,52</text>
+
+    <rect x="24" y="359" width="892" height="119" rx="14" fill="#f7fafb" stroke="#cfdce3"/>
+    <text x="45" y="405" font-size="21" font-weight="bold">Par segment</text>
+    <text x="45" y="436" font-size="17" fill="#496475">Un score par énoncé</text>
+    <rect x="293" y="379" width="215" height="80" rx="8" fill="#e1f1ef"/>
+    <rect x="519" y="379" width="163" height="80" rx="8" fill="#e1f1ef"/>
+    <rect x="693" y="379" width="159" height="80" rx="8" fill="#fce8d9"/>
+    <g text-anchor="middle" font-size="18">
+      <text x="400" y="408">physicienne polonaise</text><text x="600" y="408">le prix Nobel</text><text x="772" y="408">1901</text>
+      <text x="400" y="441" font-size="23" font-weight="bold" fill="#075b6a">0,08</text>
+      <text x="600" y="441" font-size="23" font-weight="bold" fill="#075b6a">0,12</text>
+      <text x="772" y="441" font-size="23" font-weight="bold" fill="#87401e">0,81</text>
+    </g>
+
+    <a xlink:href="https://arxiv.org/abs/2607.05721v3"><text x="24" y="507" font-size="17" fill="#075b6a">Yimeng Zhang et al. (2026), SpanUQ, fig. 1</text></a>
+    <text x="432" y="507" font-size="17" fill="#496475">· Adaptation française</text>
+    <a xlink:href="https://creativecommons.org/licenses/by/4.0/deed.fr"><text x="657" y="507" font-size="17" fill="#075b6a">· CC BY 4.0</text></a>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="940" height="458" viewBox="0 0 940 458" role="img" aria-labelledby="titre description" xml:lang="fr">
+  <title id="titre">Deux observations, une même projection en analyse en composantes principales</title>
+  <desc id="description">Dans le nuage de quatre mesures centrées du guide, les observations A (1, 2) et B (2, 1) se projettent au même point P, dont les deux coordonnées valent 1,5, sur le premier axe. Leurs coordonnées opposées sur le deuxième axe permettent de les distinguer.</desc>
+  <rect width="940" height="458" fill="#ffffff"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" fill="#163249">
+    <text x="25" y="38" font-size="29" font-weight="bold">Deux observations, une même projection</text>
+
+    <rect x="25" y="63" width="426" height="370" rx="14" fill="#f7fafb" stroke="#cfdee3"/>
+    <g stroke="#c3d0da" stroke-width="2">
+      <path d="M56 272H421 M220 96V418"/>
+    </g>
+    <g font-size="17" fill="#4a6374">
+      <text x="398" y="261">x₁</text>
+      <text x="198" y="107">x₂</text>
+      <text x="201" y="296">0</text>
+    </g>
+    <path d="M83 409L405 87" stroke="#075b6a" stroke-width="4" fill="none"/>
+    <path d="M405 87l-7 21l-14-14z" fill="#075b6a"/>
+    <text x="418" y="105" font-size="19" font-weight="bold" fill="#075b6a">e₁</text>
+    <path d="M95 147L364 416" stroke="#96622b" stroke-width="3" stroke-dasharray="7 7" fill="none"/>
+    <path d="M364 416l-20-6l14-14z" fill="#96622b"/>
+    <text x="381" y="418" font-size="19" font-weight="bold" fill="#7e4f23">e₂</text>
+
+    <circle cx="92" cy="336" r="6" fill="#718697"/>
+    <circle cx="156" cy="400" r="6" fill="#718697"/>
+    <path d="M284 144L348 208" stroke="#50697b" stroke-width="3" stroke-dasharray="4 5" fill="none"/>
+    <circle cx="284" cy="144" r="8" fill="#0c6884" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="348" cy="208" r="8" fill="#976021" stroke="#ffffff" stroke-width="2"/>
+    <circle cx="316" cy="176" r="7" fill="#ffffff" stroke="#075b6a" stroke-width="3"/>
+    <text x="254" y="126" font-size="18" font-weight="bold" fill="#075b6a">A (1, 2)</text>
+    <text x="352" y="233" font-size="18" font-weight="bold" fill="#865419">B (2, 1)</text>
+    <text x="329" y="176" font-size="18" font-weight="bold" fill="#075b6a">P</text>
+
+    <rect x="476" y="63" width="439" height="170" rx="14" fill="#eaf5f5" stroke="#b6d2d7"/>
+    <text x="500" y="99" font-size="21" font-weight="bold" fill="#075b6a">Axe e₁ · même coordonnée</text>
+    <text x="500" y="144" font-size="26" font-weight="bold">s₁(A) = s₁(B) = 3/√2</text>
+    <text x="500" y="188" font-size="20">Les deux projections coïncident en P.</text>
+
+    <rect x="476" y="255" width="439" height="178" rx="14" fill="#fbf4e9" stroke="#dfcfb4"/>
+    <text x="500" y="293" font-size="21" font-weight="bold" fill="#7e4f23">Axe e₂ · coordonnées opposées</text>
+    <text x="500" y="338" font-size="25" font-weight="bold">s₂(A) = −1/√2</text>
+    <text x="500" y="382" font-size="25" font-weight="bold">s₂(B) = +1/√2</text>
+  </g>
+</svg>

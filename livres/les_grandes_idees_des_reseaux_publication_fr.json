@@ -46,9 +46,9 @@
     },
     {
       "pdf": "Reseaux_Concevoir_experimenter_et_verifier_fr.pdf",
-      "pages": 474,
-      "bytes": 3152937,
-      "sha256": "872d81e5ea115b87fe9f54427dc5928b6bd28fad5819d612f8c6e596fe65a43f",
+      "pages": 475,
+      "bytes": 4124081,
+      "sha256": "d9ee9dba6124971952d37b642a3dbdb4b033df1e59bf01e9c5b322babcd7bec2",
       "source_sha256": "7c91e0f81807464f512d41998b6b7494dea689e633bd576bbd67160849e8367e",
       "relative_pdf_links": 37,
       "embedded_files": 0,
@@ -62,13 +62,25 @@
         "height": 1053,
         "pdf_page": 1,
         "role": "couverture"
+      },
+      "figure_supplement": {
+        "page": 474,
+        "pdf_page": 475,
+        "anchor_page": 112,
+        "anchor_pdf_page": 113,
+        "base_commit": "6e3afdb79282a89b2ad224970477275d2b818031",
+        "base_pdf_sha256": "872d81e5ea115b87fe9f54427dc5928b6bd28fad5819d612f8c6e596fe65a43f",
+        "figure": {
+          "path": "architecture_5g_nsa_sa_fr.svg",
+          "sha256": "eb524c73554ddcf1048262bde4e022bf130bd4b7821a6e4868334191b94e90ff"
+        }
       }
     },
     {
       "pdf": "IA_pour_les_reseaux_De_la_question_a_la_solution_fr.pdf",
-      "pages": 223,
-      "bytes": 3412070,
-      "sha256": "0e6a9416fb6c11380a7766551110b4d5bf441ea11ca1142b26dedbd18014cfdc",
+      "pages": 224,
+      "bytes": 4382666,
+      "sha256": "fcedcd82d00a4294b93f8a93f803cf86efbba5a76948199ad12401dcd3ea7cc9",
       "source_sha256": "e0810b81439a248afce977484cc8e211bc67c4c2e528444d09a43e10afe9e731",
       "relative_pdf_links": 26,
       "embedded_files": 0,
@@ -82,6 +94,21 @@
         "height": 1053,
         "pdf_page": 1,
         "role": "couverture"
+      },
+      "figure_supplement": {
+        "page": 223,
+        "pdf_page": 224,
+        "anchor_page": 126,
+        "anchor_pdf_page": 127,
+        "base_commit": "6e3afdb79282a89b2ad224970477275d2b818031",
+        "base_pdf_sha256": "0e6a9416fb6c11380a7766551110b4d5bf441ea11ca1142b26dedbd18014cfdc",
+        "figure": {
+          "path": "spanuq_incertitude_par_affirmation_fr.svg",
+          "sha256": "a61c02b0d9604e9c7c5570ed411a744ba3f21ac7499aa20a632cee7046b27ff7",
+          "source": "https://arxiv.org/abs/2607.05721v3",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "attribution": "Yimeng Zhang et al. (2026), SpanUQ, figure 1, adaptation française"
+        }
       }
     },
     {
@@ -106,9 +133,9 @@
     },
     {
       "pdf": "Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf",
-      "pages": 70,
-      "bytes": 2061970,
-      "sha256": "42336ddecfe55495c895b798ca7fb14d35eb79f9b0eacb93fc4e58dc7e2dca96",
+      "pages": 71,
+      "bytes": 2799469,
+      "sha256": "e0be091d7168a1c26378ed07ac7c4acc5bab9a84dafe31eec3a9844a95b1ae51",
       "source_sha256": "4add291a7556142c35c94052d7a375b3184192e6585329f35fb55153597c9a73",
       "relative_pdf_links": 17,
       "embedded_files": 0,
@@ -116,14 +143,14 @@
       "public": "Reprendre les mathématiques et lire des articles",
       "preview": {
         "path": "couvertures/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr_apercu_premiere_page_fr.png",
-        "sha256": "10c8d632607d05ec525cc2a356fd95f4800916dfe6f7307a28a7ce36896387a4",
-        "bytes": 132958,
+        "sha256": "c18fe8c523e6d0340ac9801cbdb1ea76f304a79f82a9bdac793a9593a04932ac",
+        "bytes": 130628,
         "width": 745,
         "height": 1053,
         "pdf_page": 1,
         "role": "premiere_page"
       },
-      "edition": "1.15",
+      "edition": "1.16",
       "supplement": {
         "page": 69,
         "base_commit": "1b8fc111554e56c795558f65d2a53633103e6bb3",
@@ -145,6 +172,18 @@
         "source": {
           "path": "statistiques_des_mesures_reseau_fr.md",
           "sha256": "6f073059a0b96ddc8b830e7f3116f7f0d802057412eaddbba24b95e5a4270416"
+        }
+      },
+      "figure_supplement": {
+        "page": 71,
+        "pdf_page": 71,
+        "anchor_page": 39,
+        "anchor_pdf_page": 39,
+        "base_commit": "6e3afdb79282a89b2ad224970477275d2b818031",
+        "base_pdf_sha256": "42336ddecfe55495c895b798ca7fb14d35eb79f9b0eacb93fc4e58dc7e2dca96",
+        "figure": {
+          "path": "projection_acp_deux_points_fr.svg",
+          "sha256": "cdab0cb8a1e1e68f55abda82d47e5ca85f77f282ee7f3b05eb63144e8635901d"
         }
       }
     }
