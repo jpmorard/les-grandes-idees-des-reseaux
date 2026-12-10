@@ -46,9 +46,9 @@
     },
     {
       "pdf": "Reseaux_Concevoir_experimenter_et_verifier_fr.pdf",
-      "pages": 475,
-      "bytes": 4124081,
-      "sha256": "d9ee9dba6124971952d37b642a3dbdb4b033df1e59bf01e9c5b322babcd7bec2",
+      "pages": 476,
+      "bytes": 4988690,
+      "sha256": "d3ea5c368064bbf76a65f484c752b6cfcf87854d37e4c366c4cbbd98967a77ab",
       "source_sha256": "7c91e0f81807464f512d41998b6b7494dea689e633bd576bbd67160849e8367e",
       "relative_pdf_links": 37,
       "embedded_files": 0,
@@ -73,6 +73,18 @@
         "figure": {
           "path": "architecture_5g_nsa_sa_fr.svg",
           "sha256": "eb524c73554ddcf1048262bde4e022bf130bd4b7821a6e4868334191b94e90ff"
+        }
+      },
+      "doppler_routing_supplement": {
+        "page": 475,
+        "pdf_page": 476,
+        "anchor_page": 283,
+        "anchor_pdf_page": 284,
+        "base_commit": "e6b235128672f14a896946794e185c1d3ed8959a",
+        "base_pdf_sha256": "d9ee9dba6124971952d37b642a3dbdb4b033df1e59bf01e9c5b322babcd7bec2",
+        "source": {
+          "path": "doppler_prevision_et_decision_de_routage_fr.md",
+          "sha256": "2cbef8744a09af467058d3900b7b6daa245d61f995ed3f3fb3e1b2a34069e4e7"
         }
       }
     },
