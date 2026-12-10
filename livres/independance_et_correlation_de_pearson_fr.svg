@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-labelledby="titre description" xml:lang="fr">
   <title id="titre">Indépendance et corrélation de Pearson nulle</title>
-  <desc id="description">Les deux graphiques montrent une corrélation de Pearson nulle et une droite d’ajustement horizontale. À gauche, le quadrillage de points équiprobables représente des variables indépendantes. La distribution de Y reste la même pour chaque X. À droite, connaître X détermine Y égal à X au carré. Si X est uniforme entre moins un et un, la symétrie rend la corrélation nulle.</desc>
+  <desc id="description">Pour la même valeur de X, un demi, les deux graphiques donnent des informations différentes sur Y. À gauche, cinq valeurs de Y restent possibles, chacune avec probabilité un cinquième. La loi de Y est la même pour chaque X. À droite, sur la parabole Y égale X au carré, connaître X détermine Y égal à un quart. Les deux corrélations de Pearson sont nulles.</desc>
   <defs>
     <style>
       text { font-family: "Avenir Next", "DejaVu Sans", sans-serif; }
@@ -32,7 +32,7 @@
   <rect width="1280" height="170" fill="#132c3d"/>
   <rect x="53" y="38" width="6" height="107" rx="3" fill="#77d4c3"/>
   <text class="titre" x="80" y="75">Indépendance et corrélation</text>
-  <text class="sous-titre" x="82" y="112"><tspan class="repere-notion">Dépendance</tspan> · La loi de Y varie-t-elle selon X ?</text>
+  <text class="sous-titre" x="82" y="112"><tspan class="repere-notion">Dépendance</tspan> · Connaître X change-t-il la distribution de Y ?</text>
   <text class="sous-titre" x="82" y="145"><tspan class="repere-notion">Corrélation de Pearson</tspan> · Quelle est la tendance linéaire entre X et Y ?</text>
 
   <g transform="translate(52 200)">
@@ -46,22 +46,23 @@
     <text class="repere" x="77" y="112">Y</text>
     <text class="repere" x="528" y="266">X</text>
 
-    <rect x="186" y="122" width="30" height="125" rx="12" fill="#e1f3ee"/>
+    <rect x="294" y="122" width="30" height="125" rx="12" fill="#e1f3ee"/>
     <rect x="401" y="122" width="30" height="125" rx="12" fill="#e1f3ee"/>
     <path class="ajustement" d="M 101 185 H 513"/>
     <use href="#colonne" x="147" y="135"/><use href="#colonne" x="255" y="135"/>
-    <use href="#colonne" x="309" y="135"/><use href="#colonne" x="363" y="135"/>
+    <use href="#colonne" x="201" y="135"/><use href="#colonne" x="363" y="135"/>
     <use href="#colonne" x="470" y="135"/>
-    <use href="#colonne-choisie" x="201" y="135"/><use href="#colonne-choisie" x="416" y="135"/>
-    <path class="guide" stroke="#0b796f" d="M 201 247 V 261 M 416 247 V 261"/>
-    <text class="repere" x="201" y="289" text-anchor="middle" fill="#0b796f">x₁</text>
-    <text class="repere" x="416" y="289" text-anchor="middle" fill="#0b796f">x₂</text>
+    <use href="#colonne-choisie" x="309" y="135"/><use href="#colonne-choisie" x="416" y="135"/>
+    <path class="guide" stroke="#0b796f" d="M 309 247 V 261 M 416 247 V 261"/>
+    <text class="repere" x="309" y="289" text-anchor="middle" fill="#0b796f">0</text>
+    <text class="repere" x="416" y="289" text-anchor="middle" fill="#0b796f">1/2</text>
 
     <path d="M 30 314 H 544" stroke="#dce8e8"/>
-    <text class="corps" x="30" y="351">La loi de Y reste la même pour chaque X.</text>
-    <text class="corps" x="30" y="392">Points équiprobables</text>
-    <rect x="419" y="363" width="125" height="43" rx="9" fill="#e1f3ee"/>
-    <text class="coefficient" x="481.5" y="392" text-anchor="middle">ρ = 0</text>
+    <text class="corps" x="30" y="344">Pour X = 1/2, cinq valeurs de Y restent possibles.</text>
+    <text class="corps" x="30" y="376">Chacune a une probabilité de 1/5.</text>
+    <text class="corps" x="30" y="408">Même loi de Y pour tout X.</text>
+    <rect x="419" y="379" width="125" height="43" rx="9" fill="#e1f3ee"/>
+    <text class="coefficient" x="481.5" y="408" text-anchor="middle">ρ = 0</text>
   </g>
 
   <g transform="translate(654 200)">
@@ -77,19 +78,22 @@
 
     <path class="ajustement" d="M 112 215.67 H 486"/>
     <path d="M 112 129 Q 299 389 486 129" fill="none" stroke="#b65c19" stroke-width="3.7" stroke-linecap="round"/>
-    <path class="guide" stroke="#b65c19" d="M 206 227 V 259 M 444 181 V 259"/>
-    <circle cx="206" cy="227" r="6" fill="#b65c19" stroke="#ffffff" stroke-width="1.5"/>
-    <circle cx="444" cy="181" r="6" fill="#b65c19" stroke="#ffffff" stroke-width="1.5"/>
+    <path class="guide" stroke="#b65c19" d="M 299 226.5 H 392.5 V 259"/>
+    <circle cx="299" cy="259" r="5" fill="#b65c19" stroke="#ffffff" stroke-width="1.5"/>
+    <circle cx="392.5" cy="226.5" r="6" fill="#b65c19" stroke="#ffffff" stroke-width="1.5"/>
+    <text class="repere" x="289" y="232" text-anchor="end" fill="#914815">1/4</text>
     <text class="repere" x="112" y="284" text-anchor="middle">−1</text>
     <text class="repere" x="299" y="284" text-anchor="middle">0</text>
+    <text class="repere" x="392.5" y="284" text-anchor="middle" fill="#914815">1/2</text>
     <text class="repere" x="486" y="284" text-anchor="middle">1</text>
     <text class="formule" x="329" y="124" fill="#914815">Y = X²</text>
 
     <path d="M 30 314 H 544" stroke="#ede2d7"/>
-    <text class="corps" x="30" y="351">X détermine exactement Y.</text>
-    <text class="corps" x="30" y="392">X uniforme sur [−1, 1]</text>
-    <rect x="419" y="363" width="125" height="43" rx="9" fill="#f9eddf"/>
-    <text class="coefficient" x="481.5" y="392" text-anchor="middle">ρ = 0</text>
+    <text class="corps" x="30" y="344">Pour X = 1/2, une seule valeur de Y.</text>
+    <text class="corps" x="30" y="376">On obtient exactement Y = 1/4.</text>
+    <text class="corps" x="30" y="408">X uniforme sur [−1, 1].</text>
+    <rect x="419" y="379" width="125" height="43" rx="9" fill="#f9eddf"/>
+    <text class="coefficient" x="481.5" y="408" text-anchor="middle">ρ = 0</text>
   </g>
 
   <rect x="52" y="652" width="1176" height="84" rx="14" fill="#dfeaf1"/>

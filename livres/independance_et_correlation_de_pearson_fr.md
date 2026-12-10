@@ -16,7 +16,7 @@ Si X et Y sont indépendantes, E[XY] = E[X] E[Y]. La covariance et la corrélati
 
 Si X est uniforme sur [−1, 1] et Y = X², X détermine exactement Y. Les variables sont donc dépendantes. Par symétrie, E[X] = E[X³] = 0. Comme XY = X³, la covariance et la corrélation valent zéro.
 
-![Deux graphiques. À gauche, la distribution de Y reste la même pour chaque X. À droite, Y = X² est déterminé par X malgré une corrélation de Pearson nulle.](independance_et_correlation_de_pearson_fr.svg)
+![Pour X = 1/2, cinq valeurs de Y restent possibles à gauche, avec une probabilité de 1/5 chacune. À droite, la parabole Y = X² donne exactement Y = 1/4. La corrélation vaut zéro dans les deux cas.](independance_et_correlation_de_pearson_fr.svg)
 
 ## À retenir
 
