@@ -353,8 +353,8 @@
     },
     {
       "path": "network_simulation_labs/README.md",
-      "bytes": 12678,
-      "sha256": "687169ad96d4fcf51159eb09f18091ae31069c8d3c547b4dbedab0ff0e385472"
+      "bytes": 13272,
+      "sha256": "437a18953d97568b001bb78b5305533303ff0df484dcfbc689d1e44321729a01"
     },
     {
       "path": "network_simulation_labs/__init__.py",
@@ -389,7 +389,7 @@
     {
       "path": "network_simulation_labs/manifest.json",
       "bytes": 4511,
-      "sha256": "b035aa405ada0ae8600bb07d08dd0d39d4059d3c581ca832cfdbdd8722b75836"
+      "sha256": "985dc554b3e3680e8d882dc60cfa7407cc3ebe05558886b2f61ddc0f00ed2084"
     },
     {
       "path": "network_simulation_labs/notebook_contracts.py",
@@ -443,8 +443,8 @@
     },
     {
       "path": "network_simulation_labs/results/benchmark_results.json",
-      "bytes": 10901,
-      "sha256": "53644a36af1a39a6437ed19790a9255b751a64552d1da90dea833ee45e7dddf0"
+      "bytes": 10877,
+      "sha256": "e9215b0d67fce8697ce19b26867b5b932de087b477a8c4aa06f18745a556dc93"
     },
     {
       "path": "network_simulation_labs/results/emulation_plan.json",
@@ -453,8 +453,8 @@
     },
     {
       "path": "network_simulation_labs/run_labs.py",
-      "bytes": 6324,
-      "sha256": "49516e15a7170560e1a5cfda6c78a24c00144bd0fbad11fe379185a4ef5d7c87"
+      "bytes": 6579,
+      "sha256": "668e33b8c11d0f22d94ee8924edf8e5bfd00d6ce2e3c94b7295d175d800502e6"
     },
     {
       "path": "network_simulation_labs/schemas/datasets.schema.json",
@@ -473,8 +473,8 @@
     },
     {
       "path": "network_simulation_labs/simulator.py",
-      "bytes": 14318,
-      "sha256": "2c42a4b611561ed78a10d6a15e14bff80903d0d1af57ed73306727dc369271fc"
+      "bytes": 14413,
+      "sha256": "7d5e478fbce0437d855ffa09a523dd0953d4cd6114bb723802a4adbbfe8eee5e"
     },
     {
       "path": "network_simulation_labs/tests/__init__.py",
@@ -483,8 +483,8 @@
     },
     {
       "path": "network_simulation_labs/tests/test_labs.py",
-      "bytes": 5115,
-      "sha256": "9179adc13222e086de4450071af194eb0b68d4614dbd11c2db568e8bedd4edd3"
+      "bytes": 6504,
+      "sha256": "02fe590ddbf82118839c1d65896105e0786e5cddbd31838f238aba254a65b808"
     },
     {
       "path": "network_simulation_labs/verify.py",
@@ -507,9 +507,14 @@
       "sha256": "eac75cd0e894317ff598dbde73554f44e976e392c9021e2629e949732fe0e742"
     },
     {
+      "path": "tools/check_network_notebooks.py",
+      "bytes": 1953,
+      "sha256": "c0bfcefbb0c17b570a2808e681ef925082a8e380fe99c2f96fa590364b8b392b"
+    },
+    {
       "path": "travaux_pratiques_reseaux_fr.md",
-      "bytes": 42586,
-      "sha256": "68f7169ce45e0d1610a67feb610827a0d62d9d3bfb5dfe65c489382b028951bd"
+      "bytes": 42891,
+      "sha256": "efa65b027f0dd8ee3bb4d1e8151a7d7d7540fceb929fe829049e6d2083a40133"
     }
   ]
 }

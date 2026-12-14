@@ -2,9 +2,9 @@
   "algorithm": "sha256",
   "files": [
     {
-      "bytes": 12678,
+      "bytes": 13272,
       "path": "README.md",
-      "sha256": "687169ad96d4fcf51159eb09f18091ae31069c8d3c547b4dbedab0ff0e385472"
+      "sha256": "437a18953d97568b001bb78b5305533303ff0df484dcfbc689d1e44321729a01"
     },
     {
       "bytes": 125,
@@ -87,9 +87,9 @@
       "sha256": "828f40108348262d42006e870b08928b920813e7e2503bc1a11cd7d8be1e91cc"
     },
     {
-      "bytes": 10901,
+      "bytes": 10877,
       "path": "results/benchmark_results.json",
-      "sha256": "53644a36af1a39a6437ed19790a9255b751a64552d1da90dea833ee45e7dddf0"
+      "sha256": "e9215b0d67fce8697ce19b26867b5b932de087b477a8c4aa06f18745a556dc93"
     },
     {
       "bytes": 1032,
@@ -97,9 +97,9 @@
       "sha256": "e20855af4dcb6444e8e1396224f986bc412be4d3b278c097e3a2f3cd203540be"
     },
     {
-      "bytes": 6324,
+      "bytes": 6579,
       "path": "run_labs.py",
-      "sha256": "49516e15a7170560e1a5cfda6c78a24c00144bd0fbad11fe379185a4ef5d7c87"
+      "sha256": "668e33b8c11d0f22d94ee8924edf8e5bfd00d6ce2e3c94b7295d175d800502e6"
     },
     {
       "bytes": 854,
@@ -117,9 +117,9 @@
       "sha256": "3d09df5ce59f7f11ae677fde01ae7e65cc6dcd4fd6a1d244c50f7c929befe4ea"
     },
     {
-      "bytes": 14318,
+      "bytes": 14413,
       "path": "simulator.py",
-      "sha256": "2c42a4b611561ed78a10d6a15e14bff80903d0d1af57ed73306727dc369271fc"
+      "sha256": "7d5e478fbce0437d855ffa09a523dd0953d4cd6114bb723802a4adbbfe8eee5e"
     },
     {
       "bytes": 66,
@@ -127,9 +127,9 @@
       "sha256": "8b0052397d2639ca566747cfee4041fa184d8c1d9179e74a30e50b1e1261f20a"
     },
     {
-      "bytes": 5115,
+      "bytes": 6504,
       "path": "tests/test_labs.py",
-      "sha256": "9179adc13222e086de4450071af194eb0b68d4614dbd11c2db568e8bedd4edd3"
+      "sha256": "02fe590ddbf82118839c1d65896105e0786e5cddbd31838f238aba254a65b808"
     },
     {
       "bytes": 6839,

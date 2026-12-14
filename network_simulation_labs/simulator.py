@@ -16,23 +16,23 @@ def _round(value: float) -> float:
     return round(float(value), 6)
 
 
-def _percentile(values: list[float], percentile: float) -> float:
+def _percentile(values: list[float], percentile: float) -> float | None:
     if not values:
-        return 0.0
+        return None
     ordered = sorted(values)
     position = (len(ordered) - 1) * percentile
     lower = math.floor(position)
     upper = math.ceil(position)
     if lower == upper:
-        return ordered[lower]
+        return _round(ordered[lower])
     weight = position - lower
-    return ordered[lower] * (1.0 - weight) + ordered[upper] * weight
+    return _round(ordered[lower] * (1.0 - weight) + ordered[upper] * weight)
 
 
-def summarize(values: Iterable[float]) -> dict[str, float | int]:
-    samples = [float(value) for value in values]
+def summarize(values: Iterable[float | None]) -> dict[str, float | int | None]:
+    samples = [float(value) for value in values if value is not None]
     if not samples:
-        raise ValueError("cannot summarize an empty sample")
+        return dict.fromkeys(("mean", "sample_stddev", "ci95_half_width", "minimum", "maximum")) | {"n": 0}
     deviation = statistics.stdev(samples) if len(samples) > 1 else 0.0
     half_width = 1.96 * deviation / math.sqrt(len(samples))
     return {
@@ -109,9 +109,9 @@ def simulate_queue(profile: dict[str, Any], seed: int) -> dict[str, Any]:
         "accepted_packets": accepted,
         "completed_packets": completed,
         "dropped_packets": dropped,
-        "drop_rate": _round(dropped / generated if generated else 0.0),
-        "mean_response_ms": _round(statistics.fmean(delays) if delays else 0.0),
-        "p95_response_ms": _round(_percentile(delays, 0.95)),
+        "drop_rate": _round(dropped / generated) if generated else None,
+        "mean_response_ms": _round(statistics.fmean(delays)) if delays else None,
+        "p95_response_ms": _percentile(delays, 0.95),
         "throughput_pps": _round(completed * 1000.0 / horizon if horizon else 0.0),
         "server_utilization": _round(min(1.0, total_service_ms / horizon if horizon else 0.0)),
         "drain_time_ms": _round(max(0.0, last_departure - duration)),
@@ -178,10 +178,10 @@ def simulate_impairments(profile: dict[str, Any], seed: int) -> dict[str, Any]:
         "duplicate_packets": duplicate_count,
         "reordered_originals": reordered,
         "observed_loss_rate": _round(lost / packet_count),
-        "observed_duplicate_rate": _round(duplicate_count / delivered_originals if delivered_originals else 0.0),
-        "observed_reorder_rate": _round(reordered / delivered_originals if delivered_originals else 0.0),
-        "mean_delay_ms": _round(statistics.fmean(original_delays) if original_delays else 0.0),
-        "p95_delay_ms": _round(_percentile(original_delays, 0.95)),
+        "observed_duplicate_rate": _round(duplicate_count / delivered_originals) if delivered_originals else None,
+        "observed_reorder_rate": _round(reordered / delivered_originals) if delivered_originals else None,
+        "mean_delay_ms": _round(statistics.fmean(original_delays)) if original_delays else None,
+        "p95_delay_ms": _percentile(original_delays, 0.95),
     }
 
 

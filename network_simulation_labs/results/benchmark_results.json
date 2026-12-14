@@ -56,7 +56,7 @@
       "implication": "A mean-only queue claim hides material tail and seed sensitivity."
     },
     {
-      "evidence": "The synthetic flow produced a mean reorder rate of 0.621843 after delay jitter, independently of the configured loss probability.",
+      "evidence": "The synthetic flow produced a mean reorder rate of 0.621843 after delay jitter, on seeds with deliveries.",
       "id": "impairments_interact",
       "implication": "Loss, duplication, jitter, and ordering must be reported separately."
     },

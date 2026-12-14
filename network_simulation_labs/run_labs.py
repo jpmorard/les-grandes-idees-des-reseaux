@@ -70,13 +70,16 @@ def build_artifacts() -> tuple[dict[str, Any], dict[str, Any]]:
         )
     }
 
+    queue_p95 = queue_summary["p95_response_ms"]
+    reorder_rate = impairment_summary["observed_reorder_rate"]["mean"]
     negative_findings = [
         {
             "id": "queue_tail_variance",
             "evidence": (
                 f"Across {len(seeds)} fixed seeds, p95 response ranged from "
-                f"{queue_summary['p95_response_ms']['minimum']} to "
-                f"{queue_summary['p95_response_ms']['maximum']} ms."
+                f"{queue_p95['minimum']} to {queue_p95['maximum']} ms."
+                if queue_p95["n"] == len(seeds)
+                else f"A p95 could only be measured on {queue_p95['n']} of {len(seeds)} seeds."
             ),
             "implication": "A mean-only queue claim hides material tail and seed sensitivity.",
         },
@@ -84,8 +87,9 @@ def build_artifacts() -> tuple[dict[str, Any], dict[str, Any]]:
             "id": "impairments_interact",
             "evidence": (
                 f"The synthetic flow produced a mean reorder rate of "
-                f"{impairment_summary['observed_reorder_rate']['mean']} after delay jitter, "
-                "independently of the configured loss probability."
+                f"{reorder_rate} after delay jitter, on seeds with deliveries."
+                if reorder_rate is not None
+                else "No original packet was delivered, so no reorder rate could be measured."
             ),
             "implication": "Loss, duplication, jitter, and ordering must be reported separately.",
         },

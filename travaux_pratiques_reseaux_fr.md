@@ -530,7 +530,11 @@ uv run pytest -q
 ## L22 — PPO-GNN, ILP et protocole de référence
 
 **Public :** lecteur ayant terminé L21. **Durée :** environ 120 minutes hors
-temps de calcul. **Surface opérateur :** `apps/routing_training_project`.
+temps de calcul. L’exécution demande le dépôt opérateur contenant
+`apps/routing_training_project` et les artefacts correspondants. Le clone
+public du livre permet de suivre le protocole et de réaliser les exercices
+sur DQN et relais du L21. La procédure ci-dessous s’adresse au lecteur qui
+dispose déjà du dépôt opérateur.
 
 Ce TP ne remplace pas le DQN par « un algorithme plus fort ». Il change
 d'échelle méthodologique : PPO-GNN est une politique acteur-critique apprise,
@@ -583,7 +587,7 @@ L'allocation ILP canonique est attendue sous :
 
 `routing_training/pipeline/trainer_fcas_routing_ilp/allocations_steps.json`
 
-La valider depuis la racine du dépôt :
+Depuis la racine du dépôt opérateur, lancer le vérificateur de l’allocation.
 
 ```bash
 python3 apps/routing_training_project/tools/verify_allocations.py \

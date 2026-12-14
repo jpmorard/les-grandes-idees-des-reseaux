@@ -11,11 +11,10 @@ Les neuf notebooks demandent seulement un environnement Jupyter pour afficher
 leurs tableaux de bord ; leurs cellules de calcul restent en bibliothèque
 standard et n'exécutent ni FlowSynth, ni Scapy, ni commande externe.
 
-Leur contrat **self-contained** est testé, pas seulement déclaré : chaque
-notebook est exécuté deux fois depuis un répertoire temporaire vide. Code,
-fixtures, SVG/audio et exports data URI résident dans le `.ipynb`; une
-dépendance cachée à un fichier du dépôt ferait échouer le contrôle. Python et
-un noyau Jupyter restent les deux prérequis d'exécution.
+Code, fixtures, SVG, audio et exports data URI résident dans les notebooks.
+Le vérificateur de la suite contrôle leur inventaire et analyse les cellules
+statiquement. La commande de rejeu ci-dessous démarre deux noyaux Jupyter par
+notebook, chacun dans un répertoire temporaire vide, puis compare les sorties.
 
 ## Neuf TP guidés : obtenir un résultat visible en une heure au plus
 
@@ -122,15 +121,28 @@ du modèle calibré hors distribution.
 
 ## Exécution exacte
 
-Depuis le répertoire du livre
-`Les_Grandes_Idees_des_Reseaux_Edition_1.0` :
+Exécutez ces commandes depuis la racine du dépôt public.
 
 ```bash
 python3 -m network_simulation_labs.run_labs --check
 python3 -m network_simulation_labs.verify
 python3 -m unittest discover -s network_simulation_labs/tests -v
-python3 tools/check_network_notebooks.py
 ```
+
+L’environnement Jupyter verrouillé du projet ML permet de rejouer les neuf
+notebooks. Les résultats, le HTML et les pièces intégrées sont comparés après
+normalisation des adresses mémoire affichées dans la représentation textuelle
+des objets.
+
+```bash
+uv run --project machine_learning_labs --locked python -m tools.check_network_notebooks
+```
+
+Les délais sont calculés sur les paquets livrés. Une statistique sans
+observation vaut `null` dans le JSON. Dans les résumés, `n` compte les graines
+pour lesquelles la mesure est définie. Le p95 de simulation interpole entre
+les valeurs classées. Le TP de latence des fondamentaux utilise le rang
+supérieur, comme l’exemple du guide mathématique.
 
 Pour régénérer volontairement les artefacts après une modification revue :
 
@@ -160,8 +172,8 @@ n'exécute aucune action décrite dans le plan d'émulation.
 Le vérificateur reparcourt les contrats, recalcule tous les résultats, inspecte
 l'AST Python et les cellules des notebooks pour interdire commandes, accès
 réseau et écritures, contrôle l'absence de liens symboliques et compare le
-manifeste. Le contrôle notebook exécute chaque TP deux fois en mémoire et exige
-des sorties riches identiques. Les tests de régression incluent JSON malformé,
+manifeste. Le rejeu Jupyter décrit plus haut exécute chaque TP deux fois et
+compare ses sorties riches. Les tests de régression incluent JSON malformé,
 traversée de chemin, métacaractères de shell, interface non sûre, champ
 `execute` inconnu et scénario de file non stable.
 

@@ -15,7 +15,7 @@ from network_simulation_labs.contracts import (
 )
 from network_simulation_labs.run_labs import DATASETS, build_artifacts
 from network_simulation_labs.notebook_contracts import NOTEBOOK_PATHS, validate_notebook
-from network_simulation_labs.simulator import simulate_queue
+from network_simulation_labs.simulator import simulate_impairments, simulate_queue, summarize
 from network_simulation_labs.verify import verify_all
 
 
@@ -41,6 +41,32 @@ class DeterminismTests(unittest.TestCase):
         self.assertEqual(result["routing_replay"]["total_transient_blackhole_ms"], 45)
         self.assertLess(result["calibration"]["holdout_interval_coverage"], 0.95)
         self.assertGreater(result["calibration"]["ood_mae_ms"], 0.0)
+
+
+    def test_delivery_metrics_require_a_nonempty_sample(self) -> None:
+        scenario = load_json(DATASETS, "scenario.json")
+        scenario["impairments"]["loss_rate"] = 1.0
+        profile = validate_scenario(scenario)["impairments"]
+        result = simulate_impairments(profile, 42)
+        self.assertEqual(result["delivered_originals"], 0)
+        self.assertEqual(result["observed_loss_rate"], 1.0)
+        for metric in ("mean_delay_ms", "p95_delay_ms", "observed_duplicate_rate", "observed_reorder_rate"):
+            self.assertIsNone(result[metric])
+        self.assertEqual(summarize([None, 8.0, None])["n"], 1)
+        self.assertEqual(summarize([None, 8.0, None])["mean"], 8.0)
+        empty = summarize([None])
+        self.assertEqual(empty["n"], 0)
+        self.assertIsNone(empty["mean"])
+        self.assertIsNone(empty["ci95_half_width"])
+
+    def test_empty_queue_run_reports_no_response_time(self) -> None:
+        profile = {"duration_ms": 1.0, "arrival_rate_pps": 1.0, "service_rate_pps": 2.0, "buffer_packets": 2}
+        result = simulate_queue(profile, 42)
+        self.assertEqual(result["generated_packets"], 0)
+        self.assertEqual(result["throughput_pps"], 0.0)
+        self.assertIsNone(result["drop_rate"])
+        self.assertIsNone(result["mean_response_ms"])
+        self.assertIsNone(result["p95_response_ms"])
 
 
 class FailClosedContractTests(unittest.TestCase):
