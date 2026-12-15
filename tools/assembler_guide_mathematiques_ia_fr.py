@@ -1,0 +1,645 @@
+"""Rejouer l'édition 1.23 depuis les PDF publics de référence (PyMuPDF 1.26.7)."""
+
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+
+import pymupdf as pdf
+
+ROOT = Path(__file__).resolve().parents[1]
+BOOKS = ROOT / "livres"
+BASE = "549c4360831b0a418ff6034a90c347b3f0267913"
+MANIFEST = BOOKS / "les_grandes_idees_des_reseaux_publication_fr.json"
+DATA = "https://github.com/Emmimal/correlation-blind/blob/main/results/tables/summary_by_dataset.csv"
+PAPER = "https://proceedings.mlr.press/v70/guo17a/guo17a.pdf"
+WEB = "https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/"
+INK, TEAL, PALE = (0.08, 0.19, 0.30), (0.00, 0.37, 0.40), (0.92, 0.96, 0.96)
+PARTS = [
+    (
+        3,
+        29,
+        "I   Lire les mathématiques",
+        "Des quatre opérations au calcul d’une pente et à la lecture d’une matrice.",
+    ),
+    (
+        30,
+        56,
+        "II   Comprendre les modèles",
+        "Avec les sommes et les vecteurs, déchiffrez une équation d’article p. 52.",
+    ),
+    (
+        57,
+        68,
+        "III   Consolider ses acquis",
+        "Après un premier essai, vérifiez vos calculs p. 61 à 65. Lexique p. 57.",
+    ),
+    (
+        69,
+        94,
+        "IV   Explorer les données",
+        "À partir de la covariance p. 39, expliquez les 32,63 points d’écart p. 72.",
+    ),
+    (
+        95,
+        116,
+        "V   Décider dans l’incertitude",
+        "Avec les probabilités p. 30, choisissez comment tester une décision.",
+    ),
+    (
+        117,
+        152,
+        "VI   Construire et évaluer une IA",
+        "Reprenez le gradient p. 14, entraînez un neurone et critiquez un résultat.",
+    ),
+]
+LABS = [
+    (76, 82, "de_la_donnee_a_la_decision_pieges_de_la_science_des_donnees_fr.py"),
+    (83, 94, "comprendre_les_statistiques_par_experimentation_fr.py"),
+    (95, 116, "science_des_donnees_et_decisions_reseau_fr.py"),
+    (117, 124, "tp_neurone_et_apprentissage_fr.ipynb"),
+    (125, 132, "tp_raisonnement_et_verification_fr.ipynb"),
+    (133, 138, "tp_audit_des_reponses_ia_fr.ipynb"),
+    (139, 144, "tp_cout_du_calcul_ia_fr.ipynb"),
+    (145, 150, "tp_autoevaluation_ia_fr.ipynb"),
+]
+
+
+def sha(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def base(path):
+    return subprocess.check_output(
+        ["git", "show", f"{BASE}:{path.relative_to(ROOT)}"], cwd=ROOT
+    )
+
+
+def line(p, x, y, s, size=11, bold=False, color=INK, target=None):
+    font = "hebo" if bold else "helv"
+    end = x + pdf.get_text_length(s, fontname=font, fontsize=size)
+    assert end < 541, (s, end)
+    p.insert_text(
+        (x, y), s, fontname=font, fontsize=size, color=TEAL if target else color
+    )
+    if target:
+        dest = (
+            dict(kind=pdf.LINK_GOTO, page=target - 1, to=pdf.Point(0, 0))
+            if isinstance(target, int)
+            else dict(kind=pdf.LINK_URI, uri=target)
+        )
+        p.insert_link(dict(dest, **{"from": pdf.Rect(x - 1, y - size, end + 1, y + 3)}))
+    return end
+
+
+def erase(p, rect):
+    p.add_redact_annot(rect, fill=False)
+    p.apply_redactions(images=0, graphics=0)
+
+
+def replace(p, old, new, target=None, size=10.5):
+    (r,) = p.search_for(old)
+    erase(p, r + (1, 2, -1, -2))
+    line(p, r.x0, r.y1 - 2, new, size, target=target)
+
+
+def plan(p):
+    for q in p.get_links():
+        p.delete_link(q)
+    erase(p, (30, 46, 560, 790))
+    p.draw_rect((30, 46, 560, 790), color=None, fill=(1, 1, 1))
+    line(p, 60, 78, "Quel chemin prendre ?", 23, True)
+    line(
+        p,
+        60,
+        104,
+        "Choisissez votre objectif. Les titres en vert ouvrent la partie correspondante.",
+    )
+    for i, (start, end, title, detail) in enumerate(PARTS):
+        y = 141 + i * 58
+        line(p, 60, y, title, 14, True, target=start)
+        line(p, 460, y, f"p. {start} à {end}", 10, True, target=start)
+        line(p, 60, y + 19, detail, 10.8)
+    line(p, 60, 498, "Trois parcours à votre rythme", 16, True)
+    for i, (name, detail, dest) in enumerate(
+        [
+            (
+                "Reprendre les bases",
+                "I, II et III. Commencez par lire 2x comme 2 fois x.",
+                3,
+            ),
+            (
+                "Analyser des données",
+                "I, II, IV et V. Comparez deux nuages de points.",
+                69,
+            ),
+            (
+                "Lire un article d’IA",
+                "II, IV, V et VI. Revoyez les pages 6, 9 et 42 avant la 44.",
+                44,
+            ),
+        ]
+    ):
+        y = 530 + i * 28
+        line(p, 60, y, name, 11, True, target=dest)
+        line(p, 204, y, detail, 10.7)
+    line(p, 60, 630, "Avant de commencer", 15, True)
+    line(
+        p,
+        60,
+        655,
+        "Calculez 3 au carré, puis la moyenne de 2 et 6. Si un coût augmente avec un réglage,",
+    )
+    line(
+        p,
+        60,
+        672,
+        "dans quel sens le modifier un peu ? Vous trouvez 9 et 4, puis vous réduisez le réglage.",
+    )
+    line(
+        p,
+        60,
+        696,
+        "Pour chaque formule, nommez les entrées, la sortie et les hypothèses. Cachez le corrigé,",
+    )
+    line(
+        p,
+        60,
+        713,
+        "puis refaites le calcul avec d’autres nombres. Les 21 étapes se terminent page 56.",
+    )
+    line(
+        p,
+        60,
+        744,
+        "Vidéo de Céline De Luca sur l’apprentissage",
+        10,
+        True,
+        target="https://www.youtube.com/watch?v=ZkvyauNjBHM",
+    )
+    for x, label, n in [
+        (60, "Collection · 58", 58),
+        (165, "Réponses · 61", 61),
+        (270, "Ateliers · 68", 68),
+        (380, "Épreuve de lecture · 151", 151),
+    ]:
+        line(p, x, 772, label, 10, True, target=n)
+
+
+def workshops(p):
+    line(p, 65, 557, "Du calcul sur papier à l’expérience", 16, True)
+    line(
+        p,
+        65,
+        580,
+        "Choisissez un atelier. Notez votre prédiction, puis ouvrez le code en pied de page.",
+        10.7,
+    )
+    rows = [
+        (
+            "76   Repérer les biais",
+            "Revoir les moyennes p. 70. Tester une sélection.",
+            76,
+        ),
+        (
+            "83   Simuler des mesures",
+            "À partir du cas p. 72, comparer les graphes p. 88.",
+            83,
+        ),
+        ("95   Décider", "Revoir le seuil p. 75. Chercher un effet de groupe.", 95),
+        ("117   Construire", "Reprendre le gradient p. 14. Ajuster un poids.", 117),
+        ("125   Raisonner", "Après le neurone, décomposer une réponse.", 125),
+        ("133   Vérifier", "Revoir les hypothèses p. 50. Chercher une objection.", 133),
+        (
+            "139   Mesurer le coût",
+            "Revoir les unités p. 5. Estimer avant de mesurer.",
+            139,
+        ),
+        (
+            "145   Se tester",
+            "Après les ateliers, défendre une décision sans aide.",
+            145,
+        ),
+        (
+            "151   Lire un article",
+            "Revoir la confiance p. 34. Interpréter une figure.",
+            151,
+        ),
+    ]
+    for i, (title, goal, n) in enumerate(rows):
+        line(p, 65, 605 + 21 * i, title, 10.5, True, target=n)
+        line(p, 221, 605 + 21 * i, goal, 10.3)
+
+
+def exam(d):
+    for _ in range(2):
+        d.new_page(width=d[0].rect.width, height=d[0].rect.height)
+    for n, title in [
+        (151, "Peut-on se fier à une confiance de 90 % ?"),
+        (152, "Corrigé et barème de lecture"),
+    ]:
+        p = d[n - 1]
+        line(
+            p,
+            60,
+            44,
+            "VI   /   LECTURE SCIENTIFIQUE                                      AUTOÉVALUATION   /   10",
+            10,
+            True,
+            TEAL,
+        )
+        line(p, 60, 89, title, 21, True)
+        line(p, 60, 809, "Lire les mathématiques de l’IA", 8)
+        line(p, 520, 809, str(n), 8)
+        line(
+            p,
+            60,
+            770,
+            "Guo, Pleiss, Sun et Weinberger (2017) · On Calibration of Modern Neural Networks",
+            10,
+            True,
+            target=PAPER,
+        )
+        if n == 151:
+            line(
+                p,
+                60,
+                124,
+                "Ouvrez l’article en bas de page. Lisez la figure 1 et l’équation (3). Le cas ci-dessous",
+            )
+            line(
+                p,
+                60,
+                141,
+                "permet de travailler hors ligne. Ses valeurs fictives diffèrent de celles de l’article.",
+            )
+            line(p, 60, 178, "Une alerte de congestion", 15, True)
+            line(
+                p,
+                60,
+                202,
+                "Un modèle choisit entre deux classes. Pour chaque décision, il affiche la probabilité",
+            )
+            line(
+                p,
+                60,
+                219,
+                "de la classe choisie. On regroupe cent décisions selon cette confiance annoncée.",
+            )
+            line(p, 60, 252, "Groupe", 10, True)
+            line(p, 175, 252, "Confiance et réussite observée", 10, True)
+            for i, (label, a, b) in enumerate(
+                [("A   80 décisions", 60, 65), ("B   20 décisions", 90, 70)]
+            ):
+                y = 287 + i * 60
+                line(p, 60, y + 7, label, 11, True)
+                for j, v in enumerate([a, b]):
+                    yy = y - 12 + 18 * j
+                    p.draw_rect(
+                        (175, yy, 175 + v * 3, yy + 11),
+                        color=None,
+                        fill=INK if j == 0 else TEAL,
+                    )
+                    line(p, 183 + v * 3, yy + 9, f"{v} %", 10, True)
+            line(
+                p,
+                60,
+                389,
+                "Dans chaque paire, la barre du haut indique la confiance, celle du bas la réussite.",
+                10,
+            )
+            p.draw_rect((60, 410, 535, 482), color=None, fill=PALE)
+            line(
+                p,
+                73,
+                434,
+                "Erreur de calibration attendue (ECE), équation (3) réécrite pour deux groupes",
+                11,
+                True,
+            )
+            line(
+                p,
+                73,
+                462,
+                "ECE = (|A| / n) × |acc(A) - conf(A)| + (|B| / n) × |acc(B) - conf(B)|",
+                13,
+                True,
+            )
+            line(p, 60, 514, "Rédigez cinq réponses avant de tourner la page", 15, True)
+            for i, s in enumerate(
+                [
+                    "1   Que désignent n, |A|, acc et conf ? Quel autre rôle jouent les barres verticales ?",
+                    "2   Combien de décisions sont correctes ? Calculez ensuite l’ECE en points.",
+                    "3   Pourquoi chaque décision doit-elle appartenir à un seul groupe ?",
+                    "4   Dans quel groupe le modèle est-il trop sûr de lui ? Reliez ce signe à la figure 1.",
+                    "5   Fusionnez A et B. Que masque le résultat ? Proposez une vérification sur un autre site.",
+                ]
+            ):
+                line(p, 60, 548 + i * 32, s, 10.8)
+            line(p, 60, 723, "Relire la confiance · p. 34", 11, True, target=34)
+            line(p, 352, 723, "Comparer au corrigé · p. 152", 11, True, target=152)
+        else:
+            line(
+                p,
+                60,
+                125,
+                "Accordez un point par élément justifié dans chaque paire. Ce bilan de lecture sur dix",
+            )
+            line(
+                p,
+                60,
+                143,
+                "reste distinct du bilan pratique de la page 150. Conservez votre première réponse.",
+            )
+            for i, (h, a, b, c) in enumerate(
+                [
+                    (
+                        "1   Traduire les symboles",
+                        "Un point pour n = 100 et |A| = 80. Ici, les barres comptent des observations.",
+                        "Un point pour les deux taux. acc mesure la réussite et conf la confiance moyenne.",
+                        "Autour de leur différence, les barres donnent la valeur absolue.",
+                    ),
+                    (
+                        "2   Retrouver les nombres",
+                        "Un point pour 80 × 0,65 + 20 × 0,70 = 52 + 14 = 66 décisions correctes.",
+                        "Un point pour 0,8 × 5 + 0,2 × 20 = 8 points d’erreur de calibration.",
+                        "Le taux d’erreur de classification, lui, vaut 34 %.",
+                    ),
+                    (
+                        "3   Lire les conditions du calcul",
+                        "Un point pour une partition complète, sans double compte. Chaque observation",
+                        "doit peser une fois. Un point pour expliquer que les poids totalisent alors 1.",
+                        "Avec un groupe vide, on omet le terme pour éviter une division par zéro.",
+                    ),
+                    (
+                        "4   Interpréter la figure",
+                        "Un point pour B. Sur 20 décisions, le modèle en suggère 18 correctes et en réussit 14.",
+                        "Un point pour le lien avec la figure 1. Dans un diagramme de fiabilité, une réussite",
+                        "inférieure à la confiance place le résultat sous la diagonale. A montre le cas inverse.",
+                    ),
+                    (
+                        "5   Critiquer et vérifier",
+                        "Un point pour le piège. La confiance globale vaut 0,8 × 60 + 0,2 × 90 = 66 %.",
+                        "Après fusion, l’ECE tombe à zéro car les écarts se compensent. Un point pour un test",
+                        "sur un site indépendant avec les mêmes intervalles, les effectifs et les écarts signés.",
+                    ),
+                ]
+            ):
+                y = 189 + 100 * i
+                line(p, 60, y, h, 14, True, color=TEAL)
+                for j, s in enumerate([a, b, c]):
+                    line(p, 60, y + 21 + j * 16, s, 10.7)
+            line(
+                p,
+                60,
+                688,
+                "À refaire. Inversez les effectifs et gardez les taux. Retrouvez 17 points d’écart.",
+                11,
+                True,
+            )
+            line(p, 60, 717, "Énoncé · 151", 11, True, target=151)
+            line(p, 200, 717, "Pondération · 147", 11, True, target=147)
+            line(p, 374, 717, "Probabilités · 93", 11, True, target=93)
+
+
+def guide(d):
+    for lo, hi, name in LABS:
+        content = base(BOOKS / name)
+        xref = d.embfile_add(name, content, desc=f"Pages {lo} à {hi}")
+        for key in ("CreationDate", "ModDate"):
+            d.xref_set_key(xref, "Params/" + key, "(D:20261215)")
+    toc = d.get_toc()
+    exam(d)
+    erase(d[0], (63, 506, 533, 522))
+    line(d[0], 65, 517, "Édition 1.23   /   LGIR-NOTATIONS-1.23-20261215", 10.5, True)
+    plan(d[1])
+    line(
+        d[2],
+        65,
+        113,
+        "Dans 2x, le signe de multiplication est sous-entendu. On lit « deux fois x ».",
+        9,
+        True,
+        TEAL,
+    )
+    for n in (13, 20, 33, 34):
+        replace(d[n - 1], "Réponse en fin de guide.", "Réponse p. 65.", 65)
+    replace(d[57], "en fin de guide", "en page 66", 66)
+    erase(d[58], (60, 77, 535, 102))
+    line(d[58], 65, 96, "Synthèse des 21 étapes", 21, True)
+    workshops(d[67])
+    line(
+        d[67],
+        65,
+        792,
+        "Hors ligne, ouvrez le panneau des pièces jointes du PDF pour enregistrer les huit fichiers.",
+        9.5,
+        True,
+        TEAL,
+    )
+    erase(d[71], (58, 721, 535, 748))
+    line(
+        d[71],
+        59,
+        733,
+        "Résultats de l’expérience · Emmimal / correlation-blind · tableau des cinq distributions",
+        10,
+        True,
+        target=DATA,
+    )
+    line(
+        d[71],
+        59,
+        747,
+        "Comparez les deux premiers taux du réseau. L’écart obtenu est-il aussi celui de la régression ?",
+        9.8,
+    )
+    titles = {
+        2: "Sommaire et parcours",
+        59: "Synthèse des 21 étapes",
+        68: "Ressources et ateliers",
+    }
+    outline = [[1, "Ouverture", 1]]
+    for level, title, n in toc:
+        for start, end, section, _ in PARTS:
+            if n == start and level == 1:
+                outline.append([1, section, start])
+        outline.append([level + 1, titles.get(n, title), n])
+    outline.extend(
+        [
+            [2, "Lecture scientifique", 151],
+            [3, "Épreuve de lecture", 151],
+            [3, "Corrigé et barème", 152],
+        ]
+    )
+    d.set_toc(outline, collapse=1)
+    bridges = {
+        6: 44,
+        14: 117,
+        34: 151,
+        39: 72,
+        44: 6,
+        49: 117,
+        52: 151,
+        56: 151,
+        59: 63,
+        60: 64,
+        69: 72,
+        72: 88,
+        73: 30,
+        74: 75,
+        75: 95,
+        88: 96,
+        96: 72,
+        117: 49,
+        147: 151,
+        150: 151,
+    }
+    for n, p in enumerate(d, 1):
+        if n != 2:
+            line(p, 200, 809, "Sommaire", 8.6, True, target=2)
+        if n > 1:
+            line(p, 256, 809, f"Retour p. {n - 1}", 8.6, target=n - 1)
+        if n < len(d):
+            line(p, 446, 809, f"Suite p. {n + 1}", 8.6, True, target=n + 1)
+        if n in bridges and not 76 <= n <= 150:
+            line(
+                p, 342, 809, f"Voir aussi p. {bridges[n]}", 8.6, True, target=bridges[n]
+            )
+        for lo, hi, name in LABS:
+            if lo <= n <= hi:
+                assert (BOOKS / name).is_file()
+                if n in bridges:
+                    line(
+                        p,
+                        313,
+                        809,
+                        f"Voir p. {bridges[n]}",
+                        8.6,
+                        True,
+                        target=bridges[n],
+                    )
+                line(
+                    p,
+                    361,
+                    809,
+                    "Ouvrir le notebook" if n >= 117 else "Ouvrir le script",
+                    8.6,
+                    True,
+                    target=WEB + name,
+                )
+                if n >= 117:
+                    (r,) = p.search_for(name)
+                    p.insert_link({"kind": pdf.LINK_URI, "from": r, "uri": WEB + name})
+    return d.tobytes(garbage=4, deflate=True, no_new_id=True)
+
+
+def companion(d):
+    targets = {3: 2, 9: 33, 48: 3, 59: 6, 94: 53, 174: 57}
+    for p in d:
+        for q in p.get_links():
+            if "Notations" in q.get("file", ""):
+                q["page"] = targets[p.number + 1] - 1
+                p.update_link(q)
+    return d.tobytes(garbage=3, deflate=True, no_new_id=True, use_objstms=1)
+
+
+def validate(d, is_guide):
+    assert len(d) == (152 if is_guide else 224)
+    count = 0
+    for p in d:
+        for q in p.get_links():
+            if q["kind"] == pdf.LINK_GOTOR:
+                with pdf.open(BOOKS / q["file"]) as other:
+                    assert 0 <= q["page"] < len(other)
+                if "Notations" in q["file"]:
+                    assert q["page"] > 0
+                    count += 1
+        if not is_guide:
+            continue
+        n = p.number + 1
+        links = p.get_links()
+        pages = {q["page"] + 1 for q in links if q["kind"] == pdf.LINK_GOTO}
+        assert all(1 <= i <= 152 for i in pages)
+        assert n == 2 or 2 in pages
+        assert n == 152 or n + 1 in pages
+        assert "fin de guide" not in p.get_text()
+        for lo, hi, name in LABS:
+            if lo <= n <= hi:
+                assert WEB + name in [q.get("uri") for q in links]
+        for j, q in enumerate(links):
+            if q["from"].y0 > 795:
+                assert not any(q["from"].intersects(r["from"]) for r in links[:j]), n
+    if is_guide:
+        assert {n for _, _, n in d.get_toc()} == set(range(1, 153))
+        assert "1.23" in d[0].get_text()
+        assert d.embfile_count() == len(LABS)
+        for _, _, name in LABS:
+            assert d.embfile_get(name) == (BOOKS / name).read_bytes()
+    else:
+        assert count == 7
+
+
+def build():
+    meta = json.loads(base(MANIFEST))
+    outputs = {}
+    for book in meta["books"]:
+        name = book["pdf"]
+        if not name.startswith(("Lire_", "IA_pour")):
+            continue
+        path = BOOKS / name
+        raw = base(path)
+        assert sha(raw) == book["sha256"]
+        is_guide = name.startswith("Lire_")
+        with pdf.open(stream=raw, filetype="pdf") as src:
+            data = guide(src) if is_guide else companion(src)
+        outputs[path] = data
+        book["navigation"] = dict(
+            base_commit=BASE,
+            base_pdf_sha256=sha(raw),
+            generator=Path(__file__).relative_to(ROOT).as_posix(),
+            generator_sha256=sha(Path(__file__).read_bytes()),
+        )
+        with pdf.open(stream=data, filetype="pdf") as doc:
+            validate(doc, is_guide)
+            book.update(sha256=sha(data), bytes=len(data), pages=len(doc))
+            if is_guide:
+                book["edition"] = "1.23"
+                book["embedded_files"] = doc.embfile_count()
+                ref = book["classification_supplement"]["source"]
+                ref["sha256"] = sha((BOOKS / ref["path"]).read_bytes())
+                preview = book["preview"]
+                pix = doc[0].get_pixmap(matrix=pdf.Matrix(1.25, 1.25))
+                png = pix.tobytes("png")
+                outputs[BOOKS / preview["path"]] = png
+                preview.update(
+                    bytes=len(png), sha256=sha(png), width=pix.width, height=pix.height
+                )
+    outputs[MANIFEST] = (json.dumps(meta, ensure_ascii=False, indent=2) + "\n").encode()
+    return outputs
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--write", action="store_true", help="Actualiser les exports de référence"
+    )
+    args = parser.parse_args()
+    if pdf.VersionBind != "1.26.7":
+        raise RuntimeError("Utiliser PyMuPDF 1.26.7")
+    outputs = build()
+    for path, data in outputs.items():
+        current = path.read_bytes()
+        if current == data:
+            continue
+        if not args.write:
+            raise ValueError(f"Export à actualiser {path.name}")
+        if current != base(path):
+            raise ValueError(
+                f"Modification concurrente ou édition différente {path.name}"
+            )
+    for path, data in outputs.items():
+        if args.write and path.read_bytes() != data:
+            path.write_bytes(data)
+        print(path.name, sha(data))

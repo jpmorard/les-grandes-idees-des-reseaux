@@ -28,4 +28,6 @@ Lorsque les distributions diffèrent, la similarité moyenne des représentation
 
 Pour prévoir une congestion, tracez le débit et le délai de chaque observation en distinguant les classes par couleur. Comparez ensuite une règle linéaire et un modèle non linéaire sur les mêmes périodes de test. Les 32,63 points de cette expérience en deux dimensions ne prédisent pas le gain sur votre réseau.
 
-Source des chiffres : synthèse de « Des corrélations identiques, mais 32,6 points d’écart de performance », article attribué à Towards Data Science, 14 décembre 2026.
+Les [résultats par distribution](https://github.com/Emmimal/correlation-blind/blob/main/results/tables/summary_by_dataset.csv) et le [protocole de l’expérience](https://github.com/Emmimal/correlation-blind) permettent de vérifier le calcul. Soustrayez les deux premières valeurs de la colonne `mlp_acc` dans le sens XOR moins gaussienne et multipliez par 100. On obtient 32,6324 points, soit 32,63 après arrondi.
+
+**À vous de comparer.** La régression logistique passe de 66,62 % à 63,29 %. Son taux recule donc de 3,33 points. Quelle propriété de la frontière de décision pourrait expliquer ce changement de sens ? Relisez les pages 69, 73 et 96, puis comparez les nuages de points à la page 88.

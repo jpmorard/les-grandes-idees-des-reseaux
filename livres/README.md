@@ -26,13 +26,26 @@ Quatre livres composent le parcours principal. Le guide mathématique et le comp
 | Réseaux — Concevoir, expérimenter et vérifier | Ingénierie des réseaux et des systèmes | 479 | [Télécharger le PDF](Reseaux_Concevoir_experimenter_et_verifier_fr.pdf?raw=true) |
 | IA pour les réseaux — De la question à la solution | Pratique de l’intelligence artificielle | 224 | [Télécharger le PDF](IA_pour_les_reseaux_De_la_question_a_la_solution_fr.pdf?raw=true) |
 | Mathématiques ENSI 1986, option TA — Sujets et corrigés | Complément mathématique facultatif | 31 | [Télécharger le PDF](Mathematiques_ENSI_1986_option_TA_Sujets_et_corriges_fr.pdf?raw=true) |
-| Lire les mathématiques de l’IA | Reprendre les mathématiques et lire des articles | 150 | [Télécharger le PDF](Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf?raw=true) |
+| Lire les mathématiques de l’IA | Reprendre les mathématiques et lire des articles | 152 | [Télécharger le PDF](Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf?raw=true) |
 
 Pour découvrir les réseaux : initiation → guide mathématique → intelligence artificielle. Pour concevoir : ingénierie, puis intelligence artificielle selon la question. Pour reprendre une formation : récit → initiation → guide.
 
 Les PDF comportent des sommaires et des liens entre volumes. Pour suivre ces renvois hors ligne, téléchargez les six PDF dans le même dossier.
 
-## Complément visuel sur l’apprentissage automatique
+## Guide de mathématiques et ateliers
+
+Le sommaire de la page 2 propose trois parcours. Pour reprendre les bases, suivez les parties I à III. Pour analyser des données, passez des parties I et II aux parties IV et V. Pour lire un article, reprenez la partie II puis les parties IV à VI.
+
+| Partie | Pages | Question à résoudre |
+|---|---|---|
+| I | 3–29 | Comment passer des symboles à un calcul ? |
+| II | 30–56 | Comment lire l’objectif d’un modèle et vérifier ses hypothèses ? |
+| III | 57–68 | Quel calcul faut-il reprendre ? |
+| IV | 69–94 | Que cachent deux corrélations identiques ? |
+| V | 95–116 | Une décision résiste-t-elle à un changement de données ? |
+| VI | 117–152 | Comment construire un modèle et discuter ses résultats ? |
+
+### Des notations aux expériences
 
 [**ML Solution — les notations expliquées** (SVG en anglais)](ml_solution_notation_en.svg) compare cinq formes d’apprentissage. La quatrième colonne distingue le jeton candidat $x$, l’action disponible $y$ et la notation $\min_F \mathcal{J}$, qui donne la plus petite valeur du score pour des entrées fixées. $\arg\min_F \mathcal{J}$ désigne les modèles qui atteignent cette valeur.
 
@@ -52,6 +65,8 @@ Pages 83 à 94, [Comprendre les statistiques par l’expérimentation](comprendr
 
 Pages 95 à 116, [science des données et décisions réseau](science_des_donnees_et_decisions_reseau_fr.md). Trois chapitres sur le raisonnement statistique, l’incertitude et l’évaluation en conditions réelles, avec [vingt-deux expériences Python](science_des_donnees_et_decisions_reseau_fr.py).
 
+### Cinq notebooks de pratique autonome
+
 Pages 117 à 150, [apprendre à construire et à évaluer une IA](apprendre_construire_et_evaluer_ia_fr.md). Les cinq notebooks proposent 34 exercices corrigés. Inscrivez votre prédiction avant chaque calcul. Les exemples sont fictifs et utilisables hors ligne avec un noyau Python 3.9 ou ultérieur.
 
 - Pages 117 à 124 · [Construire son premier réseau de neurones](tp_neurone_et_apprentissage_fr.ipynb)
@@ -59,6 +74,18 @@ Pages 117 à 150, [apprendre à construire et à évaluer une IA](apprendre_cons
 - Pages 133 à 138 · [Apprendre à vérifier et à contredire une IA](tp_audit_des_reponses_ia_fr.ipynb)
 - Pages 139 à 144 · [Mesurer le coût réel de l’intelligence artificielle](tp_cout_du_calcul_ia_fr.ipynb)
 - Pages 145 à 150 · [S’autoévaluer et démontrer sa compréhension](tp_autoevaluation_ia_fr.ipynb)
+
+### Épreuve de lecture scientifique
+
+Pages 151 et 152, interprétez la figure 1 et l’équation (3) de [Guo et ses coauteurs](https://proceedings.mlr.press/v70/guo17a/guo17a.pdf). Le cas fictif et son corrigé sont utilisables hors ligne. Le barème sur dix est indépendant des cinq exercices de la page 150.
+
+Pour travailler sans connexion, enregistrez les trois scripts et les cinq notebooks depuis le panneau des pièces jointes du PDF. Si votre lecteur masque les pièces jointes, utilisez les liens ci-dessus. Les liens du PDF ouvrent les fichiers sur la branche principale en ligne. Les renvois entre volumes utilisent les PDF placés dans un même dossier.
+
+### Reconstituer l’édition 1.23
+
+Le [programme d’assemblage](../tools/assembler_guide_mathematiques_ia_fr.py) part des deux PDF publics du commit `549c436`. Il vérifie leurs empreintes, applique les modifications et contrôle les liens. Il faut un historique Git contenant ce commit et PyMuPDF 1.26.7. Depuis la racine du dépôt, lancez `python3 tools/assembler_guide_mathematiques_ia_fr.py` pour comparer les exports octet par octet. Avec `--write`, le programme actualise uniquement les exports identiques à la base ou au résultat attendu. Le texte des pages héritées reste dans les PDF de référence.
+
+### Crédit du schéma
 
 Schéma de Jean-Pierre Morard, adapté du [schéma AGILAB](https://github.com/ThalesGroup/agilab/blob/da89b431024b550306845fb6b0235532b2e5e464/docs/source/diagrams/learning-y-from-x.svg). La licence BSD 3-Clause est reproduite dans le fichier SVG.
 

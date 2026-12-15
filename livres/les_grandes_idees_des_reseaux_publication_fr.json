@@ -131,8 +131,8 @@
     {
       "pdf": "IA_pour_les_reseaux_De_la_question_a_la_solution_fr.pdf",
       "pages": 224,
-      "bytes": 4382666,
-      "sha256": "fcedcd82d00a4294b93f8a93f803cf86efbba5a76948199ad12401dcd3ea7cc9",
+      "bytes": 4382681,
+      "sha256": "eacf8d27e844e8187c95fee4d24a8996fd1bb2222225e3a8037b0609d1f34d9c",
       "source_sha256": "e0810b81439a248afce977484cc8e211bc67c4c2e528444d09a43e10afe9e731",
       "relative_pdf_links": 26,
       "embedded_files": 0,
@@ -161,6 +161,12 @@
           "license": "https://creativecommons.org/licenses/by/4.0/",
           "attribution": "Yimeng Zhang et al. (2026), SpanUQ, figure 1, adaptation française"
         }
+      },
+      "navigation": {
+        "base_commit": "549c4360831b0a418ff6034a90c347b3f0267913",
+        "base_pdf_sha256": "fcedcd82d00a4294b93f8a93f803cf86efbba5a76948199ad12401dcd3ea7cc9",
+        "generator": "tools/assembler_guide_mathematiques_ia_fr.py",
+        "generator_sha256": "2b02ad704b6a93db086948ad6b5f022bbba9115c20880a0b5b72becbf92ab3df"
       }
     },
     {
@@ -185,24 +191,24 @@
     },
     {
       "pdf": "Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf",
-      "pages": 150,
-      "bytes": 3435297,
-      "sha256": "68f6cf1285e13c91f2032893444fe6d26017818e0a064869bfa5b62851e6f8e0",
+      "pages": 152,
+      "bytes": 3441063,
+      "sha256": "e3df67a98ad4f3957978a3c73ba999b92b8ad631cf4d56f8b5f5687c6dabd0bd",
       "source_sha256": "4add291a7556142c35c94052d7a375b3184192e6585329f35fb55153597c9a73",
       "relative_pdf_links": 17,
-      "embedded_files": 0,
+      "embedded_files": 8,
       "title": "Lire les mathématiques de l’IA",
       "public": "Reprendre les mathématiques et lire des articles",
       "preview": {
         "path": "couvertures/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr_apercu_premiere_page_fr.png",
-        "sha256": "31ef5799483a50583f49231907d56868c4ee62bd0f4d7c6abfc2a123ded73065",
-        "bytes": 102577,
+        "sha256": "d0f2ffd3e205148e360fb915393f38de545746c32f3c14509d23d0a1c1486353",
+        "bytes": 104322,
         "width": 745,
         "height": 1053,
         "pdf_page": 1,
         "role": "premiere_page"
       },
-      "edition": "1.22",
+      "edition": "1.23",
       "supplement": {
         "page": 69,
         "base_commit": "1b8fc111554e56c795558f65d2a53633103e6bb3",
@@ -245,7 +251,7 @@
         "base_pdf_sha256": "e0be091d7168a1c26378ed07ac7c4acc5bab9a84dafe31eec3a9844a95b1ae51",
         "source": {
           "path": "correlations_et_performance_de_classification_fr.md",
-          "sha256": "c8b458529ff2b081d4439ea81010958b3692c0a9d644f3eb14ff3e1929325798"
+          "sha256": "e79ccaea7d15c5d95da31161b64c5d7b355e36b76c83dbd5fe746e8f4a960d25"
         }
       },
       "bayes_supplement": {
@@ -430,6 +436,12 @@
             ]
           }
         ]
+      },
+      "navigation": {
+        "base_commit": "549c4360831b0a418ff6034a90c347b3f0267913",
+        "base_pdf_sha256": "68f6cf1285e13c91f2032893444fe6d26017818e0a064869bfa5b62851e6f8e0",
+        "generator": "tools/assembler_guide_mathematiques_ia_fr.py",
+        "generator_sha256": "2b02ad704b6a93db086948ad6b5f022bbba9115c20880a0b5b72becbf92ab3df"
       }
     }
   ],
