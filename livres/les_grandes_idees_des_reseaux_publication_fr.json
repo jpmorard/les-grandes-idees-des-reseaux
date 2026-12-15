@@ -1,6 +1,6 @@
 {
   "schema": "les-grandes-idees-des-reseaux.publication-pdf.v1",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-15",
   "author": "Jean-Pierre Morard",
   "language": "fr",
   "books": [
@@ -185,9 +185,9 @@
     },
     {
       "pdf": "Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf",
-      "pages": 71,
-      "bytes": 2799469,
-      "sha256": "e0be091d7168a1c26378ed07ac7c4acc5bab9a84dafe31eec3a9844a95b1ae51",
+      "pages": 72,
+      "bytes": 2264170,
+      "sha256": "816ca7549c3ddff057fcfc36d057a0a88dee09e5e3c49e1429e399470092bc9f",
       "source_sha256": "4add291a7556142c35c94052d7a375b3184192e6585329f35fb55153597c9a73",
       "relative_pdf_links": 17,
       "embedded_files": 0,
@@ -195,14 +195,14 @@
       "public": "Reprendre les mathématiques et lire des articles",
       "preview": {
         "path": "couvertures/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr_apercu_premiere_page_fr.png",
-        "sha256": "c18fe8c523e6d0340ac9801cbdb1ea76f304a79f82a9bdac793a9593a04932ac",
-        "bytes": 130628,
+        "sha256": "b1c50ab1e4f3a8a105302be8584bfc77a05b50b738a8cb47e1817507a79cd519",
+        "bytes": 102606,
         "width": 745,
         "height": 1053,
         "pdf_page": 1,
         "role": "premiere_page"
       },
-      "edition": "1.16",
+      "edition": "1.17",
       "supplement": {
         "page": 69,
         "base_commit": "1b8fc111554e56c795558f65d2a53633103e6bb3",
@@ -236,6 +236,16 @@
         "figure": {
           "path": "projection_acp_deux_points_fr.svg",
           "sha256": "cdab0cb8a1e1e68f55abda82d47e5ca85f77f282ee7f3b05eb63144e8635901d"
+        }
+      },
+      "classification_supplement": {
+        "page": 72,
+        "anchor_page": 69,
+        "base_commit": "a49c29497883c40a5d23a830e0f06bd606fb78e6",
+        "base_pdf_sha256": "e0be091d7168a1c26378ed07ac7c4acc5bab9a84dafe31eec3a9844a95b1ae51",
+        "source": {
+          "path": "correlations_et_performance_de_classification_fr.md",
+          "sha256": "c8b458529ff2b081d4439ea81010958b3692c0a9d644f3eb14ff3e1929325798"
         }
       }
     }
