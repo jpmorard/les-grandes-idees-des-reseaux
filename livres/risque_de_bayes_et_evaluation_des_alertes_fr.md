@@ -98,7 +98,7 @@ Le seuil de 40 aurait coûté 2 sur le test. Le choisir maintenant ferait de ce 
 
 Pour aller plus loin : Damien Lejosne, élève de l’ENS Rennes, notes personnelles d’apprentissage automatique sur les erreurs et la matrice de confusion. MathAData, programme de l’ENS et du Collège de France, associe exercices sur papier et travaux numériques. Les données de cet exercice sont fictives.
 
-[Damien Lejosne](https://perso.eleves.ens-rennes.fr/people/damien.lejosne/courses/M1/ML/course.html)
+[Damien Lejosne](https://newos20.codeberg.page/site/courses/M1/ML/course.html)
 
 [MathAData](https://mathadata.fr/)
 

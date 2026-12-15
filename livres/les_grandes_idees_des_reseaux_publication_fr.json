@@ -186,8 +186,8 @@
     {
       "pdf": "Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf",
       "pages": 75,
-      "bytes": 2360458,
-      "sha256": "cf944a2e38781aae7ff879eaa5ada330fbd177b9f34e05b5d87f2973a3143e5e",
+      "bytes": 2360436,
+      "sha256": "32abd31ab7f6b1a2515ded356ccd5995e5e843a7b4cac98cd9a8dd5591fe1395",
       "source_sha256": "4add291a7556142c35c94052d7a375b3184192e6585329f35fb55153597c9a73",
       "relative_pdf_links": 17,
       "embedded_files": 0,
@@ -259,7 +259,7 @@
         "base_pdf_sha256": "816ca7549c3ddff057fcfc36d057a0a88dee09e5e3c49e1429e399470092bc9f",
         "source": {
           "path": "risque_de_bayes_et_evaluation_des_alertes_fr.md",
-          "sha256": "98154743e79fd187f209a762c1ff3817ac75bc4081e4b0d4b2d9c2c945f47a6c"
+          "sha256": "ad1235a0a86dd74e01efab11ad4072bafd9486d35ebbea22c58db395e6726dd8"
         }
       }
     }
