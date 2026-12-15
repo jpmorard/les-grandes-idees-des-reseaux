@@ -185,9 +185,9 @@
     },
     {
       "pdf": "Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf",
-      "pages": 72,
-      "bytes": 2264170,
-      "sha256": "816ca7549c3ddff057fcfc36d057a0a88dee09e5e3c49e1429e399470092bc9f",
+      "pages": 75,
+      "bytes": 2360458,
+      "sha256": "cf944a2e38781aae7ff879eaa5ada330fbd177b9f34e05b5d87f2973a3143e5e",
       "source_sha256": "4add291a7556142c35c94052d7a375b3184192e6585329f35fb55153597c9a73",
       "relative_pdf_links": 17,
       "embedded_files": 0,
@@ -195,14 +195,14 @@
       "public": "Reprendre les mathématiques et lire des articles",
       "preview": {
         "path": "couvertures/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr_apercu_premiere_page_fr.png",
-        "sha256": "b1c50ab1e4f3a8a105302be8584bfc77a05b50b738a8cb47e1817507a79cd519",
-        "bytes": 102606,
+        "sha256": "50009a3744c7fbc7dd7f46dadaae5fa8b6b47920f236cb57729cfc3a1fecf4e2",
+        "bytes": 102718,
         "width": 745,
         "height": 1053,
         "pdf_page": 1,
         "role": "premiere_page"
       },
-      "edition": "1.17",
+      "edition": "1.18",
       "supplement": {
         "page": 69,
         "base_commit": "1b8fc111554e56c795558f65d2a53633103e6bb3",
@@ -246,6 +246,20 @@
         "source": {
           "path": "correlations_et_performance_de_classification_fr.md",
           "sha256": "c8b458529ff2b081d4439ea81010958b3692c0a9d644f3eb14ff3e1929325798"
+        }
+      },
+      "bayes_supplement": {
+        "pages": [
+          73,
+          74,
+          75
+        ],
+        "anchor_page": 72,
+        "base_commit": "1eb987d682bd6ad785a7d75b239639a9d1433681",
+        "base_pdf_sha256": "816ca7549c3ddff057fcfc36d057a0a88dee09e5e3c49e1429e399470092bc9f",
+        "source": {
+          "path": "risque_de_bayes_et_evaluation_des_alertes_fr.md",
+          "sha256": "98154743e79fd187f209a762c1ff3817ac75bc4081e4b0d4b2d9c2c945f47a6c"
         }
       }
     }
