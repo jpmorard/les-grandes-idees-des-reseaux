@@ -185,9 +185,9 @@
     },
     {
       "pdf": "Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf",
-      "pages": 116,
-      "bytes": 3026701,
-      "sha256": "703104be45fd999a0df931dd992b134d6dd2d1f156e9e067e645d5690f65c31c",
+      "pages": 150,
+      "bytes": 3435297,
+      "sha256": "68f6cf1285e13c91f2032893444fe6d26017818e0a064869bfa5b62851e6f8e0",
       "source_sha256": "4add291a7556142c35c94052d7a375b3184192e6585329f35fb55153597c9a73",
       "relative_pdf_links": 17,
       "embedded_files": 0,
@@ -195,14 +195,14 @@
       "public": "Reprendre les mathématiques et lire des articles",
       "preview": {
         "path": "couvertures/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr_apercu_premiere_page_fr.png",
-        "sha256": "7310fca2211753800ccb84004bd515f6b8ed47038df4d9f88ae2063b1e7eaa21",
-        "bytes": 102518,
+        "sha256": "31ef5799483a50583f49231907d56868c4ee62bd0f4d7c6abfc2a123ded73065",
+        "bytes": 102577,
         "width": 745,
         "height": 1053,
         "pdf_page": 1,
         "role": "premiere_page"
       },
-      "edition": "1.21",
+      "edition": "1.22",
       "supplement": {
         "page": 69,
         "base_commit": "1b8fc111554e56c795558f65d2a53633103e6bb3",
@@ -344,6 +344,92 @@
           "path": "science_des_donnees_et_decisions_reseau_fr.py",
           "sha256": "fa3c9f67eda67f4fade77b22f0989f4641adf3ec4224eb9af3b6c967e5bd9cb9"
         }
+      },
+      "ai_learning_chapters": {
+        "pages": [
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150
+        ],
+        "base_commit": "c9ab2ba89e6c39b13fae8810fb52547ca63fe9cf",
+        "base_pdf_sha256": "703104be45fd999a0df931dd992b134d6dd2d1f156e9e067e645d5690f65c31c",
+        "source": {
+          "path": "apprendre_construire_et_evaluer_ia_fr.md",
+          "sha256": "f07372e2df1bb1b37c5943aa88cb6d7d26e22aa92ef6babe4b16d058dd8a5951"
+        },
+        "notebooks": [
+          {
+            "path": "tp_neurone_et_apprentissage_fr.ipynb",
+            "sha256": "81a7ff8f971bc8a8530ebec02419a05eadd47fa7788f027a76dcad68055095c6",
+            "pages": [
+              117,
+              124
+            ]
+          },
+          {
+            "path": "tp_raisonnement_et_verification_fr.ipynb",
+            "sha256": "3c7aa39d0e55a005d5db8fb708defbb97ca879399aae327588355f5ce09d9f33",
+            "pages": [
+              125,
+              132
+            ]
+          },
+          {
+            "path": "tp_audit_des_reponses_ia_fr.ipynb",
+            "sha256": "a0a8831e89dbe9792b97fc4b6b3c91819725f4b6d71ef246252f4de168cf7d34",
+            "pages": [
+              133,
+              138
+            ]
+          },
+          {
+            "path": "tp_cout_du_calcul_ia_fr.ipynb",
+            "sha256": "8413f79a0968f2c362ad2262e86a9f7e3d2fe2ff20ccbeafd1468a5e42dfb9a0",
+            "pages": [
+              139,
+              144
+            ]
+          },
+          {
+            "path": "tp_autoevaluation_ia_fr.ipynb",
+            "sha256": "f5611fbc17aa1ce22754fc4e8369b5d8f7d80944bc4a66bf2c0d0b85176d6556",
+            "pages": [
+              145,
+              150
+            ]
+          }
+        ]
       }
     }
   ],
