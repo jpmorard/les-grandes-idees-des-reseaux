@@ -185,9 +185,9 @@
     },
     {
       "pdf": "Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf",
-      "pages": 94,
-      "bytes": 2728779,
-      "sha256": "82ea02a6c01fbc221d9ea8e55a039a2314c3d948b1c1e69c9e08a5f0bc9b14be",
+      "pages": 116,
+      "bytes": 3026701,
+      "sha256": "703104be45fd999a0df931dd992b134d6dd2d1f156e9e067e645d5690f65c31c",
       "source_sha256": "4add291a7556142c35c94052d7a375b3184192e6585329f35fb55153597c9a73",
       "relative_pdf_links": 17,
       "embedded_files": 0,
@@ -195,14 +195,14 @@
       "public": "Reprendre les mathématiques et lire des articles",
       "preview": {
         "path": "couvertures/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr_apercu_premiere_page_fr.png",
-        "sha256": "d12acbcaa17042a3e9dcec87b218040dd1108b00276c498c1b2dcacd70608bcc",
-        "bytes": 102588,
+        "sha256": "7310fca2211753800ccb84004bd515f6b8ed47038df4d9f88ae2063b1e7eaa21",
+        "bytes": 102518,
         "width": 745,
         "height": 1053,
         "pdf_page": 1,
         "role": "premiere_page"
       },
-      "edition": "1.20",
+      "edition": "1.21",
       "supplement": {
         "page": 69,
         "base_commit": "1b8fc111554e56c795558f65d2a53633103e6bb3",
@@ -307,6 +307,42 @@
         "python": {
           "path": "comprendre_les_statistiques_par_experimentation_fr.py",
           "sha256": "943e08591c8011b602a956bc12001e6dafb01dc7e159998e53edbd28769ec57f"
+        }
+      },
+      "modern_data_science_chapters": {
+        "pages": [
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116
+        ],
+        "base_commit": "0970fd1d464ab3930f2740984a6c74f229caebc3",
+        "base_pdf_sha256": "82ea02a6c01fbc221d9ea8e55a039a2314c3d948b1c1e69c9e08a5f0bc9b14be",
+        "source": {
+          "path": "science_des_donnees_et_decisions_reseau_fr.md",
+          "sha256": "63378b0698c06851f485c359c3897286af97740643d79154474366ff61654b56"
+        },
+        "python": {
+          "path": "science_des_donnees_et_decisions_reseau_fr.py",
+          "sha256": "fa3c9f67eda67f4fade77b22f0989f4641adf3ec4224eb9af3b6c967e5bd9cb9"
         }
       }
     }
