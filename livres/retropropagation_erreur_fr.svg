@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="282" viewBox="0 0 480 141" role="img" aria-labelledby="titre explication" xml:lang="fr">
+<title id="titre">Aller pour prédire, retour pour corriger</title>
+<desc id="explication">Le calcul direct va des poids vers la perte. En sens inverse, le gradient des poids vaut (-12, -6).</desc>
+<rect width="480" height="141" fill="#f3f8f9"/>
+<rect width="4" height="141" fill="#00736f"/>
+<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#15334b">Aller pour prédire, retour pour corriger</text>
+<rect x="16" y="39" width="92" height="29" fill="#d4ebe8"/>
+<text x="25" y="57" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Poids w</text>
+<path d="M110 53 L129 53" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M129 53 L122.86 56.36" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M129 53 L122.86 49.64" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M129 87 L111 87" fill="none" stroke="#b3491b" stroke-width="2"/>
+<path d="M111 87 L117.14 83.64" fill="none" stroke="#b3491b" stroke-width="2"/>
+<path d="M111 87 L117.14 90.36" fill="none" stroke="#b3491b" stroke-width="2"/>
+<text x="22" y="91" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#b3491b" font-weight="bold">fois x</text>
+<rect x="133" y="39" width="92" height="29" fill="#d4ebe8"/>
+<text x="142" y="57" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">ReLU active</text>
+<path d="M227 53 L246 53" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M246 53 L239.86 56.36" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M246 53 L239.86 49.64" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M246 87 L228 87" fill="none" stroke="#b3491b" stroke-width="2"/>
+<path d="M228 87 L234.14 83.64" fill="none" stroke="#b3491b" stroke-width="2"/>
+<path d="M228 87 L234.14 90.36" fill="none" stroke="#b3491b" stroke-width="2"/>
+<text x="139" y="91" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#b3491b" font-weight="bold">fois v</text>
+<rect x="250" y="39" width="92" height="29" fill="#d4ebe8"/>
+<text x="259" y="57" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Prévision</text>
+<path d="M344 53 L363 53" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M363 53 L356.86 56.36" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M363 53 L356.86 49.64" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M363 87 L345 87" fill="none" stroke="#b3491b" stroke-width="2"/>
+<path d="M345 87 L351.14 83.64" fill="none" stroke="#b3491b" stroke-width="2"/>
+<path d="M345 87 L351.14 90.36" fill="none" stroke="#b3491b" stroke-width="2"/>
+<text x="256" y="91" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#b3491b" font-weight="bold">erreur</text>
+<rect x="367" y="39" width="92" height="29" fill="#d4ebe8"/>
+<text x="376" y="57" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Perte</text>
+<text x="367" y="91" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#b3491b" font-weight="bold">Départ</text>
+<text x="16" y="123" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Au retour, l’erreur -2 est multipliée par 3 puis par les entrées 2 et 1.</text>
+</svg>

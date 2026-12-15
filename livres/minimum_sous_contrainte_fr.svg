@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="376" viewBox="0 0 480 188" role="img" aria-labelledby="titre explication" xml:lang="fr">
+<title id="titre">Le meilleur réglage dépend du domaine</title>
+<desc id="explication">La portion autorisée de la parabole décroît de 0 à 4. Le sommet est hors du domaine.</desc>
+<rect width="480" height="188" fill="#f3f8f9"/>
+<rect width="4" height="188" fill="#00736f"/>
+<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#15334b">Le meilleur réglage dépend du domaine</text>
+<rect x="32" y="38" width="120" height="115" fill="#d4ebe8"/>
+<path d="M32 153 L245 153" fill="none" stroke="#15334b" stroke-width="1"/>
+<path d="M32 153 L32 34" fill="none" stroke="#15334b" stroke-width="1"/>
+<path d="M152 38 L152 153" fill="none" stroke="#00736f" stroke-width="1"/>
+<path d="M32 45 L35 48.57" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M35 48.57 L38 52.08" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M38 52.08 L41 55.53" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M41 55.53 L44 58.92" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M44 58.92 L47 62.25" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M47 62.25 L50 65.52" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M50 65.52 L53 68.73" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M53 68.73 L56 71.88" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M56 71.88 L59 74.97" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M59 74.97 L62 78" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M62 78 L65 80.97" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M65 80.97 L68 83.88" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M68 83.88 L71 86.73" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M71 86.73 L74 89.52" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M74 89.52 L77 92.25" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M77 92.25 L80 94.92" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M80 94.92 L83 97.53" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M83 97.53 L86 100.08" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M86 100.08 L89 102.57" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M89 102.57 L92 105" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M92 105 L95 107.37" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M95 107.37 L98 109.68" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M98 109.68 L101 111.93" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M101 111.93 L104 114.12" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M104 114.12 L107 116.25" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M107 116.25 L110 118.32" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M110 118.32 L113 120.33" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M113 120.33 L116 122.28" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M116 122.28 L119 124.17" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M119 124.17 L122 126" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M122 126 L125 127.77" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M125 127.77 L128 129.48" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M128 129.48 L131 131.13" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M131 131.13 L134 132.72" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M134 132.72 L137 134.25" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M137 134.25 L140 135.72" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M140 135.72 L143 137.13" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M143 137.13 L146 138.48" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M146 138.48 L149 139.77" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M149 139.77 L152 141" fill="none" stroke="#00736f" stroke-width="2.6"/>
+<path d="M152 141 L155 142.17" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M155 142.17 L158 143.28" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M158 143.28 L161 144.33" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M161 144.33 L164 145.32" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M164 145.32 L167 146.25" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M167 146.25 L170 147.12" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M170 147.12 L173 147.93" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M173 147.93 L176 148.68" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M176 148.68 L179 149.37" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M179 149.37 L182 150" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M182 150 L185 150.57" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M185 150.57 L188 151.08" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M188 151.08 L191 151.53" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M191 151.53 L194 151.92" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M194 151.92 L197 152.25" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M197 152.25 L200 152.52" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M200 152.52 L203 152.73" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M203 152.73 L206 152.88" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M206 152.88 L209 152.97" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M209 152.97 L212 153" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M212 153 L215 152.97" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M215 152.97 L218 152.88" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M218 152.88 L221 152.73" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M221 152.73 L224 152.52" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M224 152.52 L227 152.25" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M227 152.25 L230 151.92" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M230 151.92 L233 151.53" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M233 151.53 L236 151.08" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M236 151.08 L239 150.57" fill="none" stroke="#92adb7" stroke-width="2"/>
+<path d="M239 150.57 L242 150" fill="none" stroke="#92adb7" stroke-width="2"/>
+<circle cx="152" cy="141" r="4" fill="#00736f"/>
+<circle cx="212" cy="153" r="4" fill="#b3491b"/>
+<text x="29" y="170" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">0</text>
+<text x="89" y="170" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">2</text>
+<text x="149" y="170" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">4</text>
+<text x="209" y="170" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">6</text>
+<text x="246" y="157" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">w</text>
+<text x="40" y="42" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">J(w)</text>
+<text x="85" y="92" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#00736f" font-weight="bold">Autorisé</text>
+<text x="270" y="57" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#00736f" font-weight="bold">Entre 0 et 4</text>
+<text x="270" y="77" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">Le coût décroît jusqu’au bord.</text>
+<text x="270" y="95" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">J(4) = 4 est le minimum permis.</text>
+<text x="270" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#b3491b" font-weight="bold">Sans contrainte</text>
+<text x="270" y="144" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">J(6) = 0, mais 6 sort du domaine.</text>
+</svg>

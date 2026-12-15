@@ -1,4 +1,4 @@
-"""Rejouer l'édition 1.23 depuis les PDF publics de référence (PyMuPDF 1.26.7)."""
+"""Rejouer l'édition 1.24 depuis les PDF publics de référence (PyMuPDF 1.26.7)."""
 
 import argparse
 import hashlib
@@ -403,16 +403,60 @@ def exam(d):
             line(p, 374, 717, "Probabilités · 93", 11, True, target=93)
 
 
+FIGURES = [
+    (5, 505, "temps_transmission_debit_fr.svg"),
+    (9, 551, "normes_vecteur_triangle_fr.svg"),
+    (11, 551, "pente_secante_tangente_fr.svg"),
+    (14, 576, "gradient_direction_pas_fr.svg"),
+    (29, 475, "compteur_modulo_huit_fr.svg"),
+    (30, 564, "probabilites_conditionnelles_alarmes_fr.svg"),
+    (32, 565, "esperance_equilibre_pondere_fr.svg"),
+    (43, 566, "minimum_sous_contrainte_fr.svg"),
+    (47, 563, "markov_alternance_periodique_fr.svg"),
+    (49, 634, "retropropagation_erreur_fr.svg"),
+    (96, 651, "pearson_dependance_alarme_fr.svg"),
+    (109, 618, "prevision_debit_references_fr.svg"),
+    (114, 618, "rang_centile_delai_fr.svg"),
+    (118, 591, "relu_valeur_absolue_fr.svg"),
+    (123, 615, "xor_quatre_couples_fr.svg"),
+    (141, 633, "cache_cles_valeurs_requetes_fr.svg"),
+]
+
+
+def insert_figures(d):
+    """Conserver les tracés vectoriels et le SVG éditable dans le guide."""
+    for number, top, name in FIGURES:
+        raw = (BOOKS / name).read_bytes()
+        page = d[number - 1]
+        with pdf.open(stream=raw, filetype="svg") as svg:
+            data = svg.convert_to_pdf()
+        with pdf.open(stream=data, filetype="pdf") as vector:
+            bounds = vector[0].rect
+            assert not vector[0].get_images() and vector[0].get_drawings()
+            area = pdf.Rect(60, top, 535, top + 475 * bounds.height / bounds.width)
+            assert not any(
+                area.intersects(pdf.Rect(b[:4])) for b in page.get_text("blocks")
+            ), name
+            assert not any(
+                area.intersects(link["from"]) for link in page.get_links()
+            ), name
+            page.show_pdf_page(area, vector, 0)
+        xref = d.embfile_add(name, raw, desc=f"Figure de la page {number}")
+        for key in ("CreationDate", "ModDate"):
+            d.xref_set_key(xref, "Params/" + key, "(D:20261215)")
+
+
 def guide(d):
     for lo, hi, name in LABS:
         content = base(BOOKS / name)
         xref = d.embfile_add(name, content, desc=f"Pages {lo} à {hi}")
         for key in ("CreationDate", "ModDate"):
             d.xref_set_key(xref, "Params/" + key, "(D:20261215)")
+    insert_figures(d)
     toc = d.get_toc()
     exam(d)
     erase(d[0], (63, 506, 533, 522))
-    line(d[0], 65, 517, "Édition 1.23   /   LGIR-NOTATIONS-1.23-20261215", 10.5, True)
+    line(d[0], 65, 517, "Édition 1.24   /   LGIR-NOTATIONS-1.24-20261215", 10.5, True)
     plan(d[1])
     line(
         d[2],
@@ -433,7 +477,7 @@ def guide(d):
         d[67],
         65,
         792,
-        "Hors ligne, ouvrez le panneau des pièces jointes du PDF pour enregistrer les huit fichiers.",
+        "Pièces jointes du PDF pour travailler hors ligne · 3 scripts, 5 notebooks et 16 figures SVG.",
         9.5,
         True,
         TEAL,
@@ -573,8 +617,11 @@ def validate(d, is_guide):
                 assert not any(q["from"].intersects(r["from"]) for r in links[:j]), n
     if is_guide:
         assert {n for _, _, n in d.get_toc()} == set(range(1, 153))
-        assert "1.23" in d[0].get_text()
-        assert d.embfile_count() == len(LABS)
+        assert "1.24" in d[0].get_text()
+        assert d.embfile_count() == len(LABS) + len(FIGURES)
+        for number, _, name in FIGURES:
+            assert d.embfile_get(name) == (BOOKS / name).read_bytes()
+            assert d[number - 1].get_xobjects(), name
         for _, _, name in LABS:
             assert d.embfile_get(name) == (BOOKS / name).read_bytes()
     else:
@@ -605,7 +652,11 @@ def build():
             validate(doc, is_guide)
             book.update(sha256=sha(data), bytes=len(data), pages=len(doc))
             if is_guide:
-                book["edition"] = "1.23"
+                book["edition"] = "1.24"
+                book["figures_svg"] = [
+                    dict(page=n, path=name, sha256=sha(doc.embfile_get(name)))
+                    for n, _, name in FIGURES
+                ]
                 book["embedded_files"] = doc.embfile_count()
                 ref = book["classification_supplement"]["source"]
                 ref["sha256"] = sha((BOOKS / ref["path"]).read_bytes())

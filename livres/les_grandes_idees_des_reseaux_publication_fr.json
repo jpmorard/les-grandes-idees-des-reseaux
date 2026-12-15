@@ -166,7 +166,7 @@
         "base_commit": "549c4360831b0a418ff6034a90c347b3f0267913",
         "base_pdf_sha256": "fcedcd82d00a4294b93f8a93f803cf86efbba5a76948199ad12401dcd3ea7cc9",
         "generator": "tools/assembler_guide_mathematiques_ia_fr.py",
-        "generator_sha256": "2b02ad704b6a93db086948ad6b5f022bbba9115c20880a0b5b72becbf92ab3df"
+        "generator_sha256": "7340cc6e089098060ae05826eb349f09a3ece84a2b76043d6d87b59c53a54d14"
       }
     },
     {
@@ -192,23 +192,23 @@
     {
       "pdf": "Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf",
       "pages": 152,
-      "bytes": 3441063,
-      "sha256": "e3df67a98ad4f3957978a3c73ba999b92b8ad631cf4d56f8b5f5687c6dabd0bd",
+      "bytes": 3543966,
+      "sha256": "c2cd046d87497e73046752916fe052ffd40ae23954e961af830353141ffab183",
       "source_sha256": "4add291a7556142c35c94052d7a375b3184192e6585329f35fb55153597c9a73",
       "relative_pdf_links": 17,
-      "embedded_files": 8,
+      "embedded_files": 24,
       "title": "Lire les mathématiques de l’IA",
       "public": "Reprendre les mathématiques et lire des articles",
       "preview": {
         "path": "couvertures/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr_apercu_premiere_page_fr.png",
-        "sha256": "d0f2ffd3e205148e360fb915393f38de545746c32f3c14509d23d0a1c1486353",
-        "bytes": 104322,
+        "sha256": "467be0ccc2d1043837ab206f8d45a2c7051091d771b42b4f5862d857d225e99c",
+        "bytes": 104236,
         "width": 745,
         "height": 1053,
         "pdf_page": 1,
         "role": "premiere_page"
       },
-      "edition": "1.23",
+      "edition": "1.24",
       "supplement": {
         "page": 69,
         "base_commit": "1b8fc111554e56c795558f65d2a53633103e6bb3",
@@ -441,8 +441,90 @@
         "base_commit": "549c4360831b0a418ff6034a90c347b3f0267913",
         "base_pdf_sha256": "68f6cf1285e13c91f2032893444fe6d26017818e0a064869bfa5b62851e6f8e0",
         "generator": "tools/assembler_guide_mathematiques_ia_fr.py",
-        "generator_sha256": "2b02ad704b6a93db086948ad6b5f022bbba9115c20880a0b5b72becbf92ab3df"
-      }
+        "generator_sha256": "7340cc6e089098060ae05826eb349f09a3ece84a2b76043d6d87b59c53a54d14"
+      },
+      "figures_svg": [
+        {
+          "page": 5,
+          "path": "temps_transmission_debit_fr.svg",
+          "sha256": "7c18d4428eca3362cad088b6f74990ab04309da6b2de7143667ab17f9e1d69e8"
+        },
+        {
+          "page": 9,
+          "path": "normes_vecteur_triangle_fr.svg",
+          "sha256": "bb1632ece69e2b289d7df9f06c79ab5719073adffa082da80a62baff1b4b2e32"
+        },
+        {
+          "page": 11,
+          "path": "pente_secante_tangente_fr.svg",
+          "sha256": "f96f8c89e2415505d639f1cdb8c26ad9d5d6569af4e7d0f67c54140d8f585a58"
+        },
+        {
+          "page": 14,
+          "path": "gradient_direction_pas_fr.svg",
+          "sha256": "8e7a29ca1f75593b0c5f22c394b549d5c02173bd670757bd47a945ea469fd161"
+        },
+        {
+          "page": 29,
+          "path": "compteur_modulo_huit_fr.svg",
+          "sha256": "0d357946837df55954a3343076d62b58bd515bf946dbbc7ab59c3894b0311df5"
+        },
+        {
+          "page": 30,
+          "path": "probabilites_conditionnelles_alarmes_fr.svg",
+          "sha256": "0602bf0f29e0028ec773239a27215f7c42e0eaacd7a2ae5ab55795c7926b558e"
+        },
+        {
+          "page": 32,
+          "path": "esperance_equilibre_pondere_fr.svg",
+          "sha256": "96da430936e788e955027ff2211141277363375c1c2e13bd1e5278473d23e2a2"
+        },
+        {
+          "page": 43,
+          "path": "minimum_sous_contrainte_fr.svg",
+          "sha256": "208edf53752ebc04b0d6267a117b55216e0a862198e813daacf10c194302ecef"
+        },
+        {
+          "page": 47,
+          "path": "markov_alternance_periodique_fr.svg",
+          "sha256": "fedc904bea677c8863d1433a6f708ee4efcc37094fee9d31ac605fe110912673"
+        },
+        {
+          "page": 49,
+          "path": "retropropagation_erreur_fr.svg",
+          "sha256": "f07eac28b0dd84cb68f1bb821766b01a706b2583368cef840c353d49763fa88f"
+        },
+        {
+          "page": 96,
+          "path": "pearson_dependance_alarme_fr.svg",
+          "sha256": "16fba73f9d489f09818b20cc2bd23c353385ccd63491bce6a4225c3610767665"
+        },
+        {
+          "page": 109,
+          "path": "prevision_debit_references_fr.svg",
+          "sha256": "aad7c080a6c8c55fdbb4d808c244f147a50513865ab43ae992beef9ef9e3f4b4"
+        },
+        {
+          "page": 114,
+          "path": "rang_centile_delai_fr.svg",
+          "sha256": "5b60ee899bb6e7386b5e592665777be6c563b95d9135970a4ee653a963b2964d"
+        },
+        {
+          "page": 118,
+          "path": "relu_valeur_absolue_fr.svg",
+          "sha256": "3f7902a3aa690cb175816b3614d917a660660f90f41c2cff01e50f9dcef6b431"
+        },
+        {
+          "page": 123,
+          "path": "xor_quatre_couples_fr.svg",
+          "sha256": "3dc600ba2600a925b7846ce030135586d0ef862eb207a7da667e602265996597"
+        },
+        {
+          "page": 141,
+          "path": "cache_cles_valeurs_requetes_fr.svg",
+          "sha256": "c61d78eb9b26c9a663df5cc16a6170f4d76b0d3f9771e9f17d81d11dfbb585f8"
+        }
+      ]
     }
   ],
   "work_cover": {

@@ -45,6 +45,29 @@ Le sommaire de la page 2 propose trois parcours. Pour reprendre les bases, suive
 | V | 95–116 | Une décision résiste-t-elle à un changement de données ? |
 | VI | 117–152 | Comment construire un modèle et discuter ses résultats ? |
 
+### Seize figures à agrandir
+
+Chaque figure est intégrée à la page indiquée. Son original au format SVG est également disponible dans les pièces jointes du PDF. Pour ouvrir une figure seule, choisissez son titre.
+
+| Page | Figure |
+|---:|---|
+| 5 | [Transmettre les mêmes 12 000 bits](temps_transmission_debit_fr.svg) |
+| 9 | [Deux chemins pour atteindre le même point](normes_vecteur_triangle_fr.svg) |
+| 11 | [Du taux de variation à la dérivée](pente_secante_tangente_fr.svg) |
+| 14 | [Une direction de descente, deux longueurs de pas](gradient_direction_pas_fr.svg) |
+| 29 | [Comment un compteur à trois bits passe de 6 à 1](compteur_modulo_huit_fr.svg) |
+| 30 | [Les six mêmes cas, deux groupes de référence](probabilites_conditionnelles_alarmes_fr.svg) |
+| 32 | [Pourquoi la moyenne penche vers 6](esperance_equilibre_pondere_fr.svg) |
+| 43 | [Le meilleur réglage dépend du domaine](minimum_sous_contrainte_fr.svg) |
+| 47 | [Quand les deux états échangent leurs places](markov_alternance_periodique_fr.svg) |
+| 49 | [Aller pour prédire, retour pour corriger](retropropagation_erreur_fr.svg) |
+| 96 | [Écart et alarme sur les quatre observations](pearson_dependance_alarme_fr.svg) |
+| 109 | [Comparer les trajectoires du débit en Mbit/s](prevision_debit_references_fr.svg) |
+| 114 | [Cent délais triés par modèle, les retards en orange](rang_centile_delai_fr.svg) |
+| 118 | [Deux demi-droites pour retrouver la taille du signal](relu_valeur_absolue_fr.svg) |
+| 123 | [Pourquoi le désaccord exige une transformation](xor_quatre_couples_fr.svg) |
+| 141 | [Trois requêtes de 2 048 jetons, mémoire en Mio](cache_cles_valeurs_requetes_fr.svg) |
+
 ### Des notations aux expériences
 
 [**ML Solution — les notations expliquées** (SVG en anglais)](ml_solution_notation_en.svg) compare cinq formes d’apprentissage. La quatrième colonne distingue le jeton candidat $x$, l’action disponible $y$ et la notation $\min_F \mathcal{J}$, qui donne la plus petite valeur du score pour des entrées fixées. $\arg\min_F \mathcal{J}$ désigne les modèles qui atteignent cette valeur.
@@ -81,9 +104,9 @@ Pages 151 et 152, interprétez la figure 1 et l’équation (3) de [Guo et ses c
 
 Pour travailler sans connexion, enregistrez les trois scripts et les cinq notebooks depuis le panneau des pièces jointes du PDF. Si votre lecteur masque les pièces jointes, utilisez les liens ci-dessus. Les liens du PDF ouvrent les fichiers sur la branche principale en ligne. Les renvois entre volumes utilisent les PDF placés dans un même dossier.
 
-### Reconstituer l’édition 1.23
+### Reconstituer l’édition 1.24
 
-Le [programme d’assemblage](../tools/assembler_guide_mathematiques_ia_fr.py) part des deux PDF publics du commit `549c436`. Il vérifie leurs empreintes, applique les modifications et contrôle les liens. Il faut un historique Git contenant ce commit et PyMuPDF 1.26.7. Depuis la racine du dépôt, lancez `python3 tools/assembler_guide_mathematiques_ia_fr.py` pour comparer les exports octet par octet. Avec `--write`, le programme actualise uniquement les exports identiques à la base ou au résultat attendu. Le texte des pages héritées reste dans les PDF de référence.
+Le [programme d’assemblage](../tools/assembler_guide_mathematiques_ia_fr.py) utilise les seize SVG ci-dessus et part des deux PDF du commit `549c436`. Il vérifie leurs empreintes, applique les modifications et contrôle les liens. Il faut un historique Git contenant ce commit et PyMuPDF 1.26.7. Depuis la racine du dépôt, lancez `python3 tools/assembler_guide_mathematiques_ia_fr.py` pour comparer les exports octet par octet. Avec `--write`, le programme actualise uniquement les exports identiques à la base ou au résultat attendu. Le texte des pages héritées reste dans les PDF de référence.
 
 ### Crédit du schéma
 
