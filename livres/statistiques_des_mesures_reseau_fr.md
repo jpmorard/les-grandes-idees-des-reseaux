@@ -11,7 +11,7 @@ La moyenne répartit le délai total sur les requêtes. Pour 100 délais classé
 
 La moyenne vaut 20 ms dans les deux séries. Dans la série B, 10 requêtes sur 100 prennent 110 ms. Le p95 fait apparaître ce groupe tardif.
 
-**Deux usages de 95 %.** Le p95 est un seuil pour les délais individuels. Répétée sous ses hypothèses, la procédure d’intervalle de confiance à 95 % couvre la moyenne de la population dans environ 95 % des cas (p. 37).
+**Deux usages de 95 %.** Le p95 est un seuil pour les délais individuels. Répétée sous ses hypothèses, la procédure d’intervalle de confiance à 95 % couvre la moyenne de la population dans environ 95 % des cas (p. 36).
 
 ## Taille et représentativité de l’échantillon
 

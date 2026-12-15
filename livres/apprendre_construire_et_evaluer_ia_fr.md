@@ -56,7 +56,7 @@ Remplacez la somme par une différence. Quelle fonction de x retrouvez-vous ?
 
 ### Fabriquer une couche cachée
 
-Deux liaisons annoncent chacune 0 ou 1. On veut signaler un désaccord entre elles. Une alarme doit donc apparaître pour (0, 1) et (1, 0), puis disparaître lorsque les deux états coïncident. C’est le « ou exclusif » de la page 72.
+Deux liaisons annoncent chacune 0 ou 1. On veut signaler un désaccord entre elles. Une alarme doit donc apparaître pour (0, 1) et (1, 0), puis disparaître lorsque les deux états coïncident. C’est le « ou exclusif » de la page 79.
 
 Liaison A = 1 · Liaison B = 0 · ReLU(A − B) = 1 · ReLU(B − A) = 0 · Désaccord = 1
 
@@ -88,7 +88,7 @@ p = 0,1 = 2,3 · p = 0,5 = 0,6931 · p = 0,9 = 0,1054
 
 La sigmoïde transforme z en p = 1 / (1 + exp(−z)). Pour z = 0, p vaut 0,5. Quand z augmente, p s’approche de 1. Cette transformation seule ne garantit pas la calibration sur le terrain.
 
-Si la cible vaut 1, la perte logarithmique vaut −ln(p). Pour une cible nulle, elle vaut −ln(1 − p). Le graphique utilise une cible de 1 et le logarithme naturel. La page 93 utilisait la base 2. Le changement de base multiplie toutes les pertes par une même constante.
+Si la cible vaut 1, la perte logarithmique vaut −ln(p). Pour une cible nulle, elle vaut −ln(1 − p). Le graphique utilise une cible de 1 et le logarithme naturel. La page 67 utilisait la base 2. Le changement de base multiplie toutes les pertes par une même constante.
 
 ### À vous de vérifier
 
@@ -176,7 +176,7 @@ Changez le pas et le nombre de tours. Cherchez une configuration où la décisio
 
 ### Le réseau résiste-t-il à un changement d’unité ?
 
-Les capteurs de la page 119 donnent maintenant 0,60 et 0,55. Le réseau attend des fractions. Une nouvelle interface envoie les mêmes mesures en pourcentage, soit 60 et 55. La décision devrait-elle changer ?
+Les capteurs de la page 71 donnent maintenant 0,60 et 0,55. Le réseau attend des fractions. Une nouvelle interface envoie les mêmes mesures en pourcentage, soit 60 et 55. La décision devrait-elle changer ?
 
 Fractions = 0,05 · Pourcentages bruts = 5 · Après conversion = 0,05
 
@@ -324,7 +324,7 @@ Changez le délai de B vers T à 4 ms. Vérifiez que le meilleur chemin change s
 
 ### Sélectionner la meilleure réponse recevable
 
-Quatre candidats annoncent des chemins et des délais. Le premier invente un raccourci, le deuxième additionne mal des arcs existants, les deux derniers présentent les routes correctes de la page 129. Comment décider sans récompenser le chiffre le plus séduisant ?
+Quatre candidats annoncent des chemins et des délais. Le premier invente un raccourci, le deuxième additionne mal des arcs existants, les deux derniers présentent les routes correctes de la page 143. Comment décider sans récompenser le chiffre le plus séduisant ?
 
 Propositions = 4 · Chemins existants = 3 · Sommes justes = 2 · Choix final = 1
 
@@ -354,7 +354,7 @@ Score naïf = 3 · Score contrôlé = 1 · Faux succès = 2
 
 ### Évaluer la règle qui évalue
 
-Reprenons les quatre propositions de la page 130. Les délais annoncés sont 1, 8, 11 et 8 ms. Le critère naïf récompense trois candidats. Une fois la route et le calcul vérifiés, seul le dernier mérite le point. Les barres comptent les récompenses et les faux succès.
+Reprenons les quatre propositions de la page 144. Les délais annoncés sont 1, 8, 11 et 8 ms. Le critère naïf récompense trois candidats. Une fois la route et le calcul vérifiés, seul le dernier mérite le point. Les barres comptent les récompenses et les faux succès.
 
 Dans un apprentissage par renforcement, la récompense influence les actions favorisées lors des mises à jour. Le notebook teste la définition du signal avant tout entraînement. Il ne simule pas l’apprentissage d’un grand modèle.
 
@@ -380,7 +380,7 @@ Route A = 70 · Route B = 20 · Route C = 10
 
 Les barres expriment en pourcentage les préférences de l’enseignant. Elles indiquent aussi que la route B reçoit deux fois plus de masse que C. Le premier élève prévoit (0,7, 0,2, 0,1). Le second prévoit (0,7, 0,1, 0,2). Tous deux font le même premier choix.
 
-Pour comparer les distributions, multipliez chaque probabilité enseignante par l’opposé du logarithme en base 2 de la probabilité élève correspondante. Additionnez ces trois coûts. Cette entropie croisée prolonge le calcul binaire de la page 93.
+Pour comparer les distributions, multipliez chaque probabilité enseignante par l’opposé du logarithme en base 2 de la probabilité élève correspondante. Additionnez ces trois coûts. Cette entropie croisée prolonge le calcul binaire de la page 67.
 
 ### À vous de vérifier
 
@@ -456,7 +456,7 @@ Série A = 0 · Série B = 2
 
 Considérez les cinq délais 20, 30, 38, 40 et 45 ms. Remplacez ensuite les deux derniers par 80 et 120 ms. Les deux séries ordonnées ont pour troisième valeur 38 ms. Les barres donnent le nombre de requêtes dépassant 50 ms.
 
-La première série respecte la limite pour toutes les requêtes, la seconde en laisse deux au-delà. Une seule série compatible qui contredit l’affirmation suffit à invalider la déduction. Ces séries fictives ne décrivent pas les données du projet cité page 82.
+La première série respecte la limite pour toutes les requêtes, la seconde en laisse deux au-delà. Une seule série compatible qui contredit l’affirmation suffit à invalider la déduction. Ces séries fictives ne décrivent pas les données du projet cité page 48.
 
 ### À vous de vérifier
 
@@ -490,7 +490,7 @@ Corrigé. Les première et troisième mesures sont présentes. La moyenne vaut (
 
 ### Pour aller plus loin
 
-Relisez la page 111. Construisez le même calcul avec une heure de décision différente et consignez la règle choisie pour les fenêtres incomplètes.
+Relisez la page 93. Construisez le même calcul avec une heure de décision différente et consignez la règle choisie pour les fenêtres incomplètes.
 
 [J. M. Le Baut · L’école face à l’IA](https://esf-scienceshumaines.fr/education/531-l-ecole-face-a-l-ia.html)
 
@@ -528,7 +528,7 @@ Avant en % = 2 · Après en % = 2
 
 Le nombre brut de pertes a bien diminué de moitié. Le nombre d’envois aussi. Le taux passe de 20 / 1 000 à 10 / 500, soit de 2 % à 2 %. La diminution du nombre brut ne démontre aucune baisse du taux.
 
-Même si le taux avait changé, cette comparaison seule ne séparerait pas l’effet de la route des variations de charge. La page 80 montre comment introduire un site témoin sous des hypothèses explicites.
+Même si le taux avait changé, cette comparaison seule ne séparerait pas l’effet de la route des variations de charge. La page 46 montre comment introduire un site témoin sous des hypothèses explicites.
 
 ### À vous de vérifier
 
@@ -652,7 +652,7 @@ Par demande A = 0,2 · Par demande B = 0,15 · Par succès A = 0,25 · Par succ�
 
 Par demande, les coûts fictifs sont 0,20 et 0,15 wattheure (Wh). Par réponse correcte livrée avant l’échéance, ils passent à 20 / 80 = 0,25 Wh et 15 / 50 = 0,30 Wh. Les réponses tardives ou fausses ont consommé une partie du budget.
 
-Conservez le même ensemble de questions, la même limite de temps et le même vérificateur. Indiquez si l’énergie du réseau, du stockage et de la mise en attente est comprise dans le périmètre. La page 113 détaille la consommation au repos.
+Conservez le même ensemble de questions, la même limite de temps et le même vérificateur. Indiquez si l’énergie du réseau, du stockage et de la mise en attente est comprise dans le périmètre. La page 95 détaille la consommation au repos.
 
 ### À vous de vérifier
 
@@ -702,7 +702,7 @@ Prenez une feuille. Masquez le bas de cette page et fermez les notebooks. Deux c
 
 Écrivez les deux soustractions dans des sens opposés. Indiquez où les valeurs négatives sont annulées. Avant de calculer, notez ce qui doit rester inchangé si l’on échange les capteurs. Testez aussi deux entrées égales.
 
-Donnez-vous un point pour une construction complète et un point pour une justification valable pour tous les couples. Un exemple numérique correct ne suffit pas pour le second point. Reportez ce résultat sur la grille de la page 150.
+Donnez-vous un point pour une construction complète et un point pour une justification valable pour tous les couples. Un exemple numérique correct ne suffit pas pour le second point. Reportez ce résultat sur la grille de la page 162.
 
 ### À résoudre sans aide
 
@@ -750,7 +750,7 @@ Un assistant écrit : « Deux sites ont des taux d’échec de 1 % et 9 %. L
 
 Imaginez deux tirages. Dans le premier, vous choisissez l’un des sites à pile ou face, puis une demande dans ce site. Dans le second, vous tirez uniformément une demande parmi les mille. Dessinez ou décrivez les deux arbres de probabilités.
 
-Un point revient à la reconstitution exacte des effectifs. Un autre revient à la formulation de deux questions distinctes qui donnent les deux moyennes. Comparez au problème des sites fédérés de la page 108.
+Un point revient à la reconstitution exacte des effectifs. Un autre revient à la formulation de deux questions distinctes qui donnent les deux moyennes. Comparez au problème des sites fédérés de la page 90.
 
 ### À résoudre sans aide
 
@@ -798,7 +798,7 @@ Vous devez choisir un service de prévision. Il faut au moins 95 réponses exact
 
 Formulez votre choix, la raison d’écarter chaque alternative et la limite de votre conclusion. Le jury vous demandera ensuite de refaire le choix avec un budget de 3 Wh. Notez votre réponse avant de consulter le corrigé.
 
-Un point récompense le respect simultané des deux contraintes. Le second récompense une explication de ce que le lot permet réellement d’affirmer sur le service futur. Relisez au besoin les pages 114 et 115.
+Un point récompense le respect simultané des deux contraintes. Le second récompense une explication de ce que le lot permet réellement d’affirmer sur le service futur. Relisez au besoin les pages 96 et 97.
 
 ### À résoudre sans aide
 
@@ -828,7 +828,7 @@ Pour chaque point perdu, retrouvez l’étape exacte qui manque. Écrivez un con
 
 ### À résoudre sans aide
 
-Deux sites affichent 2 % et 8 % de pertes. Leurs volumes sont de 200 et 800 demandes. Donnez les deux moyennes et expliquez leur différence sans relire la page 147.
+Deux sites affichent 2 % et 8 % de pertes. Leurs volumes sont de 200 et 800 demandes. Donnez les deux moyennes et expliquez leur différence sans relire la page 159.
 
 Corrigé. La moyenne par site vaut 5 %. La moyenne par demande vaut (4 + 64) / 1 000 = 6,8 %. Le site qui perd le plus traite aussi quatre fois plus de demandes. Sa contribution domine le second calcul.
 

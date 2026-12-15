@@ -1,4 +1,4 @@
-[Expériences Python](science_des_donnees_et_decisions_reseau_fr.py) · Depuis le dossier livres, lancez `python3 science_des_donnees_et_decisions_reseau_fr.py 95` ou omettez la page pour tout exécuter. Python 3.9 ou ultérieur. Toutes les données des exercices sont fictives.
+[Expériences Python](science_des_donnees_et_decisions_reseau_fr.py) · Depuis le dossier livres, lancez `python3 science_des_donnees_et_decisions_reseau_fr.py 59` ou omettez la page pour tout exécuter. Python 3.9 ou ultérieur. Toutes les données des exercices sont fictives.
 
 # Les pièges avancés du raisonnement statistique
 
@@ -24,7 +24,7 @@ Corrigé. A obtient 0,2 × 90 + 0,8 × 60 = 66 %. B obtient 56 %. Le gain rest
 
 ### À retenir
 
-Avant d’agréger, indiquez quels paquets servent de référence. Retrouvez la pondération à la page 78.
+Avant d’agréger, indiquez quels paquets servent de référence. Retrouvez la pondération à la page 44.
 
 Python · `simpson(0.2)`
 
@@ -40,9 +40,9 @@ Pearson = 0 · Information mutuelle = 1
 
 ### Combien d’incertitude disparaît ?
 
-La moyenne de X vaut zéro. Celle du produit XY vaut aussi zéro, car les deux contributions non nulles se compensent. La covariance, puis la corrélation de Pearson, valent donc zéro. Comparez au contre-exemple de la page 69.
+La moyenne de X vaut zéro. Celle du produit XY vaut aussi zéro, car les deux contributions non nulles se compensent. La covariance, puis la corrélation de Pearson, valent donc zéro. Comparez au contre-exemple de la page 41.
 
-Avant de connaître X, les deux états de Y ont chacun une chance sur deux. L’entropie de Y vaut un bit (p. 93). Une fois X connu, il reste zéro bit d’incertitude sur Y. La différence, appelée information mutuelle, vaut ici un bit.
+Avant de connaître X, les deux états de Y ont chacun une chance sur deux. L’entropie de Y vaut un bit (p. 67). Une fois X connu, il reste zéro bit d’incertitude sur Y. La différence, appelée information mutuelle, vaut ici un bit.
 
 ### Exercice
 
@@ -144,7 +144,7 @@ Python · `correction(manques=15, faux=35)`
 
 ## Qui vérifie les alertes de nuit ?
 
-Le contrôle de la page 99 change. Les opérateurs examinent 900 dossiers en heures creuses et 100 en pointe. La pointe représente pourtant 40 % des sessions. Le modèle a toujours signalé un incident dans 8 % de l’ensemble des sessions.
+Le contrôle de la page 63 change. Les opérateurs examinent 900 dossiers en heures creuses et 100 en pointe. La pointe représente pourtant 40 % des sessions. Le modèle a toujours signalé un incident dans 8 % de l’ensemble des sessions.
 
 **Taux estimé en % · même modèle, trois traitements du contrôle**
 
@@ -154,7 +154,7 @@ Brut = 8 · Contrôle non pondéré = 9,5 · Contrôle pondéré = 11
 
 En heures creuses, on dénombre neuf incidents manqués de plus que de fausses alertes. La correction est de 9 / 900 = 1 point. En pointe, l’excédent est de six, soit 6 / 100 = 6 points. Les dossiers ont été tirés au hasard dans chacun des deux groupes.
 
-Additionner les excédents donne 15 / 1 000 = 1,5 point. Mais à l’échelle du réseau, la correction vaut 0,6 × 1 + 0,4 × 6 = 3 points. L’estimation passe donc de 8 à 11 %. On retrouve la méthode de la page 78 appliquée aux erreurs.
+Additionner les excédents donne 15 / 1 000 = 1,5 point. Mais à l’échelle du réseau, la correction vaut 0,6 × 1 + 0,4 × 6 = 3 points. L’estimation passe donc de 8 à 11 %. On retrouve la méthode de la page 44 appliquée aux erreurs.
 
 ### Exercice
 
@@ -222,7 +222,7 @@ Corrigé. Chaque résultat coûte 0,5² = 0,25. Le score reste donc à 0,25. En 
 
 ### À retenir
 
-Le score combine plusieurs qualités. Pour vérifier précisément la calibration, regroupez aussi les prévisions proches et comparez-les aux fréquences observées, comme à la page 34.
+Le score combine plusieurs qualités. Pour vérifier précisément la calibration, regroupez aussi les prévisions proches et comparez-les aux fréquences observées, comme à la page 82.
 
 Python · `brier()`
 
@@ -268,7 +268,7 @@ A · O = 90 · A · P = 90 · B · O = 100 · B · P = 0
 
 La méthode A couvre 81 des 90 requêtes ordinaires et 9 des 10 prioritaires. La méthode B couvre les 90 ordinaires, mais aucune prioritaire. Pour B, la moyenne pondérée vaut 0,9 × 100 % + 0,1 × 0 % = 90 %. Elle masque une défaillance complète sur la classe rare.
 
-La couverture marginale de la page 103 concerne une observation prise dans le mélange. Elle ne s’étend pas automatiquement à chaque catégorie, encore moins à chaque charge précise.
+La couverture marginale de la page 85 concerne une observation prise dans le mélange. Elle ne s’étend pas automatiquement à chaque catégorie, encore moins à chaque charge précise.
 
 ### Exercice
 
@@ -550,7 +550,7 @@ Modèle A = 10 · Modèle B = 1
 
 Le modèle A a la meilleure médiane, mais sa proportion de retards vaut 10 / 100 = 10 %. Pour B, elle vaut 1 / 100 = 1 %. Si l’objectif est de servir au moins 99 % des requêtes à temps sur ce lot, seul B le satisfait.
 
-En reprenant la convention de la page 70, le 95e centile est la valeur de rang 95 après tri. Il vaut 80 ms pour A et 35 ms pour B. Même ce dernier chiffre ne révèle pas le retard de la requête la plus lente.
+En reprenant la convention de la page 37, le 95e centile est la valeur de rang 95 après tri. Il vaut 80 ms pour A et 35 ms pour B. Même ce dernier chiffre ne révèle pas le retard de la requête la plus lente.
 
 ### Exercice
 

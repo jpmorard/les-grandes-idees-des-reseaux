@@ -1,9 +1,9 @@
-"""Composition de la partie VII du guide de mathématiques de l'IA."""
+"""Composition de la partie VIII du guide de mathématiques de l'IA."""
 
 import re
 import pymupdf as pdf
 
-TITLE = "VII   Comprendre les Transformers et l’inférence"
+TITLE = "VIII   Comprendre les Transformers et l’inférence"
 CHAPTERS = [
     [161, "Calculer l’attention", "attention_et_transformer_fr.md"],
     [167, "Générer un jeton à la fois", "generation_autoregressive_fr.md"],
@@ -67,7 +67,13 @@ def render(d, books, line, web):
             title = title.removeprefix("# ")
             outline.append([3, title, n])
             line(
-                p, 60, 46, f"VII   /   {label.upper()}", 10, True, color=(0, 0.39, 0.39)
+                p,
+                60,
+                46,
+                f"VIII   /   {label.upper()}",
+                10,
+                True,
+                color=(0, 0.39, 0.39),
             )
             line(
                 p,

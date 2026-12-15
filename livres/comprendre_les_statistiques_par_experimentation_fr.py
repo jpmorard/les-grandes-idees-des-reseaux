@@ -1,4 +1,4 @@
-"""Comprendre les statistiques par l’expérimentation, pages 83 à 94.
+"""Comprendre les statistiques par l’expérimentation, pages 49 à 58, 67 à 68.
 
 Depuis le répertoire livres, lancer avec Python 3.9 ou ultérieur.
 Aucune dépendance externe. Les exemples sont synthétiques, sauf les
@@ -106,37 +106,37 @@ def descente(pas, iterations=4):
 
 
 if __name__ == "__main__":
-    print("83. Effectifs :", histogramme([15]*10), histogramme([5]*5 + [25]*5))
-    print("84. Moyenne et médiane :", resume([10]*9 + [100]), resume([10]*9))
+    print("49. Effectifs :", histogramme([15]*10), histogramme([5]*5 + [25]*5))
+    print("50. Moyenne et médiane :", resume([10]*9 + [100]), resume([10]*9))
     f = frequences()
-    print("85. Fréquences :", [(n, f[n-1]) for n in (10, 100, 1000, 10000)])
+    print("51. Fréquences :", [(n, f[n-1]) for n in (10, 100, 1000, 10000)])
     for n in (4, 64):
-        print("86. Taille et masse entre −1 et 1 :", n,
+        print("52. Taille et masse entre −1 et 1 :", n,
               sum(m for z, m in moyenne_standardisee(n) if abs(z) <= 1))
-    print("87. Valeurs p :", queue(10, 9), queue(10, 8))
+    print("53. Valeurs p :", queue(10, 9), queue(10, 8))
     for x, y in quartet():
-        print("88. Moyennes, corrélation, pente, constante :", ajustement(x, y))
+        print("54. Moyennes, corrélation, pente, constante :", ajustement(x, y))
     b = sorted(bootstrap([10, 10, 10, 30]))
-    print("89. Moyennes et effectifs :", sorted(Counter(b).items()), "écart-type :", pstdev(b))
+    print("55. Moyennes et effectifs :", sorted(Counter(b).items()), "écart-type :", pstdev(b))
     d = list(permutations([10, 11, 12, 16, 17, 18], 3))
-    print("90. Écarts :", sorted(d), "valeur p :", sum(abs(v) >= 6 for v in d)/len(d))
+    print("56. Écarts :", sorted(d), "valeur p :", sum(abs(v) >= 6 for v in d)/len(d))
     for n in (10, 20, 40):
-        print("91. Taille, seuil, risque réel sous H0, puissance :", n, puissance(n))
-    print("92. Risque familial et seuil corrigé :", famille(20))
+        print("57. Taille, seuil, risque réel sous H0, puissance :", n, puissance(n))
+    print("58. Risque familial et seuil corrigé :", famille(20))
     h = entropie_croisee(0.25, 0.25)
-    print("93. Entropie, coût à 50 %, excès :", h, entropie_croisee(0.25, 0.5), 1-h)
+    print("67. Entropie, coût à 50 %, excès :", h, entropie_croisee(0.25, 0.5), 1-h)
     for pas in (0.25, 0.5, 1, 1.1):
-        print("94. Pas et estimations :", pas, descente(pas))
+        print("68. Pas et estimations :", pas, descente(pas))
 
     print("Variantes des exercices")
-    print("83. Pas de 20 ms :", histogramme([15]*10, 20), histogramme([5]*5 + [25]*5, 20))
-    print("84. Délai extrême :", resume([10]*9 + [1000]))
-    print("85. Une perte de plus :", 14/101)
-    print("87. Test bilatéral :", 2*queue(10, 9))
+    print("49. Pas de 20 ms :", histogramme([15]*10, 20), histogramme([5]*5 + [25]*5, 20))
+    print("50. Délai extrême :", resume([10]*9 + [1000]))
+    print("51. Une perte de plus :", 14/101)
+    print("53. Test bilatéral :", 2*queue(10, 9))
     x, y = quartet()[3]
-    print("88. Abscisses restantes :", set(x) - {19})
-    print("90. Quatre essais par groupe :", 2/comb(8, 4))
-    print("91. Effet réduit :", puissance(40, 0.60))
-    print("92. Cinq tests :", famille(5))
-    print("93. Modèle C :", entropie_croisee(0.25, 0.75))
-    print("94. Oscillations amorties :", descente(0.75))
+    print("54. Abscisses restantes :", set(x) - {19})
+    print("56. Quatre essais par groupe :", 2/comb(8, 4))
+    print("57. Effet réduit :", puissance(40, 0.60))
+    print("58. Cinq tests :", famille(5))
+    print("67. Modèle C :", entropie_croisee(0.25, 0.75))
+    print("68. Oscillations amorties :", descente(0.75))

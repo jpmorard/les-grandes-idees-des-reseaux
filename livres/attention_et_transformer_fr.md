@@ -1,5 +1,5 @@
 # Qui consulte quoi ?
-Un modèle lit « Le lien ralentit ». Pour interpréter le dernier mot, il peut utiliser les deux précédents. Comment choisir ce qu’il va en retenir ? Reprenez le produit matriciel de la page 7 et la moyenne pondérée de la page 32.
+Un modèle lit « Le lien ralentit ». Pour interpréter le dernier mot, il peut utiliser les deux précédents. Comment choisir ce qu’il va en retenir ? Reprenez le produit matriciel de la page 8 et la moyenne pondérée de la page 32.
 ## Trois rôles pour une même entrée
 Un jeton est une unité du texte traité, parfois un fragment de mot. Pour le dessin, chaque mot forme un jeton. À l’entrée d’une couche, chaque ligne de X décrit une position. Trois matrices de paramètres apprises transforment ces lignes.
 > Q = X Wq       K = X Wk       V = X Wv
@@ -11,7 +11,7 @@ X possède trois lignes et quatre colonnes. Wq et Wk ont quatre lignes et deux c
 [Vaswani et coll. · Transformer](https://arxiv.org/abs/1706.03762)
 
 # Pourquoi diviser le score ?
-Deux représentations peuvent avoir un produit scalaire élevé simplement parce qu’elles ont beaucoup de coordonnées. La page 52 utilise une racine carrée. Voici l’hypothèse qui explique ce choix.
+Deux représentations peuvent avoir un produit scalaire élevé simplement parce qu’elles ont beaucoup de coordonnées. La page 108 utilise une racine carrée. Voici l’hypothèse qui explique ce choix.
 ## Une estimation de la dispersion
 Supposons que les produits de coordonnées soient indépendants, de moyenne nulle et de variance un. Le score brut additionne d produits. Sa variance vaut d et son écart-type vaut la racine de d. Diviser le score par cet écart-type lui donne une variance de un dans ce modèle simplifié.
 > Score ajusté = produit scalaire de q et k / racine de d

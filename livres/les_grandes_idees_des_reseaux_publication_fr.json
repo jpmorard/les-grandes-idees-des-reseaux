@@ -131,8 +131,8 @@
     {
       "pdf": "IA_pour_les_reseaux_De_la_question_a_la_solution_fr.pdf",
       "pages": 224,
-      "bytes": 4382681,
-      "sha256": "eacf8d27e844e8187c95fee4d24a8996fd1bb2222225e3a8037b0609d1f34d9c",
+      "bytes": 4382683,
+      "sha256": "214392778efd4533f08330992354ff849e6240ef0bfa20e9ae987ca3ea284355",
       "source_sha256": "e0810b81439a248afce977484cc8e211bc67c4c2e528444d09a43e10afe9e731",
       "relative_pdf_links": 26,
       "embedded_files": 0,
@@ -166,7 +166,7 @@
         "base_commit": "549c4360831b0a418ff6034a90c347b3f0267913",
         "base_pdf_sha256": "fcedcd82d00a4294b93f8a93f803cf86efbba5a76948199ad12401dcd3ea7cc9",
         "generator": "tools/assembler_guide_mathematiques_ia_fr.py",
-        "generator_sha256": "f8faff7934efd962514fe2e8f7f7b523f23fb07222db1af427044b8c89d17ed6"
+        "generator_sha256": "20e6fba35936a89e3c204e0491ef90bfd4b7270b658554a85b10fec2b9e6b758"
       }
     },
     {
@@ -192,23 +192,23 @@
     {
       "pdf": "Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf",
       "pages": 180,
-      "bytes": 3793675,
-      "sha256": "65a2dee374e7086259664b8d482f2b90b12f04c96665aec97cb23b645292eef7",
+      "bytes": 3082680,
+      "sha256": "f757b63dbc7494f456c60803adfcd073859cd74f364bbeb42df6b1dc1d56c98c",
       "source_sha256": "4add291a7556142c35c94052d7a375b3184192e6585329f35fb55153597c9a73",
-      "relative_pdf_links": 17,
+      "relative_pdf_links": 18,
       "embedded_files": 48,
       "title": "Lire les mathématiques de l’IA",
       "public": "Reprendre les mathématiques et lire des articles",
       "preview": {
         "path": "couvertures/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr_apercu_premiere_page_fr.png",
-        "sha256": "63c87aeadbdf531271458c92f803442f5c579525daa1d14e6cbdd95a0eb8fd42",
-        "bytes": 104221,
+        "sha256": "7dceb4cbdd1a28f5804ee6d07749572e2b5fc0bb1c172e498e1b39b623476e4f",
+        "bytes": 104258,
         "width": 745,
         "height": 1053,
         "pdf_page": 1,
         "role": "premiere_page"
       },
-      "edition": "1.27",
+      "edition": "2.0",
       "supplement": {
         "page": 69,
         "base_commit": "1b8fc111554e56c795558f65d2a53633103e6bb3",
@@ -224,19 +224,19 @@
         }
       },
       "statistics_supplement": {
-        "page": 70,
+        "page": 37,
         "base_commit": "2414df964453b237c3e17cba7208c5b5e960d59f",
         "base_pdf_sha256": "c5b17b4e2721e5b5e61eb1f23e2003b28188a173888485c6f06312f8e8c768af",
         "source": {
           "path": "statistiques_des_mesures_reseau_fr.md",
-          "sha256": "6f073059a0b96ddc8b830e7f3116f7f0d802057412eaddbba24b95e5a4270416"
+          "sha256": "80a98e6b6fc6289edf1b68949e2a47b76eea78780b249c986a429029fd62cedc"
         }
       },
       "figure_supplement": {
-        "page": 71,
-        "pdf_page": 71,
-        "anchor_page": 39,
-        "anchor_pdf_page": 39,
+        "page": 40,
+        "pdf_page": 40,
+        "anchor_page": 38,
+        "anchor_pdf_page": 38,
         "base_commit": "6e3afdb79282a89b2ad224970477275d2b818031",
         "base_pdf_sha256": "42336ddecfe55495c895b798ca7fb14d35eb79f9b0eacb93fc4e58dc7e2dca96",
         "figure": {
@@ -245,52 +245,84 @@
         }
       },
       "classification_supplement": {
-        "page": 72,
-        "anchor_page": 69,
+        "page": 79,
+        "anchor_page": 41,
         "base_commit": "a49c29497883c40a5d23a830e0f06bd606fb78e6",
         "base_pdf_sha256": "e0be091d7168a1c26378ed07ac7c4acc5bab9a84dafe31eec3a9844a95b1ae51",
         "source": {
           "path": "correlations_et_performance_de_classification_fr.md",
-          "sha256": "e79ccaea7d15c5d95da31161b64c5d7b355e36b76c83dbd5fe746e8f4a960d25"
+          "sha256": "2ef25f916fa2768d4a54d798d5d9a715fc70b5f8a05ae44752bd80a56e7514e4"
         }
       },
       "bayes_supplement": {
         "pages": [
-          73,
-          74,
-          75
+          78,
+          80,
+          81
         ],
-        "anchor_page": 72,
+        "anchor_page": 79,
         "base_commit": "1eb987d682bd6ad785a7d75b239639a9d1433681",
         "base_pdf_sha256": "816ca7549c3ddff057fcfc36d057a0a88dee09e5e3c49e1429e399470092bc9f",
         "source": {
           "path": "risque_de_bayes_et_evaluation_des_alertes_fr.md",
-          "sha256": "ad1235a0a86dd74e01efab11ad4072bafd9486d35ebbea22c58db395e6726dd8"
+          "sha256": "9ccc5c26d42178594033e327d1bc47f48b599e293735b4b23f1d70c05f1f8cce"
         }
       },
       "data_science_chapter": {
         "pages": [
-          76,
-          77,
-          78,
-          79,
-          80,
-          81,
-          82
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48
         ],
         "base_commit": "e583c654790347e4e0d13d95d41d06ae856b0c45",
         "base_pdf_sha256": "32abd31ab7f6b1a2515ded356ccd5995e5e843a7b4cac98cd9a8dd5591fe1395",
         "source": {
           "path": "de_la_donnee_a_la_decision_pieges_de_la_science_des_donnees_fr.md",
-          "sha256": "3bd7bb89a54e790feb7487bea542c4146d7bf5650e463734b792b1cf2c633f93"
+          "sha256": "93751b15b9be725ae54b97f06c1f01cb2bf4493d5daddf4f6dd2079b48cbc57a"
         },
         "python": {
           "path": "de_la_donnee_a_la_decision_pieges_de_la_science_des_donnees_fr.py",
-          "sha256": "b89cfea98ded3752bc44c24c2dcf12aa54f96eedfa9856229112fb770b661c15"
+          "sha256": "191ae087c4a166f1f8b7d4eb9d409fd70addab8a11b2668fb9c756ac2b23f95b"
         }
       },
       "experimental_statistics_chapter": {
         "pages": [
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          67,
+          68
+        ],
+        "base_commit": "dc4401f6954820dd75bb0f298e5af9cfe7ad1d3b",
+        "base_pdf_sha256": "8d01566e300a453034e2d01d6bc843f4919eebd2e6e1b8953354f314bb1ea243",
+        "source": {
+          "path": "comprendre_les_statistiques_par_experimentation_fr.md",
+          "sha256": "1186bbb6f457bd1c271ded29c9088da38b7645c493fd854771b8614e9ef86400"
+        },
+        "python": {
+          "path": "comprendre_les_statistiques_par_experimentation_fr.py",
+          "sha256": "d12b72920a99f089bc9a7f4a01129fece0c64f9a8395b5c45ceb7c7c47761534"
+        }
+      },
+      "modern_data_science_chapters": {
+        "pages": [
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
           83,
           84,
           85,
@@ -302,79 +334,39 @@
           91,
           92,
           93,
-          94
-        ],
-        "base_commit": "dc4401f6954820dd75bb0f298e5af9cfe7ad1d3b",
-        "base_pdf_sha256": "8d01566e300a453034e2d01d6bc843f4919eebd2e6e1b8953354f314bb1ea243",
-        "source": {
-          "path": "comprendre_les_statistiques_par_experimentation_fr.md",
-          "sha256": "dbdc09fcf50c7076a78d5bc173463c2515c030e4894452307019eaba192dc308"
-        },
-        "python": {
-          "path": "comprendre_les_statistiques_par_experimentation_fr.py",
-          "sha256": "943e08591c8011b602a956bc12001e6dafb01dc7e159998e53edbd28769ec57f"
-        }
-      },
-      "modern_data_science_chapters": {
-        "pages": [
+          94,
           95,
           96,
           97,
-          98,
-          99,
-          100,
-          101,
-          102,
-          103,
-          104,
-          105,
-          106,
-          107,
-          108,
-          109,
-          110,
-          111,
-          112,
-          113,
-          114,
-          115,
-          116
+          98
         ],
         "base_commit": "0970fd1d464ab3930f2740984a6c74f229caebc3",
         "base_pdf_sha256": "82ea02a6c01fbc221d9ea8e55a039a2314c3d948b1c1e69c9e08a5f0bc9b14be",
         "source": {
           "path": "science_des_donnees_et_decisions_reseau_fr.md",
-          "sha256": "63378b0698c06851f485c359c3897286af97740643d79154474366ff61654b56"
+          "sha256": "7a0c2d84ceb99d0679733ba9d639ded6db834c48ed2a2555ed017e8fa999ee36"
         },
         "python": {
           "path": "science_des_donnees_et_decisions_reseau_fr.py",
-          "sha256": "fa3c9f67eda67f4fade77b22f0989f4641adf3ec4224eb9af3b6c967e5bd9cb9"
+          "sha256": "1e5dc4aea64f6d0ef84533354d3c21ce6fdad4076d24cc8d0e014f2abc2b6101"
         }
       },
       "ai_learning_chapters": {
         "pages": [
-          117,
-          118,
-          119,
-          120,
+          69,
+          70,
+          71,
+          72,
+          73,
+          75,
+          76,
+          77,
           121,
           122,
           123,
           124,
-          125,
-          126,
-          127,
-          128,
-          129,
-          130,
-          131,
-          132,
-          133,
-          134,
           135,
           136,
-          137,
-          138,
           139,
           140,
           141,
@@ -386,53 +378,85 @@
           147,
           148,
           149,
-          150
+          150,
+          151,
+          152,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162
         ],
         "base_commit": "c9ab2ba89e6c39b13fae8810fb52547ca63fe9cf",
         "base_pdf_sha256": "703104be45fd999a0df931dd992b134d6dd2d1f156e9e067e645d5690f65c31c",
         "source": {
           "path": "apprendre_construire_et_evaluer_ia_fr.md",
-          "sha256": "f07372e2df1bb1b37c5943aa88cb6d7d26e22aa92ef6babe4b16d058dd8a5951"
+          "sha256": "38f1d896866e95ae99e0752974045fc94d5031f534720ce539a24049c329c45c"
         },
         "notebooks": [
           {
             "path": "tp_neurone_et_apprentissage_fr.ipynb",
-            "sha256": "81a7ff8f971bc8a8530ebec02419a05eadd47fa7788f027a76dcad68055095c6",
+            "sha256": "5220514a64cf385e3be4ec3adcb4dd62c17bf8f0cdf345e0f08c64c325b6219c",
             "pages": [
-              117,
-              124
+              69,
+              70,
+              71,
+              72,
+              73,
+              75,
+              76,
+              77
             ]
           },
           {
             "path": "tp_raisonnement_et_verification_fr.ipynb",
-            "sha256": "3c7aa39d0e55a005d5db8fb708defbb97ca879399aae327588355f5ce09d9f33",
+            "sha256": "53a5324932bda4541b10fa4a1dcdad445b497f1e3d2c952e8519ee316fca34da",
             "pages": [
-              125,
-              132
+              139,
+              140,
+              141,
+              142,
+              143,
+              144,
+              145,
+              146
             ]
           },
           {
             "path": "tp_audit_des_reponses_ia_fr.ipynb",
-            "sha256": "a0a8831e89dbe9792b97fc4b6b3c91819725f4b6d71ef246252f4de168cf7d34",
+            "sha256": "6c13cfbd2e3c2c65feb4e4000fe850ea0aeb5c55782aaed9819b0865cdc9e91f",
             "pages": [
-              133,
-              138
+              147,
+              148,
+              149,
+              150,
+              151,
+              152
             ]
           },
           {
             "path": "tp_cout_du_calcul_ia_fr.ipynb",
-            "sha256": "8413f79a0968f2c362ad2262e86a9f7e3d2fe2ff20ccbeafd1468a5e42dfb9a0",
+            "sha256": "f0f79256c18bc911bdd8be9ac8e1e79afa15b699f100c926f7bfd5d77e8f314f",
             "pages": [
-              139,
-              144
+              121,
+              122,
+              123,
+              124,
+              135,
+              136
             ]
           },
           {
             "path": "tp_autoevaluation_ia_fr.ipynb",
-            "sha256": "f5611fbc17aa1ce22754fc4e8369b5d8f7d80944bc4a66bf2c0d0b85176d6556",
+            "sha256": "dc29f820a09059c849fc335c833f3c9e2a0118db868f2fc5da5fa7dc0a983e99",
             "pages": [
-              145,
-              150
+              157,
+              158,
+              159,
+              160,
+              161,
+              162
             ]
           }
         ]
@@ -441,7 +465,7 @@
         "base_commit": "549c4360831b0a418ff6034a90c347b3f0267913",
         "base_pdf_sha256": "68f6cf1285e13c91f2032893444fe6d26017818e0a064869bfa5b62851e6f8e0",
         "generator": "tools/assembler_guide_mathematiques_ia_fr.py",
-        "generator_sha256": "f8faff7934efd962514fe2e8f7f7b523f23fb07222db1af427044b8c89d17ed6"
+        "generator_sha256": "20e6fba35936a89e3c204e0491ef90bfd4b7270b658554a85b10fec2b9e6b758"
       },
       "figures_svg": [
         {
@@ -450,24 +474,29 @@
           "sha256": "7c18d4428eca3362cad088b6f74990ab04309da6b2de7143667ab17f9e1d69e8"
         },
         {
-          "page": 9,
+          "page": 10,
           "path": "normes_vecteur_triangle_fr.svg",
           "sha256": "bb1632ece69e2b289d7df9f06c79ab5719073adffa082da80a62baff1b4b2e32"
         },
         {
-          "page": 11,
+          "page": 17,
+          "path": "compteur_modulo_huit_fr.svg",
+          "sha256": "0d357946837df55954a3343076d62b58bd515bf946dbbc7ab59c3894b0311df5"
+        },
+        {
+          "page": 20,
           "path": "pente_secante_tangente_fr.svg",
           "sha256": "f96f8c89e2415505d639f1cdb8c26ad9d5d6569af4e7d0f67c54140d8f585a58"
         },
         {
-          "page": 14,
+          "page": 23,
           "path": "gradient_direction_pas_fr.svg",
           "sha256": "8e7a29ca1f75593b0c5f22c394b549d5c02173bd670757bd47a945ea469fd161"
         },
         {
           "page": 29,
-          "path": "compteur_modulo_huit_fr.svg",
-          "sha256": "0d357946837df55954a3343076d62b58bd515bf946dbbc7ab59c3894b0311df5"
+          "path": "minimum_sous_contrainte_fr.svg",
+          "sha256": "208edf53752ebc04b0d6267a117b55216e0a862198e813daacf10c194302ecef"
         },
         {
           "page": 30,
@@ -480,150 +509,145 @@
           "sha256": "96da430936e788e955027ff2211141277363375c1c2e13bd1e5278473d23e2a2"
         },
         {
-          "page": 43,
-          "path": "minimum_sous_contrainte_fr.svg",
-          "sha256": "208edf53752ebc04b0d6267a117b55216e0a862198e813daacf10c194302ecef"
-        },
-        {
-          "page": 47,
-          "path": "markov_alternance_periodique_fr.svg",
-          "sha256": "fedc904bea677c8863d1433a6f708ee4efcc37094fee9d31ac605fe110912673"
-        },
-        {
-          "page": 49,
-          "path": "retropropagation_erreur_fr.svg",
-          "sha256": "f07eac28b0dd84cb68f1bb821766b01a706b2583368cef840c353d49763fa88f"
-        },
-        {
-          "page": 96,
+          "page": 60,
           "path": "pearson_dependance_alarme_fr.svg",
           "sha256": "16fba73f9d489f09818b20cc2bd23c353385ccd63491bce6a4225c3610767665"
         },
         {
-          "page": 109,
-          "path": "prevision_debit_references_fr.svg",
-          "sha256": "aad7c080a6c8c55fdbb4d808c244f147a50513865ab43ae992beef9ef9e3f4b4"
-        },
-        {
-          "page": 114,
-          "path": "rang_centile_delai_fr.svg",
-          "sha256": "5b60ee899bb6e7386b5e592665777be6c563b95d9135970a4ee653a963b2964d"
-        },
-        {
-          "page": 118,
+          "page": 70,
           "path": "relu_valeur_absolue_fr.svg",
           "sha256": "3f7902a3aa690cb175816b3614d917a660660f90f41c2cff01e50f9dcef6b431"
         },
         {
-          "page": 123,
+          "page": 74,
+          "path": "retropropagation_erreur_fr.svg",
+          "sha256": "f07eac28b0dd84cb68f1bb821766b01a706b2583368cef840c353d49763fa88f"
+        },
+        {
+          "page": 76,
           "path": "xor_quatre_couples_fr.svg",
           "sha256": "3dc600ba2600a925b7846ce030135586d0ef862eb207a7da667e602265996597"
         },
         {
-          "page": 141,
-          "path": "cache_cles_valeurs_requetes_fr.svg",
-          "sha256": "c61d78eb9b26c9a663df5cc16a6170f4d76b0d3f9771e9f17d81d11dfbb585f8"
+          "page": 91,
+          "path": "prevision_debit_references_fr.svg",
+          "sha256": "aad7c080a6c8c55fdbb4d808c244f147a50513865ab43ae992beef9ef9e3f4b4"
         },
         {
-          "page": 154,
-          "path": "surapprentissage_capteur_fr.svg",
-          "sha256": "55eda9b716deaab7a0bd82e2916dfacb5eee0f190af2755f9f88801839b14073"
+          "page": 96,
+          "path": "rang_centile_delai_fr.svg",
+          "sha256": "5b60ee899bb6e7386b5e592665777be6c563b95d9135970a4ee653a963b2964d"
         },
         {
-          "page": 155,
-          "path": "validation_temporelle_co2_fr.svg",
-          "sha256": "90025178da4bb3415026db22c1886674aa9eb08390e201f19631a9d22fe5a889"
+          "page": 103,
+          "path": "markov_alternance_periodique_fr.svg",
+          "sha256": "fedc904bea677c8863d1433a6f708ee4efcc37094fee9d31ac605fe110912673"
         },
         {
-          "page": 159,
-          "path": "scores_validation_mauna_loa_fr.svg",
-          "sha256": "d5596a3a93393f27ca71e2f7fd6243e5f022a54fa184157e145da9b2a6d3dcfb"
-        },
-        {
-          "page": 161,
+          "page": 110,
           "path": "transformer_projections_qkv_fr.svg",
           "sha256": "ded3e95de111bb10e4b3ab47664df6028c519e45c1d5d5e24a0a47a09ba39c2b"
         },
         {
-          "page": 162,
+          "page": 111,
           "path": "transformer_echelle_scores_fr.svg",
           "sha256": "fc1d0be2e5036cf8c42e34b929e67d1b6675a789bbb3d955d1a89b2f276032d3"
         },
         {
-          "page": 163,
+          "page": 112,
           "path": "transformer_masque_causal_fr.svg",
           "sha256": "8934ac9f56a82dcffc032fbc83d107e1792adebf538612cb4c90837cd628e202"
         },
         {
-          "page": 164,
+          "page": 113,
           "path": "transformer_poids_et_sorties_fr.svg",
           "sha256": "a27b2aade893961ccd146e2ec5521a860394087b1966a090b9786c3df76f1160"
         },
         {
-          "page": 165,
+          "page": 114,
           "path": "transformer_multi_tetes_fr.svg",
           "sha256": "9814c8978975d8b86c591c53790a24a2d97e3fd80918f277beb1bc1c5a557001"
         },
         {
-          "page": 167,
+          "page": 117,
           "path": "transformer_decodage_fr.svg",
           "sha256": "ddc82395d8992f6cea5872e8ea8ad2a13d683025d3ee09718c73c07ddae31707"
         },
         {
-          "page": 168,
+          "page": 118,
           "path": "transformer_paire_ajoutee_fr.svg",
           "sha256": "44680edae5f0030f750f42d58e6e47f9d25025e86895b823e0b14cda9420e349"
         },
         {
-          "page": 169,
+          "page": 119,
           "path": "transformer_masque_suffixe_fr.svg",
           "sha256": "dc0c710c6b902310d199a36b58b2fd30400f1560cbaff7ce677e0160fe91b277"
         },
         {
-          "page": 171,
+          "page": 123,
+          "path": "cache_cles_valeurs_requetes_fr.svg",
+          "sha256": "c61d78eb9b26c9a663df5cc16a6170f4d76b0d3f9771e9f17d81d11dfbb585f8"
+        },
+        {
+          "page": 125,
           "path": "transformer_octets_par_couche_fr.svg",
           "sha256": "5ce7a83e59fbb7a9cce0eaa0644cb8867082be23e3a6d536ac7b709e82c7148c"
         },
         {
-          "page": 172,
+          "page": 126,
           "path": "transformer_partage_tetes_fr.svg",
           "sha256": "ee953c101d90d76f68555d816f43151f2c259a60642283833664ea8ce101d7e5"
         },
         {
-          "page": 173,
+          "page": 127,
           "path": "transformer_memoire_architectures_fr.svg",
           "sha256": "1dd7a53721f8b15ef168fbeef1cff3efd489e3981747725af4c73e83d72464f2"
         },
         {
-          "page": 174,
+          "page": 128,
           "path": "transformer_blocs_pagination_fr.svg",
           "sha256": "0cf7d065163f30e1931b613029f91770ec151cf7636e4ab9ae0012853639ae7e"
         },
         {
-          "page": 175,
+          "page": 129,
           "path": "transformer_prefixe_commun_fr.svg",
           "sha256": "2886cd93cb3cfabf4b5def3da64f8a32cfc07ab130b7cb3a04c4f21f00294c46"
         },
         {
-          "page": 177,
+          "page": 131,
           "path": "transformer_cout_incremental_fr.svg",
           "sha256": "5019f85d3f3f1aa269b536f4a9942caf422a780020cf1c331871429038f5e1bc"
         },
         {
-          "page": 178,
+          "page": 132,
           "path": "transformer_softmax_blocs_fr.svg",
           "sha256": "79ab1f0dd7311feb1279e81a6d74972c374e8b2ac43ea232aeca7b1cdb755360"
+        },
+        {
+          "page": 164,
+          "path": "surapprentissage_capteur_fr.svg",
+          "sha256": "55eda9b716deaab7a0bd82e2916dfacb5eee0f190af2755f9f88801839b14073"
+        },
+        {
+          "page": 165,
+          "path": "validation_temporelle_co2_fr.svg",
+          "sha256": "90025178da4bb3415026db22c1886674aa9eb08390e201f19631a9d22fe5a889"
+        },
+        {
+          "page": 169,
+          "path": "scores_validation_mauna_loa_fr.svg",
+          "sha256": "d5596a3a93393f27ca71e2f7fd6243e5f022a54fa184157e145da9b2a6d3dcfb"
         }
       ],
       "projet_autonome": {
         "pages": [
-          153,
-          160
+          163,
+          170
         ],
         "sources": [
           {
             "path": "projet_validation_et_lecture_scientifique_fr.md",
-            "sha256": "2c6411da8dbc76953498dde1d9c36dad59e6b4593fef229999799d6c81756c6a"
+            "sha256": "221f99132e04d67ea552098467d50fc2c535c9a93b760425bed06a817726a30c"
           },
           {
             "path": "validation_temporelle_mauna_loa_fr.py",
@@ -637,37 +661,51 @@
       },
       "transformers": {
         "pages": [
-          161,
-          180
+          110,
+          134
+        ],
+        "sections": [
+          [
+            110,
+            115
+          ],
+          [
+            117,
+            120
+          ],
+          [
+            125,
+            134
+          ]
         ],
         "sources": [
           {
             "path": "attention_et_transformer_fr.md",
-            "sha256": "3afb4aef353ea54d5b3f1ea2d99ec5ee0f1690f6068dc457d67e1406e8242105"
+            "sha256": "a85f0e3fc047434a38b0ad4d029828029404c54b078b781b8a6cc7bd05f23c89"
           },
           {
             "path": "generation_autoregressive_fr.md",
-            "sha256": "4e07082741f53423e2a632eca56b9dd0a2d83a03ff498257887e1e378b4bc375"
+            "sha256": "dd349c358df82ae3715f817f50d32cefa286c97830918d4a94ad6ce7e5ae655b"
           },
           {
             "path": "dimensionner_le_cache_kv_fr.md",
-            "sha256": "6cc9e5b56a7d2a7292fa46d59ad39acf672599405725d2e1afbb842679cd8962"
+            "sha256": "f2d5cf12fc378a86da353e486ae3fd17bf0ac519a58253ae8b68257b726f32e1"
           },
           {
             "path": "cout_inference_transformer_fr.md",
-            "sha256": "a6b1c7bdc2216ba160e60993b34d01aa1a0342ce595f03ee7a19eeef82e412e0"
+            "sha256": "0c9b21d540f5bb5f82fcdb19d334c25f123a26ff75f55c4f195772957df3ebcc"
           },
           {
             "path": "tp_attention_causale_fr.ipynb",
-            "sha256": "add4a1bafc683878d5d94714b93e1933cc54a41d969dd3e7fea300b5e8d9e657"
+            "sha256": "97e8152202b0422125feb2082e4e91997f632412150ef005b6308a661da84e90"
           },
           {
             "path": "tp_decodage_avec_cache_fr.ipynb",
-            "sha256": "84bc731cf3feed26565eec944da4e6bdd5f26bcaede6f7feb3ef9fd5e532ec53"
+            "sha256": "ddce1d06572f916056822c656a5ca1647756ce2af6445747069339ff2fde6f89"
           },
           {
             "path": "tp_budget_et_inference_fr.ipynb",
-            "sha256": "606dea4204aa21f996a878b7457c210e0c3334e1cf1d63eae3ca71731e4ee4bb"
+            "sha256": "1d7ce41e763f61749bb5bbae176fd0437dd1b5ee93410ffbbe1f86a735622da4"
           },
           {
             "path": "simulateur_cache_kv_fr.py",
@@ -675,15 +713,98 @@
           }
         ],
         "generator": "transformers_inference_fr.py",
-        "generator_sha256": "402cffba73c942167eb24c0efcc314dcb3bbdd40e07905fe03b152b9fb62611f"
+        "generator_sha256": "1b925641adbd256d83581480565477d06d035ae8f0567585df0cd864f53d69a3"
+      },
+      "architecture": {
+        "generator": "architecture_guide_ia_fr.py",
+        "sha256": "3232be46c09a265aadd52448bc5f6317bd55e63080e3d12a2dad967dca32016e",
+        "parts": [
+          {
+            "title": "I   Retrouver les fondamentaux",
+            "pages": [
+              3,
+              17
+            ]
+          },
+          {
+            "title": "II   Comprendre les variations",
+            "pages": [
+              18,
+              29
+            ]
+          },
+          {
+            "title": "III   Raisonner avec des probabilités",
+            "pages": [
+              30,
+              36
+            ]
+          },
+          {
+            "title": "IV   Explorer les données",
+            "pages": [
+              37,
+              64
+            ]
+          },
+          {
+            "title": "V   Apprendre à partir des données",
+            "pages": [
+              65,
+              77
+            ]
+          },
+          {
+            "title": "VI   Évaluer et décider",
+            "pages": [
+              78,
+              98
+            ]
+          },
+          {
+            "title": "VII   Comprendre les architectures d’IA",
+            "pages": [
+              99,
+              106
+            ]
+          },
+          {
+            "title": "VIII   Comprendre les Transformers",
+            "pages": [
+              107,
+              136
+            ]
+          },
+          {
+            "title": "IX   Développer son esprit critique",
+            "pages": [
+              137,
+              154
+            ]
+          },
+          {
+            "title": "X   Démontrer sa compréhension",
+            "pages": [
+              155,
+              166
+            ]
+          },
+          {
+            "title": "Annexes   Corrigés et ressources",
+            "pages": [
+              167,
+              180
+            ]
+          }
+        ]
       },
       "learning_assessment": {
         "path": "parcours_agilab_mathematiques_ia_fr.json",
-        "sha256": "ea6de5dfaa1c77738c0feee4f23cd4f182f8413b1acff16b114e341f3afb1301",
+        "sha256": "c4be7691fa96dd8ee1f6d1be5d82a1978737abd66850d6b34387338505e099b7",
         "table": "exercices_agilab_mathematiques_ia_fr.csv",
-        "table_sha256": "1e88e9aadcdbcc7da9d065b4e3c23b53bc12f241777a532c3cf3ac8f83fbbf52",
+        "table_sha256": "bb577942eeef4fcf79172acfcde5b290d58c044afca9a6099257faeca3f0b75a",
         "generator": "banque_agilab_mathematiques_ia_fr.py",
-        "generator_sha256": "bdeb06d0566d6662009d6d12abf349b8d6a3a09db589bdf835ecc651d7898964"
+        "generator_sha256": "0bb7d02c27dd8880ba2847ee61de5545f629de05462193364da04117decb4149"
       }
     }
   ],

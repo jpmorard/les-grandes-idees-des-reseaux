@@ -82,7 +82,7 @@ Après 100 paquets, on a observé 13 pertes. Quelle fréquence obtiendra-t-on si
 
 Corrigé. La fréquence monte à 14 / 101, soit 13,86 %. Elle vient de s’éloigner de 10 %. La probabilité du prochain échec reste de 10 %. Les tirages indépendants ne compensent pas les écarts passés.
 
-Changez la graine du simulateur. La trajectoire varie. Un biais de collecte persistant, comme celui de la page 76, demande une autre correction.
+Changez la graine du simulateur. La trajectoire varie. Un biais de collecte persistant, comme celui de la page 42, demande une autre correction.
 
 ### À vérifier avec Python
 
@@ -112,7 +112,7 @@ Dans un lot de quatre requêtes, combien de délais de 30 ms donnent une moyenne
 
 Corrigé. Un seul délai long suffit. Il peut occuper quatre places. La probabilité vaut 4 × 0,25 × 0,75³ = 0,421875. La barre centrale représente ainsi environ 42,2 % des lots de quatre.
 
-La page 85 décrit le resserrement des moyennes. Ici, on étudie leur forme après avoir compensé ce resserrement.
+La page 51 décrit le resserrement des moyennes. Ici, on étudie leur forme après avoir compensé ce resserrement.
 
 ### À vérifier avec Python
 
@@ -172,7 +172,7 @@ Quelle série suggère une courbe ? Dans laquelle une observation s’écarte n
 
 Corrigé. La série II dessine une courbe. Dans III, un point se détache de la droite formée par les autres. Dans IV, les dix points restants ont tous x = 8. La variance de x est alors nulle. Aucune variation de x ne permet d’estimer une pente.
 
-Pour relier charge et délai, vérifiez combien de charges distinctes ont réellement été essayées. Voir aussi les pages 69 et 72.
+Pour relier charge et délai, vérifiez combien de charges distinctes ont réellement été essayées. Voir aussi les pages 41 et 79.
 
 ### À vérifier avec Python
 
@@ -234,7 +234,7 @@ Calculez la valeur p bilatérale. Avec trois essais par groupe et ce plan de tir
 
 Corrigé. La valeur p est 2 / 20 = 10 %. Même avec une séparation plus grande, chaque répartition extrême conserve sa symétrique. On ne peut donc pas descendre sous 10 % avec ce test exact bilatéral.
 
-Le bootstrap de la page 89 tire des observations avec remise. Ici, chaque observation apparaît une seule fois et seule son affectation change.
+Le bootstrap de la page 55 tire des observations avec remise. Ici, chaque observation apparaît une seule fois et seule son affectation change.
 
 ### À vérifier avec Python
 
@@ -246,7 +246,7 @@ Python · `list(permutations([10, 11, 12, 16, 17, 18], 3))`
 
 ## 9. Combien d’essais pour détecter un gain ?
 
-Reprenons les deux routes de la page 87. Supposons que B gagne réellement trois fois sur quatre. Même dans ce cas, un petit échantillon peut donner trop peu de victoires pour que le test détecte cet avantage.
+Reprenons les deux routes de la page 53. Supposons que B gagne réellement trois fois sur quatre. Même dans ce cas, un petit échantillon peut donner trop peu de victoires pour que le test détecte cet avantage.
 
 ### Fixer la règle avant les mesures
 

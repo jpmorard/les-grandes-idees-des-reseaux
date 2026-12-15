@@ -10,7 +10,7 @@ On veut produire cinq nouveaux jetons. Combien d’étapes de décodage suivent 
 [Vaswani et coll. · Transformer](https://arxiv.org/abs/1706.03762)
 
 # Que peut-on réutiliser ?
-Reprenons les trois lignes de la page 164. Lorsqu’on ajoute une quatrième ligne, les trois anciennes n’ont toujours pas le droit de la consulter. Avec un modèle causal déterministe et des positions inchangées, leurs représentations restent donc valables.
+Reprenons les trois lignes de la page 113. Lorsqu’on ajoute une quatrième ligne, les trois anciennes n’ont toujours pas le droit de la consulter. Avec un modèle causal déterministe et des positions inchangées, leurs représentations restent donc valables.
 ## Ce que garde une couche
 Le cache conserve les clés et les valeurs des positions déjà traitées. Pour le nouveau jeton, on calcule sa requête, sa clé et sa valeur. On rend la nouvelle paire accessible avant de calculer la sortie. Les anciennes requêtes ne sont plus nécessaires à cette opération.
 ![La nouvelle requête lit quatre paires](transformer_paire_ajoutee_fr.svg)

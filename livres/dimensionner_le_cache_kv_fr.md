@@ -1,5 +1,5 @@
 # Du jeton aux octets
-Combien de mémoire faut-il réserver à une conversation ? Reprenez la page 141. Pour une séquence de T positions, notons L le nombre de couches, H le nombre de têtes de clés et valeurs par couche, d leur largeur et b le nombre d’octets par composante.
+Combien de mémoire faut-il réserver à une conversation ? Reprenez la page 123. Pour une séquence de T positions, notons L le nombre de couches, H le nombre de têtes de clés et valeurs par couche, d leur largeur et b le nombre d’octets par composante.
 ## Compter les deux vecteurs
 Chaque position mémorise une clé et une valeur par tête et par couche. Pour des dimensions identiques dans toutes les couches et une même précision pour les deux vecteurs, le stockage logique se calcule par produit.
 > Octets du cache = 2 × L × H × d × b × T

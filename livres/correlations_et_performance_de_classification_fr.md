@@ -1,6 +1,6 @@
 # Mêmes corrélations, 32,63 points d’écart
 
-La page 69 montre qu’une corrélation nulle peut cacher une dépendance. Si l’on connaît toutes les corrélations deux à deux, peut-on prévoir la proportion de réponses justes d’un classifieur ?
+La page 41 montre qu’une corrélation nulle peut cacher une dépendance. Si l’on connaît toutes les corrélations deux à deux, peut-on prévoir la proportion de réponses justes d’un classifieur ?
 
 Dans cinq jeux synthétiques, deux mesures servent à prédire une classe Y, codée 0 ou 1. Sur chaque échantillon d’apprentissage, la corrélation de Pearson entre les mesures vaut 0,20 et chacune a une corrélation de 0,30 avec Y, à l’arrondi numérique près.
 
@@ -30,4 +30,4 @@ Pour prévoir une congestion, tracez le débit et le délai de chaque observatio
 
 Les [résultats par distribution](https://github.com/Emmimal/correlation-blind/blob/main/results/tables/summary_by_dataset.csv) et le [protocole de l’expérience](https://github.com/Emmimal/correlation-blind) permettent de vérifier le calcul. Soustrayez les deux premières valeurs de la colonne `mlp_acc` dans le sens XOR moins gaussienne et multipliez par 100. On obtient 32,6324 points, soit 32,63 après arrondi.
 
-**À vous de comparer.** La régression logistique passe de 66,62 % à 63,29 %. Son taux recule donc de 3,33 points. Quelle propriété de la frontière de décision pourrait expliquer ce changement de sens ? Relisez les pages 69, 73 et 96, puis comparez les nuages de points à la page 88.
+**À vous de comparer.** La régression logistique passe de 66,62 % à 63,29 %. Son taux recule donc de 3,33 points. Quelle propriété de la frontière de décision pourrait expliquer ce changement de sens ? Relisez les pages 41, 78 et 60, puis comparez les nuages de points à la page 54.

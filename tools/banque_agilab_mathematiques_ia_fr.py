@@ -5,6 +5,11 @@ import hashlib
 import json
 from pathlib import Path
 
+if __package__:
+    from . import architecture_guide_ia_fr as arch
+else:
+    import architecture_guide_ia_fr as arch
+
 BOOKS = Path(__file__).resolve().parents[1] / "livres"
 BANK = BOOKS / "parcours_agilab_mathematiques_ia_fr.json"
 TABLE = BOOKS / "exercices_agilab_mathematiques_ia_fr.csv"
@@ -26,7 +31,7 @@ EXTRA = {
         ],
     ),
     "bayes": (
-        "Pourquoi une règle commettant 78 erreurs peut-elle être préférable à celle qui en commet 58 à la page 157 ?",
+        "Pourquoi une règle commettant 78 erreurs peut-elle être préférable à celle qui en commet 58 à la page 167 ?",
         "Le coût pondéré passe de 232 à 132 points pour mille minutes. Une omission coûte quatre fois plus qu’une fausse alerte.",
         ["Calculer les deux coûts", "Nommer la perte minimisée"],
     ),
@@ -45,13 +50,13 @@ EXTRA = {
         ["Identifier les deux classes", "Justifier par le milieu commun"],
     ),
     "bilan": (
-        "Défendez la décision de la page 149 et précisez quelle observation la ferait changer.",
-        "Une réponse argumentée indique le critère, la décision, les mesures qui la soutiennent et une condition de révision. Confronter les cinq productions aux pages 145 à 150.",
+        "Défendez la décision de la page 161 et précisez quelle observation la ferait changer.",
+        "Une réponse argumentée indique le critère, la décision, les mesures qui la soutiennent et une condition de révision. Confronter les cinq productions aux pages 157 à 162.",
         ["Critère et unité", "Décision justifiée", "Contre-exemple"],
     ),
     "calibration": (
         "Dans la figure 1 de Guo et ses coauteurs, distinguez le meilleur taux de réussite et la meilleure calibration. Quelle information manque dans les panneaux inférieurs ?",
-        "ResNet classe mieux, LeNet est mieux calibré sur cet exemple. La pondération exige les effectifs par intervalle. Voir la page 160.",
+        "ResNet classe mieux, LeNet est mieux calibré sur cet exemple. La pondération exige les effectifs par intervalle. Voir la page 170.",
         ["Interpréter les deux réseaux", "Expliquer le rôle des effectifs"],
     ),
     "mauna": (
@@ -69,16 +74,16 @@ PREREQUIS = {
     "densite": ["condition"],
     "valeurs": ["norme"],
     "objectif": ["gradient"],
-    "attention": ["gradient", "norme"],
+    "attention": ["gradient", "neurone"],
     "synthese": ["objectif"],
-    "geometrie": ["valeurs"],
+    "geometrie": ["valeurs", "bayes", "neurone"],
     "bayes": ["condition"],
     "manquants": ["condition"],
     "simulation": ["condition"],
-    "pearson": ["geometrie"],
+    "pearson": ["valeurs"],
     "incertitude": ["simulation"],
     "temps": ["manquants"],
-    "neurone": ["attention", "geometrie"],
+    "neurone": ["objectif", "norme"],
     "raisonner": ["condition"],
     "audit": ["debit"],
     "cache": ["debit"],
@@ -87,38 +92,6 @@ PREREQUIS = {
     "regularisation": ["objectif"],
     "mauna": ["temps", "regularisation"],
 }
-# Each pair identifies the two changes presented before a transfer attempt.
-CHANGES = [
-    "volume et unité de temps",
-    "longueurs et trajet autorisé",
-    "dérivée et borne de réglage",
-    "durée et période",
-    "effectifs et groupe de référence",
-    "plage et sens de l’inégalité",
-    "matrice et sens de transformation",
-    "consigne et quantité demandée",
-    "entrées et branche de la fonction",
-    "effectif et fonction de perte",
-    "scores et objet de comparaison",
-    "effectifs et coût des erreurs",
-    "taille du parc et borne demandée",
-    "nombre d’essais et agrégation",
-    "observations et règle d’alarme",
-    "effectif et borne recherchée",
-    "prévisions et comparaison",
-    "entrées et architecture",
-    "nombre d’essais et dépendance",
-    "volume et débit disponible",
-    "longueur et concurrence",
-    "répartition et poids des sites",
-    "effectifs et regroupement",
-    "pénalité et réajustement",
-    "horizon et référence de comparaison",
-    "longueur et préfixe en cache",
-    "nombre de positions et cumul des scores",
-    "partage entre lecteurs et pagination",
-    "budget mémoire et concurrence",
-]
 SPECIAL = {
     "bilan": ["Construction", "Prévision", "Critique", "Transfert", "Décision"],
     "calibration": ["Symboles", "Calcul", "Conditions", "Figure", "Vérification"],
@@ -144,25 +117,24 @@ def build_bank(pdf_data, edition, resources):
     cases = []
     with TABLE.open(encoding="utf-8") as file:
         rows = list(csv.DictReader(file, delimiter="|"))
-    for row, change in zip(rows, CHANGES, strict=True):
-        a, b = int(row["debut"]), int(row["fin"])
-        part = next(
-            label
-            for end, label in [
-                (29, "I"),
-                (56, "II"),
-                (68, "III"),
-                (94, "IV"),
-                (116, "V"),
-                (160, "VI"),
-                (180, "VII"),
-            ]
-            if b <= end
-        )
+    for row in rows:
         key = row["identifiant"]
-        pages = f"p. {a} à {b}"
+        change = row["changement"]
+        numbers = []
+        for section in row["pages"].split(","):
+            bounds = list(map(int, section.split("-")))
+            numbers.extend(range(bounds[0], bounds[-1] + 1))
+        a = numbers[0]
+        part = arch.PART[arch.ORDER[a - 1]]
+        pages = "p. " + arch.sections(numbers)
         title = f"{part} · {pages} · {row['objectif']}"
-        artifacts = [name for lo, hi, name in resources if lo <= b and hi >= a]
+        artifacts = [
+            name
+            for lo, hi, name in resources
+            if any(lo <= arch.ORDER[n - 1] <= hi for n in numbers)
+        ]
+        if key == "calibration":
+            artifacts.append("tp_autoevaluation_ia_fr.ipynb")
         if key == "geometrie":
             artifacts += ["xor_quatre_couples_fr.svg"]
         if key == "regularisation":
@@ -175,8 +147,8 @@ def build_bank(pdf_data, edition, resources):
             "mauna": 159,
             "synthese": 63,
             "calibration": 152,
-        }.get(key, a)
-        retry = f"Relire la page {review}. " + row["atelier"]
+        }.get(key, arch.ORDER[a - 1])
+        retry = f"Relire la page {arch.PAGE[review]}. " + row["atelier"]
         ids = []
 
         def add(suffix, label, prompt, assessment):

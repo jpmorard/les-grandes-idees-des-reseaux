@@ -15,7 +15,7 @@ FlashAttention organise l’attention en blocs pour limiter les transferts de do
 Pour chaque bloc, retenez son score maximal m. Soustrayez m à chaque score avant l’exponentielle. Additionnez ces exponentielles dans D et leurs produits par les valeurs dans N. La sortie vaut N / D. Pour une valeur vectorielle, N est un vecteur.
 ![Recaler les deux ensembles avant de diviser](transformer_softmax_blocs_fr.svg)
 Pour fusionner deux blocs, choisissez le plus grand des deux maxima, M. Multipliez D et N de chaque bloc par exp(m - M) avant de les additionner. Cette étape remet les deux sommes à la même échelle.
-## Retrouver la sortie de la page 164
+## Retrouver la sortie de la page 113
 Groupez les contributions 1 et 3 dans le premier bloc, 2 dans l’autre. Les valeurs sont 6, 10 et 4. Quelle sortie obtient-on ?
 **Corrigé.** Le premier bloc donne D = 4/3 et N = 12. Le second donne D = 1 et N = 4. Son facteur de raccordement vaut 2/3. Le rapport final vaut (12 + 8/3) / (4/3 + 2/3) = 22/3. L’attention reste dense. L’ordre des opérations peut modifier les arrondis.
 [Dao et coll. · FlashAttention](https://arxiv.org/abs/2205.14135)
@@ -25,7 +25,7 @@ Un service démarre vite mais écrit lentement. Un second démarre plus tard et 
 ## Séparer les durées
 Le délai jusqu’au premier jeton inclut ici l’attente et le traitement initial côté service. L’intervalle moyen entre jetons tient compte des suivants. Pour n jetons reçus, il existe n - 1 intervalles. Prenons deux scénarios fictifs à intervalles constants.
 > A = 0,3 + 0,04 × (n - 1) s       B = 0,9 + 0,02 × (n - 1) s
-Retrouvez la page 142. Avec un seul jeton A gagne. Après trente intervalles les deux durées atteignent 1,5 s. Au-delà, B termine le premier. Un délai supplémentaire de file peut déplacer ce croisement.
+Retrouvez la page 124. Avec un seul jeton A gagne. Après trente intervalles les deux durées atteignent 1,5 s. Au-delà, B termine le premier. Un délai supplémentaire de file peut déplacer ce croisement.
 ## À vous de choisir
 Pour 51 jetons, calculez le temps de chaque service, puis ajoutez une file de 0,5 s à B uniquement. Lequel finit le premier ?
 **Corrigé.** A met 2,3 s et B met 1,9 s avant la file. Avec attente, B met 2,4 s. A termine donc 0,1 s plus tôt. Un débit de décodage isolé ne suffisait pas à décider.
@@ -34,9 +34,9 @@ Fixez les mêmes requêtes, le même matériel, les mêmes longueurs et la même
 [Kwon et coll. · PagedAttention](https://arxiv.org/abs/2309.06180)
 
 # Décider avec une marge de mémoire
-Un service dispose de 3 Gio après retrait des poids et des autres espaces de travail. Réservez encore 256 Mio pour les imprévus. Reprenez les quatre lecteurs de la page 175 et des blocs de 16 jetons. Peut-on promettre 768 nouvelles positions traitées par lecteur ?
+Un service dispose de 3 Gio après retrait des poids et des autres espaces de travail. Réservez encore 256 Mio pour les imprévus. Reprenez les quatre lecteurs de la page 129 et des blocs de 16 jetons. Peut-on promettre 768 nouvelles positions traitées par lecteur ?
 ## Écrire la prévision avant la simulation
-Notez la taille utile, le volume effectivement réservé par blocs, la marge et la politique de partage. Dans le simulateur joint, les valeurs par défaut reproduisent le cas de la page 175. Comparez le mode sans partage au mode qui mutualise les seuls blocs complets du préfixe.
+Notez la taille utile, le volume effectivement réservé par blocs, la marge et la politique de partage. Dans le simulateur joint, les valeurs par défaut reproduisent le cas de la page 129. Comparez le mode sans partage au mode qui mutualise les seuls blocs complets du préfixe.
 > python3 simulateur_cache_kv_fr.py --reserve-mio 256 --partager
 ## Corriger la décision
 **Corrigé.** Le budget exploitable vaut 2 816 Mio. Sans partage, les 4 096 Mio nécessaires le dépassent déjà. Avec partage autorisé, il reste 256 Mio après les 2 560 Mio initiaux. Cela donne 2 048 places supplémentaires au total, soit 512 par lecteur. La promesse de 768 positions est trop élevée.

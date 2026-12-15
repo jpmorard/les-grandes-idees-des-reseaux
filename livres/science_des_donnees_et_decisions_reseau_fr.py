@@ -1,7 +1,7 @@
 """Science des données et décisions réseau. Python 3.9+, sans dépendance.
 
 Exécuter le fichier seul pour les 22 expériences ou ajouter une page, par
-exemple 103. Modifier les observations dans la fonction correspondante.
+exemple 85. Modifier les observations dans la fonction correspondante.
 Toutes les données sont fictives. Les modèles préentraînés et le matériel
 évoqués ne sont ni exécutés ni mesurés. Les fonctions renvoient les valeurs
 des illustrations, dans les unités indiquées dans le guide.
@@ -154,28 +154,28 @@ EXPERIENCES = [simpson, information, repetitions, surveillance, correction,
                fuite, rupture, energie, echeance, front, decision]
 
 LEGENDES = {
-    95: ["A observé","B observé","A à parts égales","B à parts égales"],
-    96: ["Pearson","Information mutuelle"],
-    97: ["100 tirages","25 tirages","10 tirages"],
-    98: ["Jour 1","Jour 2","Jour 4","Jour 99"],
-    99: ["Modèle seul","Après contrôle"],
-    100: ["Brut","Contrôle non pondéré","Contrôle pondéré"],
-    101: ["Dans les modèles","Entre les modèles","Total"],
-    102: ["Prévision 25 %","Prévision 50 %","Prévision 75 %"],
-    103: ["Borne basse","Prévision","Borne haute"],
-    104: ["A · O","A · P","B · O","B · P"],
-    105: ["Départ","Après 8 ms","Après 6 ms","Après 3 ms"],
-    106: ["Référence","Charge","File","Prévision"],
-    107: ["Première mesure","Reconstruction","Valeur cachée"],
-    108: ["Site A","Site B","Par site","Par requête"],
-    109: ["Dernière valeur","Même heure hier","Modèle candidat"],
-    110: ["Veille","Modèle préentraîné","Persistance"],
-    111: ["Historique seul","Avec fuite"],
-    112: ["1","2","3","4","5","6"],
-    113: ["Modèle A","Modèle B"],
-    114: ["Modèle A","Modèle B"],
-    115: ["A non dominé (1 = oui)","B non dominé (1 = oui)","C non dominé (1 = oui)","D non dominé (1 = oui)"],
-    116: ["Silence","Règle A","Règle B"],
+    59: ["A observé","B observé","A à parts égales","B à parts égales"],
+    60: ["Pearson","Information mutuelle"],
+    61: ["100 tirages","25 tirages","10 tirages"],
+    62: ["Jour 1","Jour 2","Jour 4","Jour 99"],
+    63: ["Modèle seul","Après contrôle"],
+    64: ["Brut","Contrôle non pondéré","Contrôle pondéré"],
+    83: ["Dans les modèles","Entre les modèles","Total"],
+    84: ["Prévision 25 %","Prévision 50 %","Prévision 75 %"],
+    85: ["Borne basse","Prévision","Borne haute"],
+    86: ["A · O","A · P","B · O","B · P"],
+    87: ["Départ","Après 8 ms","Après 6 ms","Après 3 ms"],
+    88: ["Référence","Charge","File","Prévision"],
+    89: ["Première mesure","Reconstruction","Valeur cachée"],
+    90: ["Site A","Site B","Par site","Par requête"],
+    91: ["Dernière valeur","Même heure hier","Modèle candidat"],
+    92: ["Veille","Modèle préentraîné","Persistance"],
+    93: ["Historique seul","Avec fuite"],
+    94: ["1","2","3","4","5","6"],
+    95: ["Modèle A","Modèle B"],
+    96: ["Modèle A","Modèle B"],
+    97: ["A non dominé (1 = oui)","B non dominé (1 = oui)","C non dominé (1 = oui)","D non dominé (1 = oui)"],
+    98: ["Silence","Règle A","Règle B"],
 }
 
 def choix_energie(budget):
@@ -186,36 +186,36 @@ def choix_energie(budget):
 def variantes():
     """Exercices : les seules entrées modifiées sont indiquées ci-dessous."""
     return {
-        95: ("A et B à 80 % de pointe", simpson(0.2)[2:]),
-        96: ("Alarme inversée", information(inverser=True)),
-        97: ("Dix tirages indépendants", repetitions()[-1:]),
-        98: ("Seuil du quatrième soir en %", [100*0.05/(4*5)]),
-        99: ("Taux corrigé en %", correction(manques=15, faux=35)[-1:]),
-        100: ("Résidus manqués dans les sessions sans alerte", ["inobservables"]),
-        101: ("Centres identiques", incertitude((12, 12))),
-        102: ("Trois congestions, prévision de 50 %", brier(3)[1:2]),
-        103: ("Bornes à 80 %", conforme(alpha=0.2)[::2]),
-        104: ("A et B avec 40 % de prioritaires", [90, 100*0.6]),
-        105: ("Variation après un échec et neuf succès", [round(1.8-9*0.2, 6)]),
-        106: ("Contributions sans interaction", contributions(ensemble=20)[1:3]),
-        107: ("Erreurs, répétition et reconstruction", [abs(x-masquage()[2]) for x in masquage()[:2]]),
-        108: ("Site B seul", federation(0, 20)[-1:]),
-        109: ("Réductions relatives en %", [100*(1-reference()[2]/v) for v in reference()[:2]]),
-        110: ("Avec 10 % de pointes", transfert(0.10)),
-        111: ("Dernière observation effectivement disponible", [10]),
-        112: ("Marge de 2 ms", rupture(marge=2)),
-        113: ("Énergie totale en Wh", energie(repos=0)),
-        114: ("Limite de 30 ms", echeance(30)),
-        115: ("Meilleur modèle à 3 Wh au plus", [choix_energie(3)]),
-        116: ("Omission à deux unités", decision(cout=2)),
+        59: ("A et B à 80 % de pointe", simpson(0.2)[2:]),
+        60: ("Alarme inversée", information(inverser=True)),
+        61: ("Dix tirages indépendants", repetitions()[-1:]),
+        62: ("Seuil du quatrième soir en %", [100*0.05/(4*5)]),
+        63: ("Taux corrigé en %", correction(manques=15, faux=35)[-1:]),
+        64: ("Résidus manqués dans les sessions sans alerte", ["inobservables"]),
+        83: ("Centres identiques", incertitude((12, 12))),
+        84: ("Trois congestions, prévision de 50 %", brier(3)[1:2]),
+        85: ("Bornes à 80 %", conforme(alpha=0.2)[::2]),
+        86: ("A et B avec 40 % de prioritaires", [90, 100*0.6]),
+        87: ("Variation après un échec et neuf succès", [round(1.8-9*0.2, 6)]),
+        88: ("Contributions sans interaction", contributions(ensemble=20)[1:3]),
+        89: ("Erreurs, répétition et reconstruction", [abs(x-masquage()[2]) for x in masquage()[:2]]),
+        90: ("Site B seul", federation(0, 20)[-1:]),
+        91: ("Réductions relatives en %", [100*(1-reference()[2]/v) for v in reference()[:2]]),
+        92: ("Avec 10 % de pointes", transfert(0.10)),
+        93: ("Dernière observation effectivement disponible", [10]),
+        94: ("Marge de 2 ms", rupture(marge=2)),
+        95: ("Énergie totale en Wh", energie(repos=0)),
+        96: ("Limite de 30 ms", echeance(30)),
+        97: ("Meilleur modèle à 3 Wh au plus", [choix_energie(3)]),
+        98: ("Omission à deux unités", decision(cout=2)),
     }
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("page", nargs="?", type=int, choices=range(95, 117))
+    parser.add_argument("page", nargs="?", type=int, choices=tuple(LEGENDES))
     choix = parser.parse_args().page
-    for page, fonction in enumerate(EXPERIENCES, 95):
+    for page, fonction in zip(LEGENDES, EXPERIENCES):
         if choix is None or choix == page:
             valeurs = [round(x, 5) for x in fonction()]
             print(page, fonction.__name__)

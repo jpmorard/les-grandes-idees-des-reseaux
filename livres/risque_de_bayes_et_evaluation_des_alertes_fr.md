@@ -32,7 +32,7 @@ Corrigé. Il reste 18 erreurs sur 1 000, soit 1,8 %. La limite dépend de l’
 
 # 94,2 % de réussite et aucune alerte
 
-Le classifieur de la page 73 donne 942 bonnes réponses sur 1 000. Pourtant, il laisse passer les 58 congestions. Prenons-le comme référence et essayons une autre règle : déclencher une alerte chaque fois que la charge est forte.
+Le classifieur de la page 78 donne 942 bonnes réponses sur 1 000. Pourtant, il laisse passer les 58 congestions. Prenons-le comme référence et essayons une autre règle : déclencher une alerte chaque fois que la charge est forte.
 
 ## Lire une matrice de confusion
 
@@ -70,7 +70,7 @@ Un modèle entraîné le mois dernier donne chaque minute un score de risque ent
 
 ## 1. Choisir sans regarder la suite
 
-Sur dix minutes de validation, voici les scores classés selon ce qui s’est produit la minute suivante. On alerte dès que le score atteint le seuil. Comme à la page 74, une fausse alerte coûte 1 et une congestion manquée coûte 5.
+Sur dix minutes de validation, voici les scores classés selon ce qui s’est produit la minute suivante. On alerte dès que le score atteint le seuil. Comme à la page 80, une fausse alerte coûte 1 et une congestion manquée coûte 5.
 
 **Sans congestion : 10, 20, 35, 45, 55, 65, 75.     Avec congestion : 50, 70, 90.**
 

@@ -1,4 +1,4 @@
-"""Rejouer l'édition 1.27 depuis les PDF publics de référence (PyMuPDF 1.26.7)."""
+"""Rejouer l'édition 2.0 depuis les PDF publics de référence (PyMuPDF 1.26.7)."""
 
 import argparse
 import hashlib
@@ -9,9 +9,11 @@ import subprocess
 import pymupdf as pdf
 
 if __package__:
+    from . import architecture_guide_ia_fr as arch
     from . import transformers_inference_fr as tr
     from . import banque_agilab_mathematiques_ia_fr as parcours
 else:
+    import architecture_guide_ia_fr as arch
     import transformers_inference_fr as tr
     import banque_agilab_mathematiques_ia_fr as parcours
 
@@ -23,50 +25,6 @@ DATA = "https://github.com/Emmimal/correlation-blind/blob/main/results/tables/su
 PAPER = "https://proceedings.mlr.press/v70/guo17a/guo17a.pdf"
 WEB = "https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/"
 INK, TEAL, PALE = (0.08, 0.19, 0.30), (0.00, 0.37, 0.40), (0.92, 0.96, 0.96)
-PARTS = [
-    (
-        3,
-        29,
-        "I   Lire les mathématiques",
-        "Des quatre opérations au calcul d’une pente et à la lecture d’une matrice.",
-    ),
-    (
-        30,
-        56,
-        "II   Comprendre les modèles",
-        "Avec les sommes et les vecteurs, déchiffrez une équation d’article p. 52.",
-    ),
-    (
-        57,
-        68,
-        "III   Consolider ses acquis",
-        "Après un premier essai, vérifiez vos calculs p. 61 à 65. Lexique p. 57.",
-    ),
-    (
-        69,
-        94,
-        "IV   Explorer les données",
-        "À partir de la covariance p. 39, expliquez les 32,63 points d’écart p. 72.",
-    ),
-    (
-        95,
-        116,
-        "V   Décider dans l’incertitude",
-        "Avec les probabilités p. 30, choisissez comment tester une décision.",
-    ),
-    (
-        117,
-        160,
-        "VI   Construire et évaluer une IA",
-        "Reprenez le gradient p. 14, entraînez un neurone et critiquez un résultat.",
-    ),
-    (
-        161,
-        180,
-        tr.TITLE,
-        "Calculer une attention, réutiliser les clés et valeurs, puis estimer le coût.",
-    ),
-]
 LABS = [
     (76, 82, "de_la_donnee_a_la_decision_pieges_de_la_science_des_donnees_fr.py"),
     (83, 94, "comprendre_les_statistiques_par_experimentation_fr.py"),
@@ -118,137 +76,6 @@ def replace(p, old, new, target=None, size=10.5):
     line(p, r.x0, r.y1 - 2, new, size, target=target)
 
 
-def plan(p):
-    for q in p.get_links():
-        p.delete_link(q)
-    erase(p, (30, 46, 560, 790))
-    p.draw_rect((30, 46, 560, 790), color=None, fill=(1, 1, 1))
-    line(p, 60, 78, "Quel chemin prendre ?", 23, True)
-    line(
-        p,
-        60,
-        104,
-        "Choisissez votre objectif. Les titres en vert ouvrent la partie correspondante.",
-    )
-    for i, (start, end, title, detail) in enumerate(PARTS):
-        y = 132 + i * 49
-        line(p, 60, y, title, 14, True, target=start)
-        line(p, 460, y, f"p. {start} à {end}", 10, True, target=start)
-        line(p, 60, y + 19, detail, 10.8)
-    line(p, 60, 498, "Trois parcours à votre rythme", 16, True)
-    for i, (name, detail, dest) in enumerate(
-        [
-            (
-                "Reprendre les bases",
-                "I, II et III. Commencez par lire 2x comme 2 fois x.",
-                3,
-            ),
-            (
-                "Analyser des données",
-                "I, II, IV et V. Comparez deux nuages de points.",
-                69,
-            ),
-            (
-                "Lire un article d’IA",
-                "II, IV, V, VI et VII. Revoyez les pages 6, 9 et 42 avant la 44.",
-                44,
-            ),
-        ]
-    ):
-        y = 530 + i * 28
-        line(p, 60, y, name, 11, True, target=dest)
-        line(p, 204, y, detail, 10.7)
-    line(p, 60, 630, "Avant de commencer", 15, True)
-    line(
-        p,
-        60,
-        655,
-        "Calculez 3 au carré, puis la moyenne de 2 et 6. Si un coût augmente avec un réglage,",
-    )
-    line(
-        p,
-        60,
-        672,
-        "dans quel sens le modifier un peu ? Vous trouvez 9 et 4, puis vous réduisez le réglage.",
-    )
-    line(
-        p,
-        60,
-        696,
-        "Pour chaque formule, nommez les entrées, la sortie et les hypothèses. Cachez le corrigé,",
-    )
-    line(
-        p,
-        60,
-        713,
-        "puis refaites le calcul avec d’autres nombres. Les 21 étapes se terminent page 56.",
-    )
-    line(
-        p,
-        60,
-        744,
-        "Vidéo de Céline De Luca sur l’apprentissage",
-        10,
-        True,
-        target="https://www.youtube.com/watch?v=ZkvyauNjBHM",
-    )
-    for x, label, n in [
-        (60, "Collection · 58", 58),
-        (165, "Réponses · 61", 61),
-        (270, "Ateliers · 68", 68),
-        (380, "Épreuve de lecture · 151", 151),
-    ]:
-        line(p, x, 772, label, 10, True, target=n)
-
-
-def workshops(p):
-    line(p, 65, 557, "Du calcul sur papier à l’expérience", 16, True)
-    line(
-        p,
-        65,
-        580,
-        "Choisissez un atelier. Notez votre prédiction, puis ouvrez le code en pied de page.",
-        10.7,
-    )
-    rows = [
-        (
-            "76   Repérer les biais",
-            "Revoir les moyennes p. 70. Tester une sélection.",
-            76,
-        ),
-        (
-            "83   Simuler des mesures",
-            "À partir du cas p. 72, comparer les graphes p. 88.",
-            83,
-        ),
-        ("95   Décider", "Revoir le seuil p. 75. Chercher un effet de groupe.", 95),
-        ("117   Construire", "Reprendre le gradient p. 14. Ajuster un poids.", 117),
-        ("125   Raisonner", "Après le neurone, décomposer une réponse.", 125),
-        ("133   Vérifier", "Revoir les hypothèses p. 50. Chercher une objection.", 133),
-        (
-            "139   Mesurer le coût",
-            "Revoir les unités p. 5. Estimer avant de mesurer.",
-            139,
-        ),
-        (
-            "145   Se tester",
-            "Après les ateliers, défendre une décision sans aide.",
-            145,
-        ),
-        (
-            "151   Lire un article",
-            "Revoir la confiance p. 34. Interpréter une figure.",
-            151,
-        ),
-    ]
-    rows.append(
-        ("153   Projet autonome", "Choisir un modèle et le tester sur une année.", 153)
-    )
-    for i, (title, goal, n) in enumerate(rows):
-        line(p, 65, 603 + 18.5 * i, title, 10.5, True, target=n)
-        line(p, 221, 603 + 18.5 * i, goal, 10.3)
-
-
 def exam(d):
     for _ in range(2):
         d.new_page(width=d[0].rect.width, height=d[0].rect.height)
@@ -261,7 +88,7 @@ def exam(d):
             p,
             60,
             44,
-            "VI   /   LECTURE SCIENTIFIQUE                                      AUTOÉVALUATION   /   10",
+            "IX   /   LECTURE SCIENTIFIQUE                                      AUTOÉVALUATION   /   10",
             10,
             True,
             TEAL,
@@ -415,9 +242,9 @@ def exam(d):
                 11,
                 True,
             )
-            line(p, 60, 717, "Énoncé · 151", 11, True, target=151)
-            line(p, 200, 717, "Pondération · 147", 11, True, target=147)
-            line(p, 374, 717, "Probabilités · 93", 11, True, target=93)
+            line(p, 60, 717, "Énoncé · 153", 11, True, target=151)
+            line(p, 200, 717, "Pondération · 159", 11, True, target=147)
+            line(p, 374, 717, "Probabilités · 67", 11, True, target=93)
 
 
 FIGURES = [
@@ -458,7 +285,7 @@ def insert_figures(d):
                 area.intersects(link["from"]) for link in page.get_links()
             ), name
             page.show_pdf_page(area, vector, 0)
-        xref = d.embfile_add(name, raw, desc=f"Figure de la page {number}")
+        xref = d.embfile_add(name, raw, desc=f"Figure de la page {arch.PAGE[number]}")
         for key in ("CreationDate", "ModDate"):
             d.xref_set_key(xref, "Params/" + key, "(D:20261215)")
 
@@ -497,7 +324,9 @@ def project(d):
             p,
             60,
             44,
-            "VI   /   PROJET AUTONOME" if n < 157 else "VI   /   CORRIGÉS DU PROJET",
+            "X   /   PROJET AUTONOME"
+            if n < 157
+            else "ANNEXES   /   CORRIGÉS DU PROJET",
             10,
             True,
             TEAL,
@@ -522,7 +351,15 @@ def project(d):
                 label, url = row.split("](")
                 line(p, 60, 759, label[1:], 10, True, target=url[:-1])
             elif " · p. " in row:
-                line(p, 60, 759, row, 10, True, target=int(row.split(" · p. ")[1]))
+                line(
+                    p,
+                    60,
+                    759,
+                    row,
+                    10,
+                    True,
+                    target=arch.ORDER[int(row.split(" · p. ")[1]) - 1],
+                )
             elif row.startswith("> "):
                 p.draw_rect((60, y - 13, 535, y + 8), color=None, fill=PALE)
                 line(p, 70, y + 1, row[2:], 11, True)
@@ -547,8 +384,12 @@ def project(d):
 
 def guide(d):
     for lo, hi, name in LABS:
-        content = base(BOOKS / name)
-        xref = d.embfile_add(name, content, desc=f"Pages {lo} à {hi}")
+        content = (BOOKS / name).read_bytes()
+        xref = d.embfile_add(
+            name,
+            content,
+            desc="Pages " + arch.sections(arch.PAGE[k] for k in range(lo, hi + 1)),
+        )
         for key in ("CreationDate", "ModDate"):
             d.xref_set_key(xref, "Params/" + key, "(D:20261215)")
     insert_figures(d)
@@ -594,9 +435,8 @@ def guide(d):
     line(d[43], 65, 705, "Comparer trois moyennes · p. 153", 10.5, True, target=153)
     line(d[43], 305, 705, "Choisir la pénalité · p. 154", 10.5, True, target=154)
     erase(d[0], (63, 506, 533, 522))
-    line(d[0], 65, 517, "Édition 1.27   /   LGIR-NOTATIONS-1.27-20261215", 10.5, True)
-    plan(d[1])
-    line(d[1], 325, 744, "AGILAB · Exercices et suivi · p. 68", 10, True, target=68)
+    line(d[0], 65, 517, "Édition 2.0   /   LGIR-NOTATIONS-2.0-20261215", 10.5, True)
+    arch.plan(d[1], line, erase)
     line(
         d[67],
         65,
@@ -654,15 +494,6 @@ def guide(d):
         target=WEB + "README.md#parcours-agilab",
     )
     line(
-        d[1],
-        60,
-        475,
-        "Projet autonome · Choisir un modèle, tester sur une année et défendre le résultat · p. 153",
-        10.5,
-        True,
-        target=153,
-    )
-    line(
         d[2],
         65,
         113,
@@ -675,8 +506,8 @@ def guide(d):
         replace(d[n - 1], "Réponse en fin de guide.", "Réponse p. 65.", 65)
     replace(d[57], "en fin de guide", "en page 66", 66)
     erase(d[58], (60, 77, 535, 102))
-    line(d[58], 65, 96, "Synthèse des 21 étapes", 21, True)
-    workshops(d[67])
+    line(d[58], 65, 96, "Synthèse des 21 questions", 21, True)
+    arch.workshops(d[67], line)
     line(
         d[67],
         65,
@@ -703,26 +534,19 @@ def guide(d):
         "Comparez les deux premiers taux du réseau. L’écart obtenu est-il aussi celui de la régression ?",
         9.8,
     )
-    titles = {
-        2: "Sommaire et parcours",
-        59: "Synthèse des 21 étapes",
-        68: "Ressources et ateliers",
-    }
-    outline = [[1, "Ouverture", 1]]
-    for level, title, n in toc:
-        for start, end, section, _ in PARTS:
-            if n == start and level == 1:
-                outline.append([1, section, start])
-        outline.append([level + 1, titles.get(n, title), n])
-    outline.extend(
-        [
-            [2, "Lecture scientifique", 151],
-            [3, "Épreuve de lecture", 151],
-            [3, "Corrigé et barème", 152],
-        ]
+    arch.arrange(
+        d,
+        toc + [[2, "Épreuve de lecture", 151], [2, "Corrigé et barème", 152]] + more,
+        line,
     )
-    d.set_toc(outline + more, collapse=1)
     bridges = {
+        48: 65,
+        65: 48,
+        66: 58,
+        61: 3,
+        62: 19,
+        63: 59,
+        64: 60,
         53: 161,
         141: 171,
         142: 179,
@@ -764,9 +588,16 @@ def guide(d):
             line(p, 256, 809, f"Retour p. {n - 1}", 8.6, target=n - 1)
         if n < len(d):
             line(p, 446, 809, f"Suite p. {n + 1}", 8.6, True, target=n + 1)
+        n = arch.ORDER[n - 1]
         if n in bridges and not 76 <= n <= 150:
             line(
-                p, 342, 809, f"Voir aussi p. {bridges[n]}", 8.6, True, target=bridges[n]
+                p,
+                342,
+                809,
+                f"Voir aussi p. {arch.PAGE[bridges[n]]}",
+                8.6,
+                True,
+                target=arch.PAGE[bridges[n]],
             )
         for lo, hi, name in LABS:
             if lo <= n <= hi:
@@ -776,10 +607,10 @@ def guide(d):
                         p,
                         313,
                         809,
-                        f"Voir p. {bridges[n]}",
+                        f"Voir p. {arch.PAGE[bridges[n]]}",
                         8.6,
                         True,
-                        target=bridges[n],
+                        target=arch.PAGE[bridges[n]],
                     )
                 line(
                     p,
@@ -801,7 +632,7 @@ def companion(d):
     for p in d:
         for q in p.get_links():
             if "Notations" in q.get("file", ""):
-                q["page"] = targets[p.number + 1] - 1
+                q["page"] = arch.PAGE[targets[p.number + 1]] - 1
                 p.update_link(q)
     return d.tobytes(garbage=3, deflate=True, no_new_id=True, use_objstms=1)
 
@@ -825,7 +656,19 @@ def validate(d, is_guide):
         assert all(1 <= i <= 180 for i in pages)
         assert n == 2 or 2 in pages
         assert n == 180 or n + 1 in pages
+        if n == 2:
+            assert all(arch.PAGE[ns[0]] in pages for _, _, _, ns in arch.PARTS)
+        if n == 180:
+            assert any("ENSI" in q.get("file", "") for q in links)
+        if arch.ORDER[n - 1] in arch.QUESTIONS:
+            assert (
+                171 if arch.QUESTIONS.index(arch.ORDER[n - 1]) < 9 else 172
+            ) in pages
+        if 95 <= arch.ORDER[n - 1] <= 116:
+            assert f".py {n}" in " ".join(p.get_text().split())
         assert "fin de guide" not in p.get_text()
+        assert n == 1 or n - 1 in pages
+        n = arch.ORDER[n - 1]
         if n >= 151:
             assert "l·" not in p.get_text() and "d·" not in p.get_text()
         if n == 44:
@@ -840,20 +683,22 @@ def validate(d, is_guide):
                 assert not any(q["from"].intersects(r["from"]) for r in links[:j]), n
     if is_guide:
         assert {n for _, _, n in d.get_toc()} == set(range(1, 181))
-        assert "1.27" in d[0].get_text()
+        assert "2.0" in d[0].get_text()
         assert d.embfile_count() == len(LABS) + len(FIGURES) + len(RESOURCES) + len(
             PROJECT_SVG
         ) + len(tr.FILES)
         for n, name in tr.FIGURES:
-            assert d[n - 1].get_xobjects(), name
+            assert d[arch.PAGE[n] - 1].get_xobjects(), name
         for lo, hi, name in tr.ATELIERS:
             for n in range(lo, hi + 1):
-                assert WEB + name in [q.get("uri") for q in d[n - 1].get_links()]
+                assert WEB + name in [
+                    q.get("uri") for q in d[arch.PAGE[n] - 1].get_links()
+                ]
         for name in RESOURCES + PROJECT_SVG + tr.FILES:
             assert d.embfile_get(name) == (BOOKS / name).read_bytes()
         for number, _, name in FIGURES:
             assert d.embfile_get(name) == (BOOKS / name).read_bytes()
-            assert d[number - 1].get_xobjects(), name
+            assert d[arch.PAGE[number] - 1].get_xobjects(), name
         for _, _, name in LABS:
             assert d.embfile_get(name) == (BOOKS / name).read_bytes()
     else:
@@ -884,7 +729,7 @@ def build():
             validate(doc, is_guide)
             book.update(sha256=sha(data), bytes=len(data), pages=len(doc))
             if is_guide:
-                book["edition"] = "1.27"
+                book["edition"] = "2.0"
                 book["figures_svg"] = [
                     dict(page=n, path=name, sha256=sha(doc.embfile_get(name)))
                     for n, _, name in FIGURES
@@ -894,7 +739,7 @@ def build():
                     for n, name in zip((154, 155, 159), PROJECT_SVG)
                 )
                 book["projet_autonome"] = dict(
-                    pages=[153, 160],
+                    pages=[163, 170],
                     sources=[
                         dict(path=name, sha256=sha((BOOKS / name).read_bytes()))
                         for name in [PROJECT] + RESOURCES
@@ -905,7 +750,8 @@ def build():
                     for n, name in tr.FIGURES
                 )
                 book["transformers"] = dict(
-                    pages=[161, 180],
+                    pages=[110, 134],
+                    sections=[[110, 115], [117, 120], [125, 134]],
                     sources=[
                         dict(path=name, sha256=sha((BOOKS / name).read_bytes()))
                         for _, _, name in tr.CHAPTERS + tr.ATELIERS
@@ -919,6 +765,20 @@ def build():
                     + [(155, 160, name) for name in RESOURCES]
                     + tr.ATELIERS
                 )
+                for fig in book["figures_svg"]:
+                    fig["page"] = arch.PAGE[fig["page"]]
+                book["figures_svg"].sort(key=lambda x: x["page"])
+                book["architecture"] = dict(
+                    generator=Path(arch.__file__).name,
+                    sha256=sha(Path(arch.__file__).read_bytes()),
+                    parts=[
+                        dict(
+                            title=label + "   " + t,
+                            pages=[arch.PAGE[ns[0]], arch.PAGE[ns[-1]]],
+                        )
+                        for label, t, _, ns in arch.PARTS
+                    ],
+                )
                 bank = parcours.build_bank(data, book["edition"], resources)
                 outputs[parcours.BANK] = bank
                 book["learning_assessment"] = dict(
@@ -930,8 +790,27 @@ def build():
                     generator_sha256=sha(Path(parcours.__file__).read_bytes()),
                 )
                 book["embedded_files"] = doc.embfile_count()
-                ref = book["classification_supplement"]["source"]
-                ref["sha256"] = sha((BOOKS / ref["path"]).read_bytes())
+                for key, entry in book.items():
+                    if not key.endswith(("_supplement", "_chapter", "_chapters")):
+                        continue
+                    for field in ("page", "pdf_page", "anchor_page", "anchor_pdf_page"):
+                        if field in entry:
+                            entry[field] = arch.PAGE[entry[field]]
+                    if "pages" in entry:
+                        entry["pages"] = sorted(arch.PAGE[n] for n in entry["pages"])
+                    for ref in entry.get("notebooks", []):
+                        lo, hi = ref["pages"]
+                        ref["pages"] = sorted(arch.PAGE[n] for n in range(lo, hi + 1))
+                    for ref in [
+                        entry.get("source"),
+                        entry.get("python"),
+                        *entry.get("notebooks", []),
+                    ]:
+                        if ref:
+                            ref["sha256"] = sha((BOOKS / ref["path"]).read_bytes())
+                book["relative_pdf_links"] = sum(
+                    q["kind"] == pdf.LINK_GOTOR for p in doc for q in p.get_links()
+                )
                 preview = book["preview"]
                 pix = doc[0].get_pixmap(matrix=pdf.Matrix(1.25, 1.25))
                 png = pix.tobytes("png")

@@ -28,7 +28,7 @@ Multiplier les deux effectifs par 10 000 laisse leur proportion intacte. Une co
 
 ### À essayer
 
-Reproduisez les calculs des pages 76 à 82 avec le fichier Python associé au chapitre dans le répertoire livres. Aucun téléchargement de données ni aucune bibliothèque externe ne sont nécessaires. Les sept situations sont fictives.
+Reproduisez les calculs des pages 42 à 48 avec le fichier Python associé au chapitre dans le répertoire livres. Aucun téléchargement de données ni aucune bibliothèque externe ne sont nécessaires. Les sept situations sont fictives.
 
 Python · `selection(10000)` — Remplacez 10 000 par 1 et comparez.
 
@@ -70,7 +70,7 @@ Pour obtenir cinq pertes sur cent, une seule des vingt sondes silencieuses doit 
 
 ## 3. Rendre à la pointe son vrai poids
 
-Reprenons les 100 mesures de la page 76. La sonde a retenu 90 requêtes à 10 ms en moyenne et 10 à 50 ms. Un compteur indépendant donne la part réelle des requêtes en pointe, soit 40 %. Comment corriger la moyenne sans rejouer la journée ?
+Reprenons les 100 mesures de la page 42. La sonde a retenu 90 requêtes à 10 ms en moyenne et 10 à 50 ms. Un compteur indépendant donne la part réelle des requêtes en pointe, soit 40 %. Comment corriger la moyenne sans rejouer la journée ?
 
 ### Construire une population de 100 requêtes
 

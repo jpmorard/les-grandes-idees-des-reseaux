@@ -1,4 +1,4 @@
-"""Sept expériences du guide Lire les mathématiques de l’IA, pages 76 à 82.
+"""Sept expériences du guide Lire les mathématiques de l’IA, pages 42 à 48.
 
 Python 3.9 ou ultérieur, bibliothèque standard. Exécuter le fichier pour
 voir les résultats, puis modifier les appels dans la section finale.

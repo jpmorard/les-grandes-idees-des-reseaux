@@ -58,11 +58,15 @@ def check_content(bank):
         assert any(
             link.get("uri", "").endswith(BANK.name) for link in doc[2].get_links()
         )
+        seen = set()
         for c in program["competencies"]:
-            a, b = map(int, re.findall(r"\d+", c["source_refs"][0]["section"]))
-            pages.extend(range(a, b + 1))
+            assert set(c["prerequisites"]) <= seen
+            seen.add(c["competency_id"])
+            for part in c["source_refs"][0]["section"].split(","):
+                bounds = list(map(int, re.findall(r"\d+", part)))
+                pages.extend(range(bounds[0], bounds[-1] + 1))
             files.update(c["practical_assessment"]["artifact_refs"])
-        assert pages == list(range(3, len(doc) + 1))
+        assert sorted(pages) == list(range(3, len(doc) + 1))
         assert files == set(doc.embfile_names())
         for name in files:
             assert doc.embfile_get(name) == (BOOKS / name).read_bytes()
