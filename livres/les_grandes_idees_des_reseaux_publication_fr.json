@@ -166,7 +166,7 @@
         "base_commit": "549c4360831b0a418ff6034a90c347b3f0267913",
         "base_pdf_sha256": "fcedcd82d00a4294b93f8a93f803cf86efbba5a76948199ad12401dcd3ea7cc9",
         "generator": "tools/assembler_guide_mathematiques_ia_fr.py",
-        "generator_sha256": "8053ca043162df282bc8367768e3212085aaf85fa28ed5ff8e5865ed17f87ecd"
+        "generator_sha256": "b25cec47200fede380f453316bada7db7e8057425553fadb427c7764567c431e"
       }
     },
     {
@@ -465,7 +465,7 @@
         "base_commit": "549c4360831b0a418ff6034a90c347b3f0267913",
         "base_pdf_sha256": "68f6cf1285e13c91f2032893444fe6d26017818e0a064869bfa5b62851e6f8e0",
         "generator": "tools/assembler_guide_mathematiques_ia_fr.py",
-        "generator_sha256": "8053ca043162df282bc8367768e3212085aaf85fa28ed5ff8e5865ed17f87ecd"
+        "generator_sha256": "b25cec47200fede380f453316bada7db7e8057425553fadb427c7764567c431e"
       },
       "figures_svg": [
         {

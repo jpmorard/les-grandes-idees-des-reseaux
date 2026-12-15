@@ -9,10 +9,12 @@ import subprocess
 import pymupdf as pdf
 
 if __package__:
+    from . import verifier_liens_pdf_collection as liens
     from . import architecture_guide_ia_fr as arch
     from . import transformers_inference_fr as tr
     from . import banque_agilab_mathematiques_ia_fr as parcours
 else:
+    import verifier_liens_pdf_collection as liens
     import architecture_guide_ia_fr as arch
     import transformers_inference_fr as tr
     import banque_agilab_mathematiques_ia_fr as parcours
@@ -825,6 +827,7 @@ def build():
                     bytes=len(png), sha256=sha(png), width=pix.width, height=pix.height
                 )
     outputs[MANIFEST] = (json.dumps(meta, ensure_ascii=False, indent=2) + "\n").encode()
+    liens.verify(ROOT, outputs=outputs)
     return outputs
 
 

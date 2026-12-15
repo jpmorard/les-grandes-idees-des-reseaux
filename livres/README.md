@@ -155,6 +155,14 @@ Les pages 1 et 2 servent d’entrée au parcours. Les 29 compétences associent 
 
 Pour les trois bilans des pages 154, 162 et 170, la grille du livre donne 0, 1 ou 2 points par critère. Dans la revue pratique AGILAB, utilisez respectivement 0, 2 ou 4. La somme des cinq valeurs divisée par deux redonne le total du livre sur dix. Gardez séparés les scores automatiques des calculs et la note du rapport.
 
+### Contrôle des téléchargements
+
+Pour partager un livre, copiez le lien de sa couverture ci-dessus. L’adresse de la page GitHub du fichier ouvre l’aperçu, qui peut échouer selon le navigateur.
+
+Depuis la racine du dépôt, lancez `python3 tools/verifier_liens_pdf_collection.py` pour contrôler les couvertures, le tableau, les renvois et les empreintes des PDF. L’assemblage du guide applique ce contrôle aux fichiers qu’il va produire. Après publication, l’option `--public` compare aussi les téléchargements aux fichiers locaux avec curl.
+
+Pour protéger un nouveau clone, lancez une fois `python3 tools/verifier_liens_pdf_collection.py --install-hook`. Une copie locale du vérificateur contrôle chaque commit destiné à mettre à jour `main` avant son envoi. Un contrôle Git déjà installé reste intact. Les autres clones et les modifications réalisées sur GitHub ont leur propre configuration.
+
 ### Contrôle du parcours
 
 Le [tableau des exercices](exercices_agilab_mathematiques_ia_fr.csv) utilise la barre verticale comme séparateur. Le générateur `tools/banque_agilab_mathematiques_ia_fr.py` associe questions, variantes, prérequis, renvois et pièces jointes. Le programme d’assemblage ci-dessous contrôle aussi la banque. Dans un environnement disposant de `agi-app-learning-assessment` et `agi-web` 2026.12.14 et de PyMuPDF 1.26.7, exécutez `python3 tools/verifier_parcours_agilab_mathematiques_ia_fr.py` depuis la racine pour tester l’import, les unités, la revue et la reprise de session avec des données d’essai.
