@@ -20,4 +20,4 @@ Si on ajoute un paquet à 17 ms, il arrive à 20 ms via le secours préparé. Da
 
 Pour comparer les méthodes, fixez l’heure de réception de l’avis, les paquets offerts, les files et les délais du chemin. Relevez l’activation et le premier paquet reçu sur la même échelle de temps.
 
-[Revenir à « Convergence » dans Réseaux, p. 117](Reseaux_Concevoir_experimenter_et_verifier_fr.pdf#page=118)
+[Revenir à « Convergence » dans Réseaux, p. 117](https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/Reseaux_Concevoir_experimenter_et_verifier_fr.pdf#page=118)

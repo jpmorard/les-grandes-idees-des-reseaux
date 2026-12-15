@@ -84,7 +84,7 @@
         "base_pdf_sha256": "d9ee9dba6124971952d37b642a3dbdb4b033df1e59bf01e9c5b322babcd7bec2",
         "source": {
           "path": "doppler_prevision_et_decision_de_routage_fr.md",
-          "sha256": "2cbef8744a09af467058d3900b7b6daa245d61f995ed3f3fb3e1b2a34069e4e7"
+          "sha256": "e6e013491af67898e7e38243199868508d4514b6024223648ad34cb81f1fb10e"
         }
       },
       "routing_evaluation_supplements": {
@@ -99,7 +99,7 @@
             ],
             "source": {
               "path": "panne_basculement_et_reprise_du_service_fr.md",
-              "sha256": "79e00a2b48ac821110f46af011fbf3f422f3f2a5f59ae53d7d54ad56190dc043"
+              "sha256": "4b26956d6633c582bdaea84cecf5ca4e5fde71f8c5eda48332ad2d912f9feff9"
             }
           },
           {
@@ -111,7 +111,7 @@
             ],
             "source": {
               "path": "capacite_partagee_et_admission_des_flux_fr.md",
-              "sha256": "d4e3da03d2b27a9f561b31a8dfeb6bcf794741da46ffd38cc219c78da39688d3"
+              "sha256": "cec579097afc0bf72665d6350ffeea9a36c7706f8b5288779d2bbce8cb5348bc"
             }
           },
           {
@@ -122,7 +122,7 @@
             ],
             "source": {
               "path": "couverture_et_erreur_d_une_prevision_fr.md",
-              "sha256": "74e79020393745108d2b5b3b07bc426af88c7be979fa0a7113ddcc5b4ef03c61"
+              "sha256": "7b1a24a11c7a34274899e3b9c87b917fb4ce8caf6624765d76b5d7b8b18c39f5"
             }
           }
         ]
@@ -166,7 +166,7 @@
         "base_commit": "549c4360831b0a418ff6034a90c347b3f0267913",
         "base_pdf_sha256": "fcedcd82d00a4294b93f8a93f803cf86efbba5a76948199ad12401dcd3ea7cc9",
         "generator": "tools/assembler_guide_mathematiques_ia_fr.py",
-        "generator_sha256": "20e6fba35936a89e3c204e0491ef90bfd4b7270b658554a85b10fec2b9e6b758"
+        "generator_sha256": "8053ca043162df282bc8367768e3212085aaf85fa28ed5ff8e5865ed17f87ecd"
       }
     },
     {
@@ -465,7 +465,7 @@
         "base_commit": "549c4360831b0a418ff6034a90c347b3f0267913",
         "base_pdf_sha256": "68f6cf1285e13c91f2032893444fe6d26017818e0a064869bfa5b62851e6f8e0",
         "generator": "tools/assembler_guide_mathematiques_ia_fr.py",
-        "generator_sha256": "20e6fba35936a89e3c204e0491ef90bfd4b7270b658554a85b10fec2b9e6b758"
+        "generator_sha256": "8053ca043162df282bc8367768e3212085aaf85fa28ed5ff8e5865ed17f87ecd"
       },
       "figures_svg": [
         {
@@ -800,11 +800,11 @@
       },
       "learning_assessment": {
         "path": "parcours_agilab_mathematiques_ia_fr.json",
-        "sha256": "c4be7691fa96dd8ee1f6d1be5d82a1978737abd66850d6b34387338505e099b7",
+        "sha256": "60c61a44aec08641e0e709732bf02a0f5a61d6e60088bcaec98db34384566390",
         "table": "exercices_agilab_mathematiques_ia_fr.csv",
         "table_sha256": "bb577942eeef4fcf79172acfcde5b290d58c044afca9a6099257faeca3f0b75a",
         "generator": "banque_agilab_mathematiques_ia_fr.py",
-        "generator_sha256": "0bb7d02c27dd8880ba2847ee61de5545f629de05462193364da04117decb4149"
+        "generator_sha256": "6bae48ec999758750c350a79212ed055ad69df85ce57d780eb6969196f41f77d"
       }
     }
   ],

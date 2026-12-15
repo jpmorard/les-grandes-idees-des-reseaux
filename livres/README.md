@@ -2,31 +2,33 @@
 
 <p align="center"><a href="../cover.svg"><img src="../cover.svg" width="420" alt="Couverture générale de l’œuvre Les Grandes Idées des Réseaux"></a></p>
 
-Par Jean-Pierre Morard. Publication mise à jour le 10 décembre 2026.
+Par Jean-Pierre Morard. Publication mise à jour le 15 décembre 2026.
 
 Quatre livres composent le parcours principal. Le guide mathématique et le complément ENSI peuvent se lire séparément.
 
+Cliquez sur une couverture pour télécharger le PDF. Ouvrez ensuite le fichier dans votre lecteur PDF.
+
 <table>
   <tr>
-    <td align="center"><a href="La_passion_avant_la_carriere_Parcours_d_un_ingenieur_fr.pdf"><img src="couvertures/La_passion_avant_la_carriere_Parcours_d_un_ingenieur_fr_couverture_fr.png" width="220" alt="Couverture : La passion avant la carrière — Parcours d’un ingénieur"></a><br>Récit</td>
-    <td align="center"><a href="Treize_idees_pour_comprendre_les_reseaux_fr.pdf"><img src="couvertures/Treize_idees_pour_comprendre_les_reseaux_fr_couverture_fr.png" width="220" alt="Couverture : Treize idées pour comprendre les réseaux"></a><br>Initiation</td>
-    <td align="center"><a href="Reseaux_Concevoir_experimenter_et_verifier_fr.pdf"><img src="couvertures/Reseaux_Concevoir_experimenter_et_verifier_fr_couverture_fr.png" width="220" alt="Couverture : Réseaux — Concevoir, expérimenter et vérifier"></a><br>Ingénierie</td>
+    <td align="center"><a href="https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/La_passion_avant_la_carriere_Parcours_d_un_ingenieur_fr.pdf"><img src="couvertures/La_passion_avant_la_carriere_Parcours_d_un_ingenieur_fr_couverture_fr.png" width="220" alt="Couverture : La passion avant la carrière — Parcours d’un ingénieur"></a><br>Récit</td>
+    <td align="center"><a href="https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/Treize_idees_pour_comprendre_les_reseaux_fr.pdf"><img src="couvertures/Treize_idees_pour_comprendre_les_reseaux_fr_couverture_fr.png" width="220" alt="Couverture : Treize idées pour comprendre les réseaux"></a><br>Initiation</td>
+    <td align="center"><a href="https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/Reseaux_Concevoir_experimenter_et_verifier_fr.pdf"><img src="couvertures/Reseaux_Concevoir_experimenter_et_verifier_fr_couverture_fr.png" width="220" alt="Couverture : Réseaux — Concevoir, expérimenter et vérifier"></a><br>Ingénierie</td>
   </tr>
   <tr>
-    <td align="center"><a href="IA_pour_les_reseaux_De_la_question_a_la_solution_fr.pdf"><img src="couvertures/IA_pour_les_reseaux_De_la_question_a_la_solution_fr_couverture_fr.png" width="220" alt="Couverture : IA pour les réseaux — De la question à la solution"></a><br>Intelligence artificielle</td>
-    <td align="center"><a href="Mathematiques_ENSI_1986_option_TA_Sujets_et_corriges_fr.pdf"><img src="couvertures/Mathematiques_ENSI_1986_option_TA_Sujets_et_corriges_fr_couverture_fr.png" width="220" alt="Couverture : Mathématiques ENSI 1986, option TA — Sujets et corrigés"></a><br>Complément ENSI</td>
-    <td align="center"><a href="Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf"><img src="couvertures/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr_apercu_premiere_page_fr.png" width="220" alt="Première page : Lire les mathématiques de l’IA"></a><br>Guide mathématique</td>
+    <td align="center"><a href="https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/IA_pour_les_reseaux_De_la_question_a_la_solution_fr.pdf"><img src="couvertures/IA_pour_les_reseaux_De_la_question_a_la_solution_fr_couverture_fr.png" width="220" alt="Couverture : IA pour les réseaux — De la question à la solution"></a><br>Intelligence artificielle</td>
+    <td align="center"><a href="https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/Mathematiques_ENSI_1986_option_TA_Sujets_et_corriges_fr.pdf"><img src="couvertures/Mathematiques_ENSI_1986_option_TA_Sujets_et_corriges_fr_couverture_fr.png" width="220" alt="Couverture : Mathématiques ENSI 1986, option TA — Sujets et corrigés"></a><br>Complément ENSI</td>
+    <td align="center"><a href="https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf"><img src="couvertures/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr_apercu_premiere_page_fr.png" width="220" alt="Première page : Lire les mathématiques de l’IA"></a><br>Guide mathématique</td>
   </tr>
 </table>
 
 | Livre | Pour qui ? | Pages | Lecture |
 |---|---|---:|---|
-| La passion avant la carrière — Parcours d’un ingénieur | Récit, rencontres et choix de formation | 45 | [Télécharger le PDF](La_passion_avant_la_carriere_Parcours_d_un_ingenieur_fr.pdf?raw=true) |
-| Treize idées pour comprendre les réseaux | Découverte des réseaux | 52 | [Télécharger le PDF](Treize_idees_pour_comprendre_les_reseaux_fr.pdf?raw=true) |
-| Réseaux — Concevoir, expérimenter et vérifier | Ingénierie des réseaux et des systèmes | 479 | [Télécharger le PDF](Reseaux_Concevoir_experimenter_et_verifier_fr.pdf?raw=true) |
-| IA pour les réseaux — De la question à la solution | Pratique de l’intelligence artificielle | 224 | [Télécharger le PDF](IA_pour_les_reseaux_De_la_question_a_la_solution_fr.pdf?raw=true) |
-| Mathématiques ENSI 1986, option TA — Sujets et corrigés | Complément mathématique facultatif | 31 | [Télécharger le PDF](Mathematiques_ENSI_1986_option_TA_Sujets_et_corriges_fr.pdf?raw=true) |
-| Lire les mathématiques de l’IA | Reprendre les mathématiques et lire des articles | 180 | [Télécharger le PDF](Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf?raw=true) |
+| La passion avant la carrière — Parcours d’un ingénieur | Récit, rencontres et choix de formation | 45 | [Télécharger le PDF](https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/La_passion_avant_la_carriere_Parcours_d_un_ingenieur_fr.pdf) |
+| Treize idées pour comprendre les réseaux | Découverte des réseaux | 52 | [Télécharger le PDF](https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/Treize_idees_pour_comprendre_les_reseaux_fr.pdf) |
+| Réseaux — Concevoir, expérimenter et vérifier | Ingénierie des réseaux et des systèmes | 479 | [Télécharger le PDF](https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/Reseaux_Concevoir_experimenter_et_verifier_fr.pdf) |
+| IA pour les réseaux — De la question à la solution | Pratique de l’intelligence artificielle | 224 | [Télécharger le PDF](https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/IA_pour_les_reseaux_De_la_question_a_la_solution_fr.pdf) |
+| Mathématiques ENSI 1986, option TA — Sujets et corrigés | Complément mathématique facultatif | 31 | [Télécharger le PDF](https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/Mathematiques_ENSI_1986_option_TA_Sujets_et_corriges_fr.pdf) |
+| Lire les mathématiques de l’IA | Reprendre les mathématiques et lire des articles | 180 | [Télécharger le PDF](https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf) |
 
 Pour découvrir les réseaux : initiation → guide mathématique → intelligence artificielle. Pour concevoir : ingénierie, puis intelligence artificielle selon la question. Pour reprendre une formation : récit → initiation → guide.
 
@@ -139,7 +141,7 @@ Le partage des blocs complets suppose un préfixe compatible et une autorisation
 
 ## Parcours AGILAB
 
-Téléchargez ensemble le [guide 2.0](Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf) et la [banque française de Learning & Assessment](parcours_agilab_mathematiques_ia_fr.json). Sur GitHub, enregistrez le fichier JSON brut. Il reste séparé du PDF pour que son empreinte permette de vérifier le guide entier. Le programme s’importe dans l’application existante et conserve son catalogue d’origine.
+Téléchargez ensemble le [guide 2.0](https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf) et la [banque française de Learning & Assessment](parcours_agilab_mathematiques_ia_fr.json). Sur GitHub, enregistrez le fichier JSON brut. Il reste séparé du PDF pour que son empreinte permette de vérifier le guide entier. Le programme s’importe dans l’application existante et conserve son catalogue d’origine.
 
 1. Dans **Learning & Assessment**, ouvrez **Programme / banque d'exercices** et utilisez **Importer une banque de programme JSON**. Sélectionnez le fichier `parcours_agilab_mathematiques_ia_fr.json`. Vérifiez la version 2.0 et choisissez un pseudonyme.
 2. Dans **Couverture**, ouvrez **Vérifier les sources du programme**. Chargez le PDF et comparez les empreintes. Si elles divergent, reprenez le PDF et le JSON de la même édition.

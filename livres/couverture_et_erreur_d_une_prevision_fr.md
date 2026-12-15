@@ -18,4 +18,4 @@ Pour chaque cible, on calcule l’écart absolu entre la distance prévue et la 
 
 L’extrapolation réduit ici l’erreur médiane sur les 20 cas comparables. Sur les 80 autres, le routeur peut garder la dernière distance. Si on évalue la politique entière, on inclut alors ces décisions de repli dans le bilan. Publiez le taux de couverture avec l’erreur, l’horizon et les règles de fraîcheur.
 
-[Revenir à « Comparaisons appariées » dans Réseaux, p. 359](Reseaux_Concevoir_experimenter_et_verifier_fr.pdf#page=360)
+[Revenir à « Comparaisons appariées » dans Réseaux, p. 359](https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/Reseaux_Concevoir_experimenter_et_verifier_fr.pdf#page=360)

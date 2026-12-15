@@ -22,4 +22,4 @@ Le routeur décide à 1,2 s. Les deux mesures de distance lui sont parvenues et 
 
 Avec un seuil d’alerte fixé à 95 m dans cet exemple, le routeur prépare le secours. À l’activation, il vérifie que le chemin est joignable et que sa capacité disponible suffit. Si les mesures ont dépassé leur limite d’âge à la décision, il applique les coûts de référence aux liens encore valides. Une obstruction peut couper le lien même si la distance évolue peu.
 
-[Revenir à « Mobilité, Doppler et temps de cohérence » dans Réseaux, p. 283](Reseaux_Concevoir_experimenter_et_verifier_fr.pdf#page=284)
+[Revenir à « Mobilité, Doppler et temps de cohérence » dans Réseaux, p. 283](https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/Reseaux_Concevoir_experimenter_et_verifier_fr.pdf#page=284)

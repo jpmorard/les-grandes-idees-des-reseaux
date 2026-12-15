@@ -710,6 +710,12 @@ def build():
     outputs = {}
     for book in meta["books"]:
         name = book["pdf"]
+        if name.startswith("Reseaux_"):
+            supplements = [book["doppler_routing_supplement"]]
+            supplements.extend(book["routing_evaluation_supplements"]["pages"])
+            for supplement in supplements:
+                source = supplement["source"]
+                source["sha256"] = sha((BOOKS / source["path"]).read_bytes())
         if not name.startswith(("Lire_", "IA_pour")):
             continue
         path = BOOKS / name

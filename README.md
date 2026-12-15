@@ -11,16 +11,18 @@ prototype, aux essais et au partage des résultats.
 
 ## Les livres
 
+Cliquez sur une couverture pour télécharger le PDF. Ouvrez ensuite le fichier dans votre lecteur PDF.
+
 <table>
   <tr>
-    <td align="center"><a href="livres/La_passion_avant_la_carriere_Parcours_d_un_ingenieur_fr.pdf"><img src="livres/couvertures/La_passion_avant_la_carriere_Parcours_d_un_ingenieur_fr_couverture_fr.png" width="220" alt="Couverture : La passion avant la carrière — Parcours d’un ingénieur"></a><br>Récit</td>
-    <td align="center"><a href="livres/Treize_idees_pour_comprendre_les_reseaux_fr.pdf"><img src="livres/couvertures/Treize_idees_pour_comprendre_les_reseaux_fr_couverture_fr.png" width="220" alt="Couverture : Treize idées pour comprendre les réseaux"></a><br>Initiation</td>
-    <td align="center"><a href="livres/Reseaux_Concevoir_experimenter_et_verifier_fr.pdf"><img src="livres/couvertures/Reseaux_Concevoir_experimenter_et_verifier_fr_couverture_fr.png" width="220" alt="Couverture : Réseaux — Concevoir, expérimenter et vérifier"></a><br>Ingénierie</td>
+    <td align="center"><a href="https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/La_passion_avant_la_carriere_Parcours_d_un_ingenieur_fr.pdf"><img src="livres/couvertures/La_passion_avant_la_carriere_Parcours_d_un_ingenieur_fr_couverture_fr.png" width="220" alt="Couverture : La passion avant la carrière — Parcours d’un ingénieur"></a><br>Récit</td>
+    <td align="center"><a href="https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/Treize_idees_pour_comprendre_les_reseaux_fr.pdf"><img src="livres/couvertures/Treize_idees_pour_comprendre_les_reseaux_fr_couverture_fr.png" width="220" alt="Couverture : Treize idées pour comprendre les réseaux"></a><br>Initiation</td>
+    <td align="center"><a href="https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/Reseaux_Concevoir_experimenter_et_verifier_fr.pdf"><img src="livres/couvertures/Reseaux_Concevoir_experimenter_et_verifier_fr_couverture_fr.png" width="220" alt="Couverture : Réseaux — Concevoir, expérimenter et vérifier"></a><br>Ingénierie</td>
   </tr>
   <tr>
-    <td align="center"><a href="livres/IA_pour_les_reseaux_De_la_question_a_la_solution_fr.pdf"><img src="livres/couvertures/IA_pour_les_reseaux_De_la_question_a_la_solution_fr_couverture_fr.png" width="220" alt="Couverture : IA pour les réseaux — De la question à la solution"></a><br>Intelligence artificielle</td>
-    <td align="center"><a href="livres/Mathematiques_ENSI_1986_option_TA_Sujets_et_corriges_fr.pdf"><img src="livres/couvertures/Mathematiques_ENSI_1986_option_TA_Sujets_et_corriges_fr_couverture_fr.png" width="220" alt="Couverture : Mathématiques ENSI 1986, option TA — Sujets et corrigés"></a><br>Complément ENSI</td>
-    <td align="center"><a href="livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf"><img src="livres/couvertures/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr_apercu_premiere_page_fr.png" width="220" alt="Première page : Lire les mathématiques de l’IA"></a><br>Guide mathématique</td>
+    <td align="center"><a href="https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/IA_pour_les_reseaux_De_la_question_a_la_solution_fr.pdf"><img src="livres/couvertures/IA_pour_les_reseaux_De_la_question_a_la_solution_fr_couverture_fr.png" width="220" alt="Couverture : IA pour les réseaux — De la question à la solution"></a><br>Intelligence artificielle</td>
+    <td align="center"><a href="https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/Mathematiques_ENSI_1986_option_TA_Sujets_et_corriges_fr.pdf"><img src="livres/couvertures/Mathematiques_ENSI_1986_option_TA_Sujets_et_corriges_fr_couverture_fr.png" width="220" alt="Couverture : Mathématiques ENSI 1986, option TA — Sujets et corrigés"></a><br>Complément ENSI</td>
+    <td align="center"><a href="https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf"><img src="livres/couvertures/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr_apercu_premiere_page_fr.png" width="220" alt="Première page : Lire les mathématiques de l’IA"></a><br>Guide mathématique</td>
   </tr>
 </table>
 

@@ -16,6 +16,6 @@ Avant d’activer un chemin, vérifiez tous les liens traversés et les autres r
 
 Le débit annoncé par le modem est une observation. Le routeur vérifie sa fraîcheur et tient compte des ressources déjà affectées avant d’admettre un flux.
 
-[Revenir à « Flots et capacités » dans Réseaux, p. 99](Reseaux_Concevoir_experimenter_et_verifier_fr.pdf#page=100)
+[Revenir à « Flots et capacités » dans Réseaux, p. 99](https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/Reseaux_Concevoir_experimenter_et_verifier_fr.pdf#page=100)
 
-[Revenir à « DLEP » dans Réseaux, p. 170](Reseaux_Concevoir_experimenter_et_verifier_fr.pdf#page=171)
+[Revenir à « DLEP » dans Réseaux, p. 170](https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/Reseaux_Concevoir_experimenter_et_verifier_fr.pdf#page=171)

@@ -14,7 +14,7 @@ BOOKS = Path(__file__).resolve().parents[1] / "livres"
 BANK = BOOKS / "parcours_agilab_mathematiques_ia_fr.json"
 TABLE = BOOKS / "exercices_agilab_mathematiques_ia_fr.csv"
 PDF = "Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf"
-URL = "https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/"
+URL = "https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/"
 EXTRA = {
     "attention": (
         "Trois requêtes de dimension 2 rencontrent cinq clés de dimension 2 et cinq valeurs de dimension 4. Donnez les dimensions des scores et des sorties, puis expliquez la normalisation.",
@@ -163,7 +163,7 @@ def build_bank(pdf_data, edition, resources):
                 case_id=identity,
                 title=title + label,
                 student_prompt=prompt
-                + f"\n\n[Guide {edition}, {pages}]({URL}{PDF}#page={a})",
+                + f"\n\n[Télécharger le guide {edition}]({URL}{PDF}#page={a}) · {pages}",
                 question_assessment=question,
             )
             if suffix == "_transfert":
