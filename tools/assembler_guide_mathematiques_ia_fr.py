@@ -1,4 +1,4 @@
-"""Rejouer l'édition 1.24 depuis les PDF publics de référence (PyMuPDF 1.26.7)."""
+"""Rejouer l'édition 1.25 depuis les PDF publics de référence (PyMuPDF 1.26.7)."""
 
 import argparse
 import hashlib
@@ -49,7 +49,7 @@ PARTS = [
     ),
     (
         117,
-        152,
+        160,
         "VI   Construire et évaluer une IA",
         "Reprenez le gradient p. 14, entraînez un neurone et critiquez un résultat.",
     ),
@@ -77,6 +77,7 @@ def base(path):
 
 
 def line(p, x, y, s, size=11, bold=False, color=INK, target=None):
+    s = s.replace("’", "'").replace("–", "-").replace("—", "-")
     font = "hebo" if bold else "helv"
     end = x + pdf.get_text_length(s, fontname=font, fontsize=size)
     assert end < 541, (s, end)
@@ -227,9 +228,12 @@ def workshops(p):
             151,
         ),
     ]
+    rows.append(
+        ("153   Projet autonome", "Choisir un modèle et le tester sur une année.", 153)
+    )
     for i, (title, goal, n) in enumerate(rows):
-        line(p, 65, 605 + 21 * i, title, 10.5, True, target=n)
-        line(p, 221, 605 + 21 * i, goal, 10.3)
+        line(p, 65, 603 + 18.5 * i, title, 10.5, True, target=n)
+        line(p, 221, 603 + 18.5 * i, goal, 10.3)
 
 
 def exam(d):
@@ -446,6 +450,88 @@ def insert_figures(d):
             d.xref_set_key(xref, "Params/" + key, "(D:20261215)")
 
 
+PROJECT = "projet_validation_et_lecture_scientifique_fr.md"
+RESOURCES = [
+    "validation_temporelle_mauna_loa_fr.py",
+    "co2_mensuel_mauna_loa_2016_2021.csv",
+]
+PROJECT_SVG = [
+    "surapprentissage_capteur_fr.svg",
+    "validation_temporelle_co2_fr.svg",
+    "scores_validation_mauna_loa_fr.svg",
+]
+
+
+def project(d):
+    pages = (BOOKS / PROJECT).read_text().strip().split("\n\n# ")
+    assert len(pages) == 8
+    for _ in pages:
+        d.new_page(width=d[0].rect.width, height=d[0].rect.height)
+    for name in RESOURCES + PROJECT_SVG:
+        xref = d.embfile_add(
+            name,
+            (BOOKS / name).read_bytes(),
+            desc="Projet de validation et de lecture scientifique",
+        )
+        for key in ("CreationDate", "ModDate"):
+            d.xref_set_key(xref, "Params/" + key, "(D:20261215)")
+    outline = [[2, "Projet autonome et corrigés", 153]]
+    for n, chunk in enumerate(pages, 153):
+        p = d[n - 1]
+        title, *body = chunk.removeprefix("# ").splitlines()
+        outline.append([3, title, n])
+        line(
+            p,
+            60,
+            44,
+            "VI   /   PROJET AUTONOME" if n < 157 else "VI   /   CORRIGÉS DU PROJET",
+            10,
+            True,
+            TEAL,
+        )
+        line(p, 60, 81, title, 20, True)
+        y = 114
+        for row in body:
+            if row.startswith("## "):
+                line(p, 60, y + 7, row[3:], 13, True, TEAL)
+                y += 30
+            elif row.startswith("!["):
+                name = row.split("](")[1][:-1]
+                assert name in PROJECT_SVG
+                with pdf.open(BOOKS / name) as doc:
+                    with pdf.open(stream=doc.convert_to_pdf(), filetype="pdf") as svg:
+                        height = 475 * svg[0].rect.height / svg[0].rect.width
+                        p.show_pdf_page(
+                            pdf.Rect(60, y - 6, 535, y - 6 + height), svg, 0
+                        )
+                        y += height + 15
+            elif row.startswith("["):
+                label, url = row.split("](")
+                line(p, 60, 759, label[1:], 10, True, target=url[:-1])
+            elif " · p. " in row:
+                line(p, 60, 759, row, 10, True, target=int(row.split(" · p. ")[1]))
+            elif row.startswith("> "):
+                p.draw_rect((60, y - 13, 535, y + 8), color=None, fill=PALE)
+                line(p, 70, y + 1, row[2:], 11, True)
+                y += 28
+            else:
+                current = ""
+                for word in row.split():
+                    candidate = (current + " " + word).strip()
+                    if pdf.get_text_length(candidate, fontsize=11) > 473:
+                        line(p, 60, y, current)
+                        y += 15
+                        current = word
+                    else:
+                        current = candidate
+                line(p, 60, y, current)
+                y += 23
+        assert y < 752, (n, y)
+        line(p, 60, 809, "Lire les mathématiques de l'IA", 8)
+        line(p, 520, 809, str(n), 8)
+    return outline
+
+
 def guide(d):
     for lo, hi, name in LABS:
         content = base(BOOKS / name)
@@ -455,9 +541,56 @@ def guide(d):
     insert_figures(d)
     toc = d.get_toc()
     exam(d)
+    more = project(d)
+    erase(d[39], (64, 712, 530, 757))
+    line(
+        d[39],
+        65,
+        723,
+        "À retenir. La SVD s'applique aussi aux matrices rectangulaires. Un vecteur propre",
+        10.5,
+    )
+    line(
+        d[39],
+        65,
+        738,
+        "non nul vérifie Av = kv. Il indique une direction. La valeur propre k donne le facteur",
+        10.5,
+    )
+    line(
+        d[39],
+        65,
+        753,
+        "signé. Une valeur singulière mesure un gain positif ou nul entre deux directions.",
+        10.5,
+    )
+    replace(
+        d[43],
+        "calculer l’erreur moyenne sur n observations.",
+        "calculer la moyenne des erreurs au carré sur n observations.",
+    )
+    line(
+        d[43],
+        65,
+        682,
+        "Deux erreurs opposées peuvent s'annuler. Leurs carrés s'ajoutent.",
+        11,
+        True,
+    )
+    line(d[43], 65, 705, "Comparer trois moyennes · p. 153", 10.5, True, target=153)
+    line(d[43], 305, 705, "Choisir la pénalité · p. 154", 10.5, True, target=154)
     erase(d[0], (63, 506, 533, 522))
-    line(d[0], 65, 517, "Édition 1.24   /   LGIR-NOTATIONS-1.24-20261215", 10.5, True)
+    line(d[0], 65, 517, "Édition 1.25   /   LGIR-NOTATIONS-1.25-20261215", 10.5, True)
     plan(d[1])
+    line(
+        d[1],
+        60,
+        475,
+        "Projet autonome · Choisir un modèle, tester sur une année et défendre le résultat · p. 153",
+        10.5,
+        True,
+        target=153,
+    )
     line(
         d[2],
         65,
@@ -476,8 +609,8 @@ def guide(d):
     line(
         d[67],
         65,
-        792,
-        "Pièces jointes du PDF pour travailler hors ligne · 3 scripts, 5 notebooks et 16 figures SVG.",
+        784,
+        "Pièces jointes du PDF pour travailler hors ligne · 4 scripts, 5 notebooks, 19 SVG et un tableau CSV.",
         9.5,
         True,
         TEAL,
@@ -517,9 +650,17 @@ def guide(d):
             [3, "Corrigé et barème", 152],
         ]
     )
-    d.set_toc(outline, collapse=1)
+    d.set_toc(outline + more, collapse=1)
     bridges = {
         6: 44,
+        40: 153,
+        73: 30,
+        75: 153,
+        109: 155,
+        111: 155,
+        151: 156,
+        155: 159,
+        156: 160,
         14: 117,
         34: 151,
         39: 72,
@@ -531,9 +672,8 @@ def guide(d):
         60: 64,
         69: 72,
         72: 88,
-        73: 30,
         74: 75,
-        75: 95,
+        95: 155,
         88: 96,
         96: 72,
         117: 49,
@@ -590,7 +730,7 @@ def companion(d):
 
 
 def validate(d, is_guide):
-    assert len(d) == (152 if is_guide else 224)
+    assert len(d) == (160 if is_guide else 224)
     count = 0
     for p in d:
         for q in p.get_links():
@@ -605,10 +745,16 @@ def validate(d, is_guide):
         n = p.number + 1
         links = p.get_links()
         pages = {q["page"] + 1 for q in links if q["kind"] == pdf.LINK_GOTO}
-        assert all(1 <= i <= 152 for i in pages)
+        assert all(1 <= i <= 160 for i in pages)
         assert n == 2 or 2 in pages
-        assert n == 152 or n + 1 in pages
+        assert n == 160 or n + 1 in pages
         assert "fin de guide" not in p.get_text()
+        if n >= 151:
+            assert "l·" not in p.get_text() and "d·" not in p.get_text()
+        if n == 44:
+            assert "moyenne des erreurs au carré" in p.get_text()
+        if n == 40:
+            assert "facteur" in p.get_text() and "Av = kv" in p.get_text()
         for lo, hi, name in LABS:
             if lo <= n <= hi:
                 assert WEB + name in [q.get("uri") for q in links]
@@ -616,9 +762,13 @@ def validate(d, is_guide):
             if q["from"].y0 > 795:
                 assert not any(q["from"].intersects(r["from"]) for r in links[:j]), n
     if is_guide:
-        assert {n for _, _, n in d.get_toc()} == set(range(1, 153))
-        assert "1.24" in d[0].get_text()
-        assert d.embfile_count() == len(LABS) + len(FIGURES)
+        assert {n for _, _, n in d.get_toc()} == set(range(1, 161))
+        assert "1.25" in d[0].get_text()
+        assert d.embfile_count() == len(LABS) + len(FIGURES) + len(RESOURCES) + len(
+            PROJECT_SVG
+        )
+        for name in RESOURCES + PROJECT_SVG:
+            assert d.embfile_get(name) == (BOOKS / name).read_bytes()
         for number, _, name in FIGURES:
             assert d.embfile_get(name) == (BOOKS / name).read_bytes()
             assert d[number - 1].get_xobjects(), name
@@ -652,11 +802,22 @@ def build():
             validate(doc, is_guide)
             book.update(sha256=sha(data), bytes=len(data), pages=len(doc))
             if is_guide:
-                book["edition"] = "1.24"
+                book["edition"] = "1.25"
                 book["figures_svg"] = [
                     dict(page=n, path=name, sha256=sha(doc.embfile_get(name)))
                     for n, _, name in FIGURES
                 ]
+                book["figures_svg"].extend(
+                    dict(page=n, path=name, sha256=sha(doc.embfile_get(name)))
+                    for n, name in zip((154, 155, 159), PROJECT_SVG)
+                )
+                book["projet_autonome"] = dict(
+                    pages=[153, 160],
+                    sources=[
+                        dict(path=name, sha256=sha((BOOKS / name).read_bytes()))
+                        for name in [PROJECT] + RESOURCES
+                    ],
+                )
                 book["embedded_files"] = doc.embfile_count()
                 ref = book["classification_supplement"]["source"]
                 ref["sha256"] = sha((BOOKS / ref["path"]).read_bytes())

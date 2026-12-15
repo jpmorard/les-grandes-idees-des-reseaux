@@ -37,7 +37,7 @@ observer, chercher une idée, expérimenter, puis relier ce que l'on a compris.
 Quelques lectures de mathématiques et de réseaux accompagnent ce chemin.
 
 Le [guide de mathématiques et ses ateliers](livres/README.md#guide-de-mathématiques-et-ateliers)
-propose trois parcours, trois scripts Python et cinq notebooks supplémentaires pour
+propose trois parcours, quatre scripts Python et cinq notebooks supplémentaires pour
 passer du calcul sur papier à la lecture critique d’un article d’IA.
 
 Le [cahier de travaux pratiques](travaux_pratiques_reseaux_fr.md) rassemble

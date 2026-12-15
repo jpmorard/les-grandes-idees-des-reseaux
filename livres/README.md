@@ -26,7 +26,7 @@ Quatre livres composent le parcours principal. Le guide mathématique et le comp
 | Réseaux — Concevoir, expérimenter et vérifier | Ingénierie des réseaux et des systèmes | 479 | [Télécharger le PDF](Reseaux_Concevoir_experimenter_et_verifier_fr.pdf?raw=true) |
 | IA pour les réseaux — De la question à la solution | Pratique de l’intelligence artificielle | 224 | [Télécharger le PDF](IA_pour_les_reseaux_De_la_question_a_la_solution_fr.pdf?raw=true) |
 | Mathématiques ENSI 1986, option TA — Sujets et corrigés | Complément mathématique facultatif | 31 | [Télécharger le PDF](Mathematiques_ENSI_1986_option_TA_Sujets_et_corriges_fr.pdf?raw=true) |
-| Lire les mathématiques de l’IA | Reprendre les mathématiques et lire des articles | 152 | [Télécharger le PDF](Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf?raw=true) |
+| Lire les mathématiques de l’IA | Reprendre les mathématiques et lire des articles | 160 | [Télécharger le PDF](Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf?raw=true) |
 
 Pour découvrir les réseaux : initiation → guide mathématique → intelligence artificielle. Pour concevoir : ingénierie, puis intelligence artificielle selon la question. Pour reprendre une formation : récit → initiation → guide.
 
@@ -43,7 +43,7 @@ Le sommaire de la page 2 propose trois parcours. Pour reprendre les bases, suive
 | III | 57–68 | Quel calcul faut-il reprendre ? |
 | IV | 69–94 | Que cachent deux corrélations identiques ? |
 | V | 95–116 | Une décision résiste-t-elle à un changement de données ? |
-| VI | 117–152 | Comment construire un modèle et discuter ses résultats ? |
+| VI | 117–160 | Comment construire un modèle et discuter ses résultats ? |
 
 ### Seize figures à agrandir
 
@@ -102,11 +102,21 @@ Pages 117 à 150, [apprendre à construire et à évaluer une IA](apprendre_cons
 
 Pages 151 et 152, interprétez la figure 1 et l’équation (3) de [Guo et ses coauteurs](https://proceedings.mlr.press/v70/guo17a/guo17a.pdf). Le cas fictif et son corrigé sont utilisables hors ligne. Le barème sur dix est indépendant des cinq exercices de la page 150.
 
-Pour travailler sans connexion, enregistrez les trois scripts et les cinq notebooks depuis le panneau des pièces jointes du PDF. Si votre lecteur masque les pièces jointes, utilisez les liens ci-dessus. Les liens du PDF ouvrent les fichiers sur la branche principale en ligne. Les renvois entre volumes utilisent les PDF placés dans un même dossier.
+Pour travailler sans connexion, enregistrez les quatre scripts, le CSV et les cinq notebooks depuis le panneau des pièces jointes du PDF. Si votre lecteur masque les pièces jointes, utilisez les liens ci-dessus. Les liens du PDF ouvrent les fichiers sur la branche principale en ligne. Les renvois entre volumes utilisent les PDF placés dans un même dossier.
 
-### Reconstituer l’édition 1.24
+### Projet autonome sur des données réelles
 
-Le [programme d’assemblage](../tools/assembler_guide_mathematiques_ia_fr.py) utilise les seize SVG ci-dessus et part des deux PDF du commit `549c436`. Il vérifie leurs empreintes, applique les modifications et contrôle les liens. Il faut un historique Git contenant ce commit et PyMuPDF 1.26.7. Depuis la racine du dépôt, lancez `python3 tools/assembler_guide_mathematiques_ia_fr.py` pour comparer les exports octet par octet. Avec `--write`, le programme actualise uniquement les exports identiques à la base ou au résultat attendu. Le texte des pages héritées reste dans les PDF de référence.
+Pages 153 à 156, répondez sans consulter les corrections des pages 157 à 160. Le [texte du projet](projet_validation_et_lecture_scientifique_fr.md) contient aussi les réponses. Les exercices portent sur les vecteurs propres, le coût des erreurs, la régularisation et la comparaison de prévisions hors échantillon.
+
+Les [72 moyennes mensuelles de CO₂](co2_mensuel_mauna_loa_2016_2021.csv) proviennent de la [série du Mauna Loa, NOAA Global Monitoring Laboratory](https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.txt), fichier daté du 19 novembre 2026. L’extrait conserve l’année, le mois, la moyenne en parties par million avant correction saisonnière et le nombre de jours de mesure, de janvier 2016 à décembre 2021. Les révisions ultérieures de la série peuvent changer les résultats.
+
+Placez le CSV à côté du [script de validation temporelle](validation_temporelle_mauna_loa_fr.py). Depuis ce dossier, lancez `python3 validation_temporelle_mauna_loa_fr.py`. Écrivez votre choix avant d’ajouter `--test` pour ouvrir l’année 2021. Le script utilise uniquement la bibliothèque standard de Python.
+
+Trois figures accompagnent le projet, [le surapprentissage du capteur](surapprentissage_capteur_fr.svg), [le découpage temporel](validation_temporelle_co2_fr.svg) et [les scores de validation](scores_validation_mauna_loa_fr.svg).
+
+### Reconstituer l’édition 1.25
+
+Le [programme d’assemblage](../tools/assembler_guide_mathematiques_ia_fr.py) utilise les dix-neuf SVG, les fichiers du projet et le texte du projet et part des deux PDF du commit `549c436`. Il vérifie leurs empreintes, applique les modifications et contrôle les liens. Il faut un historique Git contenant ce commit et PyMuPDF 1.26.7. Depuis la racine du dépôt, lancez `python3 tools/assembler_guide_mathematiques_ia_fr.py` pour comparer les exports octet par octet. Avec `--write`, le programme actualise uniquement les exports identiques à la base ou au résultat attendu. Le texte des pages héritées reste dans les PDF de référence.
 
 ### Crédit du schéma
 
