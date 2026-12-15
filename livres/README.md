@@ -26,7 +26,7 @@ Quatre livres composent le parcours principal. Le guide mathématique et le comp
 | Réseaux — Concevoir, expérimenter et vérifier | Ingénierie des réseaux et des systèmes | 479 | [Télécharger le PDF](Reseaux_Concevoir_experimenter_et_verifier_fr.pdf?raw=true) |
 | IA pour les réseaux — De la question à la solution | Pratique de l’intelligence artificielle | 224 | [Télécharger le PDF](IA_pour_les_reseaux_De_la_question_a_la_solution_fr.pdf?raw=true) |
 | Mathématiques ENSI 1986, option TA — Sujets et corrigés | Complément mathématique facultatif | 31 | [Télécharger le PDF](Mathematiques_ENSI_1986_option_TA_Sujets_et_corriges_fr.pdf?raw=true) |
-| Lire les mathématiques de l’IA | Reprendre les mathématiques et lire des articles | 82 | [Télécharger le PDF](Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf?raw=true) |
+| Lire les mathématiques de l’IA | Reprendre les mathématiques et lire des articles | 94 | [Télécharger le PDF](Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf?raw=true) |
 
 Pour découvrir les réseaux : initiation → guide mathématique → intelligence artificielle. Pour concevoir : ingénierie, puis intelligence artificielle selon la question. Pour reprendre une formation : récit → initiation → guide.
 
@@ -47,6 +47,8 @@ Page 72, [pourquoi les mêmes corrélations laissent-elles 32,63 points d’éca
 Pages 73 à 75, [calculez le risque de Bayes et comparez deux règles d’alerte](risque_de_bayes_et_evaluation_des_alertes_fr.md). Poursuivez avec le [TP sur la classification rare](../machine_learning_labs/notebooks/tp_ml_classification_rare.ipynb).
 
 Pages 76 à 82, [De la donnée à la décision : les pièges de la science des données](de_la_donnee_a_la_decision_pieges_de_la_science_des_donnees_fr.md). Sept exercices corrigés et [leurs expériences Python](de_la_donnee_a_la_decision_pieges_de_la_science_des_donnees_fr.py) sur la sélection, les valeurs manquantes, la pondération, le biais et la variance, la causalité, la dérive et la comparaison de modèles.
+
+Pages 83 à 94, [Comprendre les statistiques par l’expérimentation](comprendre_les_statistiques_par_experimentation_fr.md). Neuf exercices de statistique et trois prolongements en apprentissage automatique, avec [douze expériences Python](comprendre_les_statistiques_par_experimentation_fr.py).
 
 Schéma de Jean-Pierre Morard, adapté du [schéma AGILAB](https://github.com/ThalesGroup/agilab/blob/da89b431024b550306845fb6b0235532b2e5e464/docs/source/diagrams/learning-y-from-x.svg). La licence BSD 3-Clause est reproduite dans le fichier SVG.
 
