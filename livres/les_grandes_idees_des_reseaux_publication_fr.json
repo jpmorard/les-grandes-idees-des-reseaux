@@ -166,7 +166,7 @@
         "base_commit": "549c4360831b0a418ff6034a90c347b3f0267913",
         "base_pdf_sha256": "fcedcd82d00a4294b93f8a93f803cf86efbba5a76948199ad12401dcd3ea7cc9",
         "generator": "tools/assembler_guide_mathematiques_ia_fr.py",
-        "generator_sha256": "8c5f302814ade87096361ca8a972a19bf4dc6f8c63abc21c3f83bed13bbe2dd1"
+        "generator_sha256": "baabaa1fe9bf8ef6f993d2b8bdb3c9600a74916aa21f0697690375c9d1b16ace"
       }
     },
     {
@@ -192,8 +192,8 @@
     {
       "pdf": "Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf",
       "pages": 160,
-      "bytes": 3617959,
-      "sha256": "9d32bf69bb09a008b6d76e976ae71396f9e6e86f6c598037e7d0b0acd7cdef73",
+      "bytes": 3621110,
+      "sha256": "b5eb3836b5d7ee2d442be519200f05e11e06137e5d8b8ee8febd9c387cb2be11",
       "source_sha256": "4add291a7556142c35c94052d7a375b3184192e6585329f35fb55153597c9a73",
       "relative_pdf_links": 17,
       "embedded_files": 29,
@@ -201,14 +201,14 @@
       "public": "Reprendre les mathématiques et lire des articles",
       "preview": {
         "path": "couvertures/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr_apercu_premiere_page_fr.png",
-        "sha256": "ffaed6c15ccdefb310e7690b7fe9935646c8187af946efebbe4291cb386f077c",
-        "bytes": 104314,
+        "sha256": "99338f2627212e8444040ef2238ed8db4e766262818675abb2130937ea7f89aa",
+        "bytes": 104350,
         "width": 745,
         "height": 1053,
         "pdf_page": 1,
         "role": "premiere_page"
       },
-      "edition": "1.25",
+      "edition": "1.26",
       "supplement": {
         "page": 69,
         "base_commit": "1b8fc111554e56c795558f65d2a53633103e6bb3",
@@ -441,7 +441,7 @@
         "base_commit": "549c4360831b0a418ff6034a90c347b3f0267913",
         "base_pdf_sha256": "68f6cf1285e13c91f2032893444fe6d26017818e0a064869bfa5b62851e6f8e0",
         "generator": "tools/assembler_guide_mathematiques_ia_fr.py",
-        "generator_sha256": "8c5f302814ade87096361ca8a972a19bf4dc6f8c63abc21c3f83bed13bbe2dd1"
+        "generator_sha256": "baabaa1fe9bf8ef6f993d2b8bdb3c9600a74916aa21f0697690375c9d1b16ace"
       },
       "figures_svg": [
         {
@@ -559,6 +559,14 @@
             "sha256": "9767f959abbb68d22c35d50708f00ea0f7698f38f12048a8ff1d915b35d3632c"
           }
         ]
+      },
+      "learning_assessment": {
+        "path": "parcours_agilab_mathematiques_ia_fr.json",
+        "sha256": "8726b015bf44e15cfd46853c420de3ce24e9c7a3a38155ab636617b23a9f644d",
+        "table": "exercices_agilab_mathematiques_ia_fr.csv",
+        "table_sha256": "a5924845b02c6ba8b196e242162606d0d8a155f11bbe8d4e90d60ae6e07f8422",
+        "generator": "banque_agilab_mathematiques_ia_fr.py",
+        "generator_sha256": "0b7457d6313d3b8443d9bfe49d665320c4fa3b6abf82e27c774d0e7c6111a65d"
       }
     }
   ],

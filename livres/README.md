@@ -114,9 +114,36 @@ Placez le CSV à côté du [script de validation temporelle](validation_temporel
 
 Trois figures accompagnent le projet, [le surapprentissage du capteur](surapprentissage_capteur_fr.svg), [le découpage temporel](validation_temporelle_co2_fr.svg) et [les scores de validation](scores_validation_mauna_loa_fr.svg).
 
-### Reconstituer l’édition 1.25
+## Parcours AGILAB
 
-Le [programme d’assemblage](../tools/assembler_guide_mathematiques_ia_fr.py) utilise les dix-neuf SVG, les fichiers du projet et le texte du projet et part des deux PDF du commit `549c436`. Il vérifie leurs empreintes, applique les modifications et contrôle les liens. Il faut un historique Git contenant ce commit et PyMuPDF 1.26.7. Depuis la racine du dépôt, lancez `python3 tools/assembler_guide_mathematiques_ia_fr.py` pour comparer les exports octet par octet. Avec `--write`, le programme actualise uniquement les exports identiques à la base ou au résultat attendu. Le texte des pages héritées reste dans les PDF de référence.
+Téléchargez ensemble le [guide 1.26](Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf) et la [banque française de Learning & Assessment](parcours_agilab_mathematiques_ia_fr.json). Sur GitHub, enregistrez le fichier JSON brut. Il reste séparé du PDF pour que son empreinte permette de vérifier le guide entier. Le programme s’importe dans l’application existante et conserve son catalogue d’origine.
+
+1. Dans **Learning & Assessment**, ouvrez **Programme / banque d'exercices** et utilisez **Importer une banque de programme JSON**. Sélectionnez le fichier `parcours_agilab_mathematiques_ia_fr.json`. Vérifiez la version 1.26 et choisissez un pseudonyme.
+2. Dans **Couverture**, ouvrez **Vérifier les sources du programme**. Chargez le PDF et comparez les empreintes. Si elles divergent, reprenez le PDF et le JSON de la même édition.
+3. Dans **Apprentissage**, choisissez **Positionnement** pour un premier essai sans aide ou **Entraînement** pour recevoir une correction. Le titre situe la question dans le guide. Recopiez exactement l’unité demandée, y compris `1` pour une valeur sans dimension. **Exemple commenté** ne produit aucune tentative.
+4. Dans **Épreuves pratiques**, consultez les consignes et les supports. Récupérez les fichiers dans les pièces jointes du PDF. Exécutez les travaux sur votre poste et déposez les justificatifs. Pour le Mauna Loa, datez le choix sur validation avant d’ouvrir le test de 2021.
+5. Conservez le dossier de progression avec la banque utilisée. Une semaine plus tard, reprenez le même pseudonyme et le même dossier puis choisissez **Évaluation de transfert**. Comparez les deux raisonnements dans **Progression et revue**. Le délai est proposé au lecteur et reste libre.
+
+| Partie | Pages | Compétences | Première activité |
+|---|---:|---:|---|
+| I | 3–29 | 4 | Convertir un débit en durée |
+| II | 30–56 | 5 | Choisir le dénominateur d’une probabilité |
+| III | 57–68 | 1 | Relire un calcul sans aide |
+| IV | 69–94 | 4 | Comparer les géométries à corrélations constantes |
+| V | 95–116 | 3 | Détecter une dépendance non linéaire |
+| VI | 117–160 | 8 | Construire un neurone, puis mener une validation temporelle |
+
+Les pages 1 et 2 servent d’entrée au parcours. Les 25 compétences regroupent les pages pédagogiques par plage. Il y a 25 calculs, 25 variantes, 8 justifications ouvertes et 25 activités pratiques. La couverture mesure la présence des supports. Les réponses ouvertes et les productions attendent une revue humaine. Le programme contient les corrections et convient à l’autoformation.
+
+Pour les trois bilans des pages 150, 152 et 160, la grille du livre donne 0, 1 ou 2 points par critère. Dans la revue pratique AGILAB, utilisez respectivement 0, 2 ou 4. La somme des cinq valeurs divisée par deux redonne le total du livre sur dix. Gardez séparés les scores automatiques des calculs et la note du rapport.
+
+### Contrôle du parcours
+
+Le [tableau des exercices](exercices_agilab_mathematiques_ia_fr.csv) utilise la barre verticale comme séparateur. Le générateur `tools/banque_agilab_mathematiques_ia_fr.py` associe questions, variantes, prérequis, renvois et pièces jointes. Le programme d’assemblage ci-dessous contrôle aussi la banque. Dans un environnement disposant de `agi-app-learning-assessment` et `agi-web` 2026.12.14 et de PyMuPDF 1.26.7, exécutez `python3 tools/verifier_parcours_agilab_mathematiques_ia_fr.py` depuis la racine pour tester l’import, les unités, la revue et la reprise de session avec des données d’essai.
+
+### Reconstituer l’édition 1.26
+
+Le [programme d’assemblage](../tools/assembler_guide_mathematiques_ia_fr.py) utilise les dix-neuf SVG, les fichiers du projet et la banque d’exercices générée à partir du tableau et part des deux PDF du commit `549c436`. Il vérifie leurs empreintes, applique les modifications et contrôle les liens. Il faut un historique Git contenant ce commit et PyMuPDF 1.26.7. Depuis la racine du dépôt, lancez `python3 tools/assembler_guide_mathematiques_ia_fr.py` pour comparer les exports octet par octet. Avec `--write`, le programme actualise uniquement les exports identiques à la version enregistrée dans Git ou au résultat attendu. Le texte des pages héritées reste dans les PDF de référence.
 
 ### Crédit du schéma
 

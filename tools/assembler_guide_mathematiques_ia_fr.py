@@ -1,4 +1,4 @@
-"""Rejouer l'édition 1.25 depuis les PDF publics de référence (PyMuPDF 1.26.7)."""
+"""Rejouer l'édition 1.26 depuis les PDF publics de référence (PyMuPDF 1.26.7)."""
 
 import argparse
 import hashlib
@@ -7,6 +7,11 @@ from pathlib import Path
 import subprocess
 
 import pymupdf as pdf
+
+if __package__:
+    from . import banque_agilab_mathematiques_ia_fr as parcours
+else:
+    import banque_agilab_mathematiques_ia_fr as parcours
 
 ROOT = Path(__file__).resolve().parents[1]
 BOOKS = ROOT / "livres"
@@ -580,8 +585,65 @@ def guide(d):
     line(d[43], 65, 705, "Comparer trois moyennes · p. 153", 10.5, True, target=153)
     line(d[43], 305, 705, "Choisir la pénalité · p. 154", 10.5, True, target=154)
     erase(d[0], (63, 506, 533, 522))
-    line(d[0], 65, 517, "Édition 1.25   /   LGIR-NOTATIONS-1.25-20261215", 10.5, True)
+    line(d[0], 65, 517, "Édition 1.26   /   LGIR-NOTATIONS-1.26-20261215", 10.5, True)
     plan(d[1])
+    line(d[1], 325, 744, "AGILAB · Exercices et suivi · p. 68", 10, True, target=68)
+    line(
+        d[67],
+        65,
+        538,
+        "AGILAB · Learning & Assessment · Importer parcours_agilab_mathematiques_ia_fr.json",
+        10.3,
+        True,
+        target=WEB + parcours.BANK.name,
+    )
+    line(d[2], 65, 622, "Pour vous entraîner avec AGILAB", 15, True)
+    line(
+        d[2],
+        65,
+        650,
+        "Dans Learning & Assessment, ouvrez « Programme / banque d'exercices ».",
+        11,
+    )
+    line(
+        d[2],
+        65,
+        668,
+        "Importez le fichier JSON fourni à côté de ce guide. Commencez par le débit page 5.",
+        11,
+    )
+    line(
+        d[2],
+        65,
+        686,
+        "Pour une réponse sans dimension, saisissez 1 dans le champ de l'unité.",
+        11,
+    )
+    line(
+        d[2],
+        65,
+        704,
+        "Exportez votre dossier. Une semaine plus tard, essayez la variante de transfert.",
+        11,
+    )
+    line(
+        d[2],
+        65,
+        737,
+        "Obtenir la banque du guide",
+        11,
+        True,
+        target=WEB + parcours.BANK.name,
+    )
+    line(
+        d[2],
+        297,
+        737,
+        "Mode d'emploi du parcours",
+        11,
+        True,
+        target=WEB + "README.md#parcours-agilab",
+    )
     line(
         d[1],
         60,
@@ -763,7 +825,7 @@ def validate(d, is_guide):
                 assert not any(q["from"].intersects(r["from"]) for r in links[:j]), n
     if is_guide:
         assert {n for _, _, n in d.get_toc()} == set(range(1, 161))
-        assert "1.25" in d[0].get_text()
+        assert "1.26" in d[0].get_text()
         assert d.embfile_count() == len(LABS) + len(FIGURES) + len(RESOURCES) + len(
             PROJECT_SVG
         )
@@ -802,7 +864,7 @@ def build():
             validate(doc, is_guide)
             book.update(sha256=sha(data), bytes=len(data), pages=len(doc))
             if is_guide:
-                book["edition"] = "1.25"
+                book["edition"] = "1.26"
                 book["figures_svg"] = [
                     dict(page=n, path=name, sha256=sha(doc.embfile_get(name)))
                     for n, _, name in FIGURES
@@ -817,6 +879,21 @@ def build():
                         dict(path=name, sha256=sha((BOOKS / name).read_bytes()))
                         for name in [PROJECT] + RESOURCES
                     ],
+                )
+                resources = (
+                    [(x["page"], x["page"], x["path"]) for x in book["figures_svg"]]
+                    + LABS
+                    + [(155, 160, name) for name in RESOURCES]
+                )
+                bank = parcours.build_bank(data, book["edition"], resources)
+                outputs[parcours.BANK] = bank
+                book["learning_assessment"] = dict(
+                    path=parcours.BANK.name,
+                    sha256=sha(bank),
+                    table=parcours.TABLE.name,
+                    table_sha256=sha(parcours.TABLE.read_bytes()),
+                    generator=Path(parcours.__file__).name,
+                    generator_sha256=sha(Path(parcours.__file__).read_bytes()),
                 )
                 book["embedded_files"] = doc.embfile_count()
                 ref = book["classification_supplement"]["source"]
@@ -842,16 +919,20 @@ if __name__ == "__main__":
         raise RuntimeError("Utiliser PyMuPDF 1.26.7")
     outputs = build()
     for path, data in outputs.items():
-        current = path.read_bytes()
+        current = path.read_bytes() if path.exists() else None
         if current == data:
             continue
         if not args.write:
             raise ValueError(f"Export à actualiser {path.name}")
-        if current != base(path):
+        if path == parcours.BANK and current is None:
+            continue
+        if current != subprocess.check_output(
+            ["git", "show", f"HEAD:{path.relative_to(ROOT)}"], cwd=ROOT
+        ):
             raise ValueError(
                 f"Modification concurrente ou édition différente {path.name}"
             )
     for path, data in outputs.items():
-        if args.write and path.read_bytes() != data:
+        if args.write and (not path.exists() or path.read_bytes() != data):
             path.write_bytes(data)
         print(path.name, sha(data))
