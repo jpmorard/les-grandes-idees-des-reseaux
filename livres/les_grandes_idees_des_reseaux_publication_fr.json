@@ -185,9 +185,9 @@
     },
     {
       "pdf": "Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf",
-      "pages": 75,
-      "bytes": 2360436,
-      "sha256": "32abd31ab7f6b1a2515ded356ccd5995e5e843a7b4cac98cd9a8dd5591fe1395",
+      "pages": 82,
+      "bytes": 2494409,
+      "sha256": "8d01566e300a453034e2d01d6bc843f4919eebd2e6e1b8953354f314bb1ea243",
       "source_sha256": "4add291a7556142c35c94052d7a375b3184192e6585329f35fb55153597c9a73",
       "relative_pdf_links": 17,
       "embedded_files": 0,
@@ -195,14 +195,14 @@
       "public": "Reprendre les mathématiques et lire des articles",
       "preview": {
         "path": "couvertures/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr_apercu_premiere_page_fr.png",
-        "sha256": "50009a3744c7fbc7dd7f46dadaae5fa8b6b47920f236cb57729cfc3a1fecf4e2",
-        "bytes": 102718,
+        "sha256": "0ac94bdbb0269bbd6ba1830c6a3ee33fb469cca0023d8d2cab061ff574847d13",
+        "bytes": 102716,
         "width": 745,
         "height": 1053,
         "pdf_page": 1,
         "role": "premiere_page"
       },
-      "edition": "1.18",
+      "edition": "1.19",
       "supplement": {
         "page": 69,
         "base_commit": "1b8fc111554e56c795558f65d2a53633103e6bb3",
@@ -260,6 +260,27 @@
         "source": {
           "path": "risque_de_bayes_et_evaluation_des_alertes_fr.md",
           "sha256": "ad1235a0a86dd74e01efab11ad4072bafd9486d35ebbea22c58db395e6726dd8"
+        }
+      },
+      "data_science_chapter": {
+        "pages": [
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82
+        ],
+        "base_commit": "e583c654790347e4e0d13d95d41d06ae856b0c45",
+        "base_pdf_sha256": "32abd31ab7f6b1a2515ded356ccd5995e5e843a7b4cac98cd9a8dd5591fe1395",
+        "source": {
+          "path": "de_la_donnee_a_la_decision_pieges_de_la_science_des_donnees_fr.md",
+          "sha256": "3bd7bb89a54e790feb7487bea542c4146d7bf5650e463734b792b1cf2c633f93"
+        },
+        "python": {
+          "path": "de_la_donnee_a_la_decision_pieges_de_la_science_des_donnees_fr.py",
+          "sha256": "b89cfea98ded3752bc44c24c2dcf12aa54f96eedfa9856229112fb770b661c15"
         }
       }
     }
