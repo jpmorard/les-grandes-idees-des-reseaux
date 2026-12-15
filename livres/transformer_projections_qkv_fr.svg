@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="302" viewBox="0 0 480 151" role="img" aria-labelledby="titre explication" xml:lang="fr">
+<title id="titre">Trois projections apprises pour les mêmes jetons</title>
+<desc id="explication">Depuis X, les matrices Wq, Wk et Wv donnent Q, K et V.</desc>
+<rect width="480" height="151" fill="#f3f8f9"/>
+<rect width="4" height="151" fill="#00736f"/>
+<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#15334b">Trois projections apprises pour les mêmes jetons</text>
+<rect x="18" y="73" width="97" height="24" fill="#15334b"/>
+<text x="26" y="89" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">X   3 × 4</text>
+<path d="M116 85 L180 46" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M180 46 L176.5 52.06" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M180 46 L173.01 46.33" fill="none" stroke="#00736f" stroke-width="2"/>
+<rect x="184" y="34" width="77" height="24" fill="#00736f"/>
+<text x="192" y="50" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">Wq</text>
+<path d="M263 46 L301 46" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M301 46 L294.86 49.36" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M301 46 L294.86 42.64" fill="none" stroke="#00736f" stroke-width="2"/>
+<rect x="305" y="34" width="146" height="24" fill="#15334b"/>
+<text x="313" y="50" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">Q   chercher</text>
+<path d="M116 85 L180 86" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M180 86 L173.81 89.26" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M180 86 L173.91 82.55" fill="none" stroke="#00736f" stroke-width="2"/>
+<rect x="184" y="74" width="77" height="24" fill="#00736f"/>
+<text x="192" y="90" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">Wk</text>
+<path d="M263 86 L301 86" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M301 86 L294.86 89.36" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M301 86 L294.86 82.64" fill="none" stroke="#00736f" stroke-width="2"/>
+<rect x="305" y="74" width="146" height="24" fill="#15334b"/>
+<text x="313" y="90" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">K   comparer</text>
+<path d="M116 85 L180 126" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M180 126 L173.02 125.51" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M180 126 L176.64 119.86" fill="none" stroke="#00736f" stroke-width="2"/>
+<rect x="184" y="114" width="77" height="24" fill="#00736f"/>
+<text x="192" y="130" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">Wv</text>
+<path d="M263 126 L301 126" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M301 126 L294.86 129.36" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M301 126 L294.86 122.64" fill="none" stroke="#00736f" stroke-width="2"/>
+<rect x="305" y="114" width="146" height="24" fill="#b3491b"/>
+<text x="313" y="130" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">V   transmettre</text>
+</svg>

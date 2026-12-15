@@ -4,7 +4,7 @@
     {
       "case_id": "debit",
       "title": "I · p. 3 à 5 · Convertir un débit en durée",
-      "student_prompt": "Combien de millisecondes pour 1 500 octets à 1 Mbit/s, sans autre délai ? Unité à saisir « ms ».\n\n[Guide 1.26, p. 3 à 5](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=3)",
+      "student_prompt": "Combien de millisecondes pour 1 500 octets à 1 Mbit/s, sans autre délai ? Unité à saisir « ms ».\n\n[Guide 1.27, p. 3 à 5](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=3)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 3. Tracer la chaîne octets, bits, secondes et comparer deux débits.",
@@ -19,7 +19,7 @@
     {
       "case_id": "debit_transfert",
       "title": "I · p. 3 à 5 · Convertir un débit en durée · transfert",
-      "student_prompt": "Une sonde envoie 2 000 octets à 4 Mbit/s. Combien de microsecondes faut-il ? Unité à saisir « µs ».\n\n[Guide 1.26, p. 3 à 5](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=3)",
+      "student_prompt": "Une sonde envoie 2 000 octets à 4 Mbit/s. Combien de microsecondes faut-il ? Unité à saisir « µs ».\n\n[Guide 1.27, p. 3 à 5](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=3)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 3. Tracer la chaîne octets, bits, secondes et comparer deux débits.",
@@ -42,7 +42,7 @@
     {
       "case_id": "norme",
       "title": "I · p. 6 à 9 · Distinguer distance et somme",
-      "student_prompt": "Quelle est la norme euclidienne de (3, 4) ? Unité à saisir « 1 ».\n\n[Guide 1.26, p. 6 à 9](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=6)",
+      "student_prompt": "Quelle est la norme euclidienne de (3, 4) ? Unité à saisir « 1 ».\n\n[Guide 1.27, p. 6 à 9](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=6)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 6. Dessiner les deux trajets puis justifier le choix de norme.",
@@ -57,7 +57,7 @@
     {
       "case_id": "norme_transfert",
       "title": "I · p. 6 à 9 · Distinguer distance et somme · transfert",
-      "student_prompt": "Un robot se déplace de 5 cases puis de 12 cases sur des axes perpendiculaires. Quelle distance suit-il en restant sur la grille ? Unité à saisir « cases ».\n\n[Guide 1.26, p. 6 à 9](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=6)",
+      "student_prompt": "Un robot se déplace de 5 cases puis de 12 cases sur des axes perpendiculaires. Quelle distance suit-il en restant sur la grille ? Unité à saisir « cases ».\n\n[Guide 1.27, p. 6 à 9](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=6)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 6. Dessiner les deux trajets puis justifier le choix de norme.",
@@ -80,7 +80,7 @@
     {
       "case_id": "gradient",
       "title": "I · p. 10 à 15 · Effectuer une descente",
-      "student_prompt": "Le paramètre w vaut 1, sa dérivée vaut -8 et le pas vaut 0,01. Quelle valeur obtient-on après descente ? Unité à saisir « 1 ».\n\n[Guide 1.26, p. 10 à 15](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=10)",
+      "student_prompt": "Le paramètre w vaut 1, sa dérivée vaut -8 et le pas vaut 0,01. Quelle valeur obtient-on après descente ? Unité à saisir « 1 ».\n\n[Guide 1.27, p. 10 à 15](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=10)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 10. Calculer une pente puis comparer deux pas et contrôler la contrainte.",
@@ -95,7 +95,7 @@
     {
       "case_id": "gradient_transfert",
       "title": "I · p. 10 à 15 · Effectuer une descente · transfert",
-      "student_prompt": "Un autre capteur donne une dérivée de 6 en w = 0,2. Avec un pas de 0,1 et une borne basse de zéro, quel réglage retenir après projection ? Unité à saisir « 1 ».\n\n[Guide 1.26, p. 10 à 15](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=10)",
+      "student_prompt": "Un autre capteur donne une dérivée de 6 en w = 0,2. Avec un pas de 0,1 et une borne basse de zéro, quel réglage retenir après projection ? Unité à saisir « 1 ».\n\n[Guide 1.27, p. 10 à 15](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=10)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 10. Calculer une pente puis comparer deux pas et contrôler la contrainte.",
@@ -118,7 +118,7 @@
     {
       "case_id": "cycle",
       "title": "I · p. 16 à 29 · Interpréter une période",
-      "student_prompt": "Un compteur à trois bits indique 6. Que lit-on après trois incréments ? Unité à saisir « 1 ».\n\n[Guide 1.26, p. 16 à 29](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=16)",
+      "student_prompt": "Un compteur à trois bits indique 6. Que lit-on après trois incréments ? Unité à saisir « 1 ».\n\n[Guide 1.27, p. 16 à 29](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=16)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 16. Tracer le cycle, distinguer nombre de tours et état final.",
@@ -133,7 +133,7 @@
     {
       "case_id": "cycle_transfert",
       "title": "I · p. 16 à 29 · Interpréter une période · transfert",
-      "student_prompt": "Une horloge de période 24 h indique 21 h. Après 53 heures entières, quel numéro d’heure lit-on ? Unité à saisir « h ».\n\n[Guide 1.26, p. 16 à 29](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=16)",
+      "student_prompt": "Une horloge de période 24 h indique 21 h. Après 53 heures entières, quel numéro d’heure lit-on ? Unité à saisir « h ».\n\n[Guide 1.27, p. 16 à 29](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=16)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 16. Tracer le cycle, distinguer nombre de tours et état final.",
@@ -156,7 +156,7 @@
     {
       "case_id": "condition",
       "title": "II · p. 30 à 34 · Choisir le dénominateur",
-      "student_prompt": "Sur 20 alarmes, six signalent un incident. Quel pourcentage des alarmes est justifié ? Unité à saisir « % ».\n\n[Guide 1.26, p. 30 à 34](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=30)",
+      "student_prompt": "Sur 20 alarmes, six signalent un incident. Quel pourcentage des alarmes est justifié ? Unité à saisir « % ».\n\n[Guide 1.27, p. 30 à 34](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=30)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 30. Construire le tableau croisé et calculer les deux probabilités conditionnelles.",
@@ -171,7 +171,7 @@
     {
       "case_id": "condition_transfert",
       "title": "II · p. 30 à 34 · Choisir le dénominateur · transfert",
-      "student_prompt": "Sur 12 incidents, neuf déclenchent une alarme parmi 40 alarmes au total. Quel pourcentage des incidents est détecté ? Unité à saisir « % ».\n\n[Guide 1.26, p. 30 à 34](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=30)",
+      "student_prompt": "Sur 12 incidents, neuf déclenchent une alarme parmi 40 alarmes au total. Quel pourcentage des incidents est détecté ? Unité à saisir « % ».\n\n[Guide 1.27, p. 30 à 34](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=30)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 30. Construire le tableau croisé et calculer les deux probabilités conditionnelles.",
@@ -194,7 +194,7 @@
     {
       "case_id": "densite",
       "title": "II · p. 35 à 37 · Intégrer une densité",
-      "student_prompt": "Un délai est uniforme entre 0 et 0,5 s. Quelle est la probabilité d’un délai inférieur à 0,1 s ? Unité à saisir « 1 ».\n\n[Guide 1.26, p. 35 à 37](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=35)",
+      "student_prompt": "Un délai est uniforme entre 0 et 0,5 s. Quelle est la probabilité d’un délai inférieur à 0,1 s ? Unité à saisir « 1 ».\n\n[Guide 1.27, p. 35 à 37](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=35)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 35. Dessiner le rectangle de densité, annoter les unités et colorier la zone demandée.",
@@ -209,7 +209,7 @@
     {
       "case_id": "densite_transfert",
       "title": "II · p. 35 à 37 · Intégrer une densité · transfert",
-      "student_prompt": "Une file donne des délais uniformes de 0 à 800 ms. Quel pourcentage dépasse 600 ms ? Unité à saisir « % ».\n\n[Guide 1.26, p. 35 à 37](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=35)",
+      "student_prompt": "Une file donne des délais uniformes de 0 à 800 ms. Quel pourcentage dépasse 600 ms ? Unité à saisir « % ».\n\n[Guide 1.27, p. 35 à 37](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=35)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 35. Dessiner le rectangle de densité, annoter les unités et colorier la zone demandée.",
@@ -232,7 +232,7 @@
     {
       "case_id": "valeurs",
       "title": "II · p. 38 à 41 · Séparer valeur et vecteur propres",
-      "student_prompt": "C a deux lignes (2,5 et 2) et (2 et 2,5). Quel facteur applique-t-elle à (1, 1) écrit en colonne ? Unité à saisir « 1 ».\n\n[Guide 1.26, p. 38 à 41](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=38)",
+      "student_prompt": "C a deux lignes (2,5 et 2) et (2 et 2,5). Quel facteur applique-t-elle à (1, 1) écrit en colonne ? Unité à saisir « 1 ».\n\n[Guide 1.27, p. 38 à 41](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=38)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 38. Calculer deux images et expliquer quelle information une projection peut perdre.",
@@ -247,7 +247,7 @@
     {
       "case_id": "valeurs_transfert",
       "title": "II · p. 38 à 41 · Séparer valeur et vecteur propres · transfert",
-      "student_prompt": "Une transformation diagonale de coefficients -3 et 2 agit sur (4, 0). Quelle valeur propre signée correspond à cette direction ? Unité à saisir « 1 ».\n\n[Guide 1.26, p. 38 à 41](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=38)",
+      "student_prompt": "Une transformation diagonale de coefficients -3 et 2 agit sur (4, 0). Quelle valeur propre signée correspond à cette direction ? Unité à saisir « 1 ».\n\n[Guide 1.27, p. 38 à 41](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=38)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 38. Calculer deux images et expliquer quelle information une projection peut perdre.",
@@ -270,7 +270,7 @@
     {
       "case_id": "objectif",
       "title": "II · p. 42 à 48 · Lire un objectif contraint",
-      "student_prompt": "Pour J(w) = (w - 6)² sur [0, 4], quel w minimise J ? Unité à saisir « 1 ».\n\n[Guide 1.26, p. 42 à 48](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=42)",
+      "student_prompt": "Pour J(w) = (w - 6)² sur [0, 4], quel w minimise J ? Unité à saisir « 1 ».\n\n[Guide 1.27, p. 42 à 48](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=42)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 42. Comparer le minimum et son argument puis expliquer le rôle de la contrainte.",
@@ -285,7 +285,7 @@
     {
       "case_id": "objectif_transfert",
       "title": "II · p. 42 à 48 · Lire un objectif contraint · transfert",
-      "student_prompt": "Avec une consigne de 8 et une commande entre 1 et 5, quelle est la valeur minimale de (w - 8)² ? Unité à saisir « 1 ».\n\n[Guide 1.26, p. 42 à 48](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=42)",
+      "student_prompt": "Avec une consigne de 8 et une commande entre 1 et 5, quelle est la valeur minimale de (w - 8)² ? Unité à saisir « 1 ».\n\n[Guide 1.27, p. 42 à 48](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=42)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 42. Comparer le minimum et son argument puis expliquer le rôle de la contrainte.",
@@ -308,7 +308,7 @@
     {
       "case_id": "attention",
       "title": "II · p. 49 à 56 · Suivre les dimensions et les dérivées",
-      "student_prompt": "Pour une ReLU active, une erreur -2, un poids de sortie 3 et une entrée 2, quelle est la dérivée de la demi-perte quadratique par rapport au poids de cette entrée ? Unité à saisir « 1 ».\n\n[Guide 1.26, p. 49 à 56](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=49)",
+      "student_prompt": "Pour une ReLU active, une erreur -2, un poids de sortie 3 et une entrée 2, quelle est la dérivée de la demi-perte quadratique par rapport au poids de cette entrée ? Unité à saisir « 1 ».\n\n[Guide 1.27, p. 49 à 56](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=49)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 49. Annoter le trajet du gradient puis vérifier les dimensions des deux produits de la page 53.",
@@ -323,7 +323,7 @@
     {
       "case_id": "attention_transfert",
       "title": "II · p. 49 à 56 · Suivre les dimensions et les dérivées · transfert",
-      "student_prompt": "Même structure avec erreur 4 et entrée 5, mais le pré-score vaut -1. Quelle dérivée remonte au poids de cette entrée ? Unité à saisir « 1 ».\n\n[Guide 1.26, p. 49 à 56](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=49)",
+      "student_prompt": "Même structure avec erreur 4 et entrée 5, mais le pré-score vaut -1. Quelle dérivée remonte au poids de cette entrée ? Unité à saisir « 1 ».\n\n[Guide 1.27, p. 49 à 56](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=49)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 49. Annoter le trajet du gradient puis vérifier les dimensions des deux produits de la page 53.",
@@ -346,7 +346,7 @@
     {
       "case_id": "attention_justifier",
       "title": "II · p. 49 à 56 · Suivre les dimensions et les dérivées · justification",
-      "student_prompt": "Trois requêtes de dimension 2 rencontrent cinq clés de dimension 2 et cinq valeurs de dimension 4. Donnez les dimensions des scores et des sorties, puis expliquez la normalisation.\n\n[Guide 1.26, p. 49 à 56](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=49)",
+      "student_prompt": "Trois requêtes de dimension 2 rencontrent cinq clés de dimension 2 et cinq valeurs de dimension 4. Donnez les dimensions des scores et des sorties, puis expliquez la normalisation.\n\n[Guide 1.27, p. 49 à 56](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=49)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 49. Annoter le trajet du gradient puis vérifier les dimensions des deux produits de la page 53.",
@@ -362,7 +362,7 @@
     {
       "case_id": "synthese",
       "title": "III · p. 57 à 68 · Relire un calcul sans aide",
-      "student_prompt": "Deux erreurs signées valent -3 et 3 ms. Quelle est la moyenne des carrés ? Unité à saisir « ms² ».\n\n[Guide 1.26, p. 57 à 68](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=57)",
+      "student_prompt": "Deux erreurs signées valent -3 et 3 ms. Quelle est la moyenne des carrés ? Unité à saisir « ms² ».\n\n[Guide 1.27, p. 57 à 68](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=57)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 63. Traiter les situations A et B de la page 59 avant la correction page 63, puis expliquer une erreur.",
@@ -377,7 +377,7 @@
     {
       "case_id": "synthese_transfert",
       "title": "III · p. 57 à 68 · Relire un calcul sans aide · transfert",
-      "student_prompt": "Trois délais ont des erreurs de -2, 0 et 4 ms. Quelle est leur erreur absolue moyenne ? Unité à saisir « ms ».\n\n[Guide 1.26, p. 57 à 68](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=57)",
+      "student_prompt": "Trois délais ont des erreurs de -2, 0 et 4 ms. Quelle est leur erreur absolue moyenne ? Unité à saisir « ms ».\n\n[Guide 1.27, p. 57 à 68](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=57)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 63. Traiter les situations A et B de la page 59 avant la correction page 63, puis expliquer une erreur.",
@@ -400,7 +400,7 @@
     {
       "case_id": "geometrie",
       "title": "IV · p. 69 à 72 · Comparer des géométries",
-      "student_prompt": "Le même réseau réussit 98,96 % et 66,33 % sur deux distributions. Quel écart en points ? Unité à saisir « points ».\n\n[Guide 1.26, p. 69 à 72](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=69)",
+      "student_prompt": "Le même réseau réussit 98,96 % et 66,33 % sur deux distributions. Quel écart en points ? Unité à saisir « points ».\n\n[Guide 1.27, p. 69 à 72](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=69)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 157. Dessiner les quatre coins du XOR et distinguer les deux comparaisons de la page 157.",
@@ -415,7 +415,7 @@
     {
       "case_id": "geometrie_transfert",
       "title": "IV · p. 69 à 72 · Comparer des géométries · transfert",
-      "student_prompt": "Sur le seul cas de type XOR, le réseau réussit 98,96 % et la régression 63,29 %. Quel gain en points ? Unité à saisir « points ».\n\n[Guide 1.26, p. 69 à 72](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=69)",
+      "student_prompt": "Sur le seul cas de type XOR, le réseau réussit 98,96 % et la régression 63,29 %. Quel gain en points ? Unité à saisir « points ».\n\n[Guide 1.27, p. 69 à 72](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=69)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 157. Dessiner les quatre coins du XOR et distinguer les deux comparaisons de la page 157.",
@@ -438,7 +438,7 @@
     {
       "case_id": "geometrie_justifier",
       "title": "IV · p. 69 à 72 · Comparer des géométries · justification",
-      "student_prompt": "Deux populations ont la même matrice de corrélation. Peut-on en déduire le même risque optimal de Bayes ?\n\n[Guide 1.26, p. 69 à 72](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=69)",
+      "student_prompt": "Deux populations ont la même matrice de corrélation. Peut-on en déduire le même risque optimal de Bayes ?\n\n[Guide 1.27, p. 69 à 72](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=69)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 157. Dessiner les quatre coins du XOR et distinguer les deux comparaisons de la page 157.",
@@ -455,7 +455,7 @@
     {
       "case_id": "bayes",
       "title": "IV · p. 73 à 75 · Minimiser un risque de décision",
-      "student_prompt": "Sur 900 cas à faible charge, 18 congestions. Sur 100 à forte charge, 40 congestions. Avec coûts égaux et la charge seule, quel taux minimal d’erreur en pourcentage ? Unité à saisir « % ».\n\n[Guide 1.26, p. 73 à 75](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=73)",
+      "student_prompt": "Sur 900 cas à faible charge, 18 congestions. Sur 100 à forte charge, 40 congestions. Avec coûts égaux et la charge seule, quel taux minimal d’erreur en pourcentage ? Unité à saisir « % ».\n\n[Guide 1.27, p. 73 à 75](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=73)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 157. Justifier les deux décisions groupe par groupe et comparer au silence systématique.",
@@ -470,7 +470,7 @@
     {
       "case_id": "bayes_transfert",
       "title": "IV · p. 73 à 75 · Minimiser un risque de décision · transfert",
-      "student_prompt": "Même répartition sur 2 000 minutes avec deux fois chaque effectif. Une erreur par omission coûte 4 points et une fausse alerte 1. Quel est le coût optimal moyen par minute ? Unité à saisir « point/min ».\n\n[Guide 1.26, p. 73 à 75](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=73)",
+      "student_prompt": "Même répartition sur 2 000 minutes avec deux fois chaque effectif. Une erreur par omission coûte 4 points et une fausse alerte 1. Quel est le coût optimal moyen par minute ? Unité à saisir « point/min ».\n\n[Guide 1.27, p. 73 à 75](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=73)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 157. Justifier les deux décisions groupe par groupe et comparer au silence systématique.",
@@ -493,7 +493,7 @@
     {
       "case_id": "bayes_justifier",
       "title": "IV · p. 73 à 75 · Minimiser un risque de décision · justification",
-      "student_prompt": "Pourquoi une règle commettant 78 erreurs peut-elle être préférable à celle qui en commet 58 à la page 157 ?\n\n[Guide 1.26, p. 73 à 75](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=73)",
+      "student_prompt": "Pourquoi une règle commettant 78 erreurs peut-elle être préférable à celle qui en commet 58 à la page 157 ?\n\n[Guide 1.27, p. 73 à 75](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=73)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 157. Justifier les deux décisions groupe par groupe et comparer au silence systématique.",
@@ -509,7 +509,7 @@
     {
       "case_id": "manquants",
       "title": "IV · p. 76 à 82 · Borner une fréquence avec des absences",
-      "student_prompt": "Sur 100 sondes, 90 répondent dont 9 en panne. Quel pourcentage minimal du parc est en panne ? Unité à saisir « % ».\n\n[Guide 1.26, p. 76 à 82](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=76)",
+      "student_prompt": "Sur 100 sondes, 90 répondent dont 9 en panne. Quel pourcentage minimal du parc est en panne ? Unité à saisir « % ».\n\n[Guide 1.27, p. 76 à 82](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=76)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 76. Comparer les bornes puis expliquer comment une sélection des seules réponses peut biaiser le diagnostic.",
@@ -524,7 +524,7 @@
     {
       "case_id": "manquants_transfert",
       "title": "IV · p. 76 à 82 · Borner une fréquence avec des absences · transfert",
-      "student_prompt": "Sur 200 sondes, 180 répondent dont 8 en panne. Quel pourcentage maximal du parc est en panne ? Unité à saisir « % ».\n\n[Guide 1.26, p. 76 à 82](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=76)",
+      "student_prompt": "Sur 200 sondes, 180 répondent dont 8 en panne. Quel pourcentage maximal du parc est en panne ? Unité à saisir « % ».\n\n[Guide 1.27, p. 76 à 82](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=76)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 76. Comparer les bornes puis expliquer comment une sélection des seules réponses peut biaiser le diagnostic.",
@@ -547,7 +547,7 @@
     {
       "case_id": "simulation",
       "title": "IV · p. 83 à 94 · Distinguer effectif et fréquence",
-      "student_prompt": "Sur 20 essais, une route gagne 15 fois. Quelle est sa fréquence de victoire en pourcentage ? Unité à saisir « % ».\n\n[Guide 1.26, p. 83 à 94](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=83)",
+      "student_prompt": "Sur 20 essais, une route gagne 15 fois. Quelle est sa fréquence de victoire en pourcentage ? Unité à saisir « % ».\n\n[Guide 1.27, p. 83 à 94](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=83)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 83. Simuler deux tailles d’échantillon et commenter la variabilité des fréquences.",
@@ -562,7 +562,7 @@
     {
       "case_id": "simulation_transfert",
       "title": "IV · p. 83 à 94 · Distinguer effectif et fréquence · transfert",
-      "student_prompt": "Après 80 nouveaux essais dont 45 gains, quelle est la fréquence cumulée en pourcentage ? Unité à saisir « % ».\n\n[Guide 1.26, p. 83 à 94](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=83)",
+      "student_prompt": "Après 80 nouveaux essais dont 45 gains, quelle est la fréquence cumulée en pourcentage ? Unité à saisir « % ».\n\n[Guide 1.27, p. 83 à 94](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=83)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 83. Simuler deux tailles d’échantillon et commenter la variabilité des fréquences.",
@@ -585,7 +585,7 @@
     {
       "case_id": "pearson",
       "title": "V · p. 95 à 100 · Détecter une dépendance non linéaire",
-      "student_prompt": "Quatre couples équiprobables donnent X = (-1, 0, 1, 0) et Y = (1, 0, 1, 0). Quelle corrélation de Pearson obtient-on ? Unité à saisir « 1 ».\n\n[Guide 1.26, p. 95 à 100](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=95)",
+      "student_prompt": "Quatre couples équiprobables donnent X = (-1, 0, 1, 0) et Y = (1, 0, 1, 0). Quelle corrélation de Pearson obtient-on ? Unité à saisir « 1 ».\n\n[Guide 1.27, p. 95 à 100](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=95)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 95. Tracer les points et expliquer pourquoi une pente nulle reste compatible avec une prédiction exacte.",
@@ -600,7 +600,7 @@
     {
       "case_id": "pearson_transfert",
       "title": "V · p. 95 à 100 · Détecter une dépendance non linéaire · transfert",
-      "student_prompt": "Une alarme vaut 1 si la valeur absolue de X dépasse 1. Pour X = (-2, -1, 0, 1, 2), quelle fréquence d’alarme en pourcentage ? Unité à saisir « % ».\n\n[Guide 1.26, p. 95 à 100](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=95)",
+      "student_prompt": "Une alarme vaut 1 si la valeur absolue de X dépasse 1. Pour X = (-2, -1, 0, 1, 2), quelle fréquence d’alarme en pourcentage ? Unité à saisir « % ».\n\n[Guide 1.27, p. 95 à 100](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=95)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 95. Tracer les points et expliquer pourquoi une pente nulle reste compatible avec une prédiction exacte.",
@@ -623,7 +623,7 @@
     {
       "case_id": "incertitude",
       "title": "V · p. 101 à 108 · Construire un intervalle conforme",
-      "student_prompt": "Avec neuf résidus absolus triés de 1 à 9 ms, une cible de couverture de 90 % et une prévision de 25 ms, quelle borne haute donne le rang plafond de (9 + 1) × 0,9 ? Unité à saisir « ms ».\n\n[Guide 1.26, p. 101 à 108](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=101)",
+      "student_prompt": "Avec neuf résidus absolus triés de 1 à 9 ms, une cible de couverture de 90 % et une prévision de 25 ms, quelle borne haute donne le rang plafond de (9 + 1) × 0,9 ? Unité à saisir « ms ».\n\n[Guide 1.27, p. 101 à 108](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=101)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 101. Calculer les deux bornes et expliquer pourquoi une dérive de population peut invalider la couverture.",
@@ -638,7 +638,7 @@
     {
       "case_id": "incertitude_transfert",
       "title": "V · p. 101 à 108 · Construire un intervalle conforme · transfert",
-      "student_prompt": "Avec 19 résidus de 1 à 19 ms et une cible de 80 %, quelle borne basse pour une prévision de 30 ms ? Unité à saisir « ms ».\n\n[Guide 1.26, p. 101 à 108](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=101)",
+      "student_prompt": "Avec 19 résidus de 1 à 19 ms et une cible de 80 %, quelle borne basse pour une prévision de 30 ms ? Unité à saisir « ms ».\n\n[Guide 1.27, p. 101 à 108](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=101)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 101. Calculer les deux bornes et expliquer pourquoi une dérive de population peut invalider la couverture.",
@@ -661,7 +661,7 @@
     {
       "case_id": "temps",
       "title": "V · p. 109 à 116 · Comparer les prévisions sans fuite",
-      "student_prompt": "On prévoit quatre fois 10 Mbit/s. Les débits observés sont 12, 18, 24 et 18. Quelle erreur absolue moyenne ? Unité à saisir « Mbit/s ».\n\n[Guide 1.26, p. 109 à 116](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=109)",
+      "student_prompt": "On prévoit quatre fois 10 Mbit/s. Les débits observés sont 12, 18, 24 et 18. Quelle erreur absolue moyenne ? Unité à saisir « Mbit/s ».\n\n[Guide 1.27, p. 109 à 116](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=109)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 109. Tracer la coupure temporelle, préciser ce qui est connu et comparer deux références.",
@@ -676,7 +676,7 @@
     {
       "case_id": "temps_transfert",
       "title": "V · p. 109 à 116 · Comparer les prévisions sans fuite · transfert",
-      "student_prompt": "Le profil de la veille donne 11, 17, 22 et 18 sur ces quatre dates. Quel est son avantage en erreur absolue moyenne face au modèle dont le score est 1,5 Mbit/s ? Unité à saisir « Mbit/s ».\n\n[Guide 1.26, p. 109 à 116](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=109)",
+      "student_prompt": "Le profil de la veille donne 11, 17, 22 et 18 sur ces quatre dates. Quel est son avantage en erreur absolue moyenne face au modèle dont le score est 1,5 Mbit/s ? Unité à saisir « Mbit/s ».\n\n[Guide 1.27, p. 109 à 116](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=109)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 109. Tracer la coupure temporelle, préciser ce qui est connu et comparer deux références.",
@@ -699,7 +699,7 @@
     {
       "case_id": "temps_justifier",
       "title": "V · p. 109 à 116 · Comparer les prévisions sans fuite · justification",
-      "student_prompt": "Une équipe mélange les mois, normalise la série complète puis choisit son seuil sur le test. Expliquez comment réviser le protocole.\n\n[Guide 1.26, p. 109 à 116](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=109)",
+      "student_prompt": "Une équipe mélange les mois, normalise la série complète puis choisit son seuil sur le test. Expliquez comment réviser le protocole.\n\n[Guide 1.27, p. 109 à 116](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=109)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 109. Tracer la coupure temporelle, préciser ce qui est connu et comparer deux références.",
@@ -716,7 +716,7 @@
     {
       "case_id": "neurone",
       "title": "VI · p. 117 à 124 · Construire un neurone et un XOR",
-      "student_prompt": "Quel score avant activation donne 0,8 × 0,5 + 0,3 × 2 - 0,1 ? Unité à saisir « 1 ».\n\n[Guide 1.26, p. 117 à 124](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=117)",
+      "student_prompt": "Quel score avant activation donne 0,8 × 0,5 + 0,3 × 2 - 0,1 ? Unité à saisir « 1 ».\n\n[Guide 1.27, p. 117 à 124](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=117)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 117. Exécuter le notebook du neurone, vérifier les quatre couples binaires et fournir un test supplémentaire.",
@@ -731,7 +731,7 @@
     {
       "case_id": "neurone_transfert",
       "title": "VI · p. 117 à 124 · Construire un neurone et un XOR · transfert",
-      "student_prompt": "Deux unités calculent ReLU(a-b) et ReLU(b-a). Pour a = 0,2 et b = 0,9, quelle est la somme ? Unité à saisir « 1 ».\n\n[Guide 1.26, p. 117 à 124](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=117)",
+      "student_prompt": "Deux unités calculent ReLU(a-b) et ReLU(b-a). Pour a = 0,2 et b = 0,9, quelle est la somme ? Unité à saisir « 1 ».\n\n[Guide 1.27, p. 117 à 124](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=117)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 117. Exécuter le notebook du neurone, vérifier les quatre couples binaires et fournir un test supplémentaire.",
@@ -754,7 +754,7 @@
     {
       "case_id": "neurone_justifier",
       "title": "VI · p. 117 à 124 · Construire un neurone et un XOR · justification",
-      "student_prompt": "Pourquoi une frontière affine unique ne sépare-t-elle pas les quatre entrées binaires du XOR regroupées selon l’accord ou le désaccord ?\n\n[Guide 1.26, p. 117 à 124](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=117)",
+      "student_prompt": "Pourquoi une frontière affine unique ne sépare-t-elle pas les quatre entrées binaires du XOR regroupées selon l’accord ou le désaccord ?\n\n[Guide 1.27, p. 117 à 124](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=117)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 117. Exécuter le notebook du neurone, vérifier les quatre couples binaires et fournir un test supplémentaire.",
@@ -770,7 +770,7 @@
     {
       "case_id": "raisonner",
       "title": "VI · p. 125 à 132 · Mesurer le bénéfice des essais",
-      "student_prompt": "Un essai indépendant a une chance sur deux de réussir. Quelle probabilité en pourcentage d’au moins un succès en deux essais ? Unité à saisir « % ».\n\n[Guide 1.26, p. 125 à 132](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=125)",
+      "student_prompt": "Un essai indépendant a une chance sur deux de réussir. Quelle probabilité en pourcentage d’au moins un succès en deux essais ? Unité à saisir « % ».\n\n[Guide 1.27, p. 125 à 132](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=125)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 125. Comparer les hypothèses d’indépendance et de copie puis montrer comment vérifier une réponse.",
@@ -785,7 +785,7 @@
     {
       "case_id": "raisonner_transfert",
       "title": "VI · p. 125 à 132 · Mesurer le bénéfice des essais · transfert",
-      "student_prompt": "Trois réponses recopient exactement la première, correcte une fois sur deux. Quelle probabilité en pourcentage qu’au moins une soit correcte ? Unité à saisir « % ».\n\n[Guide 1.26, p. 125 à 132](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=125)",
+      "student_prompt": "Trois réponses recopient exactement la première, correcte une fois sur deux. Quelle probabilité en pourcentage qu’au moins une soit correcte ? Unité à saisir « % ».\n\n[Guide 1.27, p. 125 à 132](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=125)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 125. Comparer les hypothèses d’indépendance et de copie puis montrer comment vérifier une réponse.",
@@ -808,7 +808,7 @@
     {
       "case_id": "audit",
       "title": "VI · p. 133 à 138 · Vérifier la réponse d’une IA",
-      "student_prompt": "Un fichier de 30 Mo passe à 12 Mbit/s sans autre délai. En unités décimales, combien de secondes faut-il ? Unité à saisir « s ».\n\n[Guide 1.26, p. 133 à 138](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=133)",
+      "student_prompt": "Un fichier de 30 Mo passe à 12 Mbit/s sans autre délai. En unités décimales, combien de secondes faut-il ? Unité à saisir « s ».\n\n[Guide 1.27, p. 133 à 138](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=133)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 133. Reproduire une affirmation erronée puis donner le calcul corrigé et un contre-exemple.",
@@ -823,7 +823,7 @@
     {
       "case_id": "audit_transfert",
       "title": "VI · p. 133 à 138 · Vérifier la réponse d’une IA · transfert",
-      "student_prompt": "Un fichier de 48 Mo emprunte une liaison de 24 Mbit/s utilisée à 50 % pour ce transfert. Combien de secondes faut-il au minimum ? Unité à saisir « s ».\n\n[Guide 1.26, p. 133 à 138](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=133)",
+      "student_prompt": "Un fichier de 48 Mo emprunte une liaison de 24 Mbit/s utilisée à 50 % pour ce transfert. Combien de secondes faut-il au minimum ? Unité à saisir « s ».\n\n[Guide 1.27, p. 133 à 138](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=133)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 133. Reproduire une affirmation erronée puis donner le calcul corrigé et un contre-exemple.",
@@ -846,7 +846,7 @@
     {
       "case_id": "cache",
       "title": "VI · p. 139 à 144 · Estimer la mémoire du cache",
-      "student_prompt": "À 12 288 octets par jeton, combien de Mio pour 1 024 jetons ? Un Mio vaut 1 048 576 octets. Unité à saisir « Mio ».\n\n[Guide 1.26, p. 139 à 144](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=139)",
+      "student_prompt": "À 12 288 octets par jeton, combien de Mio pour 1 024 jetons ? Un Mio vaut 1 048 576 octets. Unité à saisir « Mio ».\n\n[Guide 1.27, p. 139 à 144](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=139)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 139. Décomposer le calcul en clés et valeurs, puis distinguer ce volume de la mémoire totale du service.",
@@ -861,7 +861,7 @@
     {
       "case_id": "cache_transfert",
       "title": "VI · p. 139 à 144 · Estimer la mémoire du cache · transfert",
-      "student_prompt": "Trois requêtes indépendantes de 2 048 jetons utilisent chacune 12 288 octets par jeton sans partage. Combien de Mio au total ? Unité à saisir « Mio ».\n\n[Guide 1.26, p. 139 à 144](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=139)",
+      "student_prompt": "Trois requêtes indépendantes de 2 048 jetons utilisent chacune 12 288 octets par jeton sans partage. Combien de Mio au total ? Unité à saisir « Mio ».\n\n[Guide 1.27, p. 139 à 144](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=139)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 139. Décomposer le calcul en clés et valeurs, puis distinguer ce volume de la mémoire totale du service.",
@@ -884,7 +884,7 @@
     {
       "case_id": "bilan",
       "title": "VI · p. 145 à 150 · Défendre une décision sur un cas inédit",
-      "student_prompt": "Deux sites de 200 et 800 demandes ont 2 % et 8 % de pertes. Quel taux global en pourcentage ? Unité à saisir « % ».\n\n[Guide 1.26, p. 145 à 150](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=145)",
+      "student_prompt": "Deux sites de 200 et 800 demandes ont 2 % et 8 % de pertes. Quel taux global en pourcentage ? Unité à saisir « % ».\n\n[Guide 1.27, p. 145 à 150](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=145)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 145. Conserver les cinq réponses des pages 145 à 149 et justifier chaque point du bilan page 150.",
@@ -899,7 +899,7 @@
     {
       "case_id": "bilan_transfert",
       "title": "VI · p. 145 à 150 · Défendre une décision sur un cas inédit · transfert",
-      "student_prompt": "Les volumes sont inversés, les taux restent liés à leurs sites. Quel pourcentage des demandes est perdu ? Unité à saisir « % ».\n\n[Guide 1.26, p. 145 à 150](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=145)",
+      "student_prompt": "Les volumes sont inversés, les taux restent liés à leurs sites. Quel pourcentage des demandes est perdu ? Unité à saisir « % ».\n\n[Guide 1.27, p. 145 à 150](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=145)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 145. Conserver les cinq réponses des pages 145 à 149 et justifier chaque point du bilan page 150.",
@@ -922,7 +922,7 @@
     {
       "case_id": "bilan_justifier",
       "title": "VI · p. 145 à 150 · Défendre une décision sur un cas inédit · justification",
-      "student_prompt": "Défendez la décision de la page 149 et précisez quelle observation la ferait changer.\n\n[Guide 1.26, p. 145 à 150](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=145)",
+      "student_prompt": "Défendez la décision de la page 149 et précisez quelle observation la ferait changer.\n\n[Guide 1.27, p. 145 à 150](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=145)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 145. Conserver les cinq réponses des pages 145 à 149 et justifier chaque point du bilan page 150.",
@@ -939,7 +939,7 @@
     {
       "case_id": "calibration",
       "title": "VI · p. 151 à 152 · Lire la calibration de Guo",
-      "student_prompt": "80 décisions à 60 % de confiance réussissent à 65 %. Les 20 autres à 90 % réussissent à 70 %. Quelle erreur de calibration pondérée en points ? Unité à saisir « points ».\n\n[Guide 1.26, p. 151 à 152](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=151)",
+      "student_prompt": "80 décisions à 60 % de confiance réussissent à 65 %. Les 20 autres à 90 % réussissent à 70 %. Quelle erreur de calibration pondérée en points ? Unité à saisir « points ».\n\n[Guide 1.27, p. 151 à 152](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=151)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 152. Lire la figure 1 et l’équation 3 puis rédiger les cinq réponses avant le corrigé page 152.",
@@ -954,7 +954,7 @@
     {
       "case_id": "calibration_transfert",
       "title": "VI · p. 151 à 152 · Lire la calibration de Guo · transfert",
-      "student_prompt": "Les effectifs sont doublés à taux inchangés. Les observations sont fusionnées en un seul groupe. Quelle erreur en points, après avoir recalculé les deux moyennes ? Unité à saisir « points ».\n\n[Guide 1.26, p. 151 à 152](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=151)",
+      "student_prompt": "Les effectifs sont doublés à taux inchangés. Les observations sont fusionnées en un seul groupe. Quelle erreur en points, après avoir recalculé les deux moyennes ? Unité à saisir « points ».\n\n[Guide 1.27, p. 151 à 152](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=151)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 152. Lire la figure 1 et l’équation 3 puis rédiger les cinq réponses avant le corrigé page 152.",
@@ -977,7 +977,7 @@
     {
       "case_id": "calibration_justifier",
       "title": "VI · p. 151 à 152 · Lire la calibration de Guo · justification",
-      "student_prompt": "Dans la figure 1 de Guo et ses coauteurs, distinguez le meilleur taux de réussite et la meilleure calibration. Quelle information manque dans les panneaux inférieurs ?\n\n[Guide 1.26, p. 151 à 152](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=151)",
+      "student_prompt": "Dans la figure 1 de Guo et ses coauteurs, distinguez le meilleur taux de réussite et la meilleure calibration. Quelle information manque dans les panneaux inférieurs ?\n\n[Guide 1.27, p. 151 à 152](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=151)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 152. Lire la figure 1 et l’équation 3 puis rédiger les cinq réponses avant le corrigé page 152.",
@@ -993,7 +993,7 @@
     {
       "case_id": "regularisation",
       "title": "VI · p. 153 à 154 · Choisir une pénalité sans consulter le test",
-      "student_prompt": "Deux fonctions fixées ont des coûts pénalisés de 8/9 et de 4 fois lambda. Pour quel lambda sont-elles à égalité ? Arrondir à trois décimales. Unité à saisir « 1 ».\n\n[Guide 1.26, p. 153 à 154](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=153)",
+      "student_prompt": "Deux fonctions fixées ont des coûts pénalisés de 8/9 et de 4 fois lambda. Pour quel lambda sont-elles à égalité ? Arrondir à trois décimales. Unité à saisir « 1 ».\n\n[Guide 1.27, p. 153 à 154](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=153)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 158. Comparer les deux séries de mesures et dériver le coefficient réajusté page 158.",
@@ -1008,7 +1008,7 @@
     {
       "case_id": "regularisation_transfert",
       "title": "VI · p. 153 à 154 · Choisir une pénalité sans consulter le test · transfert",
-      "student_prompt": "Après réajustement, b vaut -4 / (2 + 9 × lambda). Pour lambda égal à 2/3, quel est b ? Unité à saisir « 1 ».\n\n[Guide 1.26, p. 153 à 154](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=153)",
+      "student_prompt": "Après réajustement, b vaut -4 / (2 + 9 × lambda). Pour lambda égal à 2/3, quel est b ? Unité à saisir « 1 ».\n\n[Guide 1.27, p. 153 à 154](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=153)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 158. Comparer les deux séries de mesures et dériver le coefficient réajusté page 158.",
@@ -1031,7 +1031,7 @@
     {
       "case_id": "mauna",
       "title": "VI · p. 155 à 160 · Valider sur une année tenue à part",
-      "student_prompt": "Pour janvier 2019, B ajoute 2,15125 ppm à 408,15 ppm. La mesure vaut 411,03 ppm. Quelle erreur absolue à trois décimales ? Unité à saisir « ppm ».\n\n[Guide 1.26, p. 155 à 160](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=155)",
+      "student_prompt": "Pour janvier 2019, B ajoute 2,15125 ppm à 408,15 ppm. La mesure vaut 411,03 ppm. Quelle erreur absolue à trois décimales ? Unité à saisir « ppm ».\n\n[Guide 1.27, p. 155 à 160](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=155)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 159. Exécuter le script sans option, dater le choix, puis ajouter --test. Fournir les résultats et le rapport de la page 156.",
@@ -1046,7 +1046,7 @@
     {
       "case_id": "mauna_transfert",
       "title": "VI · p. 155 à 160 · Valider sur une année tenue à part · transfert",
-      "student_prompt": "Après avoir fixé le choix et lancé le test de 2021, quelle réduction absolue d’erreur moyenne procure B face à A, à trois décimales ? Unité à saisir « ppm ».\n\n[Guide 1.26, p. 155 à 160](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=155)",
+      "student_prompt": "Après avoir fixé le choix et lancé le test de 2021, quelle réduction absolue d’erreur moyenne procure B face à A, à trois décimales ? Unité à saisir « ppm ».\n\n[Guide 1.27, p. 155 à 160](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=155)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 159. Exécuter le script sans option, dater le choix, puis ajouter --test. Fournir les résultats et le rapport de la page 156.",
@@ -1069,7 +1069,7 @@
     {
       "case_id": "mauna_justifier",
       "title": "VI · p. 155 à 160 · Valider sur une année tenue à part · justification",
-      "student_prompt": "Avant de révéler 2021, justifiez votre choix entre A, B et C sur 2019 et 2020. Indiquez une faiblesse du protocole.\n\n[Guide 1.26, p. 155 à 160](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=155)",
+      "student_prompt": "Avant de révéler 2021, justifiez votre choix entre A, B et C sur 2019 et 2020. Indiquez une faiblesse du protocole.\n\n[Guide 1.27, p. 155 à 160](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=155)",
       "question_assessment": {
         "schema": "agilab.learning_assessment.question.v1",
         "remediation": "Relire la page 159. Exécuter le script sans option, dater le choix, puis ajouter --test. Fournir les résultats et le rapport de la page 156.",
@@ -1082,19 +1082,171 @@
         ],
         "explanation": "B minimise l’erreur absolue moyenne de validation, environ 0,484 ppm. La reconstruction rétrospective ignore notamment les délais de publication. Conserver la décision avant le test."
       }
+    },
+    {
+      "case_id": "masque",
+      "title": "VII · p. 161 à 166 · Appliquer le masque causal",
+      "student_prompt": "Pour quatre jetons, combien de scores une tête peut-elle utiliser au total, diagonale incluse ? Unité à saisir « scores ».\n\n[Guide 1.27, p. 161 à 166](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=161)",
+      "question_assessment": {
+        "schema": "agilab.learning_assessment.question.v1",
+        "remediation": "Relire la page 161. Tracer les deux masques et comparer les sorties à la main et en Python.",
+        "kind": "numeric",
+        "expected": 10.0,
+        "unit": "scores",
+        "absolute_tolerance": 0.0005,
+        "relative_tolerance": 0,
+        "explanation": "Additionner les longueurs visibles de 1 à 4."
+      }
+    },
+    {
+      "case_id": "masque_transfert",
+      "title": "VII · p. 161 à 166 · Appliquer le masque causal · transfert",
+      "student_prompt": "Trois jetons sont déjà en cache. Combien de scores sont visibles au total pour les deux nouvelles requêtes, diagonale incluse ? Unité à saisir « scores ».\n\n[Guide 1.27, p. 161 à 166](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=161)",
+      "question_assessment": {
+        "schema": "agilab.learning_assessment.question.v1",
+        "remediation": "Relire la page 161. Tracer les deux masques et comparer les sorties à la main et en Python.",
+        "kind": "numeric",
+        "expected": 9.0,
+        "unit": "scores",
+        "absolute_tolerance": 0.0005,
+        "relative_tolerance": 0,
+        "explanation": "La première ligne voit quatre clés, la seconde en voit cinq."
+      },
+      "transfer_variant": {
+        "of": "masque",
+        "dimensions": [
+          "load",
+          "constraint"
+        ],
+        "changes": "Nouvelle situation, longueur et préfixe en cache."
+      }
+    },
+    {
+      "case_id": "decode",
+      "title": "VII · p. 167 à 170 · Mettre le cache à jour",
+      "student_prompt": "Après un préfixe de trois jetons, combien de clés la première nouvelle requête consulte-t-elle, elle-même comprise ? Unité à saisir « clés ».\n\n[Guide 1.27, p. 167 à 170](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=167)",
+      "question_assessment": {
+        "schema": "agilab.learning_assessment.question.v1",
+        "remediation": "Relire la page 167. Comparer les sorties au recalcul complet puis permuter deux valeurs sans déplacer leurs clés.",
+        "kind": "numeric",
+        "expected": 4.0,
+        "unit": "clés",
+        "absolute_tolerance": 0.0005,
+        "relative_tolerance": 0,
+        "explanation": "La paire courante s’ajoute aux trois paires conservées."
+      }
+    },
+    {
+      "case_id": "decode_transfert",
+      "title": "VII · p. 167 à 170 · Mettre le cache à jour · transfert",
+      "student_prompt": "Après huit positions, on traite successivement trois nouveaux jetons avec cache et attention causale complète. Combien de scores nouveaux au total par tête ? Unité à saisir « scores ».\n\n[Guide 1.27, p. 167 à 170](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=167)",
+      "question_assessment": {
+        "schema": "agilab.learning_assessment.question.v1",
+        "remediation": "Relire la page 167. Comparer les sorties au recalcul complet puis permuter deux valeurs sans déplacer leurs clés.",
+        "kind": "numeric",
+        "expected": 30.0,
+        "unit": "scores",
+        "absolute_tolerance": 0.0005,
+        "relative_tolerance": 0,
+        "explanation": "Les trois lignes contiennent 9, 10 et 11 scores."
+      },
+      "transfer_variant": {
+        "of": "decode",
+        "dimensions": [
+          "load",
+          "constraint"
+        ],
+        "changes": "Nouvelle situation, nombre de positions et cumul des scores."
+      }
+    },
+    {
+      "case_id": "memoire",
+      "title": "VII · p. 171 à 176 · Dimensionner les blocs du cache KV",
+      "student_prompt": "À 128 Kio par position, quel volume occupe une requête de 8 192 jetons, sans surcoût ? Unité à saisir « Mio ».\n\n[Guide 1.27, p. 171 à 176](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=171)",
+      "question_assessment": {
+        "schema": "agilab.learning_assessment.question.v1",
+        "remediation": "Relire la page 171. Justifier le partage du préfixe et quantifier la perte si sa longueur diminue d’une position.",
+        "kind": "numeric",
+        "expected": 1024.0,
+        "unit": "Mio",
+        "absolute_tolerance": 0.0005,
+        "relative_tolerance": 0,
+        "explanation": "Diviser 8 192 fois 128 par 1 024."
+      }
+    },
+    {
+      "case_id": "memoire_transfert",
+      "title": "VII · p. 171 à 176 · Dimensionner les blocs du cache KV · transfert",
+      "student_prompt": "Quatre requêtes de 8 192 jetons partagent exactement les 4 096 premiers en blocs de 16. À 128 Kio par position, quelle mémoire physique faut-il hors métadonnées ? Unité à saisir « Mio ».\n\n[Guide 1.27, p. 171 à 176](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=171)",
+      "question_assessment": {
+        "schema": "agilab.learning_assessment.question.v1",
+        "remediation": "Relire la page 171. Justifier le partage du préfixe et quantifier la perte si sa longueur diminue d’une position.",
+        "kind": "numeric",
+        "expected": 2560.0,
+        "unit": "Mio",
+        "absolute_tolerance": 0.0005,
+        "relative_tolerance": 0,
+        "explanation": "Compter le préfixe une fois et les quatre suffixes séparément."
+      },
+      "transfer_variant": {
+        "of": "memoire",
+        "dimensions": [
+          "load",
+          "constraint"
+        ],
+        "changes": "Nouvelle situation, partage entre lecteurs et pagination."
+      }
+    },
+    {
+      "case_id": "inference",
+      "title": "VII · p. 177 à 180 · Comparer deux services",
+      "student_prompt": "Pour n jetons, les temps en ms valent 300 + 40 × (n - 1) et 900 + 20 × (n - 1). À quelle longueur sont-ils égaux ? Unité à saisir « jetons ».\n\n[Guide 1.27, p. 177 à 180](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=177)",
+      "question_assessment": {
+        "schema": "agilab.learning_assessment.question.v1",
+        "remediation": "Relire la page 177. Comparer les délais avec et sans attente et vérifier séparément la capacité avec le simulateur.",
+        "kind": "numeric",
+        "expected": 31.0,
+        "unit": "jetons",
+        "absolute_tolerance": 0.0005,
+        "relative_tolerance": 0,
+        "explanation": "Il faut trente intervalles après le premier jeton."
+      }
+    },
+    {
+      "case_id": "inference_transfert",
+      "title": "VII · p. 177 à 180 · Comparer deux services · transfert",
+      "student_prompt": "Un service dispose de 3 072 Mio dont 256 en réserve et 2 560 déjà occupés. Quatre requêtes identiques croissent à 128 Kio par jeton chacune, en blocs complets de 16. Combien de jetons supplémentaires par requête ? Unité à saisir « jetons ».\n\n[Guide 1.27, p. 177 à 180](https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf#page=177)",
+      "question_assessment": {
+        "schema": "agilab.learning_assessment.question.v1",
+        "remediation": "Relire la page 177. Comparer les délais avec et sans attente et vérifier séparément la capacité avec le simulateur.",
+        "kind": "numeric",
+        "expected": 512.0,
+        "unit": "jetons",
+        "absolute_tolerance": 0.0005,
+        "relative_tolerance": 0,
+        "explanation": "La marge de 256 Mio fournit 64 Mio par requête, soit 32 blocs."
+      },
+      "transfer_variant": {
+        "of": "inference",
+        "dimensions": [
+          "load",
+          "constraint"
+        ],
+        "changes": "Nouvelle situation, budget mémoire et concurrence."
+      }
     }
   ],
   "assessment_program": {
     "schema": "tescia-assessment-program.v1",
     "program_id": "guide_mathematiques_ia",
     "title": "Lire les mathématiques de l’IA",
-    "version": "1.26",
+    "version": "1.27",
     "sources": [
       {
         "source_id": "guide",
         "title": "Lire les mathématiques de l’IA",
-        "revision": "1.26",
-        "sha256": "b5eb3836b5d7ee2d442be519200f05e11e06137e5d8b8ee8febd9c387cb2be11"
+        "revision": "1.27",
+        "sha256": "65a2dee374e7086259664b8d482f2b90b12f04c96665aec97cb23b645292eef7"
       }
     ],
     "competencies": [
@@ -2149,6 +2301,188 @@
             {
               "criterion_id": "preuve5",
               "description": "Lecture critique de la figure"
+            }
+          ]
+        }
+      },
+      {
+        "competency_id": "masque",
+        "title": "VII · p. 161 à 166 · Appliquer le masque causal",
+        "outcome": "Appliquer le masque causal",
+        "prerequisites": [
+          "attention"
+        ],
+        "source_refs": [
+          {
+            "source_id": "guide",
+            "section": "p. 161 à 166"
+          }
+        ],
+        "diagnostic_case_ids": [
+          "masque",
+          "masque_transfert"
+        ],
+        "practical_assessment": {
+          "instructions": "Tracer les deux masques et comparer les sorties à la main et en Python. Consulter le guide p. 161 à 166. Joindre le travail et expliquer un résultat qui ferait changer la conclusion.",
+          "deliverables": [
+            "Rapport daté, calculs et justificatifs"
+          ],
+          "artifact_refs": [
+            "transformer_projections_qkv_fr.svg",
+            "transformer_echelle_scores_fr.svg",
+            "transformer_masque_causal_fr.svg",
+            "transformer_poids_et_sorties_fr.svg",
+            "transformer_multi_tetes_fr.svg",
+            "tp_attention_causale_fr.ipynb"
+          ],
+          "rubric": [
+            {
+              "criterion_id": "preuve1",
+              "description": "Justifier la démarche"
+            },
+            {
+              "criterion_id": "preuve2",
+              "description": "Reproduire le calcul"
+            },
+            {
+              "criterion_id": "preuve3",
+              "description": "Discuter une limite ou un cas contraire"
+            }
+          ]
+        }
+      },
+      {
+        "competency_id": "decode",
+        "title": "VII · p. 167 à 170 · Mettre le cache à jour",
+        "outcome": "Mettre le cache à jour",
+        "prerequisites": [
+          "masque"
+        ],
+        "source_refs": [
+          {
+            "source_id": "guide",
+            "section": "p. 167 à 170"
+          }
+        ],
+        "diagnostic_case_ids": [
+          "decode",
+          "decode_transfert"
+        ],
+        "practical_assessment": {
+          "instructions": "Comparer les sorties au recalcul complet puis permuter deux valeurs sans déplacer leurs clés. Consulter le guide p. 167 à 170. Joindre le travail et expliquer un résultat qui ferait changer la conclusion.",
+          "deliverables": [
+            "Rapport daté, calculs et justificatifs"
+          ],
+          "artifact_refs": [
+            "transformer_decodage_fr.svg",
+            "transformer_paire_ajoutee_fr.svg",
+            "transformer_masque_suffixe_fr.svg",
+            "tp_decodage_avec_cache_fr.ipynb"
+          ],
+          "rubric": [
+            {
+              "criterion_id": "preuve1",
+              "description": "Justifier la démarche"
+            },
+            {
+              "criterion_id": "preuve2",
+              "description": "Reproduire le calcul"
+            },
+            {
+              "criterion_id": "preuve3",
+              "description": "Discuter une limite ou un cas contraire"
+            }
+          ]
+        }
+      },
+      {
+        "competency_id": "memoire",
+        "title": "VII · p. 171 à 176 · Dimensionner les blocs du cache KV",
+        "outcome": "Dimensionner les blocs du cache KV",
+        "prerequisites": [
+          "decode",
+          "cache"
+        ],
+        "source_refs": [
+          {
+            "source_id": "guide",
+            "section": "p. 171 à 176"
+          }
+        ],
+        "diagnostic_case_ids": [
+          "memoire",
+          "memoire_transfert"
+        ],
+        "practical_assessment": {
+          "instructions": "Justifier le partage du préfixe et quantifier la perte si sa longueur diminue d’une position. Consulter le guide p. 171 à 176. Joindre le travail et expliquer un résultat qui ferait changer la conclusion.",
+          "deliverables": [
+            "Rapport daté, calculs et justificatifs"
+          ],
+          "artifact_refs": [
+            "transformer_octets_par_couche_fr.svg",
+            "transformer_partage_tetes_fr.svg",
+            "transformer_memoire_architectures_fr.svg",
+            "transformer_blocs_pagination_fr.svg",
+            "transformer_prefixe_commun_fr.svg",
+            "tp_budget_et_inference_fr.ipynb",
+            "simulateur_cache_kv_fr.py"
+          ],
+          "rubric": [
+            {
+              "criterion_id": "preuve1",
+              "description": "Justifier la démarche"
+            },
+            {
+              "criterion_id": "preuve2",
+              "description": "Reproduire le calcul"
+            },
+            {
+              "criterion_id": "preuve3",
+              "description": "Discuter une limite ou un cas contraire"
+            }
+          ]
+        }
+      },
+      {
+        "competency_id": "inference",
+        "title": "VII · p. 177 à 180 · Comparer deux services",
+        "outcome": "Comparer deux services",
+        "prerequisites": [
+          "memoire"
+        ],
+        "source_refs": [
+          {
+            "source_id": "guide",
+            "section": "p. 177 à 180"
+          }
+        ],
+        "diagnostic_case_ids": [
+          "inference",
+          "inference_transfert"
+        ],
+        "practical_assessment": {
+          "instructions": "Comparer les délais avec et sans attente et vérifier séparément la capacité avec le simulateur. Consulter le guide p. 177 à 180. Joindre le travail et expliquer un résultat qui ferait changer la conclusion.",
+          "deliverables": [
+            "Rapport daté, calculs et justificatifs"
+          ],
+          "artifact_refs": [
+            "transformer_cout_incremental_fr.svg",
+            "transformer_softmax_blocs_fr.svg",
+            "tp_budget_et_inference_fr.ipynb",
+            "simulateur_cache_kv_fr.py"
+          ],
+          "rubric": [
+            {
+              "criterion_id": "preuve1",
+              "description": "Justifier la démarche"
+            },
+            {
+              "criterion_id": "preuve2",
+              "description": "Reproduire le calcul"
+            },
+            {
+              "criterion_id": "preuve3",
+              "description": "Discuter une limite ou un cas contraire"
             }
           ]
         }

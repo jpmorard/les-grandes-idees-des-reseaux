@@ -166,7 +166,7 @@
         "base_commit": "549c4360831b0a418ff6034a90c347b3f0267913",
         "base_pdf_sha256": "fcedcd82d00a4294b93f8a93f803cf86efbba5a76948199ad12401dcd3ea7cc9",
         "generator": "tools/assembler_guide_mathematiques_ia_fr.py",
-        "generator_sha256": "baabaa1fe9bf8ef6f993d2b8bdb3c9600a74916aa21f0697690375c9d1b16ace"
+        "generator_sha256": "f8faff7934efd962514fe2e8f7f7b523f23fb07222db1af427044b8c89d17ed6"
       }
     },
     {
@@ -191,24 +191,24 @@
     },
     {
       "pdf": "Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf",
-      "pages": 160,
-      "bytes": 3621110,
-      "sha256": "b5eb3836b5d7ee2d442be519200f05e11e06137e5d8b8ee8febd9c387cb2be11",
+      "pages": 180,
+      "bytes": 3793675,
+      "sha256": "65a2dee374e7086259664b8d482f2b90b12f04c96665aec97cb23b645292eef7",
       "source_sha256": "4add291a7556142c35c94052d7a375b3184192e6585329f35fb55153597c9a73",
       "relative_pdf_links": 17,
-      "embedded_files": 29,
+      "embedded_files": 48,
       "title": "Lire les mathématiques de l’IA",
       "public": "Reprendre les mathématiques et lire des articles",
       "preview": {
         "path": "couvertures/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr_apercu_premiere_page_fr.png",
-        "sha256": "99338f2627212e8444040ef2238ed8db4e766262818675abb2130937ea7f89aa",
-        "bytes": 104350,
+        "sha256": "63c87aeadbdf531271458c92f803442f5c579525daa1d14e6cbdd95a0eb8fd42",
+        "bytes": 104221,
         "width": 745,
         "height": 1053,
         "pdf_page": 1,
         "role": "premiere_page"
       },
-      "edition": "1.26",
+      "edition": "1.27",
       "supplement": {
         "page": 69,
         "base_commit": "1b8fc111554e56c795558f65d2a53633103e6bb3",
@@ -441,7 +441,7 @@
         "base_commit": "549c4360831b0a418ff6034a90c347b3f0267913",
         "base_pdf_sha256": "68f6cf1285e13c91f2032893444fe6d26017818e0a064869bfa5b62851e6f8e0",
         "generator": "tools/assembler_guide_mathematiques_ia_fr.py",
-        "generator_sha256": "baabaa1fe9bf8ef6f993d2b8bdb3c9600a74916aa21f0697690375c9d1b16ace"
+        "generator_sha256": "f8faff7934efd962514fe2e8f7f7b523f23fb07222db1af427044b8c89d17ed6"
       },
       "figures_svg": [
         {
@@ -538,6 +538,81 @@
           "page": 159,
           "path": "scores_validation_mauna_loa_fr.svg",
           "sha256": "d5596a3a93393f27ca71e2f7fd6243e5f022a54fa184157e145da9b2a6d3dcfb"
+        },
+        {
+          "page": 161,
+          "path": "transformer_projections_qkv_fr.svg",
+          "sha256": "ded3e95de111bb10e4b3ab47664df6028c519e45c1d5d5e24a0a47a09ba39c2b"
+        },
+        {
+          "page": 162,
+          "path": "transformer_echelle_scores_fr.svg",
+          "sha256": "fc1d0be2e5036cf8c42e34b929e67d1b6675a789bbb3d955d1a89b2f276032d3"
+        },
+        {
+          "page": 163,
+          "path": "transformer_masque_causal_fr.svg",
+          "sha256": "8934ac9f56a82dcffc032fbc83d107e1792adebf538612cb4c90837cd628e202"
+        },
+        {
+          "page": 164,
+          "path": "transformer_poids_et_sorties_fr.svg",
+          "sha256": "a27b2aade893961ccd146e2ec5521a860394087b1966a090b9786c3df76f1160"
+        },
+        {
+          "page": 165,
+          "path": "transformer_multi_tetes_fr.svg",
+          "sha256": "9814c8978975d8b86c591c53790a24a2d97e3fd80918f277beb1bc1c5a557001"
+        },
+        {
+          "page": 167,
+          "path": "transformer_decodage_fr.svg",
+          "sha256": "ddc82395d8992f6cea5872e8ea8ad2a13d683025d3ee09718c73c07ddae31707"
+        },
+        {
+          "page": 168,
+          "path": "transformer_paire_ajoutee_fr.svg",
+          "sha256": "44680edae5f0030f750f42d58e6e47f9d25025e86895b823e0b14cda9420e349"
+        },
+        {
+          "page": 169,
+          "path": "transformer_masque_suffixe_fr.svg",
+          "sha256": "dc0c710c6b902310d199a36b58b2fd30400f1560cbaff7ce677e0160fe91b277"
+        },
+        {
+          "page": 171,
+          "path": "transformer_octets_par_couche_fr.svg",
+          "sha256": "5ce7a83e59fbb7a9cce0eaa0644cb8867082be23e3a6d536ac7b709e82c7148c"
+        },
+        {
+          "page": 172,
+          "path": "transformer_partage_tetes_fr.svg",
+          "sha256": "ee953c101d90d76f68555d816f43151f2c259a60642283833664ea8ce101d7e5"
+        },
+        {
+          "page": 173,
+          "path": "transformer_memoire_architectures_fr.svg",
+          "sha256": "1dd7a53721f8b15ef168fbeef1cff3efd489e3981747725af4c73e83d72464f2"
+        },
+        {
+          "page": 174,
+          "path": "transformer_blocs_pagination_fr.svg",
+          "sha256": "0cf7d065163f30e1931b613029f91770ec151cf7636e4ab9ae0012853639ae7e"
+        },
+        {
+          "page": 175,
+          "path": "transformer_prefixe_commun_fr.svg",
+          "sha256": "2886cd93cb3cfabf4b5def3da64f8a32cfc07ab130b7cb3a04c4f21f00294c46"
+        },
+        {
+          "page": 177,
+          "path": "transformer_cout_incremental_fr.svg",
+          "sha256": "5019f85d3f3f1aa269b536f4a9942caf422a780020cf1c331871429038f5e1bc"
+        },
+        {
+          "page": 178,
+          "path": "transformer_softmax_blocs_fr.svg",
+          "sha256": "79ab1f0dd7311feb1279e81a6d74972c374e8b2ac43ea232aeca7b1cdb755360"
         }
       ],
       "projet_autonome": {
@@ -560,13 +635,55 @@
           }
         ]
       },
+      "transformers": {
+        "pages": [
+          161,
+          180
+        ],
+        "sources": [
+          {
+            "path": "attention_et_transformer_fr.md",
+            "sha256": "3afb4aef353ea54d5b3f1ea2d99ec5ee0f1690f6068dc457d67e1406e8242105"
+          },
+          {
+            "path": "generation_autoregressive_fr.md",
+            "sha256": "4e07082741f53423e2a632eca56b9dd0a2d83a03ff498257887e1e378b4bc375"
+          },
+          {
+            "path": "dimensionner_le_cache_kv_fr.md",
+            "sha256": "6cc9e5b56a7d2a7292fa46d59ad39acf672599405725d2e1afbb842679cd8962"
+          },
+          {
+            "path": "cout_inference_transformer_fr.md",
+            "sha256": "a6b1c7bdc2216ba160e60993b34d01aa1a0342ce595f03ee7a19eeef82e412e0"
+          },
+          {
+            "path": "tp_attention_causale_fr.ipynb",
+            "sha256": "add4a1bafc683878d5d94714b93e1933cc54a41d969dd3e7fea300b5e8d9e657"
+          },
+          {
+            "path": "tp_decodage_avec_cache_fr.ipynb",
+            "sha256": "84bc731cf3feed26565eec944da4e6bdd5f26bcaede6f7feb3ef9fd5e532ec53"
+          },
+          {
+            "path": "tp_budget_et_inference_fr.ipynb",
+            "sha256": "606dea4204aa21f996a878b7457c210e0c3334e1cf1d63eae3ca71731e4ee4bb"
+          },
+          {
+            "path": "simulateur_cache_kv_fr.py",
+            "sha256": "cab743c95e76cd2b99391176449057352fa054cba4aaf073ee0e4eb95d0f1a53"
+          }
+        ],
+        "generator": "transformers_inference_fr.py",
+        "generator_sha256": "402cffba73c942167eb24c0efcc314dcb3bbdd40e07905fe03b152b9fb62611f"
+      },
       "learning_assessment": {
         "path": "parcours_agilab_mathematiques_ia_fr.json",
-        "sha256": "8726b015bf44e15cfd46853c420de3ce24e9c7a3a38155ab636617b23a9f644d",
+        "sha256": "ea6de5dfaa1c77738c0feee4f23cd4f182f8413b1acff16b114e341f3afb1301",
         "table": "exercices_agilab_mathematiques_ia_fr.csv",
-        "table_sha256": "a5924845b02c6ba8b196e242162606d0d8a155f11bbe8d4e90d60ae6e07f8422",
+        "table_sha256": "1e88e9aadcdbcc7da9d065b4e3c23b53bc12f241777a532c3cf3ac8f83fbbf52",
         "generator": "banque_agilab_mathematiques_ia_fr.py",
-        "generator_sha256": "0b7457d6313d3b8443d9bfe49d665320c4fa3b6abf82e27c774d0e7c6111a65d"
+        "generator_sha256": "bdeb06d0566d6662009d6d12abf349b8d6a3a09db589bdf835ecc651d7898964"
       }
     }
   ],

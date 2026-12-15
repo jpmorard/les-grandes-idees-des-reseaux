@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="302" viewBox="0 0 480 151" role="img" aria-labelledby="titre explication" xml:lang="fr">
+<title id="titre">Chaque ligne gagne une clé accessible</title>
+<desc id="explication">Les rangs 1 à 4 voient respectivement une, deux, trois et quatre clés.</desc>
+<rect width="480" height="151" fill="#f3f8f9"/>
+<rect width="4" height="151" fill="#00736f"/>
+<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#15334b">Chaque ligne gagne une clé accessible</text>
+<text x="19" y="54" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Q1</text>
+<text x="62" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K1</text>
+<rect x="55" y="39" width="29" height="22" fill="#00736f"/>
+<rect x="87" y="39" width="29" height="22" fill="#d4ebe8"/>
+<rect x="119" y="39" width="29" height="22" fill="#d4ebe8"/>
+<rect x="151" y="39" width="29" height="22" fill="#d4ebe8"/>
+<text x="19" y="79" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Q2</text>
+<text x="94" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K2</text>
+<rect x="55" y="64" width="29" height="22" fill="#00736f"/>
+<rect x="87" y="64" width="29" height="22" fill="#00736f"/>
+<rect x="119" y="64" width="29" height="22" fill="#d4ebe8"/>
+<rect x="151" y="64" width="29" height="22" fill="#d4ebe8"/>
+<text x="19" y="104" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Q3</text>
+<text x="126" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K3</text>
+<rect x="55" y="89" width="29" height="22" fill="#00736f"/>
+<rect x="87" y="89" width="29" height="22" fill="#00736f"/>
+<rect x="119" y="89" width="29" height="22" fill="#00736f"/>
+<rect x="151" y="89" width="29" height="22" fill="#d4ebe8"/>
+<text x="19" y="129" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Q4</text>
+<text x="158" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K4</text>
+<rect x="55" y="114" width="29" height="22" fill="#00736f"/>
+<rect x="87" y="114" width="29" height="22" fill="#00736f"/>
+<rect x="119" y="114" width="29" height="22" fill="#00736f"/>
+<rect x="151" y="114" width="29" height="22" fill="#00736f"/>
+<text x="205" y="61" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#00736f" font-weight="bold">Vert foncé   Position accessible</text>
+<text x="205" y="85" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Vert clair   Position future exclue</text>
+<text x="205" y="117" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">La requête 3 peut lire K1, K2 et K3.</text>
+</svg>

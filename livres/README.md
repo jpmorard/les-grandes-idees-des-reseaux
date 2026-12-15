@@ -26,7 +26,7 @@ Quatre livres composent le parcours principal. Le guide mathématique et le comp
 | Réseaux — Concevoir, expérimenter et vérifier | Ingénierie des réseaux et des systèmes | 479 | [Télécharger le PDF](Reseaux_Concevoir_experimenter_et_verifier_fr.pdf?raw=true) |
 | IA pour les réseaux — De la question à la solution | Pratique de l’intelligence artificielle | 224 | [Télécharger le PDF](IA_pour_les_reseaux_De_la_question_a_la_solution_fr.pdf?raw=true) |
 | Mathématiques ENSI 1986, option TA — Sujets et corrigés | Complément mathématique facultatif | 31 | [Télécharger le PDF](Mathematiques_ENSI_1986_option_TA_Sujets_et_corriges_fr.pdf?raw=true) |
-| Lire les mathématiques de l’IA | Reprendre les mathématiques et lire des articles | 160 | [Télécharger le PDF](Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf?raw=true) |
+| Lire les mathématiques de l’IA | Reprendre les mathématiques et lire des articles | 180 | [Télécharger le PDF](Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf?raw=true) |
 
 Pour découvrir les réseaux : initiation → guide mathématique → intelligence artificielle. Pour concevoir : ingénierie, puis intelligence artificielle selon la question. Pour reprendre une formation : récit → initiation → guide.
 
@@ -34,7 +34,7 @@ Les PDF comportent des sommaires et des liens entre volumes. Pour suivre ces ren
 
 ## Guide de mathématiques et ateliers
 
-Le sommaire de la page 2 propose trois parcours. Pour reprendre les bases, suivez les parties I à III. Pour analyser des données, passez des parties I et II aux parties IV et V. Pour lire un article, reprenez la partie II puis les parties IV à VI.
+Le sommaire de la page 2 propose trois parcours. Pour reprendre les bases, suivez les parties I à III. Pour analyser des données, passez des parties I et II aux parties IV et V. Pour lire un article, reprenez la partie II puis les parties IV à VII.
 
 | Partie | Pages | Question à résoudre |
 |---|---|---|
@@ -44,6 +44,7 @@ Le sommaire de la page 2 propose trois parcours. Pour reprendre les bases, suive
 | IV | 69–94 | Que cachent deux corrélations identiques ? |
 | V | 95–116 | Une décision résiste-t-elle à un changement de données ? |
 | VI | 117–160 | Comment construire un modèle et discuter ses résultats ? |
+| VII | 161–180 | Comment calculer l’attention et dimensionner l’inférence ? |
 
 ### Seize figures à agrandir
 
@@ -102,7 +103,7 @@ Pages 117 à 150, [apprendre à construire et à évaluer une IA](apprendre_cons
 
 Pages 151 et 152, interprétez la figure 1 et l’équation (3) de [Guo et ses coauteurs](https://proceedings.mlr.press/v70/guo17a/guo17a.pdf). Le cas fictif et son corrigé sont utilisables hors ligne. Le barème sur dix est indépendant des cinq exercices de la page 150.
 
-Pour travailler sans connexion, enregistrez les quatre scripts, le CSV et les cinq notebooks depuis le panneau des pièces jointes du PDF. Si votre lecteur masque les pièces jointes, utilisez les liens ci-dessus. Les liens du PDF ouvrent les fichiers sur la branche principale en ligne. Les renvois entre volumes utilisent les PDF placés dans un même dossier.
+Pour travailler sans connexion, enregistrez les cinq scripts, le CSV et les huit notebooks depuis le panneau des pièces jointes du PDF. Si votre lecteur masque les pièces jointes, utilisez les liens de cette page. Les liens du PDF ouvrent les fichiers sur la branche principale en ligne. Les renvois entre volumes utilisent les PDF placés dans un même dossier.
 
 ### Projet autonome sur des données réelles
 
@@ -114,11 +115,29 @@ Placez le CSV à côté du [script de validation temporelle](validation_temporel
 
 Trois figures accompagnent le projet, [le surapprentissage du capteur](surapprentissage_capteur_fr.svg), [le découpage temporel](validation_temporelle_co2_fr.svg) et [les scores de validation](scores_validation_mauna_loa_fr.svg).
 
+## Comprendre les Transformers et l’inférence
+
+| Pages | Chapitre | Travaux pratiques |
+|---|---|---|
+| 161–166 | [Calculer l’attention](attention_et_transformer_fr.md) | [Masque causal et moyenne pondérée](tp_attention_causale_fr.ipynb) |
+| 167–170 | [Générer un jeton à la fois](generation_autoregressive_fr.md) | [Comparer cache et recalcul](tp_decodage_avec_cache_fr.ipynb) |
+| 171–176 | [Dimensionner le cache KV](dimensionner_le_cache_kv_fr.md) | [Simulateur Python](simulateur_cache_kv_fr.py) |
+| 177–180 | [Évaluer le coût de l’inférence](cout_inference_transformer_fr.md) | [Mémoire, calcul par blocs et latence](tp_budget_et_inference_fr.ipynb) |
+
+Les quinze figures sont accessibles dans les chapitres et jointes au PDF. Les trois notebooks utilisent uniquement la bibliothèque standard de Python. Pour reproduire le défi de la page 180, lancez depuis le dossier des ressources les deux commandes suivantes.
+
+```sh
+python3 simulateur_cache_kv_fr.py --partager --reserve-mio 256
+python3 simulateur_cache_kv_fr.py --partager --reserve-mio 256 --prefixe 4095
+```
+
+Le partage des blocs complets suppose un préfixe compatible et une autorisation explicite. Le simulateur estime la capacité théorique du cache. Les délais des services A et B sont fictifs.
+
 ## Parcours AGILAB
 
-Téléchargez ensemble le [guide 1.26](Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf) et la [banque française de Learning & Assessment](parcours_agilab_mathematiques_ia_fr.json). Sur GitHub, enregistrez le fichier JSON brut. Il reste séparé du PDF pour que son empreinte permette de vérifier le guide entier. Le programme s’importe dans l’application existante et conserve son catalogue d’origine.
+Téléchargez ensemble le [guide 1.27](Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf) et la [banque française de Learning & Assessment](parcours_agilab_mathematiques_ia_fr.json). Sur GitHub, enregistrez le fichier JSON brut. Il reste séparé du PDF pour que son empreinte permette de vérifier le guide entier. Le programme s’importe dans l’application existante et conserve son catalogue d’origine.
 
-1. Dans **Learning & Assessment**, ouvrez **Programme / banque d'exercices** et utilisez **Importer une banque de programme JSON**. Sélectionnez le fichier `parcours_agilab_mathematiques_ia_fr.json`. Vérifiez la version 1.26 et choisissez un pseudonyme.
+1. Dans **Learning & Assessment**, ouvrez **Programme / banque d'exercices** et utilisez **Importer une banque de programme JSON**. Sélectionnez le fichier `parcours_agilab_mathematiques_ia_fr.json`. Vérifiez la version 1.27 et choisissez un pseudonyme.
 2. Dans **Couverture**, ouvrez **Vérifier les sources du programme**. Chargez le PDF et comparez les empreintes. Si elles divergent, reprenez le PDF et le JSON de la même édition.
 3. Dans **Apprentissage**, choisissez **Positionnement** pour un premier essai sans aide ou **Entraînement** pour recevoir une correction. Le titre situe la question dans le guide. Recopiez exactement l’unité demandée, y compris `1` pour une valeur sans dimension. **Exemple commenté** ne produit aucune tentative.
 4. Dans **Épreuves pratiques**, consultez les consignes et les supports. Récupérez les fichiers dans les pièces jointes du PDF. Exécutez les travaux sur votre poste et déposez les justificatifs. Pour le Mauna Loa, datez le choix sur validation avant d’ouvrir le test de 2021.
@@ -132,8 +151,9 @@ Téléchargez ensemble le [guide 1.26](Lire_les_mathematiques_de_l_IA_Notations_
 | IV | 69–94 | 4 | Comparer les géométries à corrélations constantes |
 | V | 95–116 | 3 | Détecter une dépendance non linéaire |
 | VI | 117–160 | 8 | Construire un neurone, puis mener une validation temporelle |
+| VII | 161–180 | 4 | Calculer une attention causale, puis tester le cache KV |
 
-Les pages 1 et 2 servent d’entrée au parcours. Les 25 compétences regroupent les pages pédagogiques par plage. Il y a 25 calculs, 25 variantes, 8 justifications ouvertes et 25 activités pratiques. La couverture mesure la présence des supports. Les réponses ouvertes et les productions attendent une revue humaine. Le programme contient les corrections et convient à l’autoformation.
+Les pages 1 et 2 servent d’entrée au parcours. Les 29 compétences regroupent les pages pédagogiques par plage. Il y a 29 calculs, 29 variantes, 8 justifications ouvertes et 29 activités pratiques. La couverture mesure la présence des supports. Les réponses ouvertes et les productions attendent une revue humaine. Le programme contient les corrections et convient à l’autoformation.
 
 Pour les trois bilans des pages 150, 152 et 160, la grille du livre donne 0, 1 ou 2 points par critère. Dans la revue pratique AGILAB, utilisez respectivement 0, 2 ou 4. La somme des cinq valeurs divisée par deux redonne le total du livre sur dix. Gardez séparés les scores automatiques des calculs et la note du rapport.
 
@@ -141,9 +161,9 @@ Pour les trois bilans des pages 150, 152 et 160, la grille du livre donne 0, 1 o
 
 Le [tableau des exercices](exercices_agilab_mathematiques_ia_fr.csv) utilise la barre verticale comme séparateur. Le générateur `tools/banque_agilab_mathematiques_ia_fr.py` associe questions, variantes, prérequis, renvois et pièces jointes. Le programme d’assemblage ci-dessous contrôle aussi la banque. Dans un environnement disposant de `agi-app-learning-assessment` et `agi-web` 2026.12.14 et de PyMuPDF 1.26.7, exécutez `python3 tools/verifier_parcours_agilab_mathematiques_ia_fr.py` depuis la racine pour tester l’import, les unités, la revue et la reprise de session avec des données d’essai.
 
-### Reconstituer l’édition 1.26
+### Reconstituer l’édition 1.27
 
-Le [programme d’assemblage](../tools/assembler_guide_mathematiques_ia_fr.py) utilise les dix-neuf SVG, les fichiers du projet et la banque d’exercices générée à partir du tableau et part des deux PDF du commit `549c436`. Il vérifie leurs empreintes, applique les modifications et contrôle les liens. Il faut un historique Git contenant ce commit et PyMuPDF 1.26.7. Depuis la racine du dépôt, lancez `python3 tools/assembler_guide_mathematiques_ia_fr.py` pour comparer les exports octet par octet. Avec `--write`, le programme actualise uniquement les exports identiques à la version enregistrée dans Git ou au résultat attendu. Le texte des pages héritées reste dans les PDF de référence.
+Le [programme d’assemblage](../tools/assembler_guide_mathematiques_ia_fr.py) utilise les trente-quatre SVG, les quatre chapitres de la partie VII, les fichiers du projet et la banque d’exercices générée à partir du tableau et part des deux PDF du commit `549c436`. Il vérifie leurs empreintes, applique les modifications et contrôle les liens. Il faut un historique Git contenant ce commit et PyMuPDF 1.26.7. Depuis la racine du dépôt, lancez `python3 tools/assembler_guide_mathematiques_ia_fr.py` pour comparer les exports octet par octet. Avec `--write`, le programme actualise uniquement les exports identiques à la version enregistrée dans Git ou au résultat attendu. Le texte des pages héritées reste dans les PDF de référence.
 
 ### Crédit du schéma
 

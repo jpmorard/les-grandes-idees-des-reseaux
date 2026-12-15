@@ -1,4 +1,4 @@
-"""Rejouer l'édition 1.26 depuis les PDF publics de référence (PyMuPDF 1.26.7)."""
+"""Rejouer l'édition 1.27 depuis les PDF publics de référence (PyMuPDF 1.26.7)."""
 
 import argparse
 import hashlib
@@ -9,8 +9,10 @@ import subprocess
 import pymupdf as pdf
 
 if __package__:
+    from . import transformers_inference_fr as tr
     from . import banque_agilab_mathematiques_ia_fr as parcours
 else:
+    import transformers_inference_fr as tr
     import banque_agilab_mathematiques_ia_fr as parcours
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -57,6 +59,12 @@ PARTS = [
         160,
         "VI   Construire et évaluer une IA",
         "Reprenez le gradient p. 14, entraînez un neurone et critiquez un résultat.",
+    ),
+    (
+        161,
+        180,
+        tr.TITLE,
+        "Calculer une attention, réutiliser les clés et valeurs, puis estimer le coût.",
     ),
 ]
 LABS = [
@@ -123,7 +131,7 @@ def plan(p):
         "Choisissez votre objectif. Les titres en vert ouvrent la partie correspondante.",
     )
     for i, (start, end, title, detail) in enumerate(PARTS):
-        y = 141 + i * 58
+        y = 132 + i * 49
         line(p, 60, y, title, 14, True, target=start)
         line(p, 460, y, f"p. {start} à {end}", 10, True, target=start)
         line(p, 60, y + 19, detail, 10.8)
@@ -142,7 +150,7 @@ def plan(p):
             ),
             (
                 "Lire un article d’IA",
-                "II, IV, V et VI. Revoyez les pages 6, 9 et 42 avant la 44.",
+                "II, IV, V, VI et VII. Revoyez les pages 6, 9 et 42 avant la 44.",
                 44,
             ),
         ]
@@ -547,6 +555,7 @@ def guide(d):
     toc = d.get_toc()
     exam(d)
     more = project(d)
+    more += tr.render(d, BOOKS, line, WEB)
     erase(d[39], (64, 712, 530, 757))
     line(
         d[39],
@@ -585,7 +594,7 @@ def guide(d):
     line(d[43], 65, 705, "Comparer trois moyennes · p. 153", 10.5, True, target=153)
     line(d[43], 305, 705, "Choisir la pénalité · p. 154", 10.5, True, target=154)
     erase(d[0], (63, 506, 533, 522))
-    line(d[0], 65, 517, "Édition 1.26   /   LGIR-NOTATIONS-1.26-20261215", 10.5, True)
+    line(d[0], 65, 517, "Édition 1.27   /   LGIR-NOTATIONS-1.27-20261215", 10.5, True)
     plan(d[1])
     line(d[1], 325, 744, "AGILAB · Exercices et suivi · p. 68", 10, True, target=68)
     line(
@@ -672,7 +681,7 @@ def guide(d):
         d[67],
         65,
         784,
-        "Pièces jointes du PDF pour travailler hors ligne · 4 scripts, 5 notebooks, 19 SVG et un tableau CSV.",
+        "Pièces jointes du PDF pour travailler hors ligne · 5 scripts, 8 notebooks, 34 SVG et un tableau CSV.",
         9.5,
         True,
         TEAL,
@@ -714,6 +723,12 @@ def guide(d):
     )
     d.set_toc(outline + more, collapse=1)
     bridges = {
+        53: 161,
+        141: 171,
+        142: 179,
+        161: 52,
+        171: 141,
+        179: 142,
         6: 44,
         40: 153,
         73: 30,
@@ -792,7 +807,7 @@ def companion(d):
 
 
 def validate(d, is_guide):
-    assert len(d) == (160 if is_guide else 224)
+    assert len(d) == (180 if is_guide else 224)
     count = 0
     for p in d:
         for q in p.get_links():
@@ -807,9 +822,9 @@ def validate(d, is_guide):
         n = p.number + 1
         links = p.get_links()
         pages = {q["page"] + 1 for q in links if q["kind"] == pdf.LINK_GOTO}
-        assert all(1 <= i <= 160 for i in pages)
+        assert all(1 <= i <= 180 for i in pages)
         assert n == 2 or 2 in pages
-        assert n == 160 or n + 1 in pages
+        assert n == 180 or n + 1 in pages
         assert "fin de guide" not in p.get_text()
         if n >= 151:
             assert "l·" not in p.get_text() and "d·" not in p.get_text()
@@ -824,12 +839,17 @@ def validate(d, is_guide):
             if q["from"].y0 > 795:
                 assert not any(q["from"].intersects(r["from"]) for r in links[:j]), n
     if is_guide:
-        assert {n for _, _, n in d.get_toc()} == set(range(1, 161))
-        assert "1.26" in d[0].get_text()
+        assert {n for _, _, n in d.get_toc()} == set(range(1, 181))
+        assert "1.27" in d[0].get_text()
         assert d.embfile_count() == len(LABS) + len(FIGURES) + len(RESOURCES) + len(
             PROJECT_SVG
-        )
-        for name in RESOURCES + PROJECT_SVG:
+        ) + len(tr.FILES)
+        for n, name in tr.FIGURES:
+            assert d[n - 1].get_xobjects(), name
+        for lo, hi, name in tr.ATELIERS:
+            for n in range(lo, hi + 1):
+                assert WEB + name in [q.get("uri") for q in d[n - 1].get_links()]
+        for name in RESOURCES + PROJECT_SVG + tr.FILES:
             assert d.embfile_get(name) == (BOOKS / name).read_bytes()
         for number, _, name in FIGURES:
             assert d.embfile_get(name) == (BOOKS / name).read_bytes()
@@ -864,7 +884,7 @@ def build():
             validate(doc, is_guide)
             book.update(sha256=sha(data), bytes=len(data), pages=len(doc))
             if is_guide:
-                book["edition"] = "1.26"
+                book["edition"] = "1.27"
                 book["figures_svg"] = [
                     dict(page=n, path=name, sha256=sha(doc.embfile_get(name)))
                     for n, _, name in FIGURES
@@ -880,10 +900,24 @@ def build():
                         for name in [PROJECT] + RESOURCES
                     ],
                 )
+                book["figures_svg"].extend(
+                    dict(page=n, path=name, sha256=sha(doc.embfile_get(name)))
+                    for n, name in tr.FIGURES
+                )
+                book["transformers"] = dict(
+                    pages=[161, 180],
+                    sources=[
+                        dict(path=name, sha256=sha((BOOKS / name).read_bytes()))
+                        for _, _, name in tr.CHAPTERS + tr.ATELIERS
+                    ],
+                    generator=Path(tr.__file__).name,
+                    generator_sha256=sha(Path(tr.__file__).read_bytes()),
+                )
                 resources = (
                     [(x["page"], x["page"], x["path"]) for x in book["figures_svg"]]
                     + LABS
                     + [(155, 160, name) for name in RESOURCES]
+                    + tr.ATELIERS
                 )
                 bank = parcours.build_bank(data, book["edition"], resources)
                 outputs[parcours.BANK] = bank

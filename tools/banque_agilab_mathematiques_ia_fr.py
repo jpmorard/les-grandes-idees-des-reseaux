@@ -61,6 +61,10 @@ EXTRA = {
     ),
 }
 PREREQUIS = {
+    "masque": ["attention"],
+    "decode": ["masque"],
+    "memoire": ["decode", "cache"],
+    "inference": ["memoire"],
     "gradient": ["norme"],
     "densite": ["condition"],
     "valeurs": ["norme"],
@@ -110,6 +114,10 @@ CHANGES = [
     "effectifs et regroupement",
     "pénalité et réajustement",
     "horizon et référence de comparaison",
+    "longueur et préfixe en cache",
+    "nombre de positions et cumul des scores",
+    "partage entre lecteurs et pagination",
+    "budget mémoire et concurrence",
 ]
 SPECIAL = {
     "bilan": ["Construction", "Prévision", "Critique", "Transfert", "Décision"],
@@ -147,6 +155,7 @@ def build_bank(pdf_data, edition, resources):
                 (94, "IV"),
                 (116, "V"),
                 (160, "VI"),
+                (180, "VII"),
             ]
             if b <= end
         )

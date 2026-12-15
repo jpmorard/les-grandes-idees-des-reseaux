@@ -49,8 +49,8 @@ def check_content(bank):
         report["status"] == "curriculum_ready"
         and report["learner_mastery"] == "not_assessed"
     )
-    assert report["linked_case_count"] == len(cases) == 58
-    assert report["ready_competency_count"] == 25
+    assert report["linked_case_count"] == len(cases) == 66
+    assert report["ready_competency_count"] == 29
     pages = []
     files = set()
     with pdf.open(stream=guide, filetype="pdf") as doc:
@@ -117,6 +117,13 @@ def check_results(bank):
         "bilan": ((200 * 2 + 800 * 8) / 1000, (800 * 2 + 200 * 8) / 1000),
         "calibration": (0.8 * 5 + 0.2 * 20, abs(0.8 * (-5) + 0.2 * 20)),
         "regularisation": ((8 / 9) / 4, -4 / (2 + 9 * 2 / 3)),
+        "masque": (sum(range(1, 5)), 4 + 5),
+        "decode": (3 + 1, sum(range(9, 12))),
+        "memoire": (8192 * 128 / 1024, (4 * 8192 - 3 * 4096) * 128 / 1024),
+        "inference": (
+            1 + (900 - 300) / (40 - 20),
+            (3072 - 256 - 2560) * 1024 // (4 * 128),
+        ),
         "mauna": (abs(y[36] - y[24] - annual(36)), gain),
     }
     questions = {c["case_id"]: c["question_assessment"] for c in bank["cases"]}
@@ -124,7 +131,7 @@ def check_results(bank):
         for suffix, expected in zip(("", "_transfert"), pair, strict=True):
             actual = questions[key + suffix]["expected"]
             assert isclose(expected, actual, abs_tol=0.0005), (key, expected, actual)
-    print("50 résultats recalculés indépendamment")
+    print("58 résultats recalculés indépendamment")
 
 
 def check_scores(bank):
@@ -165,7 +172,7 @@ def check_scores(bank):
                 rationale="Reprendre les calculs",
                 scores={k: 0 for k in q["criteria"]},
             )
-    assert (numeric, variants, reviews) == (50, 25, 8)
+    assert (numeric, variants, reviews) == (58, 29, 8)
     sessions.review_practical(
         session,
         bank,

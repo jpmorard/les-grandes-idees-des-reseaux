@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="302" viewBox="0 0 480 151" role="img" aria-labelledby="titre explication" xml:lang="fr">
+<title id="titre">Cinq jetons produits en quatre étapes après le préremplissage</title>
+<desc id="explication">Le premier jeton sort du traitement initial.</desc>
+<rect width="480" height="151" fill="#f3f8f9"/>
+<rect width="4" height="151" fill="#00736f"/>
+<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#15334b">Cinq jetons produits en quatre étapes après le préremplissage</text>
+<rect x="18" y="49" width="77" height="24" fill="#15334b"/>
+<text x="26" y="65" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">Préfixe</text>
+<path d="M56 75 L56 97" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M56 97 L52.64 90.86" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M56 97 L59.36 90.86" fill="none" stroke="#00736f" stroke-width="2"/>
+<text x="28" y="115" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Choix 1</text>
+<path d="M78 103 L108 71" fill="none" stroke="#b3491b" stroke-width="2"/>
+<path d="M108 71 L106.25 77.78" fill="none" stroke="#b3491b" stroke-width="2"/>
+<path d="M108 71 L101.35 73.19" fill="none" stroke="#b3491b" stroke-width="2"/>
+<rect x="109" y="49" width="77" height="24" fill="#00736f"/>
+<text x="117" y="65" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">Étape 1</text>
+<path d="M147 75 L147 97" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M147 97 L143.64 90.86" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M147 97 L150.36 90.86" fill="none" stroke="#00736f" stroke-width="2"/>
+<text x="119" y="115" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Choix 2</text>
+<path d="M169 103 L199 71" fill="none" stroke="#b3491b" stroke-width="2"/>
+<path d="M199 71 L197.25 77.78" fill="none" stroke="#b3491b" stroke-width="2"/>
+<path d="M199 71 L192.35 73.19" fill="none" stroke="#b3491b" stroke-width="2"/>
+<rect x="200" y="49" width="77" height="24" fill="#00736f"/>
+<text x="208" y="65" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">Étape 2</text>
+<path d="M238 75 L238 97" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M238 97 L234.64 90.86" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M238 97 L241.36 90.86" fill="none" stroke="#00736f" stroke-width="2"/>
+<text x="210" y="115" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Choix 3</text>
+<path d="M260 103 L290 71" fill="none" stroke="#b3491b" stroke-width="2"/>
+<path d="M290 71 L288.25 77.78" fill="none" stroke="#b3491b" stroke-width="2"/>
+<path d="M290 71 L283.35 73.19" fill="none" stroke="#b3491b" stroke-width="2"/>
+<rect x="291" y="49" width="77" height="24" fill="#00736f"/>
+<text x="299" y="65" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">Étape 3</text>
+<path d="M329 75 L329 97" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M329 97 L325.64 90.86" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M329 97 L332.36 90.86" fill="none" stroke="#00736f" stroke-width="2"/>
+<text x="301" y="115" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Choix 4</text>
+<path d="M351 103 L381 71" fill="none" stroke="#b3491b" stroke-width="2"/>
+<path d="M381 71 L379.25 77.78" fill="none" stroke="#b3491b" stroke-width="2"/>
+<path d="M381 71 L374.35 73.19" fill="none" stroke="#b3491b" stroke-width="2"/>
+<rect x="382" y="49" width="77" height="24" fill="#00736f"/>
+<text x="390" y="65" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">Étape 4</text>
+<path d="M420 75 L420 97" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M420 97 L416.64 90.86" fill="none" stroke="#00736f" stroke-width="2"/>
+<path d="M420 97 L423.36 90.86" fill="none" stroke="#00736f" stroke-width="2"/>
+<text x="392" y="115" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Choix 5</text>
+<text x="19" y="137" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">Chaque choix fournit l’entrée du calcul suivant.</text>
+</svg>

@@ -40,7 +40,7 @@ Le [guide de mathématiques et ses ateliers](livres/README.md#guide-de-mathémat
 propose trois parcours, quatre scripts Python et cinq notebooks supplémentaires pour
 passer du calcul sur papier à la lecture critique d’un article d’IA.
 
-Le [parcours AGILAB du guide](livres/README.md#parcours-agilab) réunit 58 exercices en français. [Télécharger la banque Learning & Assessment](livres/parcours_agilab_mathematiques_ia_fr.json).
+Le [parcours AGILAB du guide](livres/README.md#parcours-agilab) réunit 66 exercices en français. [Télécharger la banque Learning & Assessment](livres/parcours_agilab_mathematiques_ia_fr.json).
 
 Le [cahier de travaux pratiques](travaux_pratiques_reseaux_fr.md) rassemble
 les laboratoires L00 à L28. Les quatre collections ci-dessous apportent
