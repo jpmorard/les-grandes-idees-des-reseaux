@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="titre description">
+<title id="titre">Deux distributions, deux moyennes</title>
+<desc id="description">Les mesures et estimations sont équiprobables sur chaque ligne. Les moyennes diffèrent de 1 ms.</desc>
+<rect x="0" y="0" width="1000" height="360" fill="#f7fafb"/>
+<text x="54" y="44" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#123149">Durées en millisecondes</text>
+<text x="52" y="119" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#006e71">Mesures</text>
+<text x="52" y="230" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#b64823">Prévisions</text>
+<path d="M 263 65 V282" stroke="#e6edf2" stroke-width="3" fill="none"/>
+<text x="253" y="318" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#123149">8</text>
+<path d="M 419 65 V282" stroke="#e6edf2" stroke-width="3" fill="none"/>
+<text x="409" y="318" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#123149">9</text>
+<path d="M 575 65 V282" stroke="#e6edf2" stroke-width="3" fill="none"/>
+<text x="565" y="318" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#123149">10</text>
+<path d="M 731 65 V282" stroke="#e6edf2" stroke-width="3" fill="none"/>
+<text x="721" y="318" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#123149">11</text>
+<path d="M 887 65 V282" stroke="#e6edf2" stroke-width="3" fill="none"/>
+<text x="877" y="318" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#123149">12</text>
+<path d="M 263 112 H887" stroke="#006e71" stroke-width="4" fill="none"/>
+<path d="M 575 223 H887" stroke="#b64823" stroke-width="4" fill="none"/>
+<circle cx="263" cy="112" r="13" fill="#006e71"/>
+<circle cx="887" cy="112" r="13" fill="#006e71"/>
+<circle cx="575" cy="223" r="13" fill="#b64823"/>
+<circle cx="887" cy="223" r="13" fill="#b64823"/>
+<path d="M 575 86 V172 H731 V246" stroke="#123149" stroke-width="3" fill="none"/>
+<text x="482" y="80" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#006e71">moyenne 10</text>
+<text x="651" y="275" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#b64823">moyenne 11</text>
+<text x="604" y="156" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">biais 1</text>
+</svg>

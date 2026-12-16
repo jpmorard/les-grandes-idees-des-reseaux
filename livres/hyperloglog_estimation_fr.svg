@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="titre description">
+<title id="titre">Reconstituer la somme harmonique</title>
+<desc id="description">Quatre registres pour chaque rang de 2 à 5. Les contributions totalisent 1,875.</desc>
+<rect x="0" y="0" width="1000" height="360" fill="#f7fafb"/>
+<text x="20" y="37" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">Seize registres</text>
+<text x="361" y="37" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#123149">Quatre termes</text>
+<text x="682" y="37" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#123149">Contribution à S</text>
+<rect x="24" y="65" width="53" height="43" fill="#e6edf2"/>
+<text x="43" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">2</text>
+<rect x="88" y="65" width="53" height="43" fill="#e6edf2"/>
+<text x="107" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">2</text>
+<rect x="152" y="65" width="53" height="43" fill="#e6edf2"/>
+<text x="171" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">2</text>
+<rect x="216" y="65" width="53" height="43" fill="#e6edf2"/>
+<text x="235" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">2</text>
+<text x="355" y="96" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#123149">4 × (1 / 4)</text>
+<rect x="579" y="68" width="268" height="36" fill="#006e71"/>
+<text x="872" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#006e71">1</text>
+<rect x="24" y="123" width="53" height="43" fill="#d7ecea"/>
+<text x="43" y="153" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">3</text>
+<rect x="88" y="123" width="53" height="43" fill="#d7ecea"/>
+<text x="107" y="153" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">3</text>
+<rect x="152" y="123" width="53" height="43" fill="#d7ecea"/>
+<text x="171" y="153" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">3</text>
+<rect x="216" y="123" width="53" height="43" fill="#d7ecea"/>
+<text x="235" y="153" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">3</text>
+<text x="355" y="154" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#123149">4 × (1 / 8)</text>
+<rect x="579" y="126" width="134" height="36" fill="#006e71"/>
+<text x="872" y="153" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#006e71">0,5</text>
+<rect x="24" y="181" width="53" height="43" fill="#e6edf2"/>
+<text x="43" y="211" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">4</text>
+<rect x="88" y="181" width="53" height="43" fill="#e6edf2"/>
+<text x="107" y="211" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">4</text>
+<rect x="152" y="181" width="53" height="43" fill="#e6edf2"/>
+<text x="171" y="211" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">4</text>
+<rect x="216" y="181" width="53" height="43" fill="#e6edf2"/>
+<text x="235" y="211" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">4</text>
+<text x="355" y="212" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#123149">4 × (1 / 16)</text>
+<rect x="579" y="184" width="67" height="36" fill="#006e71"/>
+<text x="872" y="211" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#006e71">0,25</text>
+<rect x="24" y="239" width="53" height="43" fill="#d7ecea"/>
+<text x="43" y="269" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">5</text>
+<rect x="88" y="239" width="53" height="43" fill="#d7ecea"/>
+<text x="107" y="269" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">5</text>
+<rect x="152" y="239" width="53" height="43" fill="#d7ecea"/>
+<text x="171" y="269" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">5</text>
+<rect x="216" y="239" width="53" height="43" fill="#d7ecea"/>
+<text x="235" y="269" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">5</text>
+<text x="355" y="270" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#123149">4 × (1 / 32)</text>
+<rect x="579" y="242" width="33.5" height="36" fill="#006e71"/>
+<text x="872" y="269" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#006e71">0,125</text>
+<path d="M 24 303 H 964" stroke="#cedce1" stroke-width="3" fill="none"/>
+<text x="24" y="339" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="normal" fill="#486275">La première ligne pèse huit fois autant que la dernière.</text>
+<text x="782" y="339" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#b64823">S = 1,875</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="titre description">
+<title id="titre">Effet d’une erreur de saisie</title>
+<desc id="description">Les trois premiers points sont inchangés. À 40 % de charge, un écart de 20 ms fait pivoter la droite.</desc>
+<rect x="0" y="0" width="1000" height="360" fill="#f7fafb"/>
+<text x="23" y="31" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#123149">Délai (ms)</text>
+<rect x="320" y="45" width="256" height="255" fill="#e4f3f1"/>
+<path d="M 64 300 L 576 300" stroke="#c8d9dc" stroke-width="2" fill="none"/>
+<text x="18" y="307" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#536b79">0</text>
+<path d="M 64 241.5 L 576 241.5" stroke="#c8d9dc" stroke-width="2" fill="none"/>
+<text x="18" y="248.5" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#536b79">10</text>
+<path d="M 64 183 L 576 183" stroke="#c8d9dc" stroke-width="2" fill="none"/>
+<text x="18" y="190" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#536b79">20</text>
+<path d="M 64 124.5 L 576 124.5" stroke="#c8d9dc" stroke-width="2" fill="none"/>
+<text x="18" y="131.5" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#536b79">30</text>
+<path d="M 64 66 L 576 66" stroke="#c8d9dc" stroke-width="2" fill="none"/>
+<text x="18" y="73" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#536b79">40</text>
+<path d="M 64 45 L 64 300" stroke="#536b79" stroke-width="2" fill="none"/>
+<path d="M 64 300 L 580 300" stroke="#536b79" stroke-width="2" fill="none"/>
+<text x="115" y="330" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="normal" fill="#536b79">10</text>
+<text x="179" y="330" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="normal" fill="#536b79">20</text>
+<text x="243" y="330" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="normal" fill="#536b79">30</text>
+<text x="307" y="330" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="normal" fill="#536b79">40</text>
+<text x="371" y="330" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="normal" fill="#536b79">50</text>
+<text x="435" y="330" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="normal" fill="#536b79">60</text>
+<text x="499" y="330" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="normal" fill="#536b79">70</text>
+<text x="563" y="330" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="normal" fill="#536b79">80</text>
+<text x="232" y="31" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#123149">Charge offerte (%)</text>
+<path d="M 128 229.8 L 320 194.7" stroke="#006e71" stroke-width="5" fill="none"/>
+<path d="M 320 194.7 L 329.84 192.9 M 337.71 191.46 L 347.54 189.66 M 355.41 188.23 L 365.25 186.43 M 373.12 184.99 L 382.96 183.19 M 390.83 181.75 L 400.66 179.95 M 408.53 178.52 L 418.37 176.72 M 426.24 175.28 L 436.08 173.48 M 443.95 172.04 L 453.78 170.24 M 461.65 168.8 L 471.49 167.01 M 479.36 165.57 L 489.2 163.77 M 497.07 162.33 L 506.9 160.53 M 514.77 159.09 L 524.61 157.29 M 532.48 155.86 L 542.32 154.06 M 550.19 152.62 L 560.02 150.82 M 567.89 149.38 L 576 147.9" stroke="#006e71" stroke-width="4" fill="none"/>
+<circle cx="128" cy="229.8" r="8" fill="#006e71" stroke="#ffffff" stroke-width="2"/>
+<circle cx="192" cy="218.1" r="8" fill="#006e71" stroke="#ffffff" stroke-width="2"/>
+<circle cx="256" cy="206.4" r="8" fill="#006e71" stroke="#ffffff" stroke-width="2"/>
+<circle cx="320" cy="194.7" r="8" fill="#006e71" stroke="#ffffff" stroke-width="2"/>
+<path d="M 128 253.2 L 403.2 51.96" stroke="#b64823" stroke-width="5" fill="none"/>
+<path d="M 320 66.7 l 11 11 l -11 11 l -11 -11 Z" stroke="#b64823" stroke-width="2" fill="#b64823"/>
+<path d="M 320 181.7 L 320 175.7 M 320 169.7 L 320 163.7 M 320 157.7 L 320 151.7 M 320 145.7 L 320 139.7 M 320 133.7 L 320 127.7 M 320 121.7 L 320 115.7 M 320 109.7 L 320 103.7 M 320 97.7 L 320 92.7" stroke="#b64823" stroke-width="3" fill="none"/>
+<text x="337" y="140" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#b64823">+20 ms</text>
+<text x="449" y="91" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#b64823">8x</text>
+<text x="431" y="210" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#006e71">2x + 10</text>
+<text x="630" y="55" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">Valeur à 40 %</text>
+<text x="630" y="91" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#006e71">18 ms   /   pente 2</text>
+<text x="630" y="127" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#b64823">38 ms   /   pente 8</text>
+<path d="M 630 166 L 965 166" stroke="#c8d9dc" stroke-width="2" fill="none"/>
+<text x="630" y="209" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">Prévision à 80 %</text>
+<text x="630" y="245" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#123149">26 ms avec la saisie à 18</text>
+<text x="630" y="281" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#123149">64 ms avec la saisie à 38</text>
+<text x="630" y="317" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#b64823">Écart de 38 ms</text>
+</svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="titre description">
+<title id="titre">Une même entrée redonne les mêmes bits</title>
+<desc id="description">Les premières empreintes de A et B diffèrent. A revient à l'identique. La chance de voir cinq zéros initiaux est de un sur 32.</desc>
+<rect x="0" y="0" width="1000" height="360" fill="#f7fafb"/>
+<text x="20" y="40" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">Identifiant</text>
+<text x="187" y="40" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">Début de l'empreinte</text>
+<text x="665" y="40" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">Identifiants distincts</text>
+<rect x="32" y="61" width="66" height="47" fill="#006e71"/>
+<text x="54" y="94" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#ffffff">A</text>
+<path d="M 112 84 L 164 84" stroke="#486275" stroke-width="4" fill="none"/>
+<path d="M 149.52397338848058 90.815031441056 L 164 84 L 149.52397338848058 77.184968558944 Z" stroke="#486275" stroke-width="2" fill="#486275"/>
+<rect x="189" y="61" width="54" height="47" fill="#d7ecea"/>
+<text x="207" y="94" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">0</text>
+<rect x="250" y="61" width="54" height="47" fill="#d7ecea"/>
+<text x="268" y="94" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">1</text>
+<rect x="311" y="61" width="54" height="47" fill="#d7ecea"/>
+<text x="329" y="94" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">0</text>
+<rect x="372" y="61" width="54" height="47" fill="#d7ecea"/>
+<text x="390" y="94" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">1</text>
+<rect x="433" y="61" width="54" height="47" fill="#d7ecea"/>
+<text x="451" y="94" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">1</text>
+<rect x="494" y="61" width="54" height="47" fill="#d7ecea"/>
+<text x="512" y="94" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">0</text>
+<text x="561" y="93" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#486275">...</text>
+<text x="780" y="94" font-family="Helvetica, Arial, sans-serif" font-size="27" font-weight="bold" fill="#006e71">1</text>
+<rect x="32" y="121" width="66" height="47" fill="#123149"/>
+<text x="54" y="154" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#ffffff">B</text>
+<path d="M 112 144 L 164 144" stroke="#486275" stroke-width="4" fill="none"/>
+<path d="M 149.52397338848058 150.815031441056 L 164 144 L 149.52397338848058 137.184968558944 Z" stroke="#486275" stroke-width="2" fill="#486275"/>
+<rect x="189" y="121" width="54" height="47" fill="#e6edf2"/>
+<text x="207" y="154" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">0</text>
+<rect x="250" y="121" width="54" height="47" fill="#e6edf2"/>
+<text x="268" y="154" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">1</text>
+<rect x="311" y="121" width="54" height="47" fill="#e6edf2"/>
+<text x="329" y="154" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">0</text>
+<rect x="372" y="121" width="54" height="47" fill="#e6edf2"/>
+<text x="390" y="154" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">0</text>
+<rect x="433" y="121" width="54" height="47" fill="#e6edf2"/>
+<text x="451" y="154" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">0</text>
+<rect x="494" y="121" width="54" height="47" fill="#e6edf2"/>
+<text x="512" y="154" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">1</text>
+<text x="561" y="153" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#486275">...</text>
+<text x="780" y="154" font-family="Helvetica, Arial, sans-serif" font-size="27" font-weight="bold" fill="#123149">2</text>
+<rect x="32" y="181" width="66" height="47" fill="#006e71"/>
+<text x="54" y="214" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#ffffff">A</text>
+<path d="M 112 204 L 164 204" stroke="#486275" stroke-width="4" fill="none"/>
+<path d="M 149.52397338848058 210.815031441056 L 164 204 L 149.52397338848058 197.184968558944 Z" stroke="#486275" stroke-width="2" fill="#486275"/>
+<rect x="189" y="181" width="54" height="47" fill="#d7ecea"/>
+<text x="207" y="214" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">0</text>
+<rect x="250" y="181" width="54" height="47" fill="#d7ecea"/>
+<text x="268" y="214" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">1</text>
+<rect x="311" y="181" width="54" height="47" fill="#d7ecea"/>
+<text x="329" y="214" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">0</text>
+<rect x="372" y="181" width="54" height="47" fill="#d7ecea"/>
+<text x="390" y="214" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">1</text>
+<rect x="433" y="181" width="54" height="47" fill="#d7ecea"/>
+<text x="451" y="214" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">1</text>
+<rect x="494" y="181" width="54" height="47" fill="#d7ecea"/>
+<text x="512" y="214" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">0</text>
+<text x="561" y="213" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#486275">...</text>
+<text x="780" y="214" font-family="Helvetica, Arial, sans-serif" font-size="27" font-weight="bold" fill="#006e71">2</text>
+<rect x="32" y="241" width="66" height="47" fill="#123149"/>
+<text x="54" y="274" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#ffffff">C</text>
+<path d="M 112 264 L 164 264" stroke="#486275" stroke-width="4" fill="none"/>
+<path d="M 149.52397338848058 270.815031441056 L 164 264 L 149.52397338848058 257.184968558944 Z" stroke="#486275" stroke-width="2" fill="#486275"/>
+<rect x="189" y="241" width="54" height="47" fill="#e6edf2"/>
+<text x="207" y="274" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">1</text>
+<rect x="250" y="241" width="54" height="47" fill="#e6edf2"/>
+<text x="268" y="274" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">0</text>
+<rect x="311" y="241" width="54" height="47" fill="#e6edf2"/>
+<text x="329" y="274" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">1</text>
+<rect x="372" y="241" width="54" height="47" fill="#e6edf2"/>
+<text x="390" y="274" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">1</text>
+<rect x="433" y="241" width="54" height="47" fill="#e6edf2"/>
+<text x="451" y="274" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">0</text>
+<rect x="494" y="241" width="54" height="47" fill="#e6edf2"/>
+<text x="512" y="274" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">0</text>
+<text x="561" y="273" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#486275">...</text>
+<text x="780" y="274" font-family="Helvetica, Arial, sans-serif" font-size="27" font-weight="bold" fill="#123149">3</text>
+<text x="24" y="335" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#486275">A et B commencent tous deux par 01. Leurs empreintes diffèrent à partir du quatrième bit.</text>
+</svg>

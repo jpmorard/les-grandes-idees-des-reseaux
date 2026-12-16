@@ -1,4 +1,4 @@
-"""Rejouer l'édition 2.0 depuis les PDF publics de référence (PyMuPDF 1.26.7)."""
+"""Rejouer l'édition 2.3 depuis les PDF publics de référence (PyMuPDF 1.26.7)."""
 
 import argparse
 import hashlib
@@ -12,11 +12,15 @@ if __package__:
     from . import verifier_liens_pdf_collection as liens
     from . import architecture_guide_ia_fr as arch
     from . import transformers_inference_fr as tr
+    from . import preuves_et_reperes_mathematiques_ia_fr as proof
+    from . import prerequis_chapitres_mathematiques_ia_fr as prereq
     from . import banque_agilab_mathematiques_ia_fr as parcours
 else:
     import verifier_liens_pdf_collection as liens
     import architecture_guide_ia_fr as arch
     import transformers_inference_fr as tr
+    import preuves_et_reperes_mathematiques_ia_fr as proof
+    import prerequis_chapitres_mathematiques_ia_fr as prereq
     import banque_agilab_mathematiques_ia_fr as parcours
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -27,6 +31,48 @@ DATA = "https://github.com/Emmimal/correlation-blind/blob/main/results/tables/su
 PAPER = "https://proceedings.mlr.press/v70/guo17a/guo17a.pdf"
 WEB = "https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/"
 INK, TEAL, PALE = (0.08, 0.19, 0.30), (0.00, 0.37, 0.40), (0.92, 0.96, 0.96)
+EDITION = "2.3"
+EXPERIMENTS = [
+    [
+        181,
+        "Régression linéaire et qualité des données",
+        "regression_lineaire_qualite_echantillon_fr.md",
+    ],
+    [185, "SVM et astuce du noyau", "svm_dimension_et_astuce_du_noyau_fr.md"],
+]
+TRAFFIC = [
+    [189, "Échantillonner le trafic", "echantillonnage_des_flux_et_des_paquets_fr.md"],
+    [193, "Fusionner des mesures", "fusion_de_mesures_et_incertitude_fr.md"],
+    [197, "Compter avec HyperLogLog", "hyperloglog_compter_les_flux_distincts_fr.md"],
+]
+PRACTICALS = [
+    [start, start + 3, "tp_" + Path(source).stem + ".ipynb"]
+    for start, _, source in EXPERIMENTS + TRAFFIC + proof.CHAPTERS
+]
+DIAGRAMS = [
+    [181, "regression_droite_heures_creuses_fr.svg"],
+    [182, "regression_mesure_influente_fr.svg"],
+    [183, "regression_previsions_en_pointe_fr.svg"],
+    [184, "regression_erreurs_par_regime_fr.svg"],
+    [185, "svm_anneaux_non_separables_fr.svg"],
+    [186, "svm_plan_troisieme_dimension_fr.svg"],
+    [187, "svm_marge_et_cercle_fr.svg"],
+    [188, "svm_produit_scalaire_noyau_fr.svg"],
+    [189, "flux_deux_populations_fr.svg"],
+    [190, "flux_chance_de_detection_fr.svg"],
+    [191, "flux_deux_scores_fr.svg"],
+    [192, "flux_fuite_entre_lots_fr.svg"],
+    [193, "fusion_sondes_en_serie_fr.svg"],
+    [194, "fusion_variance_minimale_fr.svg"],
+    [195, "fusion_biais_et_precision_fr.svg"],
+    [196, "fusion_branchement_et_laplacien_fr.svg"],
+    [197, "hyperloglog_zeros_initiaux_fr.svg"],
+    [198, "hyperloglog_registres_fr.svg"],
+    [199, "hyperloglog_estimation_fr.svg"],
+    [200, "hyperloglog_union_et_memoire_fr.svg"],
+]
+DIAGRAMS += proof.FIGURES
+WORKSHOP_FILES = [name for _, name in DIAGRAMS] + [name for _, _, name in PRACTICALS]
 LABS = [
     (76, 82, "de_la_donnee_a_la_decision_pieges_de_la_science_des_donnees_fr.py"),
     (83, 94, "comprendre_les_statistiques_par_experimentation_fr.py"),
@@ -326,9 +372,7 @@ def project(d):
             p,
             60,
             44,
-            "X   /   PROJET AUTONOME"
-            if n < 157
-            else "ANNEXES   /   CORRIGÉS DU PROJET",
+            "X   /   PROJET AUTONOME" if n < 157 else "X   /   CORRIGÉS DU PROJET",
             10,
             True,
             TEAL,
@@ -399,6 +443,28 @@ def guide(d):
     exam(d)
     more = project(d)
     more += tr.render(d, BOOKS, line, WEB)
+    for part, chapters in (("XI", EXPERIMENTS), ("XII", TRAFFIC)):
+        title = next(label for key, label, _, _ in arch.PARTS if key == part)
+        starts = {n for n, _, _ in chapters}
+        labs = [lab for lab in PRACTICALS if lab[0] in starts]
+        figures = [f for f in DIAGRAMS if any(lo <= f[0] <= hi for lo, hi, _ in labs)]
+        more += tr.render_chapters(
+            d,
+            BOOKS,
+            line,
+            WEB,
+            part + "   " + title,
+            chapters,
+            labs,
+            figures,
+            "20261216",
+            height=171,
+        )
+    more += proof.render(d, BOOKS, line, WEB, arch)
+    # Libérer les références cycliques aux pages pour relire leurs liens avant le déplacement.
+    import gc
+
+    gc.collect()
     erase(d[39], (64, 712, 530, 757))
     line(
         d[39],
@@ -437,7 +503,14 @@ def guide(d):
     line(d[43], 65, 705, "Comparer trois moyennes · p. 153", 10.5, True, target=153)
     line(d[43], 305, 705, "Choisir la pénalité · p. 154", 10.5, True, target=154)
     erase(d[0], (63, 506, 533, 522))
-    line(d[0], 65, 517, "Édition 2.0   /   LGIR-NOTATIONS-2.0-20261215", 10.5, True)
+    line(
+        d[0],
+        65,
+        517,
+        f"Édition {EDITION}   /   LGIR-NOTATIONS-{EDITION}-20261216",
+        10.5,
+        True,
+    )
     arch.plan(d[1], line, erase)
     line(
         d[67],
@@ -514,7 +587,7 @@ def guide(d):
         d[67],
         65,
         784,
-        "Pièces jointes du PDF pour travailler hors ligne · 5 scripts, 8 notebooks, 34 SVG et un tableau CSV.",
+        "Pièces jointes du PDF pour travailler hors ligne · 5 scripts, 20 notebooks, 61 SVG et un tableau CSV.",
         9.5,
         True,
         TEAL,
@@ -540,8 +613,71 @@ def guide(d):
         d,
         toc + [[2, "Épreuve de lecture", 151], [2, "Corrigé et barème", 152]] + more,
         line,
+        draw_header=prereq.renderer(BOOKS, arch.PARTS),
     )
+    for n, label, dest in [
+        (54, "Tester la droite en pointe", 181),
+        (76, "Essayer le SVM", 185),
+    ]:
+        line(
+            d[n - 1],
+            372,
+            747 if n == 54 else 775,
+            f"{label} · p. {arch.PAGE[dest]}",
+            9.5,
+            True,
+            target=arch.PAGE[dest],
+        )
+    # Un geste à reproduire dans le notebook de chaque chapitre.
+    for n, action in enumerate(
+        [
+            "Prolonger la droite jusqu’à 80 %",
+            "Déplacer l’erreur de saisie",
+            "Doubler les mesures de nuit",
+            "Modifier la part de pointe",
+            "Essayer différentes droites",
+            "Déplacer le plan de séparation",
+            "Classer un signal d’amplitude 2,1",
+            "Comparer les deux SVM",
+            "Changer la taille du flux long",
+            "Ajuster le taux de prélèvement",
+            "Comparer deux règles constantes",
+            "Répartir quatre paquets entre deux lots",
+            "Essayer les poids égaux",
+            "Faire varier le poids de A",
+            "Décaler la seconde sonde",
+            "Reconstituer la ligne du laplacien",
+            "Répéter un identifiant",
+            "Suivre le retour de A",
+            "Compter les cases vides",
+            "Passer de 10 à 12 bits de préfixe",
+        ],
+        181,
+    ):
+        name = next(f for lo, hi, f in PRACTICALS if lo <= n <= hi)
+        line(d[arch.PAGE[n] - 1], 291, 775, action, 10, True, target=WEB + name)
     bridges = {
+        **{201 + i: arch.ORDER[k - 1] for i, k in enumerate(proof.CONNECTIONS)},
+        181: 70,  # Protocole de collecte
+        182: 84,  # Délai atypique
+        183: 76,  # Biais de sélection
+        184: 78,  # Pondération
+        185: 123,  # Ou exclusif
+        186: 123,
+        187: 72,
+        188: 185,
+        189: 147,  # Tirer un site ou une requête
+        190: 36,  # Indépendance
+        191: 74,  # Rappel et coût des erreurs
+        192: 111,  # Fuite d’information
+        193: 37,  # Incertitude d’une moyenne
+        194: 43,  # Minimum
+        195: 97,  # Copies et dépendance
+        196: 41,  # Laplacien
+        197: 31,  # Tirages
+        198: 29,  # Adresses sur quelques bits
+        199: 21,  # Logarithmes
+        200: 37,  # Erreur type
         48: 65,
         65: 48,
         66: 58,
@@ -585,9 +721,25 @@ def guide(d):
     }
     for n, p in enumerate(d, 1):
         if n != 2:
-            line(p, 200, 809, "Sommaire", 8.6, True, target=2)
+            line(p, 190, 809, "Sommaire", 8.2, True, target=2)
+        line(
+            p,
+            233,
+            809,
+            "Index" if n != 223 else "Signes",
+            8,
+            True,
+            target=223 if n != 223 else 221,
+        )
         if n > 1:
-            line(p, 256, 809, f"Retour p. {n - 1}", 8.6, target=n - 1)
+            line(
+                p,
+                265 if n == 223 else 261,
+                809,
+                f"Retour p. {n - 1}",
+                8.0,
+                target=n - 1,
+            )
         if n < len(d):
             line(p, 446, 809, f"Suite p. {n + 1}", 8.6, True, target=n + 1)
         n = arch.ORDER[n - 1]
@@ -636,17 +788,50 @@ def companion(d):
             if "Notations" in q.get("file", ""):
                 q["page"] = arch.PAGE[targets[p.number + 1]] - 1
                 p.update_link(q)
+    for number, target, label in [
+        (
+            63,
+            181,
+            "Régression linéaire · Qualité des mesures et représentativité de l’échantillon",
+        ),
+        (
+            65,
+            185,
+            "SVM et astuce du noyau · Ajouter une dimension pour séparer deux anneaux",
+        ),
+    ]:
+        page = d[number - 1]
+        title = f"{label} · Guide de mathématiques, p. {arch.PAGE[target]}"
+        end = line(page, 43, 791, title, 9.3, True, TEAL)
+        page.insert_link(
+            dict(
+                kind=pdf.LINK_GOTOR,
+                file=parcours.PDF,
+                page=arch.PAGE[target] - 1,
+                to=pdf.Point(0, 0),
+                **{"from": pdf.Rect(42, 780, end + 1, 794)},
+            )
+        )
     return d.tobytes(garbage=3, deflate=True, no_new_id=True, use_objstms=1)
 
 
-def validate(d, is_guide):
-    assert len(d) == (180 if is_guide else 224)
+def validate(d, is_guide, outputs):
+    assert len(d) == (len(arch.ORDER) if is_guide else 224)
     count = 0
     for p in d:
         for q in p.get_links():
             if q["kind"] == pdf.LINK_GOTOR:
-                with pdf.open(BOOKS / q["file"]) as other:
-                    assert 0 <= q["page"] < len(other)
+                target = BOOKS / q["file"]
+                with (
+                    pdf.open(stream=outputs[target], filetype="pdf")
+                    if target in outputs
+                    else pdf.open(target)
+                ) as other:
+                    assert 0 <= q["page"] < len(other), (
+                        p.number + 1,
+                        target,
+                        q["page"],
+                    )
                 if "Notations" in q["file"]:
                     assert q["page"] > 0
                     count += 1
@@ -655,17 +840,24 @@ def validate(d, is_guide):
         n = p.number + 1
         links = p.get_links()
         pages = {q["page"] + 1 for q in links if q["kind"] == pdf.LINK_GOTO}
-        assert all(1 <= i <= 180 for i in pages)
+        assert all(1 <= i <= len(d) for i in pages)
         assert n == 2 or 2 in pages
-        assert n == 180 or n + 1 in pages
+        assert (223 if n != 223 else 221) in pages
+        assert n == len(d) or n + 1 in pages
         if n == 2:
+            arch.validate_plan(p)
             assert all(arch.PAGE[ns[0]] in pages for _, _, _, ns in arch.PARTS)
-        if n == 180:
+            assert {
+                arch.PAGE[k] for k, _, _ in EXPERIMENTS + TRAFFIC + proof.CHAPTERS
+            } <= pages
+            assert {219, 221, 223, 226, 229, 231} <= pages
+        if n in (54, 76):
+            assert arch.PAGE[{54: 181, 76: 185}[n]] in pages
+        if n == len(d):
             assert any("ENSI" in q.get("file", "") for q in links)
         if arch.ORDER[n - 1] in arch.QUESTIONS:
-            assert (
-                171 if arch.QUESTIONS.index(arch.ORDER[n - 1]) < 9 else 172
-            ) in pages
+            key = 61 if arch.QUESTIONS.index(arch.ORDER[n - 1]) < 9 else 62
+            assert arch.PAGE[key] in pages
         if 95 <= arch.ORDER[n - 1] <= 116:
             assert f".py {n}" in " ".join(p.get_text().split())
         assert "fin de guide" not in p.get_text()
@@ -684,19 +876,21 @@ def validate(d, is_guide):
             if q["from"].y0 > 795:
                 assert not any(q["from"].intersects(r["from"]) for r in links[:j]), n
     if is_guide:
-        assert {n for _, _, n in d.get_toc()} == set(range(1, 181))
-        assert "2.0" in d[0].get_text()
+        proof.validate(d, BOOKS)
+        prereq.validate(d, BOOKS)
+        assert {n for _, _, n in d.get_toc()} == set(range(1, len(d) + 1))
+        assert f"Édition {EDITION}" in d[0].get_text()
         assert d.embfile_count() == len(LABS) + len(FIGURES) + len(RESOURCES) + len(
             PROJECT_SVG
-        ) + len(tr.FILES)
-        for n, name in tr.FIGURES:
+        ) + len(tr.FILES) + len(WORKSHOP_FILES)
+        for n, name in tr.FIGURES + DIAGRAMS:
             assert d[arch.PAGE[n] - 1].get_xobjects(), name
-        for lo, hi, name in tr.ATELIERS:
+        for lo, hi, name in tr.ATELIERS + PRACTICALS:
             for n in range(lo, hi + 1):
                 assert WEB + name in [
                     q.get("uri") for q in d[arch.PAGE[n] - 1].get_links()
                 ]
-        for name in RESOURCES + PROJECT_SVG + tr.FILES:
+        for name in RESOURCES + PROJECT_SVG + tr.FILES + WORKSHOP_FILES:
             assert d.embfile_get(name) == (BOOKS / name).read_bytes()
         for number, _, name in FIGURES:
             assert d.embfile_get(name) == (BOOKS / name).read_bytes()
@@ -704,7 +898,12 @@ def validate(d, is_guide):
         for _, _, name in LABS:
             assert d.embfile_get(name) == (BOOKS / name).read_bytes()
     else:
-        assert count == 7
+        assert count == 9
+        for n, target in [(63, 181), (65, 185)]:
+            assert any(
+                q.get("file") == parcours.PDF and q.get("page") == arch.PAGE[target] - 1
+                for q in d[n - 1].get_links()
+            )
 
 
 def build():
@@ -734,10 +933,12 @@ def build():
             generator_sha256=sha(Path(__file__).read_bytes()),
         )
         with pdf.open(stream=data, filetype="pdf") as doc:
-            validate(doc, is_guide)
             book.update(sha256=sha(data), bytes=len(data), pages=len(doc))
+            book["relative_pdf_links"] = sum(
+                q["kind"] == pdf.LINK_GOTOR for p in doc for q in p.get_links()
+            )
             if is_guide:
-                book["edition"] = "2.0"
+                book["edition"] = EDITION
                 book["figures_svg"] = [
                     dict(page=n, path=name, sha256=sha(doc.embfile_get(name)))
                     for n, _, name in FIGURES
@@ -755,7 +956,7 @@ def build():
                 )
                 book["figures_svg"].extend(
                     dict(page=n, path=name, sha256=sha(doc.embfile_get(name)))
-                    for n, name in tr.FIGURES
+                    for n, name in tr.FIGURES + DIAGRAMS
                 )
                 book["transformers"] = dict(
                     pages=[110, 134],
@@ -767,11 +968,61 @@ def build():
                     generator=Path(tr.__file__).name,
                     generator_sha256=sha(Path(tr.__file__).read_bytes()),
                 )
+                lessons = prereq.read(BOOKS)
+                example = (
+                    doc[170]
+                    .get_pixmap(
+                        matrix=pdf.Matrix(2.5, 2.5), clip=pdf.Rect(48, 0, 547, 94)
+                    )
+                    .tobytes("png")
+                )
+                outputs[BOOKS / prereq.PREVIEW] = example
+                book["prerequis"] = dict(
+                    apercu=dict(page=171, path=prereq.PREVIEW, sha256=sha(example)),
+                    pages=len(lessons),
+                    liens=sum(len(row.parents) for row in lessons.values()),
+                    path=prereq.SOURCE,
+                    sha256=sha((BOOKS / prereq.SOURCE).read_bytes()),
+                    generator=Path(prereq.__file__).name,
+                    generator_sha256=sha(Path(prereq.__file__).read_bytes()),
+                )
+                book["reperes_et_epreuves"] = dict(
+                    pages=[219, 232],
+                    generator=Path(proof.__file__).name,
+                    generator_sha256=sha(Path(proof.__file__).read_bytes()),
+                    sources=[
+                        dict(path=name, sha256=sha((BOOKS / name).read_bytes()))
+                        for name in (proof.INDEX, proof.QUESTIONS)
+                    ],
+                )
+                labs = {start: (end, name) for start, end, name in PRACTICALS}
+                for key, chapters in (
+                    ("experiences_regression_svm", EXPERIMENTS),
+                    ("experiences_mesure_du_trafic", TRAFFIC),
+                    ("demonstrations_et_consultation", proof.CHAPTERS),
+                ):
+                    book[key] = []
+                    for start, label, source in chapters:
+                        end, notebook = labs[start]
+                        book[key].append(
+                            dict(
+                                title=label,
+                                pages=[arch.PAGE[start], arch.PAGE[end]],
+                                sources=[
+                                    dict(
+                                        path=name,
+                                        sha256=sha((BOOKS / name).read_bytes()),
+                                    )
+                                    for name in (source, notebook)
+                                ],
+                            )
+                        )
                 resources = (
                     [(x["page"], x["page"], x["path"]) for x in book["figures_svg"]]
                     + LABS
                     + [(155, 160, name) for name in RESOURCES]
                     + tr.ATELIERS
+                    + PRACTICALS
                 )
                 for fig in book["figures_svg"]:
                     fig["page"] = arch.PAGE[fig["page"]]
@@ -816,9 +1067,6 @@ def build():
                     ]:
                         if ref:
                             ref["sha256"] = sha((BOOKS / ref["path"]).read_bytes())
-                book["relative_pdf_links"] = sum(
-                    q["kind"] == pdf.LINK_GOTOR for p in doc for q in p.get_links()
-                )
                 preview = book["preview"]
                 pix = doc[0].get_pixmap(matrix=pdf.Matrix(1.25, 1.25))
                 png = pix.tobytes("png")
@@ -826,6 +1074,12 @@ def build():
                 preview.update(
                     bytes=len(png), sha256=sha(png), width=pix.width, height=pix.height
                 )
+    # Contrôler les renvois sur la paire en mémoire, même si les PDF sur disque
+    # correspondent encore à l’édition précédente.
+    for path, data in outputs.items():
+        if path.suffix == ".pdf":
+            with pdf.open(stream=data, filetype="pdf") as doc:
+                validate(doc, path.name == parcours.PDF, outputs)
     outputs[MANIFEST] = (json.dumps(meta, ensure_ascii=False, indent=2) + "\n").encode()
     liens.verify(ROOT, outputs=outputs)
     return outputs
@@ -846,7 +1100,7 @@ if __name__ == "__main__":
             continue
         if not args.write:
             raise ValueError(f"Export à actualiser {path.name}")
-        if path == parcours.BANK and current is None:
+        if path in (parcours.BANK, BOOKS / prereq.PREVIEW) and current is None:
             continue
         if current != subprocess.check_output(
             ["git", "show", f"HEAD:{path.relative_to(ROOT)}"], cwd=ROOT

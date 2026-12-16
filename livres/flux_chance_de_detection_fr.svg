@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="titre description">
+<title id="titre">Être vu au moins une fois</title>
+<desc id="description">Pour un taux de prélèvement de 1 %, un flux de 100 paquets est observé dans environ 63,4 % des cas.</desc>
+<rect x="0" y="0" width="1000" height="360" fill="#f7fafb"/>
+<text x="20" y="33" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#123149">Probabilité de détection</text>
+<text x="673" y="33" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#486275">Prélèvement de 1 %</text>
+<text x="11" y="298" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#486275">0 %</text>
+<path d="M 88 292 H 951" stroke="#cadbe0" stroke-width="2" fill="none"/>
+<text x="11" y="187" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#486275">50 %</text>
+<path d="M 88 181 H 951" stroke="#cadbe0" stroke-width="2" fill="none"/>
+<text x="11" y="75.99999999999997" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#486275">100 %</text>
+<path d="M 88 69.99999999999997 H 951" stroke="#cadbe0" stroke-width="2" fill="none"/>
+<path d="M 88 70 V 292 H 951" stroke="#486275" stroke-width="2" fill="none"/>
+<path d="M 88.00 292.00 L 97.35 270.77 L 106.70 251.58 L 116.05 234.21 L 125.40 218.51 L 134.75 204.31 L 144.10 191.47 L 153.45 179.85 L 162.80 169.35 L 172.15 159.85 L 181.50 151.26 L 190.85 143.49 L 200.20 136.46 L 209.55 130.11 L 218.90 124.36 L 228.25 119.16 L 237.60 114.46 L 246.95 110.21 L 256.30 106.37 L 265.65 102.89 L 275.00 99.74 L 312.40 89.90 L 349.80 83.31 L 387.20 78.90 L 424.60 75.96 L 462.00 73.99 L 499.40 72.67 L 536.80 71.78 L 574.20 71.19 L 611.60 70.80 L 649.00 70.53 L 686.40 70.36 L 723.80 70.24 L 761.20 70.16 L 798.60 70.11 L 836.00 70.07 L 873.40 70.05 L 910.80 70.03 L 930.44 70.03" stroke="#006e71" stroke-width="6" fill="none"/>
+<text x="78.935" y="318" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="bold" fill="#123149">1</text>
+<circle cx="88.935" cy="289.78" r="7" fill="#b64823"/>
+<text x="171.5" y="318" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="bold" fill="#123149">100</text>
+<circle cx="181.5" cy="151.25917976265686" r="7" fill="#b64823"/>
+<text x="358.5" y="318" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="bold" fill="#123149">300</text>
+<circle cx="368.5" cy="80.88707848382543" r="7" fill="#b64823"/>
+<text x="639" y="318" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="bold" fill="#123149">600</text>
+<circle cx="649" cy="70.53391206267105" r="7" fill="#b64823"/>
+<text x="920.4350000000001" y="318" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="bold" fill="#123149">901</text>
+<circle cx="930.4350000000001" cy="70.02592168965975" r="7" fill="#b64823"/>
+<text x="353" y="347" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#486275">Nombre de paquets du flux</text>
+<path d="M 181.5 151.25917976265686 V 292" stroke="#b64823" stroke-width="2" fill="none"/>
+<text x="200" y="177" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#b64823">63,4 %</text>
+<text x="108" y="271" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#b64823">1 %</text>
+<text x="800" y="111" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#b64823">99,988 %</text>
+</svg>

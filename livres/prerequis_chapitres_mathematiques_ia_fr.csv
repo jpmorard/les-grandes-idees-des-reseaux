@@ -1,0 +1,215 @@
+page,domaine,page_1,action_1,page_2,action_2,page_3,action_3
+3,Calcul,,,,,,
+4,Calcul,3,Remplacer une lettre,,,,
+5,Calcul,3,Remplacer une lettre,,,,
+6,Raisonnement,3,Lire une formule,,,,
+7,Calcul,3,Remplacer une lettre,,,,
+8,Représentation,3,Lire une formule,7,Lire une somme,,
+9,Calcul,4,Isoler une inconnue,8,Lire une matrice,,
+10,Calcul,5,Lire une puissance,8,Lire un vecteur,,
+11,Représentation,8,Lire un vecteur,10,Calculer une norme,,
+12,Calcul,3,Lire une formule,5,Lire une puissance,,
+13,Calcul,5,Lire une puissance,12,Lire un logarithme,,
+14,Représentation,8,Lire des coordonnées,10,Calculer une norme,,
+15,Représentation,10,Mesurer une distance,14,Lire un sinus,,
+16,Représentation,5,Convertir des unités,9,Résoudre un système,15,Situer un point
+17,Calcul,3,Remplacer une lettre,5,Lire une fraction,,
+18,Variations,5,Lire une puissance,6,Lire un intervalle,,
+19,Variations,3,Lire une fonction,18,Lire une limite,,
+20,Variations,4,Développer un produit,19,Lire une pente,,
+21,Variations,3,Lire une fonction,20,Calculer une dérivée,,
+22,Variations,20,Calculer une dérivée,21,Composer deux fonctions,,
+23,Variations,8,Lire un vecteur,20,Calculer une dérivée,,
+24,Variations,7,Lire une somme,18,Lire une limite,,
+25,Variations,19,Lire une tangente,20,Calculer une dérivée,,
+26,Variations,14,Lire un sinus,19,Lire une tangente,25,Approcher une courbe
+27,Représentation,7,Lire une somme,14,Repérer une phase,,
+28,Variations,4,Développer un produit,20,Calculer une dérivée,,
+29,Raisonnement,6,Lire un intervalle,28,Chercher un minimum,,
+30,Incertitude,5,Lire une fraction,6,Lire un ensemble,,
+31,Incertitude,5,Lire une puissance,30,Choisir le bon groupe,,
+32,Incertitude,7,Lire une somme,31,Compter les issues,,
+33,Calcul,10,Mesurer un écart,32,Lire un écart-type,,
+34,Incertitude,6,Lire un intervalle,24,Calculer une aire,30,Choisir le bon groupe
+35,Incertitude,30,Calculer P(B sachant A),31,Compter les issues,,
+36,Incertitude,32,Calculer une variance,35,Vérifier l’indépendance,,
+37,Incertitude,7,Lire une somme,32,Calculer une espérance,,
+38,Incertitude,8,Lire une matrice,32,Calculer une variance,,
+39,Représentation,8,Lire une matrice,11,Projeter un point,38,Lire une covariance
+40,Représentation,11,Projeter un point,38,Lire une covariance,39,Repérer une direction
+41,Incertitude,32,Calculer une variance,35,Vérifier l’indépendance,38,Lire une covariance
+42,Incertitude,30,Choisir le bon groupe,36,Chiffrer l’incertitude,37,Calculer une moyenne
+43,Incertitude,30,Choisir le bon groupe,42,Vérifier l’échantillon,,
+44,Calcul,7,Lire une somme,30,Choisir le bon groupe,42,Vérifier l’échantillon
+45,Incertitude,10,Mesurer un écart,32,Calculer une variance,,
+46,Raisonnement,30,Choisir le bon groupe,41,Lire une corrélation,42,Vérifier l’échantillon
+47,Incertitude,30,Choisir le bon groupe,42,Vérifier l’échantillon,44,Pondérer une moyenne
+48,Incertitude,36,Chiffrer l’incertitude,42,Vérifier l’échantillon,,
+49,Incertitude,32,Calculer une variance,37,Lire la médiane,,
+50,Incertitude,37,Lire la médiane,49,Comparer deux séries,,
+51,Incertitude,31,Compter des essais,36,Estimer la précision,,
+52,Incertitude,32,Calculer une variance,36,Estimer la précision,51,Estimer une fréquence
+53,Incertitude,31,Compter des essais,51,Estimer une fréquence,,
+54,Représentation,38,Lire une covariance,41,Lire une corrélation,,
+55,Incertitude,36,Chiffrer l’incertitude,37,Calculer une moyenne,51,Estimer une fréquence
+56,Incertitude,48,Évaluer un gain,53,Interpréter une valeur p,,
+57,Incertitude,36,Chiffrer l’incertitude,48,Évaluer un gain,53,Interpréter une valeur p
+58,Incertitude,31,Compter des essais,53,Interpréter une valeur p,,
+59,Raisonnement,30,Choisir le bon groupe,44,Pondérer une moyenne,,
+60,Raisonnement,41,Lire une corrélation,54,Examiner un nuage,,
+61,Incertitude,35,Vérifier l’indépendance,36,Chiffrer l’incertitude,41,Lire une corrélation
+62,Raisonnement,53,Interpréter une valeur p,58,Compter les tests,,
+63,Incertitude,30,Choisir le bon groupe,42,Vérifier l’échantillon,,
+64,Incertitude,43,Repérer les absences,63,Compter les vrais cas,,
+65,Variations,7,Lire une somme,28,Chercher un minimum,45,Séparer biais et variance
+66,Raisonnement,65,Lire un objectif,,,,
+67,Incertitude,12,Lire un logarithme,35,Lire une vraisemblance,65,Lire un objectif
+68,Variations,20,Calculer une dérivée,28,Chercher un minimum,65,Lire un objectif
+69,Calcul,7,Lire une somme,8,Lire un vecteur,,
+70,Variations,6,Lire une condition,21,Composer deux fonctions,69,Pondérer des entrées
+71,Représentation,8,Vérifier les dimensions,69,Pondérer des entrées,70,Appliquer une activation
+72,Calcul,10,Mesurer un écart,65,Lire un objectif,71,Lire une couche cachée
+73,Variations,20,Calculer une dérivée,68,Régler le pas,72,Calculer une perte
+74,Variations,22,Enchaîner les dérivées,23,Calculer un gradient,73,Ajuster un poids
+75,Variations,22,Enchaîner les dérivées,74,Rétropropager l’erreur,,
+76,Représentation,71,Lire une couche cachée,72,Calculer une perte,73,Ajuster un poids
+77,Calcul,5,Convertir des unités,33,Changer d’échelle,76,Séparer deux classes
+78,Incertitude,28,Chercher un minimum,30,Choisir le bon groupe,32,Calculer une espérance
+79,Représentation,41,Lire une corrélation,76,Séparer deux classes,78,Calculer un risque
+80,Incertitude,30,Choisir le bon groupe,63,Compter les vrais cas,,
+81,Raisonnement,78,Calculer un risque,80,Compter les fausses alertes,,
+82,Incertitude,30,Choisir le bon groupe,51,Estimer une fréquence,80,Lire une table d’alertes
+83,Incertitude,32,Calculer une variance,45,Séparer biais et variance,65,Lire un objectif
+84,Calcul,10,Mesurer un écart,82,Vérifier la calibration,,
+85,Incertitude,37,Lire un percentile,83,Distinguer les erreurs,,
+86,Incertitude,30,Choisir le bon groupe,85,Construire un intervalle,,
+87,Incertitude,47,Repérer une dérive,85,Construire un intervalle,86,Mesurer la couverture
+88,Raisonnement,69,Pondérer des entrées,71,Lire une couche cachée,,
+89,Raisonnement,43,Repérer les absences,66,Identifier la tâche,72,Calculer une perte
+90,Calcul,44,Pondérer une moyenne,73,Ajuster un poids,,
+91,Raisonnement,48,Évaluer un gain,65,Lire un objectif,,
+92,Raisonnement,47,Repérer une dérive,89,Masquer une mesure,91,Choisir une référence
+93,Raisonnement,42,Vérifier l’échantillon,91,Choisir une référence,,
+94,Incertitude,7,Lire une somme,10,Mesurer un écart,47,Repérer une dérive
+95,Calcul,5,Convertir des unités,7,Lire une somme,,
+96,Incertitude,37,Lire un percentile,,,,
+97,Raisonnement,29,Vérifier une contrainte,95,Mesurer une énergie,96,Examiner les délais
+98,Raisonnement,81,Choisir un seuil,91,Choisir une référence,97,Comparer les coûts
+99,Calcul,7,Lire une somme,8,Lire une matrice,,
+100,Représentation,71,Lire une couche cachée,99,Appliquer un filtre,,
+101,Représentation,7,Lire une somme,8,Lire une matrice,,
+102,Incertitude,8,Lire une matrice,30,Calculer P(B sachant A),,
+103,Variations,18,Lire une limite,102,Lire une transition,,
+104,Raisonnement,28,Chercher un minimum,32,Calculer une espérance,102,Lire une transition
+105,Variations,12,Lire une exponentielle,21,Composer deux fonctions,65,Lire un objectif
+106,Raisonnement,28,Chercher un minimum,44,Pondérer une moyenne,105,Lire une perte physique
+107,Calcul,7,Lire une somme,8,Lire une matrice,,
+108,Représentation,8,Vérifier les dimensions,11,Calculer un produit scalaire,107,Suivre les indices
+109,Calcul,107,Suivre les indices,108,Lire l’attention,,
+110,Représentation,11,Calculer un produit scalaire,109,Détailler une somme,,
+111,Calcul,32,Lire un écart-type,110,Relier requêtes et clés,,
+112,Raisonnement,6,Lire une condition,110,Relier requêtes et clés,,
+113,Calcul,110,Relier requêtes et clés,111,Ajuster l’échelle,112,Masquer le futur
+114,Représentation,8,Vérifier les dimensions,113,Calculer une tête,,
+115,Représentation,14,Repérer un angle,11,Calculer un produit scalaire,114,Combiner les têtes
+116,Incertitude,12,Lire une exponentielle,108,Lire l’attention,,
+117,Raisonnement,112,Masquer le futur,116,Régler la température,,
+118,Représentation,110,Relier requêtes et clés,117,Prédire le prochain jeton,,
+119,Représentation,8,Vérifier les dimensions,118,Lire le cache KV,,
+120,Raisonnement,91,Choisir une référence,119,Compter clés et requêtes,,
+121,Calcul,5,Convertir des unités,8,Vérifier les dimensions,,
+122,Calcul,7,Lire une somme,8,Vérifier les dimensions,121,Compter les paramètres
+123,Calcul,118,Lire le cache KV,121,Compter les octets,,
+124,Calcul,5,Convertir des unités,117,Prédire le prochain jeton,,
+125,Calcul,114,Combiner les têtes,118,Lire le cache KV,121,Compter les octets
+126,Représentation,114,Combiner les têtes,125,Dimensionner le cache,,
+127,Calcul,123,Chiffrer le contexte,126,Compter les têtes KV,,
+128,Calcul,17,Calculer un reste,127,Estimer la mémoire,,
+129,Calcul,118,Lire le cache KV,128,Compter les blocs,,
+130,Raisonnement,124,Décomposer le délai,129,Partager un préfixe,,
+131,Calcul,7,Lire une somme,119,Compter clés et requêtes,122,Compter les opérations
+132,Calcul,12,Lire une exponentielle,113,Calculer une tête,131,Repérer un coût quadratique
+133,Calcul,96,Examiner les délais,124,Décomposer le délai,,
+134,Raisonnement,29,Vérifier une contrainte,127,Estimer la mémoire,128,Compter les blocs
+135,Calcul,95,Mesurer une énergie,133,Mesurer la latence,,
+136,Raisonnement,81,Choisir un seuil,135,Chiffrer le coût utile,,
+137,Raisonnement,6,Lire une condition,,,,
+138,Raisonnement,137,Lire une hypothèse,,,,
+139,Raisonnement,117,Prédire le prochain jeton,137,Lire une hypothèse,,
+140,Raisonnement,35,Multiplier des probabilités,117,Prédire le prochain jeton,,
+141,Incertitude,31,Compter des essais,35,Vérifier l’indépendance,140,Comparer deux chemins
+142,Calcul,5,Convertir des unités,51,Estimer une fréquence,,
+143,Raisonnement,137,Lire une hypothèse,139,Vérifier une affirmation,,
+144,Raisonnement,81,Choisir un seuil,143,Vérifier une preuve,,
+145,Raisonnement,65,Lire un objectif,144,Classer les réponses,,
+146,Incertitude,67,Chiffrer une perte,116,Régler la température,,
+147,Raisonnement,139,Vérifier une affirmation,143,Vérifier une preuve,,
+148,Calcul,5,Convertir des unités,121,Compter les octets,,
+149,Raisonnement,138,Repérer une preuve,147,Isoler une affirmation,,
+150,Raisonnement,93,Distinguer passé et futur,147,Isoler une affirmation,,
+151,Raisonnement,6,Lire une condition,137,Tester une affirmation,,
+152,Raisonnement,147,Isoler une affirmation,149,Vérifier une citation,151,Chercher un contre-exemple
+153,Raisonnement,44,Pondérer une moyenne,82,Vérifier la calibration,149,Vérifier une citation
+155,Raisonnement,8,Vérifier les dimensions,68,Régler le pas,30,Choisir le bon groupe
+156,Calcul,13,Choisir la base du log,11,Projeter un point,34,Lire une densité
+157,Représentation,10,Mesurer un écart,70,Appliquer une activation,71,Lire une couche cachée
+158,Raisonnement,80,Compter les fausses alertes,81,Choisir un seuil,,
+159,Calcul,30,Choisir le bon groupe,44,Pondérer une moyenne,,
+160,Raisonnement,80,Lire précision et rappel,81,Choisir un seuil,,
+161,Raisonnement,29,Vérifier une contrainte,97,Comparer les coûts,,
+162,Raisonnement,157,Dessiner le réseau,158,Pondérer les erreurs,161,Justifier un choix
+163,Représentation,8,Lire une matrice,38,Lire une covariance,39,Repérer une direction
+164,Incertitude,45,Séparer biais et variance,65,Lire un objectif,91,Choisir une référence
+165,Raisonnement,91,Choisir une référence,93,Distinguer passé et futur,164,Comparer deux modèles
+166,Raisonnement,98,Fixer une règle de choix,152,Corriger une affirmation,165,Séparer passé et futur
+171,Variations,19,Lire une pente,10,Mesurer un écart,42,Vérifier l’échantillon
+172,Variations,38,Lire une covariance,50,Repérer une valeur rare,171,Ajuster une droite
+173,Incertitude,42,Vérifier l’échantillon,47,Repérer une dérive,172,Recalculer la pente
+174,Raisonnement,91,Choisir une référence,93,Repérer une fuite,173,Définir la population
+175,Représentation,8,Lire des coordonnées,10,Mesurer une distance,76,Séparer deux classes
+176,Représentation,8,Lire des coordonnées,10,Calculer une norme,175,Lire une frontière
+177,Représentation,11,Projeter un point,176,Ajouter une coordonnée,,
+178,Représentation,11,Calculer un produit scalaire,176,Ajouter une coordonnée,177,Retrouver le cercle
+179,Incertitude,5,Lire une fraction,30,Choisir le bon groupe,42,Vérifier l’échantillon
+180,Incertitude,31,Compter des essais,35,Vérifier l’indépendance,179,Distinguer flux et paquets
+181,Incertitude,80,Compter les fausses alertes,179,Distinguer flux et paquets,180,Calculer une probabilité
+182,Raisonnement,35,Vérifier l’indépendance,93,Repérer une fuite,179,Distinguer flux et paquets
+183,Calcul,32,Calculer une variance,44,Pondérer une moyenne,,
+184,Variations,28,Chercher un minimum,32,Calculer une variance,183,Combiner deux mesures
+185,Incertitude,45,Comparer biais et variance,184,Optimiser les poids,,
+186,Raisonnement,5,Convertir des unités,183,Combiner deux mesures,185,Détecter un biais
+187,Raisonnement,6,Lire un ensemble,31,Compter les issues,,
+188,Calcul,148,Relier bits et octets,187,Dénombrer sans doublon,,
+189,Calcul,5,Lire une puissance,188,Lire un registre,,
+190,Raisonnement,187,Dénombrer sans doublon,189,Estimer un effectif,,
+191,Raisonnement,35,Lire une vraisemblance,80,Lire une table d’alertes,171,Ajuster une droite
+192,Incertitude,34,Lire une densité,35,Lire une vraisemblance,191,Choisir une perte
+193,Incertitude,12,Lire un logarithme,67,Chiffrer une perte,191,Choisir une perte
+194,Représentation,11,Projeter un point,171,Ajuster une droite,192,Modéliser les résidus
+195,Représentation,8,Lire des coordonnées,9,Résoudre un système,11,Lire une base orthonormée
+196,Représentation,9,Résoudre un système,195,Changer de base,,
+197,Calcul,10,Calculer une norme,196,Déterminer le rang,,
+198,Variations,28,Chercher un minimum,194,Projeter les observations,197,Mesurer la sensibilité
+199,Variations,8,Vérifier les dimensions,21,Composer deux fonctions,23,Calculer un gradient
+200,Variations,74,Rétropropager l’erreur,199,Lire une jacobienne,,
+201,Variations,23,Calculer un gradient,25,Approcher une courbe,199,Lire une jacobienne
+202,Variations,68,Régler le pas,201,Lire une hessienne,,
+203,Variations,29,Vérifier une contrainte,184,Optimiser les poids,201,Lire une hessienne
+204,Variations,29,Vérifier une contrainte,203,Vérifier la convexité,,
+205,Représentation,29,Vérifier une contrainte,176,Ajouter une coordonnée,204,Introduire un multiplicateur
+206,Variations,23,Calculer un gradient,32,Calculer une espérance,68,Régler le pas
+207,Incertitude,31,Compter des essais,35,Vérifier l’indépendance,51,Estimer une fréquence
+208,Incertitude,30,Calculer P(B sachant A),35,Lire une vraisemblance,207,Choisir une loi de comptage
+209,Incertitude,13,Choisir la base du log,32,Calculer une espérance,67,Chiffrer une perte
+210,Incertitude,30,Calculer P(B sachant A),35,Vérifier l’indépendance,209,Comparer deux lois
+211,Incertitude,32,Calculer une variance,45,Comparer biais et variance,83,Distinguer les erreurs
+212,Incertitude,32,Calculer une variance,51,Estimer une fréquence,207,Choisir une loi de comptage
+213,Raisonnement,182,Séparer les lots,211,Décomposer l’erreur,212,Borner un écart
+214,Incertitude,82,Vérifier la calibration,116,Régler la température,193,Relier perte et probabilité
+215,Raisonnement,117,Prédire le prochain jeton,149,Contrôler la source,194,Justifier l’ajustement
+216,Représentation,10,Calculer une norme,11,Calculer un produit scalaire,215,Retrouver une source
+217,Raisonnement,149,Vérifier une citation,216,Classer les passages,,
+218,Raisonnement,80,Calculer le rappel,217,Étayer une réponse,,
+219,Raisonnement,137,Lire une hypothèse,196,Déterminer le rang,199,Lire une jacobienne
+229,Raisonnement,93,Repérer une fuite,171,Ajuster une droite,173,Définir la population
+231,Raisonnement,5,Lire une fraction,80,Lire précision et rappel,137,Tester une affirmation

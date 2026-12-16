@@ -1,4 +1,4 @@
-"""Ordre pédagogique de l'édition 2.0. Les identifiants sont les feuillets de la 1.27."""
+"""Ordre pédagogique du guide. Les identifiants des feuillets restent stables."""
 
 import re
 import pymupdf as pdf
@@ -163,17 +163,41 @@ PARTS = [
         "X",
         "Démontrer sa compréhension",
         "Résoudre sans aide puis défendre une décision.",
-        [59, 60, 145, 146, 147, 148, 149, 150, 153, 154, 155, 156],
+        [59, 60, 145, 146, 147, 148, 149, 150, 153, 154, 155, 156, 157, 158, 159, 160],
+    ],
+    [
+        "XI",
+        "Mettre deux modèles à l’épreuve",
+        "Tester une droite en pointe et séparer deux anneaux avec un SVM.",
+        list(range(181, 189)),
+    ],
+    [
+        "XII",
+        "Mesurer le trafic",
+        "Choisir l’unité de tirage, combiner les sondes et compter les flux distincts.",
+        list(range(189, 201)),
+    ],
+    [
+        "XIII",
+        "Relier les modèles par la preuve",
+        "Passer d’une mesure à une perte, établir un minimum et contrôler une prévision.",
+        list(range(201, 225)),
+    ],
+    [
+        "XIV",
+        "Consultation et mise à l’épreuve",
+        "Interroger le guide, retrouver une formule et défendre une solution.",
+        list(range(225, 243)),
     ],
     [
         "Annexes",
         "Corrigés et ressources",
         "Vérifier ses réponses et retrouver les sujets ENSI.",
-        [157, 158, 159, 160, 61, 62, 63, 64, 65, 57, 67, 58, 68, 66],
+        [61, 62, 63, 64, 65, 57, 67, 58, 68, 66],
     ],
 ]
 ORDER = [1, 2] + [n for _, _, _, ns in PARTS for n in ns]
-assert sorted(ORDER) == list(range(1, 181))
+assert sorted(ORDER) == list(range(1, 243))
 PAGE = {old: i for i, old in enumerate(ORDER, 1)}
 PART = {n: label for label, _, _, ns in PARTS for n in ns}
 QUESTIONS = [
@@ -215,81 +239,240 @@ def sections(numbers):
     return ", ".join(str(a) if a == b else f"{a} à {b}" for a, b in ranges(numbers))
 
 
+TRAFFIC_LINKS = [
+    (60, "Flux et paquets", 189),
+    (224, "Fusion des mesures", 193),
+    (406, "HyperLogLog", 197),
+]
+
+
+# Les liens utilisent les identifiants stables, les numéros imprimés suivent PAGE.
+ROUTES = [
+    (
+        "I",
+        "III",
+        "Reprendre les bases",
+        "Commencez par lire 2x",
+        "comme « deux fois x ».",
+    ),
+    ("III", "VI", "Analyser des données", "Pourquoi deux modèles", "se trompent-ils ?"),
+    (
+        "V",
+        "IX",
+        "Lire un article d’IA",
+        "Testez votre lecture",
+        f"à la page {PAGE[151]}.",
+    ),
+]
+SHORTCUTS = [
+    (
+        "Expérimenter",
+        60,
+        191,
+        [
+            ("Projet autonome", 153),
+            ("Régression et collecte", 181),
+            ("SVM et noyaux", 185),
+            *((title, n) for _, title, n in TRAFFIC_LINKS),
+        ],
+    ),
+    (
+        "Démontrer",
+        206,
+        294,
+        [
+            ("Pertes", 201),
+            ("Bases et rang", 205),
+            ("Dérivées", 209),
+            ("Dualité", 213),
+            ("Lois", 217),
+            ("Test", 221),
+        ],
+    ),
+    (
+        "S’entraîner",
+        309,
+        434,
+        [
+            ("Test de lecture", 151),
+            ("Oral de prépa", 229),
+            ("Épreuve", 239),
+            ("Défis des Olympiades", 241),
+            ("Réponses", 61),
+            ("Sujets ENSI", 66),
+        ],
+    ),
+    (
+        "Consulter",
+        449,
+        535,
+        [
+            ("RAG", 225),
+            ("Signes", 231),
+            ("Index", 233),
+            ("Sources", 236),
+            ("Collection", 58),
+            ("AGILAB", 68),
+        ],
+    ),
+]
+VIDEO = "https://www.youtube.com/watch?v=ZkvyauNjBHM"
+
+
 def plan(p, line, erase):
+    """Séparer le choix d’un parcours, la table des parties et les accès directs."""
     for q in p.get_links():
         p.delete_link(q)
-    erase(p, (30, 46, 560, 790))
-    p.draw_rect((30, 46, 560, 790), color=None, fill=(1, 1, 1))
-    line(p, 60, 78, "Quel chemin prendre ?", 23, True)
-    line(
-        p,
-        60,
-        102,
-        "Choisissez une partie ou suivez l’un des trois parcours en bas de page.",
-        11,
+    erase(p, (30, 12, 560, 790))
+    p.draw_rect((30, 12, 560, 790), color=None, fill=(1, 1, 1))
+    ink = (0.08, 0.19, 0.30)
+    muted = (0.22, 0.32, 0.40)
+    teal = (0.0, 0.37, 0.40)
+    rule = (0.81, 0.86, 0.88)
+    accents = [teal, (0.14, 0.32, 0.56), (0.38, 0.26, 0.53)]
+
+    # Mesurer les caractères accentués avec la police effectivement imprimée.
+    normal, bold = pdf.Font(fontname="helv"), pdf.Font(fontname="hebo")
+
+    def fit(left, end, y, text, size, colour, strong=False):
+        font = bold if strong else normal
+        stop = left + font.text_length(text.replace("’", "'"), fontsize=size)
+        assert stop <= end, (text, stop, end)
+        line(p, left, y, text, size, strong, colour)
+        return stop
+
+    def right(x, y, text, size, colour=teal):
+        width = bold.text_length(text, fontsize=size)
+        line(p, x - width, y, text, size, True, colour)
+        return x - width
+
+    def link(box, target):
+        p.insert_link(
+            {
+                "kind": pdf.LINK_GOTO,
+                "from": pdf.Rect(box),
+                "page": target - 1,
+                "to": pdf.Point(0, 0),
+            }
+        )
+
+    def title(y, label):
+        edge = line(p, 60, y, label, 15, True)
+        p.draw_line((edge + 12, y - 4), (535, y - 4), color=rule, width=0.6)
+
+    line(p, 60, 30, "LIRE LES MATHÉMATIQUES DE L’IA", 8.5, True, teal)
+    right(535, 30, "SOMMAIRE", 8.5, muted)
+    line(p, 60, 58, "Trois parcours à votre rythme", 23, True)
+    groups = {label: ns for label, _, _, ns in PARTS}
+    for i, (first, last, label, one, two) in enumerate(ROUTES):
+        x = 60 + 162 * i
+        end = x + 151
+        accent = accents[i]
+        tint = tuple(0.93 + 0.07 * c for c in accent)
+        start = groups[first][0]
+        finish = groups[last][-1]
+        p.draw_rect((x, 71, end, 151), radius=0.08, fill=tint, color=None)
+        p.draw_line((x + 10, 72), (end - 10, 72), color=accent, width=2)
+        line(
+            p,
+            x + 10,
+            89,
+            f"{first} à {last}   ·   p. {PAGE[start]} à {PAGE[finish]}",
+            9.3,
+            True,
+            accent,
+        )
+        p.draw_line((end - 22, 85.5), (end - 11, 85.5), color=accent, width=1.2)
+        p.draw_polyline(
+            [(end - 15, 81.7), (end - 11, 85.5), (end - 15, 89.3)],
+            color=accent,
+            width=1.2,
+        )
+        fit(x + 10, end - 7, 109, label, 11.8, ink, True)
+        test = first == "V"
+        text_colour = accent if test else muted
+        fit(x + 10, end - 6, 127, one, 10.4, text_colour)
+        stop = fit(x + 10, end - 6, 140, two, 10.4, text_colour)
+        link((x, 71, end, 114 if test else 151), start)
+        if test:
+            p.draw_line((x + 10, 142.5), (stop, 142.5), color=accent, width=0.55)
+            link((x, 115, end, 151), 151)
+
+    title(177, "Le guide par partie")
+    for i, (label, name, detail, ns) in enumerate(PARTS):
+        y = 197 + 26.2 * i
+        if label == "Annexes":
+            line(p, 89, y, "Annexes   ·   " + name, 11.7, True, ink)
+        else:
+            line(p, 60, y, label, 10.5, True, teal)
+            line(p, 89, y, name, 11.7, True, ink)
+        fit(89, 449, y + 11.7, detail, 10, muted)
+        right(535, y, f"p. {PAGE[ns[0]]} à {PAGE[ns[-1]]}", 10.3)
+        link((59, y - 11, 449, y + 14.5), ns[0])
+        link((450, y - 11, 536, y + 14.5), ns[0])
+
+    title(599, "Accès directs")
+    for caption, x, end, entries in SHORTCUTS:
+        line(p, x, 617, caption.upper(), 9.2, True, teal)
+        p.draw_line((x, 623), (end, 623), color=rule, width=0.8)
+        for i, (text, target) in enumerate(entries):
+            y = 638 + 17.5 * i
+            width = bold.text_length(str(PAGE[target]), fontsize=10.1)
+            fit(x, end - width - 8, y, text, 10.1, ink)
+            right(end, y, str(PAGE[target]), 10.1)
+            link((x - 1, y - 12, end + 1, y + 5), target)
+
+    p.draw_rect((60, 738, 535, 762), color=None, fill=(0.93, 0.96, 0.965), radius=0.16)
+    line(p, 69, 753.5, "Corrigés", 10, True, teal)
+    fit(118, 332, 753.5, "Cliquez sur le code de la question dans le titre.", 9.6, ink)
+    p.draw_line((425, 743), (425, 757), color=rule, width=0.8)
+    for x, end, code, n in [(339, 414, "Q1 à Q9", 61), (436, 526, "Q10 à Q21", 62)]:
+        line(p, x, 753.5, code, 9.5, True, teal)
+        right(end, 753.5, f"p. {PAGE[n]}", 9.5)
+        link((x - 4, 738, end + 4, 762), n)
+    p.draw_circle((67, 778), 6.5, color=None, fill=teal)
+    p.draw_polyline(
+        [(65.5, 774.8), (70.5, 778), (65.5, 781.2)],
+        closePath=True,
+        color=None,
+        fill=(1, 1, 1),
     )
-    for i, (label, title, detail, ns) in enumerate(PARTS):
-        y = 131 + i * 43
-        line(p, 60, y, label + "   " + title, 13, True, target=ns[0])
-        line(p, 451, y, f"p. {PAGE[ns[0]]} à {PAGE[ns[-1]]}", 10, True, target=ns[0])
-        line(p, 60, y + 16, detail, 10.6)
-    line(p, 60, 614, "Trois parcours à votre rythme", 16, True)
-    for i, (label, goal, n) in enumerate(
-        [
-            (
-                "Reprendre les bases",
-                "I à III. Commencez par lire 2x comme deux fois x.",
-                3,
-            ),
-            (
-                "Analyser des données",
-                "III à VI. Pourquoi deux modèles se trompent-ils ?",
-                30,
-            ),
-            ("Lire un article d’IA", "V à IX. Testez votre lecture à la page 153.", 44),
-        ]
-    ):
-        y = 639 + 22 * i
-        line(p, 60, y, label, 11, True, target=n)
-        line(p, 212, y, goal, 10.6)
-    line(
-        p,
-        60,
-        710,
-        "Avant de commencer, calculez le carré de 3 et la moyenne de 2 et 6. Vous obtenez 9 et 4.",
-        10.6,
+    edge = line(
+        p, 80, 781.5, "Vidéo de Céline De Luca sur l’apprentissage", 10.2, True, teal
     )
-    line(
-        p,
-        60,
-        727,
-        "Sur papier, prédisez le résultat. Puis vérifiez-le dans l’atelier avant de lire la correction.",
-        10.6,
+    p.insert_link(
+        {"kind": pdf.LINK_URI, "from": pdf.Rect(59, 768, edge + 3, 788), "uri": VIDEO}
     )
-    line(
-        p,
-        60,
-        744,
-        "Cliquez sur le code Q1 à Q21 du titre pour ouvrir le corrigé, page 171 ou 172.",
-        10.6,
-    )
-    line(
-        p,
-        60,
-        759,
-        "Vidéo de Céline De Luca sur l’apprentissage",
-        9,
-        True,
-        target="https://www.youtube.com/watch?v=ZkvyauNjBHM",
-    )
-    for x, label, n in [
-        (60, "Projet", 153),
-        (140, "Réponses", 61),
-        (238, "Collection", 58),
-        (334, "AGILAB", 68),
-        (427, "ENSI", 66),
-    ]:
-        line(p, x, 772, f"{label} · {PAGE[n]}", 10, True, target=n)
+
+
+def validate_plan(p):
+    """Contrôler le sommaire après la remise en ordre des feuillets."""
+    links = p.get_links()
+    for i, link in enumerate(links):
+        rect = link["from"]
+        assert p.rect.contains(rect) and not rect.is_empty
+        assert not any(rect.intersects(q["from"]) for q in links[:i]), link
+
+    def destination(text, source, clip=None):
+        hits = p.search_for(text.replace("’", "'"), clip=clip)
+        assert len(hits) == 1, text
+        pos = (hits[0].tl + hits[0].br) * 0.5
+        (link,) = [q for q in links if pos in q["from"]]
+        assert link.get("page") == PAGE[source] - 1, (text, link)
+        return link["from"]
+
+    groups = {label: ns[0] for label, _, _, ns in PARTS}
+    for first, _, label, _, _ in ROUTES:
+        destination(label, groups[first])
+    destination("Testez votre lecture", 151)
+    for _, x, end, entries in SHORTCUTS:
+        for text, source in entries:
+            # Restreindre la recherche à la colonne. « Test » apparaît dans deux colonnes.
+            box = destination(text, source, clip=pdf.Rect(x - 1, 625, end + 1, 735))
+            assert p.get_textbox(box).strip().endswith(str(PAGE[source])), text
+    for code, source in [("Q1 à Q9", 61), ("Q10 à Q21", 62)]:
+        destination(code, source)
+    assert [q["uri"] for q in links if q["kind"] == pdf.LINK_URI] == [VIDEO]
 
 
 def workshops(p, line):
@@ -309,11 +492,21 @@ def workshops(p, line):
             (151, "Lire un article", "Interpréter une figure de calibration."),
             (145, "Se tester", "Défendre une décision sans aide."),
             (153, "Projet autonome", "Choisir un modèle et le tester sur une année."),
+            (181, "Régression", "Rejouer les mesures avec et sans la pointe."),
+            (185, "SVM", "Déplacer le plan et retrouver le cercle."),
         ]
     ):
-        y = 580 + 15 * i
+        y = 576 + 11.6 * i
         line(p, 65, y, f"{PAGE[n]}   {title}", 10, True, target=n)
         line(p, 220, y, detail, 10.3)
+    for x, label, n in [
+        (65, "Démonstrations", 201),
+        (220, "Consultation RAG", 225),
+        (399, "Olympiades", 241),
+    ]:
+        line(p, x, 750, f"{PAGE[n]}   {label}", 10, True, target=n)
+    for x, label, n in TRAFFIC_LINKS:
+        line(p, max(65, x), 766, f"{PAGE[n]}   {label}", 10, True, target=n)
 
 
 def outline(toc):
@@ -419,7 +612,7 @@ def remap_text(p, n):
         p.insert_text(pos, text, fontname=font, fontsize=size, color=color)
 
 
-def arrange(d, toc, line):
+def arrange(d, toc, line, *, draw_header):
     saved = {}
     for n, p in enumerate(d, 1):
         saved[n] = p.get_links()
@@ -437,6 +630,8 @@ def arrange(d, toc, line):
     d.set_toc(outline(toc), collapse=1)
     for i, p in enumerate(d, 1):
         n = ORDER[i - 1]
+        # Le numéro imprimé est connu. Les liens restent à restaurer après le tracé.
+        draw_header(p, i, n, saved[n])
         for q in saved[n]:
             if q["kind"] == pdf.LINK_GOTO:
                 q["page"] = PAGE[q["page"] + 1] - 1

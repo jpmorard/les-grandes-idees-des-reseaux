@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="titre description">
+<title id="titre">Combiner deux sites et choisir la taille du résumé</title>
+<desc id="description">Le maximum par case vaut 3, 4, 1, 2. À six bits par case, quadrupler la mémoire divise l'erreur type par deux.</desc>
+<rect x="0" y="0" width="1000" height="360" fill="#f7fafb"/>
+<text x="23" y="40" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#123149">Union de deux résumés</text>
+<text x="535" y="40" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#123149">Erreur type relative indicative</text>
+<path d="M 497 18 V 341" stroke="#ccdae0" stroke-width="3" fill="none"/>
+<text x="23" y="108" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">Site A</text>
+<rect x="136" y="73" width="70" height="53" fill="#e6edf2"/>
+<text x="163" y="109" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#123149">0</text>
+<rect x="220" y="73" width="70" height="53" fill="#006e71"/>
+<text x="247" y="109" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#ffffff">4</text>
+<rect x="304" y="73" width="70" height="53" fill="#006e71"/>
+<text x="331" y="109" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#ffffff">1</text>
+<rect x="388" y="73" width="70" height="53" fill="#e6edf2"/>
+<text x="415" y="109" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#123149">0</text>
+<text x="23" y="183" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">Site B</text>
+<rect x="136" y="148" width="70" height="53" fill="#b64823"/>
+<text x="163" y="184" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#ffffff">3</text>
+<rect x="220" y="148" width="70" height="53" fill="#e6edf2"/>
+<text x="247" y="184" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#123149">1</text>
+<rect x="304" y="148" width="70" height="53" fill="#e6edf2"/>
+<text x="331" y="184" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#123149">0</text>
+<rect x="388" y="148" width="70" height="53" fill="#b64823"/>
+<text x="415" y="184" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#ffffff">2</text>
+<text x="23" y="258" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">Union</text>
+<rect x="136" y="223" width="70" height="53" fill="#123149"/>
+<text x="163" y="259" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#ffffff">3</text>
+<rect x="220" y="223" width="70" height="53" fill="#123149"/>
+<text x="247" y="259" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#ffffff">4</text>
+<rect x="304" y="223" width="70" height="53" fill="#123149"/>
+<text x="331" y="259" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#ffffff">1</text>
+<rect x="388" y="223" width="70" height="53" fill="#123149"/>
+<text x="415" y="259" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#ffffff">2</text>
+<text x="21" y="332" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#486275">Chaque case retient le plus grand rang.</text>
+<text x="536" y="91" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#123149">1 024 registres</text>
+<rect x="535" y="108" width="332" height="41" fill="#006e71"/>
+<text x="880" y="136" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#006e71">3,25 %</text>
+<text x="536" y="202" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#123149">4 096 registres</text>
+<rect x="535" y="219" width="166" height="41" fill="#006e71"/>
+<text x="714" y="247" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#006e71">1,625 %</text>
+<text x="536" y="332" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#486275">Mémoire multipliée par quatre.</text>
+</svg>

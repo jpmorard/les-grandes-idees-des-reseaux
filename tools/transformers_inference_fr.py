@@ -1,4 +1,4 @@
-"""Composition de la partie VIII du guide de mathématiques de l'IA."""
+"""Composition des chapitres illustrés du guide de mathématiques de l’IA."""
 
 import re
 import pymupdf as pdf
@@ -36,11 +36,31 @@ FIGURES = [
 FILES = [name for _, name in FIGURES] + [name for _, _, name in ATELIERS]
 
 
+EXPONENT = re.compile(r"<sup>([a-zA-Z0-9]+)</sup>")
+
+
+def typeset(line, page, x, y, text, size, bold=False):
+    """Conserver les exposants des formules Markdown dans la version PDF."""
+    if "<sup>" not in text:
+        line(page, x, y, text, size, bold)
+        return
+    font = pdf.Font(fontname="hebo" if bold else "helv")
+    text = text.replace("’", "'").replace("–", "-").replace("—", "-")
+    for i, part in enumerate(EXPONENT.split(text)):
+        if part:
+            raised = i % 2
+            em = size * 0.72 if raised else size
+            line(page, x, y - 0.4 * size * raised, part, em, bold)
+            # Mesurer les glyphes rendus, même après un accent ou le signe ×.
+            x += font.text_length(part, fontsize=em) + 0.35
+
+
 def lines_of(text):
     row = ""
     for word in text.split():
         trial = (row + " " + word).strip()
-        if pdf.get_text_length(trial.replace("’", "'"), fontsize=11.5) > 450:
+        visible = EXPONENT.sub(r"\1", trial).replace("’", "'")
+        if pdf.get_text_length(visible, fontsize=11.5) > 450:
             yield row
             row = word
         else:
@@ -49,28 +69,41 @@ def lines_of(text):
 
 
 def render(d, books, line, web):
-    assert len(d) == 160
-    for _ in range(20):
+    return render_chapters(
+        d, books, line, web, TITLE, CHAPTERS, ATELIERS, FIGURES, "20261215"
+    )
+
+
+def render_chapters(
+    d, books, line, web, title_part, chapters, labs, figures, date, height=150
+):
+    """Composer les chapitres illustrés et joindre les fichiers de leurs ateliers."""
+    first = chapters[0][0]
+    last = max(end for _, end, _ in labs)
+    assert len(d) == first - 1
+    for _ in range(first, last + 1):
         d.new_page(width=d[0].rect.width, height=d[0].rect.height)
-    for name in FILES:
+    for name in [name for _, name in figures] + [name for _, _, name in labs]:
         ref = d.embfile_add(name, (books / name).read_bytes(), desc=name)
         for key in ("CreationDate", "ModDate"):
-            d.xref_set_key(ref, "Params/" + key, "(D:20261215)")
-    outline = [[1, TITLE, 161]]
-    for i, (start, label, source) in enumerate(CHAPTERS):
+            d.xref_set_key(ref, "Params/" + key, f"(D:{date})")
+    outline = [[1, title_part, first]]
+    for i, (start, label, source) in enumerate(chapters):
         outline.append([2, label, start])
-        pages = (books / source).read_text().strip().split("\n\n")
-        assert start + len(pages) == (CHAPTERS[i + 1][0] if i < 3 else 181)
+        pages = re.split(r"\n\n(?=# )", (books / source).read_text().strip())
+        assert start + len(pages) == (
+            chapters[i + 1][0] if i + 1 < len(chapters) else last + 1
+        )
         for n, body in enumerate(pages, start):
             p = d[n - 1]
-            title, *content = body.splitlines()
+            title, *content = (row for row in body.splitlines() if row.strip())
             title = title.removeprefix("# ")
             outline.append([3, title, n])
             line(
                 p,
                 60,
                 46,
-                f"VIII   /   {label.upper()}",
+                f"{title_part.split()[0]}   /   {label.upper()}",
                 10,
                 True,
                 color=(0, 0.39, 0.39),
@@ -88,13 +121,15 @@ def render(d, books, line, web):
             for row in content:
                 if row.startswith("!["):
                     name = row.split("](")[1][:-1]
-                    assert [n, name] in FIGURES
+                    assert [n, name] in figures
                     with (
                         pdf.open(books / name) as svg,
                         pdf.open(stream=svg.convert_to_pdf(), filetype="pdf") as src,
                     ):
-                        p.show_pdf_page(pdf.Rect(60, y - 8, 535, y + 142), src, 0)
-                    y += 164
+                        p.show_pdf_page(
+                            pdf.Rect(60, y - 8, 535, y - 8 + height), src, 0
+                        )
+                    y += height + 14
                 elif row.startswith("["):
                     match = re.fullmatch(r"\[(.+)\]\((https://.+)\)", row)
                     line(p, 60, foot, match[1], 9, True, target=match[2])
@@ -106,7 +141,7 @@ def render(d, books, line, web):
                     p.draw_rect(
                         (60, y - 13, 534, y + 8), color=None, fill=(0.9, 0.96, 0.96)
                     )
-                    line(p, 69, y + 1, row[2:], 11, True)
+                    typeset(line, p, 69, y + 1, row[2:], 11, True)
                     y += 30
                 else:
                     answer = row.startswith("**Corrigé.**")
@@ -118,11 +153,11 @@ def render(d, books, line, web):
                             fill=(0.94, 0.97, 0.99),
                         )
                     for part in rows:
-                        line(p, 69 if answer else 60, y, part, 11.5)
+                        typeset(line, p, 69 if answer else 60, y, part, 11.5)
                         y += 17
                     y += 9
             assert y <= 737 and foot <= 765, (n, y, foot)
-            for lo, hi, name in ATELIERS:
+            for lo, hi, name in labs:
                 if lo <= n <= hi:
                     script = name.endswith(".py")
                     line(

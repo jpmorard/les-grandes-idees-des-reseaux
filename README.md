@@ -39,10 +39,13 @@ observer, chercher une idée, expérimenter, puis relier ce que l'on a compris.
 Quelques lectures de mathématiques et de réseaux accompagnent ce chemin.
 
 Le [guide de mathématiques et ses ateliers](livres/README.md#guide-de-mathématiques-et-ateliers)
-propose trois parcours, quatre scripts Python et cinq notebooks supplémentaires pour
-passer du calcul sur papier à la lecture critique d’un article d’IA.
+propose trois parcours, cinq scripts Python et vingt notebooks. Deux expériences permettent
+de [tester une régression en pointe et de visualiser la séparation par un SVM](livres/README.md#deux-modèles-à-lépreuve).
+Trois autres ateliers apprennent à [échantillonner le trafic, fusionner des mesures et compter les flux distincts](livres/README.md#mesurer-le-trafic).
+Sept notebooks relient ensuite [les preuves aux calculs](livres/README.md#du-calcul-à-la-preuve).
+Pour [s’entraîner à argumenter](livres/README.md#consultation-et-entraînement), choisissez une question d’oral ou l’un des deux défis inspirés des Olympiades.
 
-Le [parcours AGILAB du guide](livres/README.md#parcours-agilab) réunit 66 exercices en français. [Télécharger la banque Learning & Assessment](livres/parcours_agilab_mathematiques_ia_fr.json).
+Le [parcours AGILAB du guide](livres/README.md#parcours-agilab) réunit 105 exercices en français. [Télécharger la banque Learning & Assessment](livres/parcours_agilab_mathematiques_ia_fr.json).
 
 Le [cahier de travaux pratiques](travaux_pratiques_reseaux_fr.md) rassemble
 les laboratoires L00 à L28. Les quatre collections ci-dessous apportent

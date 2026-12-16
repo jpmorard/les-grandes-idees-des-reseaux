@@ -131,10 +131,10 @@
     {
       "pdf": "IA_pour_les_reseaux_De_la_question_a_la_solution_fr.pdf",
       "pages": 224,
-      "bytes": 4382683,
-      "sha256": "214392778efd4533f08330992354ff849e6240ef0bfa20e9ae987ca3ea284355",
+      "bytes": 4383866,
+      "sha256": "2840fbe32a4342b5d70db2f9da3c756a60f5491185e5afd905a6a36860e70ea3",
       "source_sha256": "e0810b81439a248afce977484cc8e211bc67c4c2e528444d09a43e10afe9e731",
-      "relative_pdf_links": 26,
+      "relative_pdf_links": 28,
       "embedded_files": 0,
       "title": "IA pour les réseaux — De la question à la solution",
       "public": "Pratique de l’intelligence artificielle",
@@ -166,7 +166,7 @@
         "base_commit": "549c4360831b0a418ff6034a90c347b3f0267913",
         "base_pdf_sha256": "fcedcd82d00a4294b93f8a93f803cf86efbba5a76948199ad12401dcd3ea7cc9",
         "generator": "tools/assembler_guide_mathematiques_ia_fr.py",
-        "generator_sha256": "b25cec47200fede380f453316bada7db7e8057425553fadb427c7764567c431e"
+        "generator_sha256": "f8a2fa73d1445398a1dc7d49fa1488a555fd98f275f61345da6eff2bbfce5fd4"
       }
     },
     {
@@ -191,24 +191,24 @@
     },
     {
       "pdf": "Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf",
-      "pages": 180,
-      "bytes": 3082680,
-      "sha256": "f757b63dbc7494f456c60803adfcd073859cd74f364bbeb42df6b1dc1d56c98c",
+      "pages": 242,
+      "bytes": 3906955,
+      "sha256": "da896c305b315dc9d05d9916504e78d7e891be6ccfab3c3d3b8d3e4c3b9b67ee",
       "source_sha256": "4add291a7556142c35c94052d7a375b3184192e6585329f35fb55153597c9a73",
       "relative_pdf_links": 18,
-      "embedded_files": 48,
+      "embedded_files": 87,
       "title": "Lire les mathématiques de l’IA",
       "public": "Reprendre les mathématiques et lire des articles",
       "preview": {
         "path": "couvertures/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr_apercu_premiere_page_fr.png",
-        "sha256": "7dceb4cbdd1a28f5804ee6d07749572e2b5fc0bb1c172e498e1b39b623476e4f",
-        "bytes": 104258,
+        "sha256": "4769fe3774127d20703bc229b556eac8c915833932b4b2369a8fb56f816d7fbe",
+        "bytes": 104719,
         "width": 745,
         "height": 1053,
         "pdf_page": 1,
         "role": "premiere_page"
       },
-      "edition": "2.0",
+      "edition": "2.3",
       "supplement": {
         "page": 69,
         "base_commit": "1b8fc111554e56c795558f65d2a53633103e6bb3",
@@ -465,7 +465,7 @@
         "base_commit": "549c4360831b0a418ff6034a90c347b3f0267913",
         "base_pdf_sha256": "68f6cf1285e13c91f2032893444fe6d26017818e0a064869bfa5b62851e6f8e0",
         "generator": "tools/assembler_guide_mathematiques_ia_fr.py",
-        "generator_sha256": "b25cec47200fede380f453316bada7db7e8057425553fadb427c7764567c431e"
+        "generator_sha256": "f8a2fa73d1445398a1dc7d49fa1488a555fd98f275f61345da6eff2bbfce5fd4"
       },
       "figures_svg": [
         {
@@ -637,6 +637,141 @@
           "page": 169,
           "path": "scores_validation_mauna_loa_fr.svg",
           "sha256": "d5596a3a93393f27ca71e2f7fd6243e5f022a54fa184157e145da9b2a6d3dcfb"
+        },
+        {
+          "page": 171,
+          "path": "regression_droite_heures_creuses_fr.svg",
+          "sha256": "05dcab2e93214a62fef01ab2880235165abacc5436d7254f78ee3813bbb92aba"
+        },
+        {
+          "page": 172,
+          "path": "regression_mesure_influente_fr.svg",
+          "sha256": "6410223089e2cf2c9cb9f0c80b66b34707293598e3fda7f8697fcfc5c8daea33"
+        },
+        {
+          "page": 173,
+          "path": "regression_previsions_en_pointe_fr.svg",
+          "sha256": "47ed5ffa6971127449ba3bec749a907687232a196d5963224c4701ea003e84b0"
+        },
+        {
+          "page": 174,
+          "path": "regression_erreurs_par_regime_fr.svg",
+          "sha256": "aca3f808cca4e2949e98becbbd5224a88d3361cfda12f40425c6b733e505130d"
+        },
+        {
+          "page": 175,
+          "path": "svm_anneaux_non_separables_fr.svg",
+          "sha256": "c9dbc4aaa43f52943fa810f040293d3e2b8297f31184b11bcc0860a37386b778"
+        },
+        {
+          "page": 176,
+          "path": "svm_plan_troisieme_dimension_fr.svg",
+          "sha256": "751e0ef83b169429417d6ff6dce96ff4f50ee2ddc001ae21d914490145e88cc6"
+        },
+        {
+          "page": 177,
+          "path": "svm_marge_et_cercle_fr.svg",
+          "sha256": "d583d8bd64ac68fb236ac355518f3f9c81ab9ea34962da04eb3fe75cc19653e8"
+        },
+        {
+          "page": 178,
+          "path": "svm_produit_scalaire_noyau_fr.svg",
+          "sha256": "3c075e6e7462fc37194924eec44ceed425e4491b5da8ad62c8e79febc18274d0"
+        },
+        {
+          "page": 179,
+          "path": "flux_deux_populations_fr.svg",
+          "sha256": "90caf605e6b6e8c112af86019acb0ef0a0f46e898e4a0592042ed037f39577bd"
+        },
+        {
+          "page": 180,
+          "path": "flux_chance_de_detection_fr.svg",
+          "sha256": "a3043b65002543849ecf6b9415581c584cc331d83fa164b8cb6ea89da7b2e11a"
+        },
+        {
+          "page": 181,
+          "path": "flux_deux_scores_fr.svg",
+          "sha256": "f1423662f78eeaf853d03b4d33b4e58527f80ba420bcf14de631710f298208e0"
+        },
+        {
+          "page": 182,
+          "path": "flux_fuite_entre_lots_fr.svg",
+          "sha256": "c06bcf2ea45fa781ab8e916fbba200c4aea3e1dc35230b259cf61b55322b92b2"
+        },
+        {
+          "page": 183,
+          "path": "fusion_sondes_en_serie_fr.svg",
+          "sha256": "c5c09858fd57764ad83f7c590091b11c09c2a456076b617c0dc840dfffa8a62b"
+        },
+        {
+          "page": 184,
+          "path": "fusion_variance_minimale_fr.svg",
+          "sha256": "0ec19652773a3ea7d79255cacd0636177cb79ca140aab23b7b8478111be2d5bf"
+        },
+        {
+          "page": 185,
+          "path": "fusion_biais_et_precision_fr.svg",
+          "sha256": "4a7d5b3601df3d8a656b816c5765cd5a0b52eb0df6e85b02c2380050c9e4af29"
+        },
+        {
+          "page": 186,
+          "path": "fusion_branchement_et_laplacien_fr.svg",
+          "sha256": "face795b6c50098e96fb7430f133072a49af7e724aa367f4ade45b2d43edf80d"
+        },
+        {
+          "page": 187,
+          "path": "hyperloglog_zeros_initiaux_fr.svg",
+          "sha256": "babfa00268dd2f4f42286a925c9f6fde8850d0a18b389512934f693a7cc58f80"
+        },
+        {
+          "page": 188,
+          "path": "hyperloglog_registres_fr.svg",
+          "sha256": "178bd8551cfd92867b4a47876727fa9fe2e111c3ea3cfe9916c469860543bdf4"
+        },
+        {
+          "page": 189,
+          "path": "hyperloglog_estimation_fr.svg",
+          "sha256": "2ec872718e3eab31e176b5ce35aca81f2713e4be3122a94b354b04cecd933251"
+        },
+        {
+          "page": 190,
+          "path": "hyperloglog_union_et_memoire_fr.svg",
+          "sha256": "d6ffddaa9d7e39af32df9c0fc3ada758ad249b4198bfc9f6d34a794311e8f2c7"
+        },
+        {
+          "page": 191,
+          "path": "delai_ou_alerte_fr.svg",
+          "sha256": "7ccd5b5f9e00221393abe539f85d32060a56e5f473694d9262c69227afd0c24c"
+        },
+        {
+          "page": 195,
+          "path": "deux_bases_un_vecteur_fr.svg",
+          "sha256": "c3a5ee773f56a106406585ea0d4fefc66a87f11644379c7c1e0dc61b20f9907d"
+        },
+        {
+          "page": 199,
+          "path": "jacobienne_deux_sorties_fr.svg",
+          "sha256": "56e04211bf736479f493c03f31effaab4ada490c06ddac114d05f7cd42eb4506"
+        },
+        {
+          "page": 203,
+          "path": "minimum_et_borne_duale_fr.svg",
+          "sha256": "262d51a905cddb371af66d115a133a4b318e1fc6f31116c05381a39d568897d0"
+        },
+        {
+          "page": 207,
+          "path": "comptages_et_loi_binomiale_fr.svg",
+          "sha256": "374fa28a6a7dcbc48b3fae05a28cacfc7b531dab348f7547b464cc02ad0eb6e2"
+        },
+        {
+          "page": 211,
+          "path": "dispersion_et_erreur_en_test_fr.svg",
+          "sha256": "b217d45a7701457830e543f78370ecea5518666d00432c10e04a6aad307cb148"
+        },
+        {
+          "page": 215,
+          "path": "consultation_question_sources_reponse_fr.svg",
+          "sha256": "bbdfad57a020ea9c9aa3799fec2ea37ba629189a9cf56657d6ba4ef33502d127"
         }
       ],
       "projet_autonome": {
@@ -713,11 +848,252 @@
           }
         ],
         "generator": "transformers_inference_fr.py",
-        "generator_sha256": "1b925641adbd256d83581480565477d06d035ae8f0567585df0cd864f53d69a3"
+        "generator_sha256": "f74decbe77193fc74197be653c62c31f9c92da766629536679e28ae81387294e"
       },
+      "prerequis": {
+        "apercu": {
+          "page": 171,
+          "path": "prerequis_chapitres_mathematiques_ia_fr_apercu_regression.png",
+          "sha256": "6866547d1274910e830aa550a4ca7112d7292ca6ebfbb4f213af93dbad9de4d1"
+        },
+        "pages": 214,
+        "liens": 511,
+        "path": "prerequis_chapitres_mathematiques_ia_fr.csv",
+        "sha256": "21c8fb4d0309ba10b716d3bb531ede5c62302c0ac2c796534731c679e4a93fd1",
+        "generator": "prerequis_chapitres_mathematiques_ia_fr.py",
+        "generator_sha256": "d15f8ac2790de88a82f94335712ade396d9ff424e624e309dbc1f8b887346305"
+      },
+      "reperes_et_epreuves": {
+        "pages": [
+          219,
+          232
+        ],
+        "generator": "preuves_et_reperes_mathematiques_ia_fr.py",
+        "generator_sha256": "f5b5eaf671c54d547a6da04c3b3e3b6d17878d8f162a1647ac6cbd15fd95b7aa",
+        "sources": [
+          {
+            "path": "index_symboles_et_references_mathematiques_ia_fr.json",
+            "sha256": "6e559f19d2fd15aa84993a66cba97ddca80d38cd80512b222ec70c9ea2acb739"
+          },
+          {
+            "path": "oraux_epreuves_et_olympiades_mathematiques_ia_fr.md",
+            "sha256": "a46d79a936d0bed9ad043e65f493dbe780d61e889dc2bd226600b77df7ebf642"
+          }
+        ]
+      },
+      "experiences_regression_svm": [
+        {
+          "title": "Régression linéaire et qualité des données",
+          "pages": [
+            171,
+            174
+          ],
+          "sources": [
+            {
+              "path": "regression_lineaire_qualite_echantillon_fr.md",
+              "sha256": "4f8f40480513980430814ef937ae75273804991e1adea5bce730243145cf8bea"
+            },
+            {
+              "path": "tp_regression_lineaire_qualite_echantillon_fr.ipynb",
+              "sha256": "6574e2e3de4f4b18bc0e13dc8974355013189dd5d93d9255f66d465edc58ae9a"
+            }
+          ]
+        },
+        {
+          "title": "SVM et astuce du noyau",
+          "pages": [
+            175,
+            178
+          ],
+          "sources": [
+            {
+              "path": "svm_dimension_et_astuce_du_noyau_fr.md",
+              "sha256": "59e9cf778a90aa7e099099452ab5bcf9a53c0b1494d90d5da2f1b2813945c0c3"
+            },
+            {
+              "path": "tp_svm_dimension_et_astuce_du_noyau_fr.ipynb",
+              "sha256": "e83c5ca74954cb8d43c428a5cf900501dce27ad755ac7449ecf166c76cb6a4fe"
+            }
+          ]
+        }
+      ],
+      "experiences_mesure_du_trafic": [
+        {
+          "title": "Échantillonner le trafic",
+          "pages": [
+            179,
+            182
+          ],
+          "sources": [
+            {
+              "path": "echantillonnage_des_flux_et_des_paquets_fr.md",
+              "sha256": "d9f833acd4c3c1545e2ff7146c7ecd952a4ae9b9fbc671be99e1a736fd2aa66a"
+            },
+            {
+              "path": "tp_echantillonnage_des_flux_et_des_paquets_fr.ipynb",
+              "sha256": "00af34aab3a8533cf3f0fefd5ab2d128f011f58ae582d3d763d688e1c84c746a"
+            }
+          ]
+        },
+        {
+          "title": "Fusionner des mesures",
+          "pages": [
+            183,
+            186
+          ],
+          "sources": [
+            {
+              "path": "fusion_de_mesures_et_incertitude_fr.md",
+              "sha256": "2eb0d2952fc5376ec152d6bedcda55dd6b6adba387bd1c6fba99d4ec7d8bcfa8"
+            },
+            {
+              "path": "tp_fusion_de_mesures_et_incertitude_fr.ipynb",
+              "sha256": "5543b53fb29b8ae190be4488f0df7a37f6fddea6fbc2f640fb4951e597128764"
+            }
+          ]
+        },
+        {
+          "title": "Compter avec HyperLogLog",
+          "pages": [
+            187,
+            190
+          ],
+          "sources": [
+            {
+              "path": "hyperloglog_compter_les_flux_distincts_fr.md",
+              "sha256": "0d4d966076b5d0eada744d8c03222900867022d4ed951e0a29fce8b4e3b6f672"
+            },
+            {
+              "path": "tp_hyperloglog_compter_les_flux_distincts_fr.ipynb",
+              "sha256": "b650fadb3d2df6801bc6367493f1372c0cb737e6a16f9547da7d411108456627"
+            }
+          ]
+        }
+      ],
+      "demonstrations_et_consultation": [
+        {
+          "title": "Vraisemblance et fonctions de perte",
+          "pages": [
+            191,
+            194
+          ],
+          "sources": [
+            {
+              "path": "vraisemblance_et_choix_de_la_perte_fr.md",
+              "sha256": "aa05f5cd3fee012ba0b94a6909a7c070f256286c3567d5ba08aa69c8885c8130"
+            },
+            {
+              "path": "tp_vraisemblance_et_choix_de_la_perte_fr.ipynb",
+              "sha256": "ff53e7bd209d50445ec47280b205bc8b6bb08037fb1fed6bc38c871fb1b7bc06"
+            }
+          ]
+        },
+        {
+          "title": "Bases, rang et stabilité",
+          "pages": [
+            195,
+            198
+          ],
+          "sources": [
+            {
+              "path": "bases_rang_et_stabilite_numerique_fr.md",
+              "sha256": "9978c1f4abeea531c6e2237339f4fae30ebd35f187ee997f57d03633ba561617"
+            },
+            {
+              "path": "tp_bases_rang_et_stabilite_numerique_fr.ipynb",
+              "sha256": "6c77b19bb2e3c2782a6d217b276459b2b49698f6c6fc41c3bb16aac9dfa10987"
+            }
+          ]
+        },
+        {
+          "title": "Différentiation à plusieurs variables",
+          "pages": [
+            199,
+            202
+          ],
+          "sources": [
+            {
+              "path": "jacobienne_hessienne_et_retropropagation_fr.md",
+              "sha256": "dfe7799715c63401697f20af875981c05284b98ba27909514c8a61831560da6d"
+            },
+            {
+              "path": "tp_jacobienne_hessienne_et_retropropagation_fr.ipynb",
+              "sha256": "3f9131a640a1b6e0ed0e5935513763cb1b71bf361f802caf3c3669d85a211072"
+            }
+          ]
+        },
+        {
+          "title": "Optimisation et dualité",
+          "pages": [
+            203,
+            206
+          ],
+          "sources": [
+            {
+              "path": "convexite_dualite_et_gradient_stochastique_fr.md",
+              "sha256": "4e809e6912e5728d47eef86f53145e3d9eca0bbf88b97c3dac780d810bc2f147"
+            },
+            {
+              "path": "tp_convexite_dualite_et_gradient_stochastique_fr.ipynb",
+              "sha256": "9e55d84db6a9059803648c8ec2c765992b17c22122c8e1a9e15d6dc6dac7a174"
+            }
+          ]
+        },
+        {
+          "title": "Probabilités et information",
+          "pages": [
+            207,
+            210
+          ],
+          "sources": [
+            {
+              "path": "lois_bayes_et_information_mutuelle_fr.md",
+              "sha256": "4f2f4dfeda34dba18959179dd9437c67b4d2eae14e534ea48c8d1ee8ce806285"
+            },
+            {
+              "path": "tp_lois_bayes_et_information_mutuelle_fr.ipynb",
+              "sha256": "464c6fe266ddb58c222a6e9e5220dba82919b1c623f28daa4cc789e68d1b8e86"
+            }
+          ]
+        },
+        {
+          "title": "Généraliser hors de l’échantillon",
+          "pages": [
+            211,
+            214
+          ],
+          "sources": [
+            {
+              "path": "generalisation_et_validation_independante_fr.md",
+              "sha256": "1c768eb8c32c56a062231720e493f0e7f0e39ab374e13842aa9efec8b54284b4"
+            },
+            {
+              "path": "tp_generalisation_et_validation_independante_fr.ipynb",
+              "sha256": "436e518a465d66ceac5b8c94adc0b06fd49a8a3914bb23194f10e089b45cd353"
+            }
+          ]
+        },
+        {
+          "title": "Consulter le guide avec le RAG",
+          "pages": [
+            215,
+            218
+          ],
+          "sources": [
+            {
+              "path": "consultation_du_guide_par_rag_fr.md",
+              "sha256": "3374f7af17f85e89fb72972796b78708df555f8dfbcb4f0fe0cc75daa824eb65"
+            },
+            {
+              "path": "tp_consultation_du_guide_par_rag_fr.ipynb",
+              "sha256": "50cae5ec99dfdaa054efe15cab77866da105b062c10b299204e7facd23943b0f"
+            }
+          ]
+        }
+      ],
       "architecture": {
         "generator": "architecture_guide_ia_fr.py",
-        "sha256": "3232be46c09a265aadd52448bc5f6317bd55e63080e3d12a2dad967dca32016e",
+        "sha256": "34e6233ee2e44a49168d3e7b01e56a89626afc9699a3698e4b814706de2f16cf",
         "parts": [
           {
             "title": "I   Retrouver les fondamentaux",
@@ -786,25 +1162,53 @@
             "title": "X   Démontrer sa compréhension",
             "pages": [
               155,
-              166
+              170
+            ]
+          },
+          {
+            "title": "XI   Mettre deux modèles à l’épreuve",
+            "pages": [
+              171,
+              178
+            ]
+          },
+          {
+            "title": "XII   Mesurer le trafic",
+            "pages": [
+              179,
+              190
+            ]
+          },
+          {
+            "title": "XIII   Relier les modèles par la preuve",
+            "pages": [
+              191,
+              214
+            ]
+          },
+          {
+            "title": "XIV   Consultation et mise à l’épreuve",
+            "pages": [
+              215,
+              232
             ]
           },
           {
             "title": "Annexes   Corrigés et ressources",
             "pages": [
-              167,
-              180
+              233,
+              242
             ]
           }
         ]
       },
       "learning_assessment": {
         "path": "parcours_agilab_mathematiques_ia_fr.json",
-        "sha256": "60c61a44aec08641e0e709732bf02a0f5a61d6e60088bcaec98db34384566390",
+        "sha256": "f71ca1df63b849a5f440ac420dbff42d542bf3f6a3d9f807490cf60c6b08a1ab",
         "table": "exercices_agilab_mathematiques_ia_fr.csv",
-        "table_sha256": "bb577942eeef4fcf79172acfcde5b290d58c044afca9a6099257faeca3f0b75a",
+        "table_sha256": "e7757714cafa0ce240a0a5899d2f6b3fd4dfd701200ed97e6208dce223474c13",
         "generator": "banque_agilab_mathematiques_ia_fr.py",
-        "generator_sha256": "6bae48ec999758750c350a79212ed055ad69df85ce57d780eb6969196f41f77d"
+        "generator_sha256": "4a2aba23d95e6ac0c254654034b563cc5a7c3bb323c7a6397b5040f28f6225f1"
       }
     }
   ],

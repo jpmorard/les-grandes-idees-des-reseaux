@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="titre description">
+<title id="titre">La variance selon le poids de la première sonde</title>
+<desc id="description">La variance est de 16 à gauche et de 4 à droite. Elle atteint 3,2 au minimum et vaut 5 au milieu.</desc>
+<rect x="0" y="0" width="1000" height="360" fill="#f7fafb"/>
+<text x="22" y="35" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#123149">Variance en (Mbit/s)²</text>
+<text x="642" y="35" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#006e71">4w² + 16(1 - w)²</text>
+<text x="47" y="296" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#486275">0</text>
+<path d="M 89 289 H 929" stroke="#cfdee4" stroke-width="2" fill="none"/>
+<text x="47" y="240" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#486275">4</text>
+<path d="M 89 233 H 929" stroke="#cfdee4" stroke-width="2" fill="none"/>
+<text x="47" y="184" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#486275">8</text>
+<path d="M 89 177 H 929" stroke="#cfdee4" stroke-width="2" fill="none"/>
+<text x="47" y="128" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#486275">12</text>
+<path d="M 89 121 H 929" stroke="#cfdee4" stroke-width="2" fill="none"/>
+<text x="47" y="72" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#486275">16</text>
+<path d="M 89 65 H 929" stroke="#cfdee4" stroke-width="2" fill="none"/>
+<path d="M 89 65 V 289 H 929" stroke="#486275" stroke-width="2" fill="none"/>
+<path d="M 89.00 65.00 L 122.60 82.47 L 156.20 99.05 L 189.80 114.73 L 223.40 129.51 L 257.00 143.40 L 290.60 156.39 L 324.20 168.49 L 357.80 179.69 L 391.40 189.99 L 425.00 199.40 L 458.60 207.91 L 492.20 215.53 L 525.80 222.25 L 559.40 228.07 L 593.00 233.00 L 626.60 237.03 L 660.20 240.17 L 693.80 242.41 L 727.40 243.75 L 761.00 244.20 L 794.60 243.75 L 828.20 242.41 L 861.80 240.17 L 895.40 237.03 L 929.00 233.00" stroke="#006e71" stroke-width="6" fill="none"/>
+<circle cx="89" cy="65" r="8" fill="#006e71"/>
+<text x="79" y="316" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="bold" fill="#123149">0</text>
+<path d="M 509 219 V 289" stroke="#486275" stroke-width="2" fill="none"/>
+<circle cx="509" cy="219" r="8" fill="#006e71"/>
+<text x="499" y="316" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="bold" fill="#123149">0,5</text>
+<path d="M 761 244.2 V 289" stroke="#486275" stroke-width="2" fill="none"/>
+<circle cx="761" cy="244.2" r="8" fill="#b64823"/>
+<text x="751" y="316" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="bold" fill="#123149">0,8</text>
+<path d="M 929 233 V 289" stroke="#486275" stroke-width="2" fill="none"/>
+<circle cx="929" cy="233" r="8" fill="#006e71"/>
+<text x="919" y="316" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="bold" fill="#123149">1</text>
+<text x="408" y="173" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">Poids égaux</text>
+<text x="491" y="197" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#006e71">5</text>
+<text x="682" y="212" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#b64823">Minimum 3,2</text>
+<text x="330" y="348" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#486275">Poids w de la sonde A</text>
+</svg>

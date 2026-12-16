@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="titre description">
+<title id="titre">Un produit scalaire, deux calculs</title>
+<desc id="description">Le produit scalaire en trois dimensions et le calcul du noyau à partir des entrées donnent tous deux 9.</desc>
+<rect x="0" y="0" width="1000" height="360" fill="#f7fafb"/>
+<text x="37" y="48" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#123149">Mêmes entrées</text>
+<text x="287" y="48" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="normal" fill="#123149">u = (1, 0)    et    v = (0, 3)</text>
+<path d="M 37 74 L 963 74" stroke="#c8d9dc" stroke-width="2" fill="none"/>
+<text x="37" y="118" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#006e71">En trois dimensions</text>
+<text x="37" y="160" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#123149">F(u) = (1, 0, 1)</text>
+<text x="37" y="198" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#123149">F(v) = (0, 3, 9)</text>
+<text x="37" y="250" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#123149">1 × 0 + 0 × 3 + 1 × 9</text>
+<path d="M 497 100 L 497 263" stroke="#c8d9dc" stroke-width="2" fill="none"/>
+<text x="538" y="118" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#b64823">Avec le noyau</text>
+<text x="538" y="160" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#123149">u · v = 0</text>
+<text x="538" y="198" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#123149">u · u = 1    et    v · v = 9</text>
+<text x="538" y="250" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#123149">0 + 1 × 9</text>
+<rect x="37" y="282" width="925" height="60" fill="#e4f3f1"/>
+<text x="272" y="322" font-family="Helvetica, Arial, sans-serif" font-size="31" font-weight="bold" fill="#006e71">F(u) · F(v)  =  K(u, v)  =  9</text>
+</svg>

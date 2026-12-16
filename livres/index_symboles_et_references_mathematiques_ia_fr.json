@@ -1,0 +1,842 @@
+{
+  "symboles": [
+    [
+      [
+        "x_i",
+        "Composante ou observation de rang i",
+        3
+      ],
+      [
+        "\\sum_{i=1}^{n} x_i",
+        "Somme des n termes",
+        7
+      ],
+      [
+        "\\bar{x}",
+        "Moyenne des observations",
+        172
+      ],
+      [
+        "x\\in A",
+        "Le nombre ou l’objet x appartient à A",
+        6
+      ],
+      [
+        "\\|x\\|_2",
+        "Longueur euclidienne du vecteur x",
+        10
+      ],
+      [
+        "x^\\top y",
+        "Produit scalaire de deux vecteurs colonnes",
+        11
+      ],
+      [
+        "X^\\top",
+        "Transposée de la matrice X",
+        194
+      ],
+      [
+        "\\mathrm{Ker}(X)",
+        "Vecteurs que X envoie sur zéro",
+        196
+      ],
+      [
+        "\\kappa(A)",
+        "Conditionnement pour la norme choisie",
+        197
+      ],
+      [
+        "\\widehat y",
+        "Valeur prévue par le modèle",
+        194
+      ],
+      [
+        "r_i",
+        "Résidu, ici mesure moins prévision",
+        192
+      ],
+      [
+        "f'(x)",
+        "Dérivée en x",
+        19
+      ],
+      [
+        "\\partial_j f",
+        "Dérivée par rapport à la variable j",
+        199
+      ],
+      [
+        "\\nabla L",
+        "Colonne des dérivées de la perte",
+        200
+      ],
+      [
+        "J_{ij}",
+        "Effet de l’entrée j sur la sortie i au premier ordre",
+        199
+      ],
+      [
+        "H_{jk}",
+        "Dérivée seconde de la perte suivant j et k",
+        201
+      ]
+    ],
+    [
+      [
+        "P(A\\mid B)",
+        "Probabilité de A sachant B, si P(B) est positive",
+        30
+      ],
+      [
+        "\\mathbf{1}_A",
+        "Indicateur égal à un sur A et à zéro ailleurs",
+        212
+      ],
+      [
+        "\\mathrm{E}[X]",
+        "Espérance de la variable X",
+        32
+      ],
+      [
+        "\\mathrm{Var}(X)",
+        "Moyenne du carré de l’écart à l’espérance",
+        211
+      ],
+      [
+        "\\binom{n}{k}",
+        "Nombre de choix de k positions parmi n",
+        207
+      ],
+      [
+        "n!",
+        "Produit des entiers de 1 à n, avec 0! égal à 1",
+        207
+      ],
+      [
+        "L(\\theta)",
+        "Vraisemblance dans le modèle choisi",
+        191
+      ],
+      [
+        "\\ell(z)",
+        "Perte pour un score z et une observation",
+        193
+      ],
+      [
+        "\\ln x",
+        "Logarithme naturel, défini pour x positif",
+        12
+      ],
+      [
+        "\\log_2 x",
+        "Logarithme en base deux",
+        13
+      ],
+      [
+        "H(P)",
+        "Entropie de la loi P",
+        209
+      ],
+      [
+        "D_{\\mathrm{KL}}(P\\Vert Q)",
+        "Surcoût moyen associé à la loi annoncée Q",
+        209
+      ],
+      [
+        "I(X;Y)",
+        "Information mutuelle de X et Y",
+        210
+      ],
+      [
+        "\\lambda",
+        "Pénalité en page 198, multiplicateur en page 204",
+        204
+      ],
+      [
+        "K(u,v)",
+        "Produit scalaire dans l’espace transformé",
+        178
+      ],
+      [
+        "\\mathrm{arg\\,min}\\ f",
+        "Ensemble des points où f atteint son minimum",
+        28
+      ]
+    ]
+  ],
+  "index": [
+    [
+      "ACP",
+      40
+    ],
+    [
+      "Activation",
+      70
+    ],
+    [
+      "Alerte",
+      80,
+      191
+    ],
+    [
+      "Anneaux",
+      175,
+      205
+    ],
+    [
+      "Anscombe",
+      54
+    ],
+    [
+      "Argmin",
+      28,
+      191
+    ],
+    [
+      "Attention",
+      109,
+      113
+    ],
+    [
+      "Base de vecteurs",
+      195
+    ],
+    [
+      "Bayes, formule",
+      208
+    ],
+    [
+      "Bayes, risque",
+      78
+    ],
+    [
+      "Bellman",
+      104
+    ],
+    [
+      "Bernoulli",
+      193,
+      207
+    ],
+    [
+      "Biais de sélection",
+      42,
+      173
+    ],
+    [
+      "Biais et variance",
+      45,
+      211
+    ],
+    [
+      "Biais inductif",
+      213,
+      232
+    ],
+    [
+      "Binomiale",
+      207
+    ],
+    [
+      "Bootstrap",
+      55
+    ],
+    [
+      "Cache de clés et valeurs",
+      118,
+      123
+    ],
+    [
+      "Calibration",
+      82,
+      214
+    ],
+    [
+      "Cardinalité",
+      187
+    ],
+    [
+      "Classement",
+      216,
+      231
+    ],
+    [
+      "Coefficient de détermination",
+      173
+    ],
+    [
+      "Collecte",
+      171,
+      174
+    ],
+    [
+      "Colles",
+      219,
+      220
+    ],
+    [
+      "Complexité, famille finie",
+      213
+    ],
+    [
+      "Composition",
+      21,
+      200
+    ],
+    [
+      "Conditionnement numérique",
+      197
+    ],
+    [
+      "Contre-exemple",
+      151,
+      232
+    ],
+    [
+      "Convexité",
+      203
+    ],
+    [
+      "Convolution",
+      99
+    ],
+    [
+      "Corrélation",
+      41,
+      60
+    ],
+    [
+      "Cosinus",
+      216
+    ],
+    [
+      "Coût de calcul",
+      122,
+      131
+    ],
+    [
+      "Covariance",
+      38
+    ],
+    [
+      "Décodage",
+      117,
+      140
+    ],
+    [
+      "Densité",
+      34,
+      192
+    ],
+    [
+      "Dérivation automatique",
+      22,
+      75
+    ],
+    [
+      "Dérivée",
+      19,
+      200
+    ],
+    [
+      "Descente de gradient",
+      68,
+      202
+    ],
+    [
+      "Divergence KL",
+      209
+    ],
+    [
+      "Données manquantes",
+      43
+    ],
+    [
+      "Dualité",
+      204,
+      205
+    ],
+    [
+      "Échantillonnage",
+      179,
+      206
+    ],
+    [
+      "Entropie",
+      209
+    ],
+    [
+      "Entropie croisée",
+      67,
+      193
+    ],
+    [
+      "Équations normales",
+      194,
+      196
+    ],
+    [
+      "Erreur absolue",
+      174,
+      229
+    ],
+    [
+      "Espérance",
+      32,
+      211
+    ],
+    [
+      "Évaluation",
+      153,
+      229
+    ],
+    [
+      "Exponentielle",
+      12
+    ],
+    [
+      "F1, score",
+      231,
+      232
+    ],
+    [
+      "Flux",
+      179,
+      187
+    ],
+    [
+      "Fonction de perte",
+      72,
+      191
+    ],
+    [
+      "Fourier",
+      27
+    ],
+    [
+      "Fuite de données",
+      93,
+      182
+    ],
+    [
+      "Fusion de mesures",
+      184,
+      203
+    ],
+    [
+      "Généralisation",
+      45,
+      213
+    ],
+    [
+      "Gradient",
+      23,
+      200
+    ],
+    [
+      "Gradient stochastique",
+      206
+    ],
+    [
+      "Graphes",
+      101,
+      186
+    ],
+    [
+      "Hessienne",
+      201
+    ],
+    [
+      "HyperLogLog",
+      187,
+      190
+    ],
+    [
+      "Identifiabilité",
+      196
+    ],
+    [
+      "Indépendance",
+      35,
+      212
+    ],
+    [
+      "Information mutuelle",
+      210
+    ],
+    [
+      "Intégrale",
+      24,
+      208
+    ],
+    [
+      "Intervalle de prédiction",
+      85
+    ],
+    [
+      "Jacobienne",
+      199,
+      200
+    ],
+    [
+      "Lagrange",
+      204
+    ],
+    [
+      "Laplacien",
+      186
+    ],
+    [
+      "Logarithme",
+      13,
+      209
+    ],
+    [
+      "Loi normale",
+      52,
+      192
+    ],
+    [
+      "Marge",
+      176,
+      205
+    ],
+    [
+      "Markov, chaîne",
+      102
+    ],
+    [
+      "Markov, inégalité",
+      212
+    ],
+    [
+      "Masque causal",
+      112
+    ],
+    [
+      "Matrice",
+      8,
+      196
+    ],
+    [
+      "Maximum de vraisemblance",
+      191,
+      208
+    ],
+    [
+      "Médiane",
+      49
+    ],
+    [
+      "Mémoire",
+      121,
+      134
+    ],
+    [
+      "Moindres carrés",
+      192,
+      194
+    ],
+    [
+      "Moyenne harmonique",
+      189,
+      231
+    ],
+    [
+      "Neurone",
+      69
+    ],
+    [
+      "Norme",
+      10,
+      195
+    ],
+    [
+      "Noyau de matrice",
+      196
+    ],
+    [
+      "Noyau de SVM",
+      178,
+      205
+    ],
+    [
+      "Olympiades",
+      231,
+      232
+    ],
+    [
+      "Optimisation",
+      29,
+      203
+    ],
+    [
+      "Orthogonalité",
+      11,
+      194
+    ],
+    [
+      "Ou exclusif",
+      76,
+      210
+    ],
+    [
+      "Pénalisation",
+      168,
+      198
+    ],
+    [
+      "Permutation",
+      56
+    ],
+    [
+      "Poisson",
+      207
+    ],
+    [
+      "Pondération",
+      44,
+      206
+    ],
+    [
+      "Précision et rappel",
+      218,
+      231
+    ],
+    [
+      "Prévision",
+      165,
+      211
+    ],
+    [
+      "Probabilité conditionnelle",
+      30,
+      208
+    ],
+    [
+      "Produit scalaire",
+      11,
+      178
+    ],
+    [
+      "Projection",
+      11,
+      194
+    ],
+    [
+      "RAG",
+      215,
+      218
+    ],
+    [
+      "Rang",
+      196
+    ],
+    [
+      "Régression linéaire",
+      171,
+      194
+    ],
+    [
+      "Régression logistique",
+      193
+    ],
+    [
+      "Régularisation",
+      168,
+      198
+    ],
+    [
+      "Représentativité",
+      42,
+      174
+    ],
+    [
+      "Résidu",
+      172,
+      192
+    ],
+    [
+      "Rétropropagation",
+      74,
+      200
+    ],
+    [
+      "Risque",
+      78,
+      213
+    ],
+    [
+      "Score de confiance",
+      82,
+      214
+    ],
+    [
+      "Sigmoïde",
+      193
+    ],
+    [
+      "Softmax",
+      132,
+      214
+    ],
+    [
+      "Surapprentissage",
+      45,
+      164
+    ],
+    [
+      "SVD",
+      39
+    ],
+    [
+      "SVM",
+      175,
+      205
+    ],
+    [
+      "Taylor",
+      25
+    ],
+    [
+      "Tchebychev",
+      212
+    ],
+    [
+      "Température",
+      116,
+      214
+    ],
+    [
+      "Test indépendant",
+      182,
+      214
+    ],
+    [
+      "Validation",
+      165,
+      214
+    ],
+    [
+      "Variance",
+      32,
+      211
+    ],
+    [
+      "Vraisemblance",
+      35,
+      191
+    ]
+  ],
+  "references": [
+    [
+      [
+        "Deisenroth, Faisal et Ong · Mathematics for Machine Learning",
+        "https://mml-book.github.io/",
+        "Chapitres 2 à 4 et 9 à 10. Refaire le changement de base de la page 195, puis distinguer la projection et la pénalisation. Repérer le rôle du rang de la matrice.",
+        195
+      ],
+      [
+        "Andrew Ng · CS229, Supervised Learning",
+        "https://cs229.stanford.edu/notes2020spring/cs229-notes1.pdf#page=11",
+        "Pages 11 à 16 des notes. Reconstituer la densité d’une mesure et la vraisemblance d’une étiquette. Retrouver les deux fonctions de perte du guide.",
+        192
+      ],
+      [
+        "Goodfellow, Bengio et Courville · Deep Learning, chapitre 3",
+        "https://www.deeplearningbook.org/contents/prob.html",
+        "Probabilités et information. Comparer les conventions de logarithme puis démontrer que l’écart entre les deux entropies ne peut être négatif.",
+        209
+      ],
+      [
+        "Goodfellow, Bengio et Courville · Deep Learning, chapitre 6",
+        "https://www.deeplearningbook.org/contents/mlp.html",
+        "Réseaux à propagation avant, section sur la rétropropagation. Tracer les chemins du calcul avant de passer à la dérivée par rapport à une matrice.",
+        200
+      ],
+      [
+        "Boyd et Vandenberghe · Convex Optimization",
+        "https://web.stanford.edu/~boyd/cvxbook/",
+        "Chapitre 5, dualité. Retrouver le signe des multiplicateurs d’inégalité et expliquer pourquoi une égalité autorise un signe quelconque.",
+        204
+      ],
+      [
+        "Goodfellow, Bengio et Courville · Deep Learning, chapitre 5",
+        "https://www.deeplearningbook.org/contents/ml.html",
+        "Distinguer les moyennes sur les échantillons et sur les mesures futures. Au § 5.2.2, repérer comment une préférence guide le choix d’une règle, comme dans le défi de la page 232.",
+        211
+      ]
+    ],
+    [
+      [
+        "Chabchoub, Fricker, Meunier et Tibi · Flux volumineux",
+        "https://fred-meunier.github.io/AdaptativeBloom.pdf#page=1",
+        "Analysis of an algorithm catching elephants on the Internet. Lire la première page et distinguer l’arrivée d’un paquet de l’observation d’un flux entier.",
+        179
+      ],
+      [
+        "Frédéric Meunier · Estimation des flux origine-destination",
+        "https://fred-meunier.github.io/OD.pdf#page=4",
+        "Optimal linear estimator of origin-destination flows with redundant data. Repérer le théorème 1 et les poids du laplacien. Refaire le cas à trois sommets.",
+        186
+      ],
+      [
+        "Flajolet, Fusy, Gandouet et Meunier · HyperLogLog",
+        "https://fred-meunier.github.io/FlFuGaMe07.pdf#page=14",
+        "HyperLogLog, the analysis of a near-optimal cardinality estimation algorithm. À la page 14, rechercher la correction pour les petits effectifs.",
+        189
+      ],
+      [
+        "Guo, Pleiss, Sun et Weinberger · Calibration",
+        "https://proceedings.mlr.press/v70/guo17a/guo17a.pdf",
+        "On Calibration of Modern Neural Networks, 2017. Comparer la figure 1 à la section 4. Quelle grandeur la température laisse-t-elle inchangée ?",
+        214
+      ],
+      [
+        "Lewis et ses coauteurs · Recherche et génération",
+        "https://arxiv.org/abs/2005.11401",
+        "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks, 2020. Section 2. Repérer le rôle de chaque modèle et ce que notre recherche par mots simplifie.",
+        215
+      ]
+    ],
+    [
+      [
+        "Christophe Bertault · Espaces préhilbertiens réels",
+        "https://christophebertault.fr/documents/coursetexercices/Cours%20-%20Espaces%20prehilbertiens%20reels.pdf#page=12",
+        "Cours de première année de classe préparatoire. Lire la preuve sur la distance à un sous-espace. Rechercher ensuite le terme croisé qui disparaît dans le calcul des résidus.",
+        194
+      ],
+      [
+        "Jean Rax · Une variante de l’inégalité de Markov",
+        "https://jrax.fr/exos/probas/probas-markovf.html",
+        "Chercher le changement de variable avant de lire l’indication. Appliquer le même geste à l’écart entre une fréquence et sa moyenne.",
+        212
+      ],
+      [
+        "M. Molin · Programmes de colles de mathématiques en MPSI",
+        "https://www.molin-mathematiques.fr/info/Programmes-de-kholles",
+        "Le principe de l’interrogation orale en classe préparatoire structure nos six questions. Énoncer une hypothèse, justifier une étape et résister à une variante.",
+        219
+      ],
+      [
+        "M. Molin · Matrices et applications linéaires",
+        "https://www.molin-mathematiques.fr/cours/Cours-Matrices-et-applications-lineaires#page=8",
+        "Rapprocher l’écriture par colonnes de l’image d’une base. Essayer de retrouver deux coefficients quand les colonnes deviennent proportionnelles.",
+        196
+      ],
+      [
+        "Olympiades de mathématiques · Nantes, 2012",
+        "https://pedagogie.ac-nantes.fr/medias/fichier/partie_acad_olympiades_2012_serie_non_s_1339403685611.pdf#page=1",
+        "Exercice académique 3, série non scientifique. La comparaison de trois moyennes inspire notre premier défi sur le score F1.",
+        231
+      ],
+      [
+        "Olympiades de mathématiques · Versailles, 2024",
+        "https://euler.ac-versailles.fr/IMG/pdf/sujet_academique_vf_rectifiee.pdf#page=2",
+        "Exercice académique 4. La recherche d’un classement sous contraintes et la question de son unicité inspirent notre second défi. Les deux adaptations sont propres au guide.",
+        231
+      ]
+    ]
+  ]
+}

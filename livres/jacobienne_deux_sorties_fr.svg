@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="titre description">
+<title id="titre">Les quatre pentes</title>
+<desc id="description">À u égal à 1 et v égal à 2, la première ligne vaut 1,2 et la seconde vaut 2,1.</desc>
+<rect x="0" y="0" width="1000" height="360" fill="#f7fafb"/>
+<text x="52" y="54" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#123149">Au point (1, 2)</text>
+<text x="554" y="54" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#123149">Variation de la sortie</text>
+<text x="516" y="104" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#006e71">par unité de u</text>
+<text x="773" y="104" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#b64823">par unité de v</text>
+<rect x="48" y="124" width="300" height="88" fill="#e6edf2"/>
+<text x="102" y="179" font-family="Helvetica, Arial, sans-serif" font-size="29" font-weight="bold" fill="#123149">u + 2v = 5</text>
+<path d="M 363 168 L 458 168" stroke="#123149" stroke-width="4" fill="none"/>
+<path d="M 443.5239733884806 174.815031441056 L 458 168 L 443.5239733884806 161.184968558944 Z" stroke="#123149" stroke-width="2" fill="#123149"/>
+<rect x="483" y="124" width="223" height="88" fill="#d7ecea"/>
+<rect x="735" y="124" width="223" height="88" fill="#f9e3d8"/>
+<text x="583" y="182" font-family="Helvetica, Arial, sans-serif" font-size="36" font-weight="bold" fill="#006e71">1</text>
+<text x="835" y="182" font-family="Helvetica, Arial, sans-serif" font-size="36" font-weight="bold" fill="#b64823">2</text>
+<rect x="48" y="226" width="300" height="88" fill="#e6edf2"/>
+<text x="102" y="281" font-family="Helvetica, Arial, sans-serif" font-size="29" font-weight="bold" fill="#123149">u × v = 2</text>
+<path d="M 363 270 L 458 270" stroke="#123149" stroke-width="4" fill="none"/>
+<path d="M 443.5239733884806 276.815031441056 L 458 270 L 443.5239733884806 263.184968558944 Z" stroke="#123149" stroke-width="2" fill="#123149"/>
+<rect x="483" y="226" width="223" height="88" fill="#d7ecea"/>
+<rect x="735" y="226" width="223" height="88" fill="#f9e3d8"/>
+<text x="583" y="284" font-family="Helvetica, Arial, sans-serif" font-size="36" font-weight="bold" fill="#006e71">2</text>
+<text x="835" y="284" font-family="Helvetica, Arial, sans-serif" font-size="36" font-weight="bold" fill="#b64823">1</text>
+</svg>

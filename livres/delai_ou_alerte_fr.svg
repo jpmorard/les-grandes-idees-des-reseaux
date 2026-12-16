@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="titre description">
+<title id="titre">Du délai à l'alerte</title>
+<desc id="description">À 11, 16 et 15 ms correspondent les étiquettes 0, 1, 1 au seuil de 14 ms.</desc>
+<rect x="0" y="0" width="1000" height="360" fill="#f7fafb"/>
+<text x="43" y="42" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#123149">Mesure en ms</text>
+<text x="640" y="42" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#123149">Dépassement de 14 ms</text>
+<path d="M 72 65 V286 H534" stroke="#123149" stroke-width="3" fill="none"/>
+<text x="30" y="87" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">16</text>
+<text x="30" y="155" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#b64823">14</text>
+<text x="30" y="257" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">11</text>
+<path d="M 72 148 H534" stroke="#b64823" stroke-width="3" fill="none"/>
+<text x="93" y="138" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="bold" fill="#b64823">seuil</text>
+<path d="M 160 286 V250" stroke="#006e71" stroke-width="3" fill="none"/>
+<circle cx="160" cy="250" r="10" fill="#006e71"/>
+<text x="152" y="322" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">1</text>
+<rect x="630" y="130" width="94" height="94" fill="#f9e3d8"/>
+<text x="664" y="192" font-family="Helvetica, Arial, sans-serif" font-size="44" font-weight="bold" fill="#b64823">0</text>
+<text x="645" y="260" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#486275">11 ms</text>
+<path d="M 300 286 V80" stroke="#006e71" stroke-width="3" fill="none"/>
+<circle cx="300" cy="80" r="10" fill="#006e71"/>
+<text x="292" y="322" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">2</text>
+<rect x="744" y="130" width="94" height="94" fill="#d7ecea"/>
+<text x="778" y="192" font-family="Helvetica, Arial, sans-serif" font-size="44" font-weight="bold" fill="#006e71">1</text>
+<text x="759" y="260" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#486275">16 ms</text>
+<path d="M 440 286 V114" stroke="#006e71" stroke-width="3" fill="none"/>
+<circle cx="440" cy="114" r="10" fill="#006e71"/>
+<text x="432" y="322" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">3</text>
+<rect x="858" y="130" width="94" height="94" fill="#d7ecea"/>
+<text x="892" y="192" font-family="Helvetica, Arial, sans-serif" font-size="44" font-weight="bold" fill="#006e71">1</text>
+<text x="873" y="260" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#486275">15 ms</text>
+<path d="M 532 182 L 610 182" stroke="#123149" stroke-width="4" fill="none"/>
+<path d="M 595.5239733884806 188.815031441056 L 610 182 L 595.5239733884806 175.184968558944 Z" stroke="#123149" stroke-width="2" fill="#123149"/>
+<text x="474" y="322" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="bold" fill="#486275">charge</text>
+</svg>

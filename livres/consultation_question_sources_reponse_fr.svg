@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="titre description">
+<title id="titre">Du livre à la réponse</title>
+<desc id="description">Les extraits documentés nourrissent la génération. Une vérification revient à la page d'origine.</desc>
+<rect x="0" y="0" width="1000" height="360" fill="#f7fafb"/>
+<rect x="22" y="76" width="204" height="157" fill="#d7ecea"/>
+<circle cx="52" cy="45" r="18" fill="#123149"/>
+<text x="46" y="52" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff">1</text>
+<text x="41" y="117" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#006e71">Question</text>
+<text x="41" y="169" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">Pourquoi</text>
+<text x="41" y="202" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">des carrés ?</text>
+<path d="M 230 155 L 267 155" stroke="#123149" stroke-width="4" fill="none"/>
+<path d="M 252.52397338848058 161.815031441056 L 267 155 L 252.52397338848058 148.184968558944 Z" stroke="#123149" stroke-width="2" fill="#123149"/>
+<rect x="272" y="76" width="204" height="157" fill="#d7ecea"/>
+<circle cx="302" cy="45" r="18" fill="#123149"/>
+<text x="296" y="52" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff">2</text>
+<text x="291" y="117" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#006e71">Recherche</text>
+<text x="291" y="169" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">Extraits des</text>
+<text x="291" y="202" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">p. 192 et 194</text>
+<path d="M 480 155 L 517 155" stroke="#123149" stroke-width="4" fill="none"/>
+<path d="M 502.5239733884806 161.815031441056 L 517 155 L 502.5239733884806 148.184968558944 Z" stroke="#123149" stroke-width="2" fill="#123149"/>
+<rect x="522" y="76" width="204" height="157" fill="#d7ecea"/>
+<circle cx="552" cy="45" r="18" fill="#123149"/>
+<text x="546" y="52" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff">3</text>
+<text x="541" y="117" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#006e71">Génération</text>
+<text x="541" y="169" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">Une phrase</text>
+<text x="541" y="202" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">par argument</text>
+<path d="M 730 155 L 767 155" stroke="#123149" stroke-width="4" fill="none"/>
+<path d="M 752.5239733884806 161.815031441056 L 767 155 L 752.5239733884806 148.184968558944 Z" stroke="#123149" stroke-width="2" fill="#123149"/>
+<rect x="772" y="76" width="204" height="157" fill="#f9e3d8"/>
+<circle cx="802" cy="45" r="18" fill="#123149"/>
+<text x="796" y="52" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff">4</text>
+<text x="791" y="117" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#b64823">Contrôle</text>
+<text x="791" y="169" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">Texte et</text>
+<text x="791" y="202" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">hypothèses</text>
+<path d="M 871 239 V285 H375" stroke="#b64823" stroke-width="4" fill="none"/>
+<path d="M 375 285 L 375 239" stroke="#b64823" stroke-width="4" fill="none"/>
+<path d="M 381.81503144105596 253.47602661151942 L 375 239 L 368.184968558944 253.47602661151942 Z" stroke="#b64823" stroke-width="2" fill="#b64823"/>
+<text x="335" y="331" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#b64823">Relire le passage cité dans son contexte</text>
+</svg>

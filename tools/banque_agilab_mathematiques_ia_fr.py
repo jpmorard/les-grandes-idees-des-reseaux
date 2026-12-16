@@ -16,6 +16,103 @@ TABLE = BOOKS / "exercices_agilab_mathematiques_ia_fr.csv"
 PDF = "Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf"
 URL = "https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/"
 EXTRA = {
+    "pertes": (
+        "Pourquoi le modèle normal conduit-il aux carrés et que change une sonde deux fois moins précise, d’écart-type doublé ?",
+        "Sous indépendance, le logarithme négatif additionne des carrés divisés par deux fois la variance et des constantes. Doubler l’écart-type divise le poids par quatre.",
+        ["Énoncer les hypothèses", "Transformer le produit", "Calculer le poids"],
+    ),
+    "bases": (
+        "Une matrice est inversible. Une petite erreur de lecture peut-elle avoir une grande conséquence ?",
+        "La diagonale 1 et 0,01 permet une inversion unique. Une erreur de 0,01 sur la seconde lecture devient 1 sur la solution. Le rang et le conditionnement répondent à deux questions différentes.",
+        ["Établir l’unicité", "Calculer un écart", "Distinguer les notions"],
+    ),
+    "derivees": (
+        "Pourquoi tester la rétropropagation sur une matrice carrée symétrique peut-il être trompeur ?",
+        "Une matrice symétrique égale sa transposée. Avec une sortie à trois composantes et deux entrées, seule la transposée ramène trois erreurs à deux dérivées. Vérifier par des différences centrées.",
+        ["Identifier la symétrie", "Changer les dimensions", "Contrôler le gradient"],
+    ),
+    "dualite": (
+        "Comment prouver qu’un point réalisable minimise un coût sans comparer tous les points ?",
+        "Le minimum du lagrangien à multiplicateurs fixés est une borne inférieure si les signes sont adaptés. Un point réalisable qui atteint la borne est optimal. Une borne stricte seule ne le certifie pas.",
+        ["Justifier la borne", "Vérifier les contraintes", "Établir l’égalité"],
+    ),
+    "information": (
+        "Un filtre écarte les variables sans information individuelle sur la cible. Que peut-il perdre ?",
+        "Deux bits indépendants équilibrés ont chacun une information nulle sur leur ou exclusif. Ensemble ils déterminent la cible et apportent un bit. Le filtre supprime cette interaction.",
+        [
+            "Décrire les quatre cas",
+            "Comparer les entropies",
+            "Identifier l’interaction",
+        ],
+    ),
+    "risque": (
+        "Après vingt essais, l’équipe retient le modèle sans faute en test. Comment examiner cette conclusion ?",
+        "Le choix a utilisé le test. Pour une liste fixée à l’avance, une borne par réunion tient compte des vingt essais. Pour évaluer le choix final, réserver des observations neuves de la population visée.",
+        [
+            "Distinguer choix et mesure",
+            "Tenir compte des essais",
+            "Prévoir un contrôle indépendant",
+        ],
+    ),
+    "rag": (
+        "La page 173 citée par un générateur prouve-t-elle que les erreurs doivent suivre une loi normale ?",
+        "La page 173 évalue une droite sur d’autres observations. La page 192 fait de la normalité une hypothèse pour justifier une perte. Il faudrait étudier les résidus et le protocole de mesure pour en juger.",
+        [
+            "Ouvrir la citation",
+            "Identifier l’hypothèse",
+            "Indiquer la preuve manquante",
+        ],
+    ),
+    "olympiades": (
+        "Comment deux détecteurs peuvent-ils échanger leur rang quand le jury change de moyenne ?",
+        "Pour les couples (0,9 et 0,1) et (0,4 et 0,4), les moyennes arithmétiques sont 0,5 et 0,4. Les scores F1 sont 0,18 et 0,4. La moyenne harmonique pénalise le déséquilibre. Examiner le coût des omissions.",
+        [
+            "Construire les couples",
+            "Montrer le renversement",
+            "Relier au choix du critère",
+        ],
+    ),
+    "flux": (
+        "Un détecteur classe bien 99 % des flux et manque le seul gros flux. Expliquez le score puis proposez une épreuve pour de nouvelles communications.",
+        "Compter les flux donne très peu de poids au gros flux. Le rappel sur ce groupe est nul. Mesurer aussi la part de paquets manqués, séparer les identifiants entre lots et réserver une période ultérieure.",
+        ["Définir l’unité", "Calculer le rappel", "Éviter une fuite entre les lots"],
+    ),
+    "fusion": (
+        "Deux sondes ont le même écart-type. Dans quel cas leur moyenne divise-t-elle la variance par deux ? Que se passe-t-il si la seconde recopie la première ?",
+        "Pour deux erreurs indépendantes de même variance, la variance de la somme double et la division par deux des mesures divise cette variance par quatre. Une copie est parfaitement corrélée avec l’original si la variance est positive. Leur moyenne conserve la variance initiale.",
+        [
+            "Préciser l’hypothèse",
+            "Justifier le facteur deux",
+            "Traiter le cas de la copie",
+        ],
+    ),
+    "hyperloglog": (
+        "Deux sites partagent une partie de leurs flux. Comment fusionner leurs registres HyperLogLog et quelle garantie obtient-on ?",
+        "Aligner les identifiants, le hachage et la taille des registres, puis prendre le maximum case par case. On retrouve les registres d’un traitement commun. La cardinalité reste estimée et son erreur type ne borne pas chaque essai.",
+        [
+            "Aligner les paramètres",
+            "Justifier le maximum",
+            "Distinguer registres et estimation",
+        ],
+    ),
+    "regression": (
+        "Une droite ajuste exactement toutes les mesures de nuit. Pourquoi peut-elle se tromper en pointe et comment contrôler une mesure extrême ?",
+        "La plage de charge observée exclut la pointe. Vérifier l’unité, l’horodatage et les retransmissions avant de corriger un relevé. Réserver une journée couvrant chaque régime et comparer les erreurs sur les mêmes fenêtres.",
+        [
+            "Décrire la population cible",
+            "Contrôler la mesure",
+            "Proposer un test indépendant",
+        ],
+    ),
+    "svm": (
+        "Pour les deux anneaux, expliquez comment un plan donne un cercle puis ce que le noyau évite de calculer.",
+        "On ajoute z = x² + y². Le plan médian z = 5 redonne le cercle x² + y² = 5. Le noyau calcule le produit scalaire des images à partir des entrées, sans construire explicitement ces images.",
+        [
+            "Justifier la nouvelle coordonnée",
+            "Retrouver le cercle",
+            "Expliquer le produit scalaire implicite",
+        ],
+    ),
     "attention": (
         "Trois requêtes de dimension 2 rencontrent cinq clés de dimension 2 et cinq valeurs de dimension 4. Donnez les dimensions des scores et des sorties, puis expliquez la normalisation.",
         "Les scores sont de taille 3 × 5. Chaque ligne donne cinq poids de somme 1. Le produit par les valeurs 5 × 4 donne une sortie 3 × 4.",
@@ -66,6 +163,19 @@ EXTRA = {
     ),
 }
 PREREQUIS = {
+    "pertes": ["regression", "densite"],
+    "bases": ["valeurs", "regularisation"],
+    "derivees": ["gradient", "bases"],
+    "dualite": ["fusion", "svm", "derivees"],
+    "information": ["bayes", "pertes"],
+    "risque": ["information", "calibration"],
+    "rag": ["audit", "norme"],
+    "olympiades": ["risque", "rag"],
+    "flux": ["condition", "regression", "bayes"],
+    "fusion": ["objectif", "incertitude", "pearson"],
+    "hyperloglog": ["flux", "simulation"],
+    "regression": ["manquants", "simulation", "objectif"],
+    "svm": ["norme", "geometrie"],
     "masque": ["attention"],
     "decode": ["masque"],
     "memoire": ["decode", "cache"],
@@ -135,6 +245,8 @@ def build_bank(pdf_data, edition, resources):
         ]
         if key == "calibration":
             artifacts.append("tp_autoevaluation_ia_fr.ipynb")
+        if key == "olympiades":
+            artifacts.append("tp_generalisation_et_validation_independante_fr.ipynb")
         if key == "geometrie":
             artifacts += ["xor_quatre_couples_fr.svg"]
         if key == "regularisation":

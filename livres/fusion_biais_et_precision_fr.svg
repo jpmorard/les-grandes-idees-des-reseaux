@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="titre description">
+<title id="titre">L'effet du biais sur la fusion</title>
+<desc id="description">La variance de la fusion reste de 3,2. Quand le biais de B passe à six, le carré du biais transmis ajoute 1,44.</desc>
+<rect x="0" y="0" width="1000" height="360" fill="#f7fafb"/>
+<text x="23" y="39" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#123149">Erreur quadratique moyenne en (Mbit/s)²</text>
+<rect x="603" y="18" width="24" height="24" fill="#006e71"/>
+<text x="636" y="39" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#123149">Variance</text>
+<rect x="769" y="18" width="24" height="24" fill="#b64823"/>
+<text x="804" y="39" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#123149">Biais²</text>
+<text x="22" y="114" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">A seule</text>
+<rect x="267" y="79" width="516" height="53" fill="#006e71"/>
+<text x="284" y="114" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#ffffff">4</text>
+<text x="894" y="113" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#123149">4</text>
+<text x="22" y="202" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">Fusion sans biais</text>
+<rect x="267" y="167" width="412.8" height="53" fill="#006e71"/>
+<text x="284" y="202" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#ffffff">3,2</text>
+<text x="894" y="201" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#123149">3,2</text>
+<text x="22" y="290" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">Fusion avec biais</text>
+<rect x="267" y="255" width="412.8" height="53" fill="#006e71"/>
+<text x="284" y="290" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#ffffff">3,2</text>
+<rect x="679.8" y="255" width="185.76" height="53" fill="#b64823"/>
+<text x="701" y="290" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#ffffff">+ 1,44</text>
+<text x="894" y="289" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#123149">4,64</text>
+<path d="M 783 64 V 328" stroke="#123149" stroke-width="2" fill="none"/>
+</svg>

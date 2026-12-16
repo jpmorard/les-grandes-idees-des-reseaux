@@ -49,8 +49,8 @@ def check_content(bank):
         report["status"] == "curriculum_ready"
         and report["learner_mastery"] == "not_assessed"
     )
-    assert report["linked_case_count"] == len(cases) == 66
-    assert report["ready_competency_count"] == 29
+    assert report["linked_case_count"] == len(cases) == 105
+    assert report["ready_competency_count"] == 42
     pages = []
     files = set()
     with pdf.open(stream=guide, filetype="pdf") as doc:
@@ -88,6 +88,25 @@ def check_results(bank):
     test = [now - past for now, past in zip(y[60:], y[48:60], strict=True)]
     gain = mean(abs(d) - abs(d - growth) for d in test)
     values = {
+        "flux": (100 * 901 / (901 + 99), 100 * (1 - 2 * 0.5**4)),
+        "fusion": (
+            (100 / 4 + 110 / 16) / (1 / 4 + 1 / 16),
+            4 * 0.8**2 + 16 * 0.2**2 + (0.2 * 6) ** 2,
+        ),
+        "pertes": (sum(z * z for z in [-1, 2, -1]), 100 * mean([1, 1, 1, 0])),
+        "bases": ((3 + 1) / 2, 0.01 * 0.01 / (0.01**2 + 0.0001)),
+        "derivees": (sum(a * b for a, b in zip([1, 3], [4, 6])), 2 * (5 - 6)),
+        "dualite": (2 / (9 - 1), mean([1, 1, 1, 3])),
+        "information": (100 * 4 * (1 / 4 - 1 / 5), sum(0.5 for _ in [0, 1])),
+        "risque": (
+            mean((f - y) ** 2 for f in [10, 12] for y in [8, 12]),
+            100 * 9**0.5 / (9**0.5 + 1),
+        ),
+        "rag": (200 / 3, 300 / 4),
+        "olympiades": (2 / (1 / 0.9 + 1 / 0.1), 2 ** (8 // 2 - 2)),
+        "hyperloglog": (104 / 4096**0.5, 6 * 16384 / 8),
+        "regression": (mean([0, 0, 12, 24]), 0.4 * mean([12, 24])),
+        "svm": ((1**2 + 3**2) / 2, (2**2 + 4**2) / 2),
         "debit": (1500 * 8 / 1000, 2000 * 8 / 4),
         "norme": (hypot(3, 4), 5 + 12),
         "gradient": (1 - 0.01 * (-8), max(0, 0.2 - 0.1 * 6)),
@@ -135,7 +154,8 @@ def check_results(bank):
         for suffix, expected in zip(("", "_transfert"), pair, strict=True):
             actual = questions[key + suffix]["expected"]
             assert isclose(expected, actual, abs_tol=0.0005), (key, expected, actual)
-    print("58 résultats recalculés indépendamment")
+    assert len(values) * 2 == 84
+    print("84 résultats recalculés indépendamment")
 
 
 def check_scores(bank):
@@ -176,7 +196,7 @@ def check_scores(bank):
                 rationale="Reprendre les calculs",
                 scores={k: 0 for k in q["criteria"]},
             )
-    assert (numeric, variants, reviews) == (58, 29, 8)
+    assert (numeric, variants, reviews) == (84, 42, 21)
     sessions.review_practical(
         session,
         bank,

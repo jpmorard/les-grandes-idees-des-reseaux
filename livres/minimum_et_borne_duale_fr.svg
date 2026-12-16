@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="titre description">
+<title id="titre">Minimum le long de la contrainte</title>
+<desc id="description">La courbe du coût touche la borne horizontale un tiers pour un poids de deux tiers.</desc>
+<rect x="0" y="0" width="1000" height="360" fill="#f7fafb"/>
+<text x="40" y="40" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">Coût</text>
+<path d="M 90 294 L 90 54" stroke="#123149" stroke-width="4" fill="none"/>
+<path d="M 96.815031441056 68.47602661151942 L 90 54 L 83.184968558944 68.47602661151942 Z" stroke="#123149" stroke-width="2" fill="#123149"/>
+<path d="M 90 294 L 645 294" stroke="#123149" stroke-width="4" fill="none"/>
+<path d="M 630.5239733884806 300.815031441056 L 645 294 L 630.5239733884806 287.184968558944 Z" stroke="#123149" stroke-width="2" fill="#123149"/>
+<path d="M 90 224 H616" stroke="#b64823" stroke-width="4" fill="none"/>
+<text x="39" y="233" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#b64823">1/3</text>
+<path d="M 90 84 Q354 294 618 189" stroke="#006e71" stroke-width="6" fill="none"/>
+<path d="M 442 224 V294" stroke="#123149" stroke-width="2" fill="none"/>
+<circle cx="442" cy="224" r="10" fill="#006e71"/>
+<text x="83" y="325" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">0</text>
+<text x="428" y="325" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">2/3</text>
+<text x="611" y="325" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">1</text>
+<text x="655" y="300" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">x</text>
+<rect x="671" y="60" width="293" height="191" fill="#d7ecea"/>
+<text x="691" y="104" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">Poids optimaux</text>
+<text x="691" y="158" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#006e71">x = 2/3 et y = 1/3</text>
+<text x="691" y="210" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#b64823">Borne atteinte</text>
+</svg>
