@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="288" viewBox="0 0 920 288" role="img" aria-labelledby="titre info">
+  <title id="titre">Deux dés, deux diagonales</title>
+  <desc id="info">Un tableau de six lignes et six colonnes repère les couples dont la somme vaut 7 ou 8. La ligne désigne le premier dé et la colonne le second.</desc>
+  <rect x="1" y="1" width="918" height="286" rx="10" fill="#f3f8f8"/>
+  <text x="88" y="33" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="20">1</text>
+  <text x="23" y="73" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="20">1</text>
+  <rect x="67" y="49" width="54" height="31" rx="10" fill="#dfebec"/>
+  <text x="88" y="72" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">2</text>
+  <rect x="125" y="49" width="54" height="31" rx="10" fill="#dfebec"/>
+  <text x="146" y="72" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">3</text>
+  <rect x="183" y="49" width="54" height="31" rx="10" fill="#dfebec"/>
+  <text x="204" y="72" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">4</text>
+  <rect x="241" y="49" width="54" height="31" rx="10" fill="#dfebec"/>
+  <text x="262" y="72" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">5</text>
+  <rect x="299" y="49" width="54" height="31" rx="10" fill="#dfebec"/>
+  <text x="320" y="72" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">6</text>
+  <rect x="357" y="49" width="54" height="31" rx="10" fill="#006a64"/>
+  <text x="378" y="72" fill="white" font-family="Helvetica" font-weight="bold" font-size="19">7</text>
+  <text x="146" y="33" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="20">2</text>
+  <text x="23" y="110" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="20">2</text>
+  <rect x="67" y="86" width="54" height="31" rx="10" fill="#dfebec"/>
+  <text x="88" y="109" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">3</text>
+  <rect x="125" y="86" width="54" height="31" rx="10" fill="#dfebec"/>
+  <text x="146" y="109" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">4</text>
+  <rect x="183" y="86" width="54" height="31" rx="10" fill="#dfebec"/>
+  <text x="204" y="109" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">5</text>
+  <rect x="241" y="86" width="54" height="31" rx="10" fill="#dfebec"/>
+  <text x="262" y="109" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">6</text>
+  <rect x="299" y="86" width="54" height="31" rx="10" fill="#006a64"/>
+  <text x="320" y="109" fill="white" font-family="Helvetica" font-weight="bold" font-size="19">7</text>
+  <rect x="357" y="86" width="54" height="31" rx="10" fill="#a4471e"/>
+  <text x="378" y="109" fill="white" font-family="Helvetica" font-weight="bold" font-size="19">8</text>
+  <text x="204" y="33" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="20">3</text>
+  <text x="23" y="147" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="20">3</text>
+  <rect x="67" y="123" width="54" height="31" rx="10" fill="#dfebec"/>
+  <text x="88" y="146" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">4</text>
+  <rect x="125" y="123" width="54" height="31" rx="10" fill="#dfebec"/>
+  <text x="146" y="146" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">5</text>
+  <rect x="183" y="123" width="54" height="31" rx="10" fill="#dfebec"/>
+  <text x="204" y="146" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">6</text>
+  <rect x="241" y="123" width="54" height="31" rx="10" fill="#006a64"/>
+  <text x="262" y="146" fill="white" font-family="Helvetica" font-weight="bold" font-size="19">7</text>
+  <rect x="299" y="123" width="54" height="31" rx="10" fill="#a4471e"/>
+  <text x="320" y="146" fill="white" font-family="Helvetica" font-weight="bold" font-size="19">8</text>
+  <rect x="357" y="123" width="54" height="31" rx="10" fill="#dfebec"/>
+  <text x="378" y="146" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">9</text>
+  <text x="262" y="33" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="20">4</text>
+  <text x="23" y="184" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="20">4</text>
+  <rect x="67" y="160" width="54" height="31" rx="10" fill="#dfebec"/>
+  <text x="88" y="183" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">5</text>
+  <rect x="125" y="160" width="54" height="31" rx="10" fill="#dfebec"/>
+  <text x="146" y="183" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">6</text>
+  <rect x="183" y="160" width="54" height="31" rx="10" fill="#006a64"/>
+  <text x="204" y="183" fill="white" font-family="Helvetica" font-weight="bold" font-size="19">7</text>
+  <rect x="241" y="160" width="54" height="31" rx="10" fill="#a4471e"/>
+  <text x="262" y="183" fill="white" font-family="Helvetica" font-weight="bold" font-size="19">8</text>
+  <rect x="299" y="160" width="54" height="31" rx="10" fill="#dfebec"/>
+  <text x="320" y="183" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">9</text>
+  <rect x="357" y="160" width="54" height="31" rx="10" fill="#dfebec"/>
+  <text x="372" y="183" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">10</text>
+  <text x="320" y="33" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="20">5</text>
+  <text x="23" y="221" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="20">5</text>
+  <rect x="67" y="197" width="54" height="31" rx="10" fill="#dfebec"/>
+  <text x="88" y="220" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">6</text>
+  <rect x="125" y="197" width="54" height="31" rx="10" fill="#006a64"/>
+  <text x="146" y="220" fill="white" font-family="Helvetica" font-weight="bold" font-size="19">7</text>
+  <rect x="183" y="197" width="54" height="31" rx="10" fill="#a4471e"/>
+  <text x="204" y="220" fill="white" font-family="Helvetica" font-weight="bold" font-size="19">8</text>
+  <rect x="241" y="197" width="54" height="31" rx="10" fill="#dfebec"/>
+  <text x="262" y="220" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">9</text>
+  <rect x="299" y="197" width="54" height="31" rx="10" fill="#dfebec"/>
+  <text x="314" y="220" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">10</text>
+  <rect x="357" y="197" width="54" height="31" rx="10" fill="#dfebec"/>
+  <text x="372" y="220" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">11</text>
+  <text x="378" y="33" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="20">6</text>
+  <text x="23" y="258" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="20">6</text>
+  <rect x="67" y="234" width="54" height="31" rx="10" fill="#006a64"/>
+  <text x="88" y="257" fill="white" font-family="Helvetica" font-weight="bold" font-size="19">7</text>
+  <rect x="125" y="234" width="54" height="31" rx="10" fill="#a4471e"/>
+  <text x="146" y="257" fill="white" font-family="Helvetica" font-weight="bold" font-size="19">8</text>
+  <rect x="183" y="234" width="54" height="31" rx="10" fill="#dfebec"/>
+  <text x="204" y="257" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">9</text>
+  <rect x="241" y="234" width="54" height="31" rx="10" fill="#dfebec"/>
+  <text x="256" y="257" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">10</text>
+  <rect x="299" y="234" width="54" height="31" rx="10" fill="#dfebec"/>
+  <text x="314" y="257" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">11</text>
+  <rect x="357" y="234" width="54" height="31" rx="10" fill="#dfebec"/>
+  <text x="372" y="257" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">12</text>
+  <text x="469" y="67" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="24">Deux dés de couleurs différentes</text>
+  <text x="469" y="108" fill="#143449" font-family="Helvetica" font-weight="normal" font-size="22">Ligne du dé clair</text>
+  <text x="469" y="141" fill="#143449" font-family="Helvetica" font-weight="normal" font-size="22">Colonne du dé foncé</text>
+  <rect x="472" y="175" width="36" height="32" rx="10" fill="#006a64"/>
+  <rect x="472" y="219" width="36" height="32" rx="10" fill="#a4471e"/>
+  <text x="525" y="199" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="23">Somme égale à 7</text>
+  <text x="525" y="243" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="23">Somme égale à 8</text>
+</svg>

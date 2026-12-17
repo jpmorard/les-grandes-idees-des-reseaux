@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="213" viewBox="0 0 920 213" role="img" aria-labelledby="titre info">
+  <title id="titre">Deux suites, six zéros et six uns chacune</title>
+  <desc id="info">Les traits indiquent les changements entre voisins. Le premier chiffre ne compte pas comme un changement.</desc>
+  <rect x="1" y="1" width="918" height="211" rx="10" fill="#f3f8f8"/>
+  <text x="35" y="35" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">Un trait marque une alternance</text>
+  <text x="35" y="88" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="28">A</text>
+  <rect x="74" y="55" width="44" height="48" rx="10" fill="#dae6ed"/>
+  <text x="88" y="89" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="28">0</text>
+  <path d="M118 79H142" stroke="#143449" fill="none" stroke-width="5"/>
+  <rect x="142" y="55" width="44" height="48" rx="10" fill="#006a64"/>
+  <text x="156" y="89" fill="#ffffff" font-family="Helvetica" font-weight="bold" font-size="28">1</text>
+  <path d="M186 79H210" stroke="#143449" fill="none" stroke-width="5"/>
+  <rect x="210" y="55" width="44" height="48" rx="10" fill="#dae6ed"/>
+  <text x="224" y="89" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="28">0</text>
+  <path d="M254 79H278" stroke="#143449" fill="none" stroke-width="5"/>
+  <rect x="278" y="55" width="44" height="48" rx="10" fill="#006a64"/>
+  <text x="292" y="89" fill="#ffffff" font-family="Helvetica" font-weight="bold" font-size="28">1</text>
+  <path d="M322 79H346" stroke="#143449" fill="none" stroke-width="5"/>
+  <rect x="346" y="55" width="44" height="48" rx="10" fill="#dae6ed"/>
+  <text x="360" y="89" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="28">0</text>
+  <path d="M390 79H414" stroke="#143449" fill="none" stroke-width="5"/>
+  <rect x="414" y="55" width="44" height="48" rx="10" fill="#006a64"/>
+  <text x="428" y="89" fill="#ffffff" font-family="Helvetica" font-weight="bold" font-size="28">1</text>
+  <path d="M458 79H482" stroke="#143449" fill="none" stroke-width="5"/>
+  <rect x="482" y="55" width="44" height="48" rx="10" fill="#dae6ed"/>
+  <text x="496" y="89" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="28">0</text>
+  <path d="M526 79H550" stroke="#143449" fill="none" stroke-width="5"/>
+  <rect x="550" y="55" width="44" height="48" rx="10" fill="#006a64"/>
+  <text x="564" y="89" fill="#ffffff" font-family="Helvetica" font-weight="bold" font-size="28">1</text>
+  <path d="M594 79H618" stroke="#143449" fill="none" stroke-width="5"/>
+  <rect x="618" y="55" width="44" height="48" rx="10" fill="#dae6ed"/>
+  <text x="632" y="89" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="28">0</text>
+  <path d="M662 79H686" stroke="#143449" fill="none" stroke-width="5"/>
+  <rect x="686" y="55" width="44" height="48" rx="10" fill="#006a64"/>
+  <text x="700" y="89" fill="#ffffff" font-family="Helvetica" font-weight="bold" font-size="28">1</text>
+  <path d="M730 79H754" stroke="#143449" fill="none" stroke-width="5"/>
+  <rect x="754" y="55" width="44" height="48" rx="10" fill="#dae6ed"/>
+  <text x="768" y="89" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="28">0</text>
+  <path d="M798 79H822" stroke="#143449" fill="none" stroke-width="5"/>
+  <rect x="822" y="55" width="44" height="48" rx="10" fill="#006a64"/>
+  <text x="836" y="89" fill="#ffffff" font-family="Helvetica" font-weight="bold" font-size="28">1</text>
+  <text x="35" y="161" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="28">B</text>
+  <rect x="74" y="128" width="44" height="48" rx="10" fill="#dae6ed"/>
+  <text x="88" y="162" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="28">0</text>
+  <rect x="142" y="128" width="44" height="48" rx="10" fill="#dae6ed"/>
+  <text x="156" y="162" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="28">0</text>
+  <rect x="210" y="128" width="44" height="48" rx="10" fill="#dae6ed"/>
+  <text x="224" y="162" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="28">0</text>
+  <path d="M254 152H278" stroke="#143449" fill="none" stroke-width="5"/>
+  <rect x="278" y="128" width="44" height="48" rx="10" fill="#006a64"/>
+  <text x="292" y="162" fill="#ffffff" font-family="Helvetica" font-weight="bold" font-size="28">1</text>
+  <rect x="346" y="128" width="44" height="48" rx="10" fill="#006a64"/>
+  <text x="360" y="162" fill="#ffffff" font-family="Helvetica" font-weight="bold" font-size="28">1</text>
+  <rect x="414" y="128" width="44" height="48" rx="10" fill="#006a64"/>
+  <text x="428" y="162" fill="#ffffff" font-family="Helvetica" font-weight="bold" font-size="28">1</text>
+  <path d="M458 152H482" stroke="#143449" fill="none" stroke-width="5"/>
+  <rect x="482" y="128" width="44" height="48" rx="10" fill="#dae6ed"/>
+  <text x="496" y="162" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="28">0</text>
+  <rect x="550" y="128" width="44" height="48" rx="10" fill="#dae6ed"/>
+  <text x="564" y="162" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="28">0</text>
+  <rect x="618" y="128" width="44" height="48" rx="10" fill="#dae6ed"/>
+  <text x="632" y="162" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="28">0</text>
+  <path d="M662 152H686" stroke="#143449" fill="none" stroke-width="5"/>
+  <rect x="686" y="128" width="44" height="48" rx="10" fill="#006a64"/>
+  <text x="700" y="162" fill="#ffffff" font-family="Helvetica" font-weight="bold" font-size="28">1</text>
+  <rect x="754" y="128" width="44" height="48" rx="10" fill="#006a64"/>
+  <text x="768" y="162" fill="#ffffff" font-family="Helvetica" font-weight="bold" font-size="28">1</text>
+  <rect x="822" y="128" width="44" height="48" rx="10" fill="#006a64"/>
+  <text x="836" y="162" fill="#ffffff" font-family="Helvetica" font-weight="bold" font-size="28">1</text>
+</svg>

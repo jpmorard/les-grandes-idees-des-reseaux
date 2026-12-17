@@ -132,7 +132,7 @@
       "pdf": "IA_pour_les_reseaux_De_la_question_a_la_solution_fr.pdf",
       "pages": 224,
       "bytes": 4383866,
-      "sha256": "2840fbe32a4342b5d70db2f9da3c756a60f5491185e5afd905a6a36860e70ea3",
+      "sha256": "ee8533e0ebda6e8964a3bd36d6e14dcd91ab284e9b90899a3d6bb70edabab89b",
       "source_sha256": "e0810b81439a248afce977484cc8e211bc67c4c2e528444d09a43e10afe9e731",
       "relative_pdf_links": 28,
       "embedded_files": 0,
@@ -166,7 +166,7 @@
         "base_commit": "549c4360831b0a418ff6034a90c347b3f0267913",
         "base_pdf_sha256": "fcedcd82d00a4294b93f8a93f803cf86efbba5a76948199ad12401dcd3ea7cc9",
         "generator": "tools/assembler_guide_mathematiques_ia_fr.py",
-        "generator_sha256": "f8a2fa73d1445398a1dc7d49fa1488a555fd98f275f61345da6eff2bbfce5fd4"
+        "generator_sha256": "6ad34dae04a822bd92f70d0b3ab9247b329ecaf3dde6adea6bb254bc10d13b35"
       }
     },
     {
@@ -191,24 +191,24 @@
     },
     {
       "pdf": "Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf",
-      "pages": 242,
-      "bytes": 3906955,
-      "sha256": "da896c305b315dc9d05d9916504e78d7e891be6ccfab3c3d3b8d3e4c3b9b67ee",
+      "pages": 300,
+      "bytes": 5851076,
+      "sha256": "1e226a5e3eb936d6ec671c746eca4cf8a955741e8c60420bb501863745e18e1c",
       "source_sha256": "4add291a7556142c35c94052d7a375b3184192e6585329f35fb55153597c9a73",
       "relative_pdf_links": 18,
-      "embedded_files": 87,
+      "embedded_files": 145,
       "title": "Lire les mathématiques de l’IA",
       "public": "Reprendre les mathématiques et lire des articles",
       "preview": {
         "path": "couvertures/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr_apercu_premiere_page_fr.png",
-        "sha256": "4769fe3774127d20703bc229b556eac8c915833932b4b2369a8fb56f816d7fbe",
-        "bytes": 104719,
+        "sha256": "4328bb07a7223c32f323c72b55227854073566a103827401357e65fae6823eb2",
+        "bytes": 104601,
         "width": 745,
         "height": 1053,
         "pdf_page": 1,
         "role": "premiere_page"
       },
-      "edition": "2.3",
+      "edition": "2.6",
       "supplement": {
         "page": 69,
         "base_commit": "1b8fc111554e56c795558f65d2a53633103e6bb3",
@@ -465,7 +465,7 @@
         "base_commit": "549c4360831b0a418ff6034a90c347b3f0267913",
         "base_pdf_sha256": "68f6cf1285e13c91f2032893444fe6d26017818e0a064869bfa5b62851e6f8e0",
         "generator": "tools/assembler_guide_mathematiques_ia_fr.py",
-        "generator_sha256": "f8a2fa73d1445398a1dc7d49fa1488a555fd98f275f61345da6eff2bbfce5fd4"
+        "generator_sha256": "6ad34dae04a822bd92f70d0b3ab9247b329ecaf3dde6adea6bb254bc10d13b35"
       },
       "figures_svg": [
         {
@@ -772,6 +772,146 @@
           "page": 215,
           "path": "consultation_question_sources_reponse_fr.svg",
           "sha256": "bbdfad57a020ea9c9aa3799fec2ea37ba629189a9cf56657d6ba4ef33502d127"
+        },
+        {
+          "page": 233,
+          "path": "quatre_et_cinq_relais_en_anneau_fr.svg",
+          "sha256": "bdf636abbaa5c2c86a4d8d77fe20a6dcd79b549e16f93f8db535fe7817255868"
+        },
+        {
+          "page": 235,
+          "path": "dix_chiffres_sur_sept_segments_fr.svg",
+          "sha256": "886438888b54136034f74687f873f875c56d0d9df848561d20a0f2e5b34861b0"
+        },
+        {
+          "page": 237,
+          "path": "deux_chemins_vers_un_message_fidele_fr.svg",
+          "sha256": "f54b0da1fc2f6a3f4a42c5b9d4ee4b52de68e194035190b4b529d802deb9f97f"
+        },
+        {
+          "page": 239,
+          "path": "six_delais_deux_departs_des_k_moyennes_fr.svg",
+          "sha256": "2cbaf195d13e16a676cb168e9163c13a47138cb28f239c242d8e9cf14700ff68"
+        },
+        {
+          "page": 241,
+          "path": "acp_quatre_capteurs_signal_commun_et_alerte_fr.svg",
+          "sha256": "43d6bde3b7ebefd70b8a11e6139462df2896394da4f30d0e04fc914740f26294"
+        },
+        {
+          "page": 243,
+          "path": "rag_tournoi_huit_passages_par_distance_fr.svg",
+          "sha256": "074b60e73d8ced3057bfb8a76e0e9018b6de06cd91a85ffdd491d59e4ed98f68"
+        },
+        {
+          "page": 245,
+          "path": "regression_ridge_deux_solutions_exactes_fr.svg",
+          "sha256": "94b06b2601d8037c32c7382178b88b79be718fbe162d9e94f0a38550a5dbd5bc"
+        },
+        {
+          "page": 247,
+          "path": "ridge_et_lasso_sur_deux_colonnes_identiques_fr.svg",
+          "sha256": "373267748b4f23067fdab61b17db5bb76339585dcc069ace0c81aa4a5cae8b3a"
+        },
+        {
+          "page": 249,
+          "path": "six_apprentissages_et_une_validation_independante_fr.svg",
+          "sha256": "d1ae49aeda1b96de9af0b94021d61172e2339836af23f943cb92fef98b60ed8a"
+        },
+        {
+          "page": 251,
+          "path": "noyau_gaussien_variance_pres_et_loin_du_capteur_fr.svg",
+          "sha256": "7c3abf724406367d55eb853f75152eb786b2e325c083b665d33f84890fe4eec1"
+        },
+        {
+          "page": 253,
+          "path": "debruitage_du_huit_et_erreur_de_lecture_fr.svg",
+          "sha256": "501ac5a58aeacd924d4624620befbe04e2bb54f06afecaf9f656d76428e2419b"
+        },
+        {
+          "page": 255,
+          "path": "gradients_de_deux_lots_de_tailles_differentes_fr.svg",
+          "sha256": "49160d7a411441e998609e5e53251a89094eb5b8e5cbe53c1e60cc9fdb089046"
+        },
+        {
+          "page": 257,
+          "path": "deux_decoupages_des_mesures_par_routeur_fr.svg",
+          "sha256": "006f8a84957a913ad5dffc7317527f8bd79f97d58d87c2df62fcdc3c482f3dab"
+        },
+        {
+          "page": 259,
+          "path": "sondage_deux_strates_une_seule_population_fr.svg",
+          "sha256": "2e2b396840598b59091d6284f4570a3e9ca1bfd35d8c84eed7432bdf81036ab5"
+        },
+        {
+          "page": 261,
+          "path": "partager_huit_distances_autour_d_un_pivot_fr.svg",
+          "sha256": "da1a98ec33dd5ba66f880832fca73d66c6ec758b763417c383b3b694b6eb7814"
+        },
+        {
+          "page": 263,
+          "path": "courbes_de_lumiere_et_tri_par_symetrie_fr.svg",
+          "sha256": "8c10d747af133d749311305c9c31462710f6b7d450a8122e4015a4a76801df2b"
+        },
+        {
+          "page": 265,
+          "path": "sommes_de_deux_des_denombrement_et_frequences_fr.svg",
+          "sha256": "b379fce0ff667eb6c64108c5878f9e3988102b0900a4cf3abe3e1dbe594a12d0"
+        },
+        {
+          "page": 267,
+          "path": "compter_les_alternances_de_deux_suites_binaires_fr.svg",
+          "sha256": "b6d1d59e8da247584b7f44d35b1f995459ea0852d59081eaac968f5887dbc9f6"
+        },
+        {
+          "page": 269,
+          "path": "apprentissage_actif_quatre_regles_deux_questions_fr.svg",
+          "sha256": "5f54606e26ffef76e7ca12d68c0874108ec86d2a6631f7a6bad99763db98fea8"
+        },
+        {
+          "page": 271,
+          "path": "risque_d_une_classe_sans_fausse_alerte_fr.svg",
+          "sha256": "878dd1b41650062747ed42cd7917316e83e90ed37a7fa5368e471053f98199db"
+        },
+        {
+          "page": 273,
+          "path": "abstention_repondre_ou_faire_verifier_fr.svg",
+          "sha256": "66f99431066fb86aadc36e26c3097e9de93d0cd0de391a1e4a09557f04015474"
+        },
+        {
+          "page": 275,
+          "path": "trois_points_et_deux_regles_compatibles_fr.svg",
+          "sha256": "38b5c4d3ceede47893e976874614f29b72bc013c799199edb5029c07a54bf9a0"
+        },
+        {
+          "page": 277,
+          "path": "deux_decoupages_un_texte_meme_probabilite_fr.svg",
+          "sha256": "a11677a4135150575173abc22ec7f7ef40c9de257aea54c176f778a5fb44b79d"
+        },
+        {
+          "page": 279,
+          "path": "transport_de_deux_masses_sur_un_axe_des_delais_fr.svg",
+          "sha256": "9832d679547c791d2f9442c23d5a1815b4e988f99f8637e1846c01436319e64c"
+        },
+        {
+          "page": 289,
+          "path": "svd_approximation_de_rang_un_et_residu_fr.svg",
+          "sha256": "49e029d51151a9563406d853ceb9bef8ef5baa1295bfe7ba4651c9768dc30e9d"
+        },
+        {
+          "page": 289,
+          "path": "descente_du_gradient_ecart_a_la_cible_fr.svg",
+          "sha256": "b0060d572e57919cbca36a53ca9c58e0fd4f07a25bb24c6a007df8e3e02fe5db"
+        },
+        {
+          "page": 290,
+          "path": "k_moyennes_et_probabilites_de_groupe_fr.svg",
+          "sha256": "a59929f477269735e2b180f8c08f568e1558abb63b8c09d1fc61f5147e4512ec"
+        },
+        {
+          "page": 290,
+          "path": "erreur_du_modele_selon_la_part_de_pointe_fr.svg",
+          "sha256": "b15dd74ea977bbbcd37d99cc950efb406e6406670691bd6a8a1945b3c6e493ed"
         }
       ],
       "projet_autonome": {
@@ -794,6 +934,33 @@
           }
         ]
       },
+      "atelier_web": {
+        "page": 266,
+        "path": "atelier_echantillon_et_projection_mathematiques_ia_fr.html",
+        "sha256": "f0a95c030135d82680437dd4869331c3a05678544176867f026c81d7a6cff20b"
+      },
+      "animations_gif": [
+        {
+          "page": 265,
+          "path": "svm_des_anneaux_au_plan_separateur_fr.gif",
+          "sha256": "5ec15830ec936f09857f2101b775aec198aa54f5eb55c8bb9497e5405bf81f7b"
+        },
+        {
+          "page": 265,
+          "path": "k_moyennes_deux_initialisations_six_delais_fr.gif",
+          "sha256": "16011b2f51e275c044ed90b90e41c679ad071788fecde7374395c819f9736dea"
+        },
+        {
+          "page": 265,
+          "path": "acp_rotation_de_l_axe_et_variance_projetee_fr.gif",
+          "sha256": "b14e790c81210aa3e37482e9d730693cf69d8b1d33ddf865741a9423d11e3c25"
+        },
+        {
+          "page": 265,
+          "path": "echantillonnage_precision_et_biais_de_collecte_fr.gif",
+          "sha256": "8114a130672705a288d1dd501e4801a08aa1b25018188fa8827af9ca388f8a2f"
+        }
+      ],
       "transformers": {
         "pages": [
           110,
@@ -850,18 +1017,30 @@
         "generator": "transformers_inference_fr.py",
         "generator_sha256": "f74decbe77193fc74197be653c62c31f9c92da766629536679e28ae81387294e"
       },
+      "atlas_et_cartes": {
+        "pages": [
+          281,
+          288
+        ],
+        "lecons": 238,
+        "experiences": 14,
+        "path": "atlas_erreurs_et_cartes_de_revision_mathematiques_ia_fr.html",
+        "sha256": "05e5bf8f77c7b8db3990ea15f4ee55b7473d59f819046b36863da6fcfb533225",
+        "generator": "atlas_erreurs_et_cartes_de_revision_mathematiques_ia_fr.py",
+        "generator_sha256": "cb4e9655c20f7eb4df1d9082290e675abf22ad80820d914372736d5a2c21ce65"
+      },
       "prerequis": {
         "apercu": {
           "page": 171,
           "path": "prerequis_chapitres_mathematiques_ia_fr_apercu_regression.png",
           "sha256": "6866547d1274910e830aa550a4ca7112d7292ca6ebfbb4f213af93dbad9de4d1"
         },
-        "pages": 214,
-        "liens": 511,
+        "pages": 238,
+        "liens": 583,
         "path": "prerequis_chapitres_mathematiques_ia_fr.csv",
-        "sha256": "21c8fb4d0309ba10b716d3bb531ede5c62302c0ac2c796534731c679e4a93fd1",
+        "sha256": "0acd9f58bf761d0f15dacf4d8bef802c4bbd10dc05eff77eefb51c73e555f804",
         "generator": "prerequis_chapitres_mathematiques_ia_fr.py",
-        "generator_sha256": "d15f8ac2790de88a82f94335712ade396d9ff424e624e309dbc1f8b887346305"
+        "generator_sha256": "c0621c2ad67eec385a5c3700f29a4d76b709801ddad95e241ca1506556c4503a"
       },
       "reperes_et_epreuves": {
         "pages": [
@@ -869,11 +1048,11 @@
           232
         ],
         "generator": "preuves_et_reperes_mathematiques_ia_fr.py",
-        "generator_sha256": "f5b5eaf671c54d547a6da04c3b3e3b6d17878d8f162a1647ac6cbd15fd95b7aa",
+        "generator_sha256": "68576c146be45c5e0e989fa82ce8f8a8b1b73e0c6b2d7efd05e30f043329e0c1",
         "sources": [
           {
             "path": "index_symboles_et_references_mathematiques_ia_fr.json",
-            "sha256": "6e559f19d2fd15aa84993a66cba97ddca80d38cd80512b222ec70c9ea2acb739"
+            "sha256": "e08c94499ef2e56c57196068317b5901060e1b4e63929740aa74c1cdbcaddb0f"
           },
           {
             "path": "oraux_epreuves_et_olympiades_mathematiques_ia_fr.md",
@@ -984,7 +1163,7 @@
             },
             {
               "path": "tp_vraisemblance_et_choix_de_la_perte_fr.ipynb",
-              "sha256": "ff53e7bd209d50445ec47280b205bc8b6bb08037fb1fed6bc38c871fb1b7bc06"
+              "sha256": "b2b59560744821d5e2d7ec6792543d40aa5970c338a4e3afe6d7ba10ab82f345"
             }
           ]
         },
@@ -1001,7 +1180,7 @@
             },
             {
               "path": "tp_bases_rang_et_stabilite_numerique_fr.ipynb",
-              "sha256": "6c77b19bb2e3c2782a6d217b276459b2b49698f6c6fc41c3bb16aac9dfa10987"
+              "sha256": "f79958a6b322f1d8dbc48a6ff499d305c7b5cda27ee3824204d555e5a9c6a2f7"
             }
           ]
         },
@@ -1018,7 +1197,7 @@
             },
             {
               "path": "tp_jacobienne_hessienne_et_retropropagation_fr.ipynb",
-              "sha256": "3f9131a640a1b6e0ed0e5935513763cb1b71bf361f802caf3c3669d85a211072"
+              "sha256": "4d90b3e9b5876aa0560b371c4ff0e2aa55ce8903940b456e44417d89883289af"
             }
           ]
         },
@@ -1035,7 +1214,7 @@
             },
             {
               "path": "tp_convexite_dualite_et_gradient_stochastique_fr.ipynb",
-              "sha256": "9e55d84db6a9059803648c8ec2c765992b17c22122c8e1a9e15d6dc6dac7a174"
+              "sha256": "f0f38e373c111ee0afb13d76bf9a674ed63e14b3497611d8dba3f4cc52254d4c"
             }
           ]
         },
@@ -1052,7 +1231,7 @@
             },
             {
               "path": "tp_lois_bayes_et_information_mutuelle_fr.ipynb",
-              "sha256": "464c6fe266ddb58c222a6e9e5220dba82919b1c623f28daa4cc789e68d1b8e86"
+              "sha256": "3de3327ef7ffc098ba1acbf71a2dc96ab4fee38a2619ce1b8ebb2e3b4602d286"
             }
           ]
         },
@@ -1069,7 +1248,7 @@
             },
             {
               "path": "tp_generalisation_et_validation_independante_fr.ipynb",
-              "sha256": "436e518a465d66ceac5b8c94adc0b06fd49a8a3914bb23194f10e089b45cd353"
+              "sha256": "75de231ffd05ff955842e31f8ed1e776e5521520b66cee22aa8a787f18a3d53d"
             }
           ]
         },
@@ -1086,14 +1265,428 @@
             },
             {
               "path": "tp_consultation_du_guide_par_rag_fr.ipynb",
-              "sha256": "50cae5ec99dfdaa054efe15cab77866da105b062c10b299204e7facd23943b0f"
+              "sha256": "9037e6a73cda9b09b5752c0c823847bc148b4eb7bc5da561eb332fe6df54611a"
+            }
+          ]
+        }
+      ],
+      "defis_purdue_et_kangourou": [
+        {
+          "title": "Défi 3 · Purdue",
+          "pages": [
+            233,
+            234
+          ],
+          "sources": [
+            {
+              "path": "relais_moyenne_et_lissage_fr.md",
+              "sha256": "5fa8e16d2c1b7c0f408322b7d8bf2bdaa7a2c0b49c48013687ab1a2340e07dd0"
+            },
+            {
+              "path": "tp_relais_moyenne_et_lissage_fr.ipynb",
+              "sha256": "3d74b3a50519fcc7a5f59a84ec4fabadd4c918c8af2e0f3005bd3ce047b5f964"
+            }
+          ]
+        },
+        {
+          "title": "Défi 4 · Kangourou",
+          "pages": [
+            235,
+            236
+          ],
+          "sources": [
+            {
+              "path": "afficheur_et_perte_information_fr.md",
+              "sha256": "2ed525b9b97879de2e77692cbbf61997cb0bcbe2e53eed91f29c7bfd3025a89a"
+            },
+            {
+              "path": "tp_afficheur_et_perte_information_fr.ipynb",
+              "sha256": "46dc9412813766ac32ba17befda887cbd242ef59900cbf219c49437d20418528"
+            }
+          ]
+        }
+      ],
+      "defis_bac_et_prepa": [
+        {
+          "title": "Défi 5 · Bac",
+          "pages": [
+            237,
+            238
+          ],
+          "sources": [
+            {
+              "path": "messages_de_relais_en_relais_et_probabilite_limite_fr.md",
+              "sha256": "dabf95cd4ea2af950260046d93aa4a5016aade82af1219f4b0f65bb82729d0b2"
+            },
+            {
+              "path": "tp_messages_de_relais_en_relais_et_probabilite_limite_fr.ipynb",
+              "sha256": "b87dd7858f0dbc03c06cb8f61d36e23ef7bbc204c9901495a29e380978281765"
+            }
+          ]
+        },
+        {
+          "title": "Défi 6 · Prépa MPI",
+          "pages": [
+            239,
+            240
+          ],
+          "sources": [
+            {
+              "path": "k_moyennes_et_choix_des_centres_initiaux_fr.md",
+              "sha256": "16f29beb08775983b9d6f7c6abcb903644404d763b2cf71ee5f237033197e3ea"
+            },
+            {
+              "path": "tp_k_moyennes_et_choix_des_centres_initiaux_fr.ipynb",
+              "sha256": "73370a8f698a8a76046a09a6940d03bec8f5ca1c2341287245f62a92772c7c65"
+            }
+          ]
+        },
+        {
+          "title": "Défi 7 · CentraleSupélec PC",
+          "pages": [
+            241,
+            242
+          ],
+          "sources": [
+            {
+              "path": "acp_variance_et_alerte_des_capteurs_fr.md",
+              "sha256": "0802d1078a3b423fc861dd6e6fc6993c362ee087724e312063eed7b64d9ca0dc"
+            },
+            {
+              "path": "tp_acp_variance_et_alerte_des_capteurs_fr.ipynb",
+              "sha256": "a7e8124e1b2ad6c732ec04b1456dd3fbbd0df18a58a85ed79d4845113064f35c"
+            }
+          ]
+        },
+        {
+          "title": "Défi 8 · CentraleSupélec MPI",
+          "pages": [
+            243,
+            244
+          ],
+          "sources": [
+            {
+              "path": "rag_tournoi_des_deux_passages_les_plus_proches_fr.md",
+              "sha256": "981504decad5eef7941264d21c3d0bc40248613e7cbb122328fff94fb1722ab5"
+            },
+            {
+              "path": "tp_rag_tournoi_des_deux_passages_les_plus_proches_fr.ipynb",
+              "sha256": "dc1dd80456835cf832035e24d5c37b87c2a482cdccc51e757d33a3d6e3e9f04f"
+            }
+          ]
+        }
+      ],
+      "defis_avances": [
+        {
+          "title": "Défi 9 · Singapour et Cambridge",
+          "pages": [
+            245,
+            246
+          ],
+          "sources": [
+            {
+              "path": "regression_ridge_et_variables_aleatoires_singapour_cambridge_fr.md",
+              "sha256": "618751c534eca72a345162ed6cd8eef3b41173c28b3954a09fd16c338737f581"
+            },
+            {
+              "path": "tp_regression_ridge_et_variables_aleatoires_singapour_cambridge_fr.ipynb",
+              "sha256": "febee13a45e87d84ac8e9e13de155ff0eb99984749d6c9e8bcc74238b903b546"
+            }
+          ]
+        },
+        {
+          "title": "Défi 10 · Tel-Aviv",
+          "pages": [
+            247,
+            248
+          ],
+          "sources": [
+            {
+              "path": "copie_de_colonne_ridge_et_lasso_tel_aviv_fr.md",
+              "sha256": "81b32734f78a33389ec1fe15798b96ee73b5185161769d130e4123759aab4e58"
+            },
+            {
+              "path": "tp_copie_de_colonne_ridge_et_lasso_tel_aviv_fr.ipynb",
+              "sha256": "6479851840976fa58475323200f2d13396e983042266af866a766fdc746ec1e2"
+            }
+          ]
+        },
+        {
+          "title": "Défi 11 · Weizmann",
+          "pages": [
+            249,
+            250
+          ],
+          "sources": [
+            {
+              "path": "garantie_de_generalisation_par_validation_weizmann_fr.md",
+              "sha256": "55726578bd605bc8c518dae67b59a4ffdc149e34dfe52450349f95228bb4dbdc"
+            },
+            {
+              "path": "tp_garantie_de_generalisation_par_validation_weizmann_fr.ipynb",
+              "sha256": "963fc84c6998c690cccd62f14003b8d2d04717d07497416c8db17a6bf16ad84e"
+            }
+          ]
+        },
+        {
+          "title": "Défi 12 · Munich",
+          "pages": [
+            251,
+            252
+          ],
+          "sources": [
+            {
+              "path": "noyaux_et_incertitude_de_prediction_munich_fr.md",
+              "sha256": "97c3f5f8453be6b0d4a9aa850e16ed0fcb598525b9b4567355004c82ba77a494"
+            },
+            {
+              "path": "tp_noyaux_et_incertitude_de_prediction_munich_fr.ipynb",
+              "sha256": "664b6025e22b36b143ac1888aeacf45a3cc3f61276dbc0cb7d3430ffd24dd81f"
+            }
+          ]
+        },
+        {
+          "title": "Défi 13 · FIDLE",
+          "pages": [
+            253,
+            254
+          ],
+          "sources": [
+            {
+              "path": "debruitage_et_classification_des_chiffres_fidle_fr.md",
+              "sha256": "4baccd2b1bb94d759e68f868581f75686fa870577f176644984caeb0da4802f5"
+            },
+            {
+              "path": "tp_debruitage_et_classification_des_chiffres_fidle_fr.ipynb",
+              "sha256": "b417c63a7ac08b3307819577110dca97578db74fafd0df8fab5b5b3f154e0c49"
+            }
+          ]
+        },
+        {
+          "title": "Défi 14 · IDRIS",
+          "pages": [
+            255,
+            256
+          ],
+          "sources": [
+            {
+              "path": "gradients_et_lots_inegaux_en_calcul_distribue_idris_fr.md",
+              "sha256": "f09caf87545856fd54c154e91a1388d61354a864340a5c91f895e06e96384275"
+            },
+            {
+              "path": "tp_gradients_et_lots_inegaux_en_calcul_distribue_idris_fr.ipynb",
+              "sha256": "d0a8645478e6937bac37037342fcabcb652c18bb70f5de73449db8c09f596878"
+            }
+          ]
+        },
+        {
+          "title": "Défi 15 · Inria",
+          "pages": [
+            257,
+            258
+          ],
+          "sources": [
+            {
+              "path": "validation_par_routeur_et_fuite_de_donnees_inria_fr.md",
+              "sha256": "adaf2c3686c1b560edf06c3cfa705a2cd3a6f6794daa4117866e5a6fabcfd9d5"
+            },
+            {
+              "path": "tp_validation_par_routeur_et_fuite_de_donnees_inria_fr.ipynb",
+              "sha256": "3a9e8cb41b5e14310635b5e6b6a8b25e92d343add5fccaebfc7aabf8a7919f4f"
+            }
+          ]
+        },
+        {
+          "title": "Défi 16 · FUN-MOOC",
+          "pages": [
+            259,
+            260
+          ],
+          "sources": [
+            {
+              "path": "sondage_stratifie_et_estimation_bayesienne_fun_mooc_fr.md",
+              "sha256": "c6307455f53418b0c88a6eb0e5c4c8228625a7ed2eb8598c048c23d0359b9e10"
+            },
+            {
+              "path": "tp_sondage_stratifie_et_estimation_bayesienne_fun_mooc_fr.ipynb",
+              "sha256": "a461c8cb2ea071bf74946fda962d5c694e179271a272ca33f2af05132a35595e"
+            }
+          ]
+        },
+        {
+          "title": "Défi 17 · Agrégation de maths",
+          "pages": [
+            261,
+            262
+          ],
+          "sources": [
+            {
+              "path": "selection_par_pivot_et_rang_des_passages_agregation_fr.md",
+              "sha256": "520e6798e2cb99def413b35dab69a62b4eb97eae39eeeee2a46d3abbf1344a70"
+            },
+            {
+              "path": "tp_selection_par_pivot_et_rang_des_passages_agregation_fr.ipynb",
+              "sha256": "f23eabca658e06ee6d39ecdb29eb9d6dc7088a100d7175a4a6c94f082017467c"
+            }
+          ]
+        },
+        {
+          "title": "Défi 18 · Agrégation de physique",
+          "pages": [
+            263,
+            264
+          ],
+          "sources": [
+            {
+              "path": "microlentilles_alerte_rare_et_incertitude_agregation_fr.md",
+              "sha256": "c47038fb756bd5e272305086a5696906d34bd16353943626b0651b76e4a1ea8b"
+            },
+            {
+              "path": "tp_microlentilles_alerte_rare_et_incertitude_agregation_fr.ipynb",
+              "sha256": "5fd6f3397068cf2a589ef1c2f8dd89f9d0a320f150fe44142b2b5c330f833610"
+            }
+          ]
+        },
+        {
+          "title": "Défi 19 · Atelier animé",
+          "pages": [
+            265,
+            266
+          ],
+          "sources": [
+            {
+              "path": "prevoir_simuler_et_prouver_un_calcul_de_probabilite_fr.md",
+              "sha256": "94b9f738535005be40e885ab447c730ae76ab5897fa6382218a7c9409e8938fe"
+            },
+            {
+              "path": "tp_prevoir_simuler_et_prouver_un_calcul_de_probabilite_fr.ipynb",
+              "sha256": "5506a748df45e28c3cfde3ad3a5ae0125d9d8bf56afdb53a5d6c8b92e5ddaccf"
+            }
+          ]
+        },
+        {
+          "title": "Défi 20 · TPE",
+          "pages": [
+            267,
+            268
+          ],
+          "sources": [
+            {
+              "path": "distinguer_une_suite_inventee_de_douze_lancers_tpe_fr.md",
+              "sha256": "e75b16b1420ae95ecaf53bead6a37af524dc8e068857ebddd341b031ce1e99a7"
+            },
+            {
+              "path": "tp_distinguer_une_suite_inventee_de_douze_lancers_tpe_fr.ipynb",
+              "sha256": "8a5f3869a018ca9739035812764acaa702f66c64b88b6cf179c96a08bde6968d"
+            }
+          ]
+        },
+        {
+          "title": "Défi 21 · Apprentissage actif",
+          "pages": [
+            269,
+            270
+          ],
+          "sources": [
+            {
+              "path": "apprentissage_actif_choisir_la_prochaine_question_fr.md",
+              "sha256": "ea41a95b98df3e2c99fb66ae1cef121742d458b53b5fd854f480a797f69b03a5"
+            },
+            {
+              "path": "tp_apprentissage_actif_choisir_la_prochaine_question_fr.ipynb",
+              "sha256": "dac2effe59182ae59a76c75414c5048da70ac9dfbd330d49fe8a3dba1691a71c"
+            }
+          ]
+        },
+        {
+          "title": "Défi 22 · Quatre niveaux",
+          "pages": [
+            271,
+            272
+          ],
+          "sources": [
+            {
+              "path": "absence_de_fausse_alerte_quatre_niveaux_fr.md",
+              "sha256": "4c30f57b40fcd02de0fbb07ddbb16530b9a120740610941bdae067a1ab4ead2d"
+            },
+            {
+              "path": "tp_absence_de_fausse_alerte_quatre_niveaux_fr.ipynb",
+              "sha256": "ba6575f95892c2884afdd58bd9eaacecaf1961c3fdc563516819cd64a47faf01"
+            }
+          ]
+        },
+        {
+          "title": "Défi 23 · Abstention",
+          "pages": [
+            273,
+            274
+          ],
+          "sources": [
+            {
+              "path": "abstention_et_cout_de_la_verification_fr.md",
+              "sha256": "115cadf8c7624e33550204b09250ac61e9d67d7fc3620d284cc971b6d5af3622"
+            },
+            {
+              "path": "tp_abstention_et_cout_de_la_verification_fr.ipynb",
+              "sha256": "4559666a881eac65c4dab7f77b272c0f5296cd881aa07e5694f5c1af3ccdf842"
+            }
+          ]
+        },
+        {
+          "title": "Défi 24 · Fausses preuves",
+          "pages": [
+            275,
+            276
+          ],
+          "sources": [
+            {
+              "path": "trois_fausses_preuves_a_reparer_fr.md",
+              "sha256": "11fea2b25f7f0837b7378a438c44cb01fd3b8d8a2aaf29cf4b91dbce86d42964"
+            },
+            {
+              "path": "tp_trois_fausses_preuves_a_reparer_fr.ipynb",
+              "sha256": "a93e2104af84b691a674999f11950527b0d9907821ef79a1ac7d9159c3174345"
+            }
+          ]
+        },
+        {
+          "title": "Défi 25 · Perplexité",
+          "pages": [
+            277,
+            278
+          ],
+          "sources": [
+            {
+              "path": "perplexite_jetons_et_bits_par_octet_fr.md",
+              "sha256": "4d47a385b8965cc50bc7718a1d1fe906b06851c06063a50d4886bf571c914aba"
+            },
+            {
+              "path": "tp_perplexite_jetons_et_bits_par_octet_fr.ipynb",
+              "sha256": "8e9d16507a6aed33a217b5a6217f4c318b8b67c15ef9deb66d69d5f5f89337e5"
+            }
+          ]
+        },
+        {
+          "title": "Défi 26 · Transport",
+          "pages": [
+            279,
+            280
+          ],
+          "sources": [
+            {
+              "path": "distance_de_wasserstein_et_deplacement_des_delais_fr.md",
+              "sha256": "e421e721383a09a36c51615301c3955874af3beb6e02d464b1aa083c5e01d552"
+            },
+            {
+              "path": "tp_distance_de_wasserstein_et_deplacement_des_delais_fr.ipynb",
+              "sha256": "d8ecf5d2148278d864ca4f92430dd1ffddc9ee7248bcb6588b1d27bc32107b5d"
             }
           ]
         }
       ],
       "architecture": {
         "generator": "architecture_guide_ia_fr.py",
-        "sha256": "34e6233ee2e44a49168d3e7b01e56a89626afc9699a3698e4b814706de2f16cf",
+        "sha256": "9143f00552e9405caae953439af438a53509ca53ebc0f590b94a80500ac7a352",
         "parts": [
           {
             "title": "I   Retrouver les fondamentaux",
@@ -1190,25 +1783,25 @@
             "title": "XIV   Consultation et mise à l’épreuve",
             "pages": [
               215,
-              232
+              290
             ]
           },
           {
             "title": "Annexes   Corrigés et ressources",
             "pages": [
-              233,
-              242
+              291,
+              300
             ]
           }
         ]
       },
       "learning_assessment": {
         "path": "parcours_agilab_mathematiques_ia_fr.json",
-        "sha256": "f71ca1df63b849a5f440ac420dbff42d542bf3f6a3d9f807490cf60c6b08a1ab",
+        "sha256": "b4d633818a39b96e303722f3f6b925eefbda30f27155af9e917dc5441cc04ac7",
         "table": "exercices_agilab_mathematiques_ia_fr.csv",
-        "table_sha256": "e7757714cafa0ce240a0a5899d2f6b3fd4dfd701200ed97e6208dce223474c13",
+        "table_sha256": "e588f2d59ea38923048cd3c7b81b62c257e99756b0bcc3e594045238a3f31318",
         "generator": "banque_agilab_mathematiques_ia_fr.py",
-        "generator_sha256": "4a2aba23d95e6ac0c254654034b563cc5a7c3bb323c7a6397b5040f28f6225f1"
+        "generator_sha256": "d567d451775c8d2e91884969d9530776bc4d565dbb5c7cdbe0f7da9b05379f9d"
       }
     }
   ],

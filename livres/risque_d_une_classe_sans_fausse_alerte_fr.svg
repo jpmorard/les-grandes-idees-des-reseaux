@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="250" viewBox="0 0 920 250" role="img" aria-labelledby="titre info">
+  <title id="titre">Aucune alerte après n suites</title>
+  <desc id="info">Sans signal dans 99,4 % des expériences pour une suite, 83,8 % pour trente, 55,6 % pour cent et 5,0 % environ pour 510.</desc>
+  <rect x="1" y="1" width="918" height="248" rx="10" fill="#f3f8f8"/>
+  <text x="30" y="38" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">Suites</text>
+  <text x="170" y="38" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">Probabilité de ne voir aucun signal</text>
+  <text x="47" y="81" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">1</text>
+  <rect x="170" y="57" width="560" height="31" rx="10" fill="#dae5ed"/>
+  <rect x="170" y="57" width="556.71875" height="31" rx="10" fill="#006a64"/>
+  <text x="758" y="81" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">99,4 %</text>
+  <text x="47" y="128" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">30</text>
+  <rect x="170" y="104" width="560" height="31" rx="10" fill="#dae5ed"/>
+  <rect x="170" y="104" width="469.4860233861576" height="31" rx="10" fill="#006a64"/>
+  <text x="758" y="128" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">83,8 %</text>
+  <text x="47" y="175" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">100</text>
+  <rect x="170" y="151" width="560" height="31" rx="10" fill="#dae5ed"/>
+  <rect x="170" y="151" width="311.1502563302871" height="31" rx="10" fill="#006a64"/>
+  <text x="758" y="175" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">55,6 %</text>
+  <text x="47" y="222" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">510</text>
+  <rect x="170" y="198" width="560" height="31" rx="10" fill="#dae5ed"/>
+  <rect x="170" y="198" width="27.962559491137004" height="31" rx="10" fill="#a4471e"/>
+  <text x="758" y="222" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">5,0 %</text>
+</svg>

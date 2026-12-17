@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cartes de révision et atlas des erreurs · Lire les mathématiques de l’IA</title>
+<style>
+*{box-sizing:border-box}body{background:#edf4f4;color:#12304a;font:17px/1.5 system-ui,sans-serif;margin:0}main{max-width:980px;margin:0 auto;padding:32px 28px 56px}
+h1,h2,h3,p{margin:0 0 .65em}h1{font-size:clamp(1.7rem,5vw,2.4rem);line-height:1.15;letter-spacing:-.03em}h2{font-size:clamp(1.35rem,4vw,2rem);line-height:1.25}h3{font-size:1.15rem}a{color:#075b62;text-underline-offset:.18em}
+header{background:#112e48;color:white;border-radius:20px;padding:27px 32px}header p{max-width:68ch;margin-bottom:0}small,.rub{font-size:.77rem;letter-spacing:.08em;font-weight:720;display:block;text-transform:uppercase;color:#006661;margin-bottom:12px}header small{color:#96e7db}
+nav,.ligne,.barre,form{display:flex;align-items:center;gap:10px;flex-wrap:wrap}form{align-items:flex-end;margin:21px 0}label{font-size:.88rem;font-weight:640;flex:1 1 152px;min-width:0}input,select,button{background:#fff;color:#143449;padding:.65rem .82rem;font:inherit;border:1px solid #8da7b4;border-radius:9px;min-height:44px;max-width:100%}select,input{width:100%;margin-top:5px}input[type=number]{max-width:110px}button{font-weight:620;cursor:pointer;font-size:.95rem}button:disabled{opacity:.55;cursor:default}button:hover:enabled{background:#e2f2ef}button.fort{background:#006560;color:white;border-color:#006560}button.fort:hover{background:#064a53}button[aria-pressed=true]{background:#ffefd6;color:#743800;border-color:#a36818}:focus-visible{outline:3px solid #b74901;outline-offset:3px}
+#carte{background:white;border-radius:17px;padding:28px 32px 32px;border-top:5px solid #00726b;box-shadow:0 6px 18px #122e4810;margin:13px 0 17px;min-height:215px;overflow-wrap:anywhere}
+#reponse{padding:18px 22px;background:#edf6f5;border-left:4px solid #006560;margin:20px 0}#reponse p:last-child{margin:0}.barre{justify-content:space-between;font-size:.94rem}nav{justify-content:space-between}#etat{color:#77410d;font-weight:650}summary{cursor:pointer;font-weight:680}details{margin-top:26px;border-top:1px solid #c1d4d7;padding-top:18px}li{margin:9px 0}.aide{font-size:.92rem;color:#375667;margin-top:18px}
+@media(max-width:570px){main{padding:14px}header,#carte{padding:20px}label{flex:1 1 125px}#reponse{padding:14px}nav button{flex-grow:1}body{font-size:16px}}
+@media print{header,form,nav,.ligne,.aide,details,button{display:none!important}#reponse[hidden]{display:block}main{padding:0}#carte{box-shadow:none}}
+</style>
+<main>
+<header>
+<small>Lire les mathématiques de l’IA · Édition 2.6</small>
+<h1>Et si l’hypothèse était fausse ?</h1>
+<p>252 cartes à retourner. Donnez une réponse, essayez de la contredire, puis comparez votre raisonnement au verso.</p>
+</header>
+<form id="tri">
+<label>Jeu de cartes<select id="jeu"><option value="tout">Toutes les cartes</option><option value="atlas">Les 14 expériences</option><option value="cours">Les 238 questions</option><option value="marque">À revoir</option></select></label>
+<label>Partie<select id="partie"><option value="">Toutes les parties</option></select></label>
+<label>Page du guide<input type="number" id="page" min="1" max="300" placeholder="Ex. 269"></label>
+<label>Mot ou expression<input type="search" id="mot" placeholder="Ex. pente"></label>
+<button type="reset">Effacer les filtres</button>
+</form>
+<div class="barre"><span id="nombre" role="status"></span><span id="etat"></span></div>
+<section id="carte" aria-live="polite" aria-atomic="true">
+<div class="rub" id="repere"></div>
+<h2 id="question">Chargement des cartes…</h2>
+<p id="situation"></p>
+<div id="reponse" hidden></div>
+<div class="ligne">
+<button type="button" class="fort" aria-controls="reponse" aria-expanded="false" id="retourner" disabled>Voir la réponse</button>
+<button type="button" id="marquer" aria-pressed="false" disabled>À revoir</button>
+</div>
+<noscript>Activez JavaScript pour retourner les cartes. L’atlas des pages 281 à 288 du guide reste utilisable sur papier.</noscript>
+</section>
+<nav aria-label="Parcourir les cartes">
+<button id="avant">Précédente</button>
+<button id="hasard">Au hasard</button>
+<button id="apres">Suivante</button>
+</nav>
+<p class="aide">La sélection « À revoir » reste disponible tant que cet onglet est ouvert. Les cartes fonctionnent sans connexion. La page indique le numéro imprimé dans le guide. Pour imprimer une carte avec sa réponse, utilisez la commande d’impression du navigateur.</p>
+<details><summary>Quatre livres pour prolonger l’expérience</summary>
+<p>Les questions, les données fictives et les corrigés de ce jeu sont originaux. Les liens suivants ouvrent des lectures en ligne.</p>
+<ul>
+<li><a href="https://exo7math.github.io/deepmath-exo7/">Exo7, Arnaud Bodin, Deepmath, version 2.0</a> · CC BY-NC-SA 4.0. Passez de la dérivée à une étape de descente de gradient, puis vérifiez-la en Python.</li>
+<li><a href="https://discrete.openmathbooks.org/pdfs/dmoi4.pdf#page=82">Oscar Levin, Discrete Mathematics, 4e édition, section 1.4</a> · CC BY-NC-SA 4.0. Dans le défi 24, distinguez une faute de logique d’une hypothèse manquante.</li>
+<li><a href="https://openintro-ims.netlify.app/inference-one-prop">Mine Çetinkaya-Rundel et Johanna Hardin, Introduction to Modern Statistics, 2e édition, chapitre 16</a> · CC BY-SA 3.0. Comparez les résultats simulés pour plusieurs classes à la probabilité calculée page 272.</li>
+<li><a href="https://d2l.ai/chapter_linear-classification/environment-and-distribution-shift.html">Zhang, Lipton, Li et Smola, Dive into Deep Learning, section 3.6</a> · <a href="https://raw.githubusercontent.com/d2l-ai/d2l-en/master/LICENSE-SUMMARY">Texte sous CC BY-SA 4.0</a>. Cherchez quel groupe absent rendrait la pondération de la page 44 impossible.</li>
+</ul>
+</details>
+</main>
+<script type="application/json" id="donnees">
+{"cas":[["I","5","Additionner des débits","Deux liaisons à 10 et 20 Mbit/s donnent-elles 30 Mbit/s ?","Les débits additionnés doivent concerner des flux disjoints qui peuvent circuler en parallèle.","Placez les deux liaisons en série. Un fichier doit parcourir les deux. Quel débit continu peut-on espérer ?","Chaque bit traverse le premier lien, limité à 10 Mbit/s. Une somme de 30 Mbit/s serait impossible.","En série, le débit est au plus le plus petit des débits. En parallèle, la somme donne un plafond si on peut partager le trafic."],["II","19","Lire une pente nulle","Une pente nulle oblige-t-elle la courbe à tourner ?","Passer d’une condition nécessaire à une condition suffisante demande une justification.","Imaginez une route qui monte, devient horizontale en un point et continue de monter.","Pour x³, la pente 3x² vaut zéro à l’origine. Les valeurs en -1, 0 et 1 sont pourtant -1, 0 et 1.","Une dérivée nulle repère un point stationnaire. Si la dérivée passe du négatif au positif, on tient un minimum local."],["III","35","Multiplier des probabilités","Deux réussites de probabilité 1/2 donnent-elles une chance sur quatre ?","Le produit des deux probabilités suppose l’indépendance des réussites.","Deux élèves lisent la même pièce. Tous deux gagnent si elle montre pile. Imaginez ensuite une pièce par élève.","Avec une seule pièce équilibrée, les deux gagnent ensemble une fois sur deux. Avec deux pièces indépendantes, une fois sur quatre.","La règle générale est P(A et B) = P(A) P(B sachant A) pour P(A) positif. Demandez qui a réellement refait le tirage."],["IV","44","Rétablir les proportions","Une pondération correcte répare-t-elle toutes les collectes ?","Les deux groupes doivent être observés et leurs moyennes mesurées doivent représenter les groupes visés.","Une sonde ne garde que les requêtes rapides dans chaque groupe. Redonnez à la nuit son poids de 80 %.","Avec 8 et 32 ms, on obtient 12,8 ms. Les moyennes complètes de 10 et 40 ms donnaient 16 ms aux mêmes poids.","La moyenne pondérée répare une erreur de composition si les moyennes internes sont fiables. Vérifiez aussi les absences dans chaque groupe."],["V","68","Choisir un pas","Suivre la pente descendante fait-il toujours baisser la perte ?","La pente décrit le voisinage du point. Une étape trop longue peut le dépasser.","Sur la courbe de coût x², partez de 1. Dessinez le déplacement pour un pas de 0,25 puis de 1,5.","La mise à jour x - 2hx donne 0,5 puis -2 pour ces deux essais séparés. Les coûts respectifs sont 0,25 et 4.","Ici le coût baisse pour tout x non nul si 0 < h < 1. Une autre courbure impose un autre intervalle de pas."],["VI","80","Inverser le dénominateur","Détecter neuf incidents sur dix suffit-il pour croire une alerte ?","Le rappel compte parmi les incidents. Pour la précision, on doit connaître aussi les fausses alertes.","Dix incidents surviennent parmi mille cas. Le détecteur en signale neuf. Faites sonner aussi sur 90 cas ordinaires.","Avec un rappel de 90 %, la précision vaut 9 sur 99, soit environ 9,1 %. L’alarme est alors souvent injustifiée.","La précision vaut le nombre de vraies alertes divisé par le nombre total d’alertes. Indiquez la fréquence des incidents."],["VII","103","Confondre équilibre et convergence","Une loi stationnaire attire-t-elle toutes les trajectoires de probabilités ?","Pour converger vers une même loi, il faut écarter notamment les oscillations persistantes.","Deux salles communiquent. Chaque minute, tout le monde passe dans l’autre salle.","La répartition moitié-moitié est stable. Si tous partent de A, la proportion dans A alterne entre 1 et 0.","Une loi stationnaire est inchangée par une étape. Pour une chaîne finie irréductible et apériodique, les lois convergent vers elle."],["VIII","112","Masquer une position","Annuler un score retire-t-il ce jeton du calcul ?","Pour exclure un jeton, sa contribution doit être nulle après normalisation.","Deux jetons ont le même score nul. Le second contient la réponse future. Remplacez son score par zéro.","Les deux exponentielles valent 1. Le jeton interdit conserve la moitié du poids.","Une softmax masquée normalise les seules positions autorisées. Avec une seule clé accessible, elle reçoit tout le poids."],["IX","149","Étendre une citation","Une phrase exacte garantit-elle la conclusion qu’on en tire ?","La source doit couvrir le même public, le même critère et la même période.","Un rapport donne 10 ms pour les requêtes de nuit. Quelqu’un écrit que le service répond en 10 ms toute la journée.","Si la moitié des requêtes arrivent en pointe à 50 ms de moyenne, la moyenne globale vaut 30 ms.","La phrase initiale reste valable pour la nuit. Pour la journée, il faut aussi les effectifs et les moyennes des autres périodes."],["X","164","Réutiliser le test","Si un modèle gagne sur le test, son score est-il encore indépendant du choix ?","Un test final doit être tenu à l’écart de la sélection du modèle.","Sur une seule étiquette tirée à pile ou face, essayez deux règles constantes. Gardez celle qui a raison.","Le vainqueur obtient 100 % sur ce tirage. Face à un autre lancer indépendant et équilibré, sa chance de réussir vaut 50 %.","Le premier tirage a servi au choix. Estimez le risque de la règle fixée avec un échantillon de test indépendant."],["XI","176","Revenir du plan au cercle","La hauteur moyenne donne-t-elle le rayon moyen ?","La conversion entre une distance et sa hauteur devrait être affine pour préserver tous les milieux.","Élevez deux anneaux de rayons 1 et 3 à la hauteur du carré de leur rayon. Cherchez le plan à mi-hauteur.","Le milieu de 1 et 9 vaut 5. Le cercle de rayon 2 monte seulement à 4.","Dans ce dessin, on revient au rayon par la racine carrée. La coupe à hauteur 5 est à environ 2,24 de l’origine."],["XII","183","Compter deux fois une mesure","Deux capteurs divisent-ils toujours la variance par deux ?","La formule pour la moyenne de deux mesures de même variance suppose des erreurs non corrélées.","Branchez deux écrans sur la même sonde. Calculez leur moyenne à chaque instant.","Pour une valeur X, la moyenne de X et X reste X. Sa variance ne change pas.","La variance de (X + Y)/2 vaut la somme des deux variances et de deux fois la covariance, divisée par quatre."],["XIII","196","Interpréter un coefficient","Un poids nul prouve-t-il que la mesure ne sert à rien ?","Pour attribuer un effet à chaque colonne par une solution unique des moindres carrés, il faut des colonnes indépendantes.","Copiez une mesure x dans deux colonnes. Cherchez les poids qui redonnent x pour toute valeur de x.","Les couples (1,0) et (0,1) conviennent. Le zéro change de côté sans que la prévision change.","Le modèle dépend ici de la somme des poids. Une pénalité peut choisir une écriture sans apporter une nouvelle observation."],["XIV","269","Confondre nombre et information","Deux étiquettes valent-elles deux renseignements ?","La nouvelle question doit encore séparer des règles compatibles avec les réponses précédentes.","Demandez la classe de 010 puis celle de 101 en conservant la contrainte des mots complémentaires.","Dès la première réponse, la seconde est imposée. Sur quatre règles, deux restent possibles après les deux questions.","Interroger 011 à la place de 101 distingue les deux dernières règles. Le choix dépend de ce qui reste inconnu."]],
+"questions":[
+[3,"Si x vaut -3, le double est-il plus grand que x ?","Non. Le double vaut −6. Multiplier un nombre négatif par deux le rend plus petit."],
+[4,"Et si le facteur ne multipliait que le premier terme ?","2(x + 1) vaut 2x + 2. Pour x = 0, l’expression 2x + 1 donnerait 1 au lieu de 2."],
+[5,"Peut-on ajouter 3 s et 5 ms sans conversion ?","Il faut une unité commune. En millisecondes, la somme vaut 3 005."],
+[6,"Et si la borne supérieure était exclue ?","Le nombre 1 appartient à [0,1] et sort de [0,1[. L’égalité au seuil change de cas."],
+[7,"Et si la somme commençait à zéro ?","À borne finale inchangée, on ajoute le terme d’indice 0. Une somme de 1 de 0 à n vaut n + 1."],
+[8,"Le produit existe-t-il encore dans l’autre ordre ?","Une matrice 2 × 3 peut précéder une matrice 3 × 4. Dans l’autre sens, les dimensions intérieures diffèrent."],
+[9,"Deux équations suffisent-elles pour deux inconnues ?","Les équations x + y = 1 et 2x + 2y = 2 donnent le même renseignement. Une inconnue reste libre."],
+[10,"La norme indique-t-elle le sens du vecteur ?","Un vecteur et son opposé ont la même norme. Pour un vecteur non nul leurs directions orientées sont opposées."],
+[11,"Et si le vecteur de projection n’était pas unitaire ?","Sur la droite de direction u non nulle, la projection est u(x·u)/(u·u). Doubler u ne doit rien changer."],
+[12,"Que se passe-t-il si le logarithme reçoit zéro ?","Aucun réel n’a pour exponentielle zéro. Le logarithme réel est défini sur les nombres strictement positifs."],
+[13,"Un logarithme en base 2 donne-t-il le même nombre ?","Pour 8 on obtient 3 en base 2 et environ 2,079 en base e. Le changement de base multiplie par une constante."],
+[14,"Une amplitude nulle fixe-t-elle une phase ?","Le nombre complexe zéro a un module nul et aucun argument privilégié. Toutes les phases donnent le même point."],
+[15,"Deux directions parallèles fixent-elles un point ?","Deux droites parallèles distinctes ne se coupent pas. Si elles coïncident, tous leurs points sont communs."],
+[16,"Quatre mesures répétées fixent-elles quatre inconnues ?","Répéter la même équation n’augmente pas son rang. La géométrie des mesures compte autant que leur nombre."],
+[17,"Et si le compteur faisait deux tours ?","Le reste modulo 12 est identique pour 2, 14 et 26. Il faut une information supplémentaire pour retrouver le nombre de tours."],
+[18,"La limite doit-elle être atteinte ?","La suite 1/n tend vers zéro sans jamais l’atteindre pour un entier n positif."],
+[19,"Une pointe admet-elle toujours une dérivée ?","Pour la valeur absolue en zéro, la pente à gauche vaut −1 et la pente à droite vaut 1. La dérivée n’existe pas."],
+[20,"Peut-on poser directement le pas égal à zéro ?","Le quotient de différences aurait un dénominateur nul. On calcule sa limite pour des pas non nuls."],
+[21,"Et si la fonction intérieure était constante ?","La composée reste constante. Sa dérivée est nulle même si la fonction extérieure est très pentue."],
+[22,"Une valeur renvoyée par le logiciel prouve-t-elle la dérivabilité ?","Au coude d’une activation, une bibliothèque peut choisir une convention. Comparez les dérivées à gauche et à droite."],
+[23,"Un gradient nul garantit-il un minimum ?","Le gradient de −x² s’annule en zéro. C’est pourtant un maximum. Il faut aussi étudier la forme de la fonction."],
+[24,"Une intégrale nulle impose-t-elle une courbe nulle ?","Sur [−1,1], les contributions de x se compensent. L’intégrale de sa valeur absolue vaut 1."],
+[25,"Et si l’on s’éloignait du point de développement ?","La tangente à x² en 1 donne 2x − 1. En 4, elle prédit 7 au lieu de 16. L’erreur vaut le carré de la distance à 1."],
+[26,"Et si la pente s’annulait pendant une étape de Newton ?","La correction −f(x)/f′(x) n’est plus définie. Si la racine reste à trouver, on change de point ou de méthode."],
+[27,"Une fréquence trop rapide peut-elle paraître lente ?","Un tour entier entre deux observations donne la même phase à chaque fois. Un signal périodique peut alors paraître constant."],
+[28,"Deux réglages peuvent-ils donner le même minimum ?","Pour (x² − 1)², le minimum vaut zéro. Les deux réglages −1 et 1 l’atteignent."],
+[29,"Et si le meilleur point était au bord ?","Sur [0,1], la fonction x atteint son minimum en zéro alors que sa pente vaut 1 partout."],
+[30,"Et si l’événement qui sert de condition était impossible ?","Le quotient P(A et B)/P(A) exige P(A) > 0. S’il est nul, cette formule ne définit aucune probabilité conditionnelle."],
+[31,"Compter les cas suffit-il si les issues sont inégales ?","Avec une pièce biaisée, pile reste une issue sur deux. Sa probabilité peut pourtant valoir 0,8."],
+[32,"Une moyenne nulle impose-t-elle une variance nulle ?","Les valeurs −1 et 1 équiprobables donnent une moyenne nulle et une variance de 1."],
+[33,"Et si toutes les observations étaient identiques ?","L’écart-type vaut zéro. La division de centrage-réduction est impossible. La colonne ne distingue aucune observation de ce lot."],
+[34,"Une densité peut-elle dépasser 1 ?","Sur l’intervalle de 0 à 0,5, une densité uniforme vaut 2. Son intégrale vaut bien 1."],
+[35,"Et si la seconde mesure recopiait la première ?","Deux copies d’un lancer donnent deux fois pile avec probabilité 1/2 pour une pièce équilibrée. Le produit 1/4 suppose l’indépendance."],
+[36,"Doubler les lignes réduit-il toujours l’incertitude ?","Copier chaque ligne laisse la moyenne et son incertitude inchangées. Le gain en racine de n exige des observations indépendantes de même variance."],
+[37,"Un délai moyen faible exclut-il les longues attentes ?","Neuf délais de 1 ms et un de 91 ms donnent une moyenne de 10 ms. Regardez aussi la queue de la distribution."],
+[38,"Et si une sonde passait des secondes aux millisecondes ?","Multiplier une variable par 1 000 multiplie sa covariance avec l’autre par 1 000. La corrélation reste la même si les variances sont positives."],
+[39,"Peut-on inverser une direction de gain nul ?","Deux entrées qui diffèrent seulement dans cette direction donnent la même sortie. L’entrée initiale ne se déduit plus de la sortie."],
+[40,"Le plus grand axe contient-il forcément l’alerte ?","Une hausse et une baisse égales ont une projection nulle sur (1,1). Le contraste peut porter l’alerte même si sa variance est petite."],
+[41,"Une corrélation nulle exclut-elle tout lien ?","Pour X uniforme sur −1, 0, 1, Y = X² dépend entièrement de X et leur covariance vaut zéro par symétrie."],
+[42,"Et si l’on répétait la même collecte un million de fois ?","Avec les mêmes proportions erronées, la moyenne reste 14 ms au lieu de 26 ms. Le biais peut subsister quand le bruit diminue."],
+[43,"Et si les sondes lentes cessaient de répondre ?","Les mesures visibles favorisent les délais courts. Compter les absences et examiner leur cause précède le calcul d’une moyenne globale."],
+[44,"Et si toutes les mesures de pointe manquaient ?","Aucun poids ne recrée la moyenne de pointe absente. Il faut collecter des données ou justifier une hypothèse supplémentaire."],
+[45,"Un meilleur ajustement réduit-il l’erreur future ?","Un modèle souple peut suivre le bruit d’apprentissage. Comparez les deux modèles sur les mêmes données réservées."],
+[46,"Que conclure si le trafic a changé en même temps ?","Une comparaison avant et après mélange deux changements. Il faudrait une référence soumise à une évolution comparable du trafic."],
+[47,"Et si les habitudes changeaient après l’entraînement ?","L’erreur passée décrit une autre population. Évaluez sur une période récente en conservant l’ordre temporel."],
+[48,"Et si les deux scores venaient des mêmes requêtes ?","Comparez les différences par requête. Deux moyennes calculées sur les mêmes cas peuvent être fortement dépendantes."],
+[49,"Deux moyennes égales rendent-elles les réseaux équivalents ?","Des délais constants de 10 ms et un mélange à parts égales de 1 et 19 ms ont la même moyenne. Leur dispersion diffère."],
+[50,"Et si la valeur extrême signalait une vraie panne ?","La supprimer effacerait le phénomène étudié. Vérifiez le journal et montrez le résultat avec et sans cette observation."],
+[51,"La fréquence doit-elle se rapprocher à chaque essai ?","Une proportion exactement égale à 1/2 après deux lancers devient 1/3 ou 2/3 au troisième. La convergence autorise les détours."],
+[52,"Toute moyenne de deux valeurs a-t-elle une forme en cloche ?","Deux lancers codés 0 et 1 donnent trois moyennes possibles. Une approximation continue demande des hypothèses et un effectif adaptés."],
+[53,"Une petite valeur p mesure-t-elle la taille du gain ?","Un petit écart peut être détectable sur un grand échantillon. Mesurez séparément le gain et son incertitude."],
+[54,"Une même droite garantit-elle des nuages semblables ?","Des points presque alignés ou une courbe peuvent produire des résumés proches. Tracez les observations et les résidus."],
+[55,"Et si l’on rééchantillonnait des paquets voisins séparément ?","On perdrait leur dépendance. Utilisez des blocs ou des flux entiers quand ce sont eux qui constituent des unités indépendantes."],
+[56,"Peut-on toujours permuter les étiquettes ?","La permutation doit être permise par le plan d’expérience ou par la symétrie sous l’hypothèse testée. Les paires peuvent devoir rester ensemble."],
+[57,"Et si le gain recherché était deux fois plus petit ?","À bruit et critères fixés, dans un calcul où le seuil varie comme 1/√n, diviser le gain par deux demande quatre fois plus d’observations."],
+[58,"Vingt tests identiques donnent-ils vingt chances distinctes ?","Sur les mêmes données, vingt copies du même test ont la même décision. La formule 1 − (1 − α)²⁰ suppose des tests indépendants de risque α."],
+[59,"Et si les deux modèles voyaient des publics différents ?","Un classement global peut inverser tous les classements par groupe. Comparez avec les mêmes poids de population."],
+[60,"Une relation en U peut-elle échapper à Pearson ?","Pour une entrée symétrique autour de zéro et une sortie égale à son carré, les produits de signes opposés se compensent."],
+[61,"Cent mesures issues d’un seul site valent-elles cent sites ?","Elles éclairent les variations locales. Elles ne révèlent pas la dispersion entre sites."],
+[62,"Et si l’on arrêtait dès le premier résultat favorable ?","Répéter un test prévu pour une seule analyse change le risque de fausse alerte. Fixez le calendrier ou employez une méthode séquentielle adaptée."],
+[63,"Et si seules les prédictions faciles étaient vérifiées ?","La proportion correcte dans les cas faciles peut surestimer celle du service entier. Vérifiez aussi des cas difficiles tirés au sort."],
+[64,"L’équipe de jour représente-t-elle les alertes de nuit ?","Si le trafic et les réponses diffèrent, il faut une vérification par période et des poids correspondant à l’usage visé."],
+[65,"Et si l’on remplaçait la moyenne des pertes par leur somme ?","Sans pénalité, à effectif fixe, le minimum reste au même endroit. Avec une pénalité inchangée, son poids relatif change."],
+[66,"L’objectif écrit récompense-t-il le comportement voulu ?","Minimiser le nombre d’erreurs traite toutes les erreurs de la même façon. Un incident manqué peut pourtant coûter plus cher."],
+[67,"Et si le modèle attribuait zéro au résultat observé ?","La perte logarithmique −ln(p) tend vers l’infini quand p tend vers zéro. Une certitude injustifiée coûte très cher."],
+[68,"Un pas plus grand fait-il toujours gagner du temps ?","Sur x², un pas de 1 transforme x en −x. Les itérations oscillent sans diminuer le coût."],
+[69,"Et si l’on supprimait le biais du neurone ?","Le score linéaire vaut alors zéro à l’origine. Sa frontière de seuil nul est contrainte de passer par ce point."],
+[70,"Et si l’activation était l’identité ?","La composition de deux transformations affines reste affine. Ajouter des couches de cette forme ne crée pas de coude."],
+[71,"Deux neurones identiques apportent-ils deux informations ?","Avec les mêmes entrées, poids et biais, leurs sorties coïncident. On peut additionner leurs poids dans la couche linéaire suivante."],
+[72,"Une petite erreur moyenne signée suffit-elle ?","Les erreurs +5 et −5 donnent zéro en moyenne et une erreur absolue moyenne de 5."],
+[73,"Et si la dérivée par rapport au poids valait zéro ?","Le pas de gradient laisse ce poids inchangé. Il peut s’agir d’un plateau, d’un minimum ou d’un autre point stationnaire."],
+[74,"Que devient le gradient si un facteur du chemin est nul ?","Le produit le long de ce chemin s’annule. Une autre branche du calcul peut encore apporter une dérivée non nulle."],
+[75,"Et si la même variable servait deux fois ?","Les contributions s’ajoutent. Pour y = x + x, la dérivée vaut 2. Écraser l’une des deux contributions donnerait 1."],
+[76,"Une droite sépare-t-elle les classes du ou exclusif ?","Les milieux des deux diagonales du carré coïncident. Une séparation affine stricte placerait ce point des deux côtés."],
+[77,"Changer d’unité conserve-t-il la sortie à poids fixes ?","Multiplier une entrée par 1 000 multiplie sa contribution par 1 000. Diviser le poids associé par 1 000 restaure le score."],
+[78,"Et si les deux erreurs ne coûtaient pas le même prix ?","Comparez les coûts moyens conditionnels. Choisir la classe la plus probable minimise le nombre d’erreurs quand les erreurs coûtent autant."],
+[79,"Deux corrélations égales imposent-elles le même risque ?","Elles ne fixent pas la distribution des classes pour chaque entrée. C’est cette distribution qui détermine le risque de Bayes."],
+[80,"Peut-on réussir souvent en manquant tous les incidents ?","Avec 58 congestions sur 1 000, garder le silence donne 94,2 % d’exactitude et un rappel nul."],
+[81,"Un seuil choisi hier reste-t-il optimal demain ?","Si la fréquence des incidents, le coût des erreurs ou la fiabilité des scores change, refaites la comparaison."],
+[82,"Une confiance de 80 % garantit-elle cette réponse ?","Pour un score bien calibré, environ huit cas comparables sur dix sont corrects. Le score ne dit pas lesquels."],
+[83,"Et si tous les modèles partageaient le même biais ?","Leurs prévisions pourraient coïncider et rester fausses. Comparez au résultat observé sur de nouveaux cas."],
+[84,"Même classement, même score de Brier ?","Pour une observation positive, les probabilités 0,6 et 0,9 conduisent à la même classe au seuil 0,5. Les pertes valent 0,16 et 0,01."],
+[85,"Et si le test ne ressemblait plus au lot de calibration ?","Une rupture peut détruire l’échangeabilité requise pour la garantie conforme usuelle. Contrôlez la couverture sur la nouvelle période."],
+[86,"Une couverture de 90 % protège-t-elle chaque groupe ?","Un intervalle qui couvre 90 cas faciles et manque dix cas difficiles sur 100 a une couverture nulle dans le second groupe."],
+[87,"Et si la marge réagissait avec un tour de retard ?","Au moment d’une rupture, des erreurs peuvent s’accumuler avant l’élargissement de la marge. Suivez aussi les erreurs par période."],
+[88,"Une contribution calculée prouve-t-elle une cause ?","Une explication décrit la réponse du modèle par rapport à une référence. Une intervention sur le système exige des hypothèses supplémentaires."],
+[89,"Et si la mesure cachée était copiée dans une autre colonne ?","Le modèle pourrait recopier la valeur. Retirez aussi les copies avant d’évaluer ce qu’il sait reconstruire."],
+[90,"Même poids par site ou par observation ?","Elle donne le même poids aux sites. Pour pondérer chaque observation de façon égale, tenez compte des effectifs."],
+[91,"Et si la règle la plus simple faisait aussi bien ?","Le gain mesuré est alors nul sur ce critère et ce test. Comparez aussi latence, coût et incertitude avant de décider."],
+[92,"Et si le nouveau réseau utilisait une unité différente ?","Une entrée en secondes au lieu de millisecondes modifie l’échelle. Vérifiez le sens des variables et les transformations avant le transfert."],
+[93,"Que vaut un score obtenu avec une donnée du lendemain ?","Il décrit une tâche de reconstruction. Pour une prévision, refaites le test avec les seules données disponibles à l’instant de décision."],
+[94,"Une seule pointe démontre-t-elle une hausse durable ?","Un événement isolé peut revenir immédiatement à la normale. Définissez une durée ou une accumulation minimale avant de conclure."],
+[95,"Une puissance plus faible implique-t-elle moins d’énergie ?","À puissance constante, énergie = puissance × durée. Diviser la puissance par deux et tripler la durée augmente l’énergie de moitié."],
+[96,"Et si le contrat portait sur 99 % des requêtes ?","La médiane seule ne suffit plus. Vérifiez le quantile demandé et le nombre d’observations qui le déterminent."],
+[97,"Un modèle plus précis est-il toujours préférable ?","Une amélioration de précision peut dépasser le budget d’énergie. Écartez d’abord les choix non réalisables."],
+[98,"Et si on choisissait la règle sur le test final ?","Le test aurait servi à la sélection. Réservez des données indépendantes pour estimer la qualité de la règle retenue."],
+[99,"Que se passe-t-il au bord du signal ?","Sans prolongement, seules les fenêtres complètes sont calculées. Compléter par des zéros change les valeurs aux bords et la taille de sortie."],
+[100,"Un décalage d’un pixel déplace-t-il toujours la sortie ?","Avec un pas de deux, un pixel peut changer les fenêtres échantillonnées. La sortie ne se décale pas toujours d’un nombre entier de cases."],
+[101,"Et si un sommet était isolé ?","La somme sur ses voisins vaut zéro. Une moyenne divisée par son degré exige une convention pour le degré nul."],
+[102,"Et si la transition dépendait aussi de l’avant-dernier état ?","Le seul état courant peut être insuffisant. On peut prendre la paire des deux derniers états lorsque cette mémoire suffit."],
+[103,"Un équilibre garantit-il la convergence ?","Deux états qui alternent admettent la distribution uniforme comme équilibre. Partir d’un seul état produit une oscillation."],
+[104,"Et si le meilleur gain immédiat bloquait la suite ?","Un premier gain de 2 suivi de 0 perd contre 1 suivi de 5 à poids égaux. Il faut inclure la valeur future."],
+[105,"Une équation satisfaite en quelques points suffit-elle ?","Un résidu nul aux points choisis peut être grand entre eux. Contrôlez aussi des points nouveaux et les conditions au bord."],
+[106,"Et si l’on remplaçait le pire cas par la moyenne ?","Un coût rare et très élevé peut dominer le maximum et peu peser sur la moyenne. Il s’agit de deux objectifs différents."],
+[107,"Et si un indice restait libre ?","Un indice libre identifie une composante de la sortie. Le sommer changerait la dimension et le résultat."],
+[108,"La requête et la clé peuvent-elles avoir des tailles différentes ?","Le produit scalaire direct exige la même dimension. On peut d’abord les projeter dans un espace commun."],
+[109,"Faut-il sommer aussi sur l’indice de la requête ?","Pour garder une sortie par requête, cet indice reste libre. On agrège les valeurs sur les clés autorisées."],
+[110,"Et si deux clés étaient identiques ?","Pour une même requête et le même masque, elles obtiennent le même score et le même poids. Leurs valeurs peuvent différer."],
+[111,"Et si toutes les coordonnées du produit étaient corrélées ?","La variance d’une somme inclut les covariances. Le facteur en racine de la dimension peut alors mal compenser sa croissance."],
+[112,"Un score futur égal à zéro suffit-il pour le masquer ?","Avant la softmax, exp(0) vaut 1. Il faut exclure la clé interdite de la normalisation pour lui donner un poids nul."],
+[113,"Et si toutes les clés étaient masquées ?","Il n’y a plus de terme à normaliser. Il faut éviter ce cas ou définir explicitement la sortie pour cette ligne."],
+[114,"Deux têtes peuvent-elles apprendre la même chose ?","Avec les mêmes projections et le même masque, elles produisent la même sortie. Leur nombre ne garantit pas la diversité."],
+[115,"Et si l’on permutait les paires clé-valeur ensemble ?","À requête fixe, sans effet de position et avec les mêmes accès, la somme pondérée est inchangée. Les termes sont réordonnés."],
+[116,"Une température plus basse change-t-elle le premier choix ?","Diviser les scores par un même nombre positif préserve leur ordre. Les probabilités de tirage changent si les scores diffèrent."],
+[117,"Et si l’on donnait la réponse à l’entrée du décodeur ?","Le décodeur pourrait recopier la cible. Décalez les entrées et masquez les positions futures."],
+[118,"Et si un jeton du préfixe changeait ?","Les représentations à partir de cette position peuvent changer. Le cache antérieur à la modification reste réutilisable en calcul causal inchangé."],
+[119,"Le même masque suffit-il pour deux requêtes successives ?","La seconde peut avoir accès à une clé de plus. Comparez les positions absolues de chaque requête et de chaque clé."],
+[120,"Un calcul plus rapide donne-t-il la même réponse ?","Comparez les sorties numériques sur les mêmes entrées avant de chronométrer. Deux scores presque égaux peuvent changer le premier choix."],
+[121,"Les poids sont-ils les seuls octets à prévoir ?","Ajoutez notamment le cache, les activations temporaires et la mémoire de fonctionnement. Les poids seuls donnent un plancher dans ce calcul."],
+[122,"Compter les produits suffit-il pour prédire la durée ?","Les lectures mémoire et le parallélisme influencent la durée. Mesurez sur le matériel visé à taille de lot fixée."],
+[123,"Et si la longueur du contexte doublait ?","Avec des clés et valeurs conservées pour chaque jeton et un format fixe, leur volume double. Les poids du modèle restent inchangés."],
+[124,"Peut-on accélérer le premier mot sans accélérer la suite ?","Oui. Le traitement initial du contexte et la génération pas à pas ont des coûts distincts. Mesurez les deux délais."],
+[125,"Et si les valeurs occupaient quatre octets au lieu de deux ?","À nombre de valeurs constant, la mémoire utile double. Les frais fixes éventuels ne suivent pas forcément cette proportion."],
+[126,"Faut-il compter toutes les têtes de requête dans le cache ?","Quand plusieurs requêtes partagent leurs clés et valeurs, comptez les têtes de clés et de valeurs effectivement stockées."],
+[127,"Deux conversations de même durée occupent-elles autant ?","Le volume dépend du nombre de jetons conservés et du format des valeurs. Le temps écoulé ne fixe aucun des deux."],
+[128,"Et si le dernier bloc était presque vide ?","Un bloc alloué reste réservé malgré les cases inutilisées. Comptez les blocs en arrondissant chaque besoin au supérieur."],
+[129,"Des préfixes visuellement proches sont-ils interchangeables ?","Il faut vérifier les mêmes jetons, positions, paramètres et conditions de calcul. Une ressemblance de texte ne garantit pas les mêmes états."],
+[130,"Et si le transfert prenait plus de temps que le recalcul ?","Sur le seul critère de durée, recalculer est préférable si les deux options sont réalisables et donnent les mêmes valeurs."],
+[131,"Faut-il stocker tous les produits entre jetons ?","Le calcul par blocs peut éviter la matrice complète en mémoire. L’attention dense garde un nombre quadratique de paires."],
+[132,"Peut-on moyenner les softmax calculées par bloc ?","Chaque bloc a son propre dénominateur. Pour une normalisation globale il faut combiner les sommes avec une échelle commune."],
+[133,"Et si les réponses avaient des longueurs différentes ?","Le débit par jeton et la durée totale répondent à deux questions. Indiquez la taille des entrées et les longueurs générées."],
+[134,"Une allocation moyenne qui tient en mémoire suffit-elle ?","Une pointe d’utilisation simultanée peut dépasser la capacité. Comparez le maximum prévu au budget disponible."],
+[135,"Et si la moitié des réponses était inutilisable ?","À dépense totale fixée, diviser par la moitié du nombre de réponses double le coût moyen par réponse utile."],
+[136,"Et si le tri des cas difficiles coûtait déjà trop cher ?","Ajoutez le coût du tri et celui des erreurs d’orientation. Comparez au traitement direct de toutes les demandes."],
+[137,"Peut-on échanger « pour tout » et « il existe » ?","Chaque entier admet un entier plus grand. Aucun entier ne dépasse à lui seul tous les entiers. L’ordre change la portée de l’affirmation."],
+[138,"Et si le résultat du résumé avait une condition cachée ?","Retrouvez le théorème, ses hypothèses et le domaine des données. Reprenez ensuite la conclusion en conservant ces restrictions."],
+[139,"Le mot le plus probable exprime-t-il toujours un fait ?","Le modèle prévoit une suite de texte. Une proposition fréquente peut être fausse. Vérifiez le fait dans une source pertinente."],
+[140,"Le meilleur début garantit-il la meilleure suite ?","Un début de probabilité 0,6 suivi d’une transition à 0,5 donne 0,30. Un autre à 0,4 puis 0,9 donne 0,36."],
+[141,"Et si chaque tentative reproduisait la même erreur ?","Des tentatives identiques ne donnent pas de nouvelle chance. Le calcul 1 − (1 − p)ⁿ suppose notamment l’indépendance."],
+[142,"Peut-on voter avant de convertir les unités ?","1 seconde et 1 000 millisecondes désignent la même valeur. Ramenez les réponses à la même unité avant de compter les votes."],
+[143,"Un vérificateur peut-il accepter une étape injustifiée ?","Oui, si son contrôle ne porte que sur le nombre final. Vérifiez chaque implication et les conditions du calcul."],
+[144,"Le meilleur score suffit-il si une contrainte est violée ?","Filtrez les solutions irrecevables avant de comparer les scores. Un optimum hors du domaine est inutilisable."],
+[145,"Et si la récompense favorisait la longueur du texte ?","Une réponse plus longue pourrait gagner sans apporter de fait exact supplémentaire. Évaluez aussi le critère réel sur des cas nouveaux."],
+[146,"Et si le professeur avait appris un biais ?","Un élève qui imite ses sorties peut reproduire ses erreurs. Comparez les deux modèles à des réponses vérifiées indépendamment."],
+[147,"Une réponse juste sur quatre points prouve-t-elle le cinquième ?","Chaque affirmation a besoin de son propre appui. Isolez les phrases et associez à chacune sa preuve ou la mention « à vérifier »."],
+[148,"Et si le débit était exprimé en bits et la taille en octets ?","Un octet vaut huit bits. Pour une durée en secondes, divisez huit fois le nombre d’octets par le débit en bits par seconde."],
+[149,"Une citation exacte suffit-elle à justifier une conclusion ?","Le passage peut concerner un autre public ou une autre mesure. Comparez la portée et les conditions des deux affirmations."],
+[150,"Et si la colonne était créée après la décision ?","Elle est indisponible au moment de la prévision. Reconstituez ce que le système savait à cet instant et recommencez le test."],
+[151,"Un seul cas contraire suffit-il toujours ?","Un cas admis par les hypothèses réfute une affirmation universelle. Il ne réfute pas à lui seul une probabilité de réussite de 90 %."],
+[152,"Et si une donnée indispensable manquait encore ?","Présentez le résultat conditionnel, nommez la valeur absente et précisez quelle mesure permettrait de conclure."],
+[153,"Les résultats de l’article valent-ils sur notre réseau ?","Comparez population, période, méthode et métrique. Identifiez un cas où l’écart entre les deux contextes modifierait la conclusion."],
+[155,"Une formule juste suffit-elle si l’unité est fausse ?","Une erreur quadratique moyenne sur des secondes s’exprime en secondes carrées. Sa racine retrouve l’unité de départ."],
+[156,"Et si deux méthodes donnaient le même nombre par hasard ?","Changez une donnée qui intervient différemment dans les deux raisonnements. Un accord numérique ponctuel ne prouve pas une identité."],
+[157,"Et si la formule apprise était oubliée ?","Repartez des unités et d’un cas à deux observations. Vérifiez ensuite la règle obtenue sur des données différentes."],
+[158,"Un programme qui s’exécute a-t-il vérifié votre hypothèse ?","Un calcul peut être cohérent avec un modèle inadapté. Faites d’abord une prédiction chiffrée et comparez-la à une observation indépendante."],
+[159,"Quel calcul contester si toutes les additions sont justes ?","Vérifiez la population au dénominateur, les unités et la disponibilité des variables. Une somme juste peut répondre à une autre question."],
+[160,"Peut-on garder le même seuil en changeant de métier ?","Recalculez la fréquence des cas et le coût de chaque erreur. Ces deux éléments peuvent modifier la décision."],
+[161,"Et si aucun modèle ne respectait le budget ?","Indiquez qu’aucune option n’est réalisable sous ces contraintes. Quantifiez l’écart avant de proposer un compromis."],
+[162,"Et si l’évaluation reprenait exactement le corrigé ?","Elle testerait surtout la restitution. Changez les données ou une hypothèse et demandez ce qui doit être recalculé."],
+[163,"Et si le modèle de référence était absent ?","L’erreur du nouveau modèle reste mesurable. Son gain face à la solution existante demeure inconnu."],
+[164,"Le meilleur modèle du passé gagnera-t-il demain ?","Une règle peut épouser les fluctuations anciennes. Gardez une période ultérieure pour départager les prévisions."],
+[165,"Et si l’on mélangeait passé et futur avant de séparer les lots ?","Le test pourrait exploiter le futur indirectement. Respectez la chronologie de la tâche lors de la préparation et de la sélection."],
+[166,"La recommandation tient-elle si le coût d’une erreur double ?","Recalculez le coût des solutions concurrentes sous cette hypothèse. Signalez le seuil auquel la décision bascule."],
+[171,"Une droite exacte de nuit garantit-elle le délai en pointe ?","Non. Une saturation peut n’apparaître qu’aux fortes charges. Mesurez en pointe avant de vous prononcer sur cette zone."],
+[172,"Et si la mesure influente était exacte ?","Vérifiez le contexte de collecte. Comparez les ajustements avec et sans le point avant de retenir ou d’écarter un régime."],
+[173,"Et si les mesures de test venaient du même créneau ?","Le score renseigne sur ce créneau. Pour couvrir la journée, réservez des observations représentatives des autres heures."],
+[174,"Un meilleur score moyen suffit-il au contrat ?","Une moyenne peut masquer un dépassement en pointe. Vérifiez séparément chaque critère annoncé."],
+[175,"Et si deux anneaux se recouvraient exactement ?","Deux entrées identiques de classes différentes restent identiques après toute transformation déterministe des seules coordonnées."],
+[176,"Une coordonnée supplémentaire suffit-elle toujours ?","Ajouter une constante ne sépare rien de plus. Pour les anneaux concentriques, le carré du rayon apporte une séparation adaptée."],
+[177,"Et si l’on prenait le milieu des rayons plutôt que des hauteurs ?","Pour 1 et 3 le rayon médian vaut 2. La hauteur médiane vaut 5, qui correspond au rayon √5 dans le plan."],
+[178,"Toute ressemblance peut-elle servir de noyau ?","Pour représenter des produits scalaires réels, la matrice doit être symétrique et positive au sens large sur tout ensemble fini."],
+[179,"Et si la sonde tirait des paquets plutôt que des flux ?","Un flux long obtient plus de chances d’être vu. Une moyenne par paquet et une moyenne par flux ne ciblent pas la même population."],
+[180,"Et si les prélèvements étaient parfaitement liés ?","Si la même décision s’applique à tout le flux, observer au moins un paquet a la probabilité de cette décision unique."],
+[181,"Que vaut une réussite de 99 % sur cent flux ?","Si un seul flux est intéressant, prédire systématiquement le cas ordinaire réussit 99 fois et rate la seule cible."],
+[182,"Et si deux paquets du même flux étaient séparés ?","Le modèle peut reconnaître le flux. Pour tester de nouveaux flux, séparez les identifiants avant de répartir les paquets."],
+[183,"Deux lectures de débit doivent-elles être additionnées ?","Si deux sondes observent les mêmes octets en série, les additionner les compterait deux fois. Vérifiez d’abord le trajet."],
+[184,"Les poids inverses des variances conviennent-ils toujours ?","La règle habituelle vise des erreurs non corrélées et des estimations sans biais d’une même valeur. Une covariance change le calcul."],
+[185,"Et si la sonde la plus précise était décalée ?","Une faible variance est compatible avec un biais durable. Pour une cible fixe, l’erreur quadratique réunit variance et biais au carré."],
+[186,"Et si une partie du trafic était perdue ?","Ajoutez une sortie pour les pertes ou un terme de stockage. La conservation entre seules entrées et sorties mesurées serait incomplète."],
+[187,"Compter les paquets donne-t-il le nombre de flux ?","Dix paquets peuvent tous appartenir au même flux. Il faut définir une clé et compter les clés distinctes."],
+[188,"Et si l’on présentait deux fois le même identifiant ?","Avec le même hachage, le second passage propose la même valeur au même registre. Le maximum reste inchangé."],
+[189,"Une estimation très précise est-elle un décompte exact ?","Un résumé de cardinalité peut donner les mêmes registres pour des ensembles distincts. L’incertitude doit accompagner le résultat."],
+[190,"Et si les deux sites utilisaient des hachages différents ?","Les registres ne représentent plus les mêmes groupes. Le maximum registre par registre exige un codage et un hachage compatibles."],
+[191,"Et si une erreur positive coûtait plus qu’une erreur négative ?","Une perte symétrique attribue le même coût aux deux signes. Il faut représenter explicitement la dissymétrie dans le critère."],
+[192,"Et si quelques résidus étaient énormes ?","Le carré multiplie par cent la contribution d’un résidu dix fois plus grand. Comparez avec une perte absolue et examinez les données."],
+[193,"Et si la probabilité observée était exactement nulle ?","La perte logarithmique n’est alors pas finie. Un lissage change le modèle et doit être explicité."],
+[194,"Une droite optimale impose-t-elle des coefficients uniques ?","La projection sur le sous-espace est unique. Si des colonnes sont dépendantes, plusieurs vecteurs de poids ont la même projection."],
+[195,"Et si les deux vecteurs de base étaient parallèles ?","Ils ne couvriraient qu’une droite du plan. Certains points seraient inaccessibles et d’autres auraient plusieurs écritures."],
+[196,"Ajouter une copie de colonne augmente-t-il le rang ?","Une copie appartient déjà à l’espace engendré. Elle peut pourtant modifier l’effet d’une pénalisation sur les coefficients."],
+[197,"Une matrice inversible est-elle toujours facile à inverser ?","Des colonnes presque dépendantes peuvent amplifier une petite perturbation. Mesurez la sensibilité de la solution."],
+[198,"La pénalisation réduit-elle toujours l’erreur future ?","Elle réduit parfois la variance au prix d’un biais. Sa valeur doit être choisie sur validation puis évaluée indépendamment."],
+[199,"Et si l’on inversait les entrées et les sorties ?","Pour m sorties et n entrées, la jacobienne usuelle a m lignes et n colonnes. Transposer ne calcule pas la dérivée d’une fonction inverse."],
+[200,"Peut-on omettre la transposée pour une matrice carrée ?","Même carrée, J peut différer de sa transposée. Avec les gradients en colonnes, la rétropropagation multiplie par Jᵀ."],
+[201,"Une hessienne nulle suffit-elle à exclure un minimum ?","En zéro, x⁴ et −x⁴ ont la même dérivée seconde nulle. L’une admet un minimum et l’autre un maximum."],
+[202,"Et si la pente était deux fois plus raide ?","Pour une quadratique dont la courbure double, la borne supérieure des pas assurant la contraction est divisé par deux."],
+[203,"Et si la solution sans contrainte était interdite ?","Il faut optimiser dans le domaine admissible. Le minimum peut se trouver au bord avec une pente non nulle."],
+[204,"Une borne inférieure prouve-t-elle à elle seule l’optimalité ?","Il faut aussi une solution admissible qui l’atteigne, ou un autre argument. L’écart mesure ce qui reste à établir."],
+[205,"Et si les classes partageaient le même point ?","Une séparation stricte devient impossible. Une marge souple peut tolérer des violations en leur attribuant un coût."],
+[206,"Et si l’on tirait toujours la même observation ?","Le gradient viserait cet exemple. Pour représenter la moyenne du lot, il faut un tirage adapté ou une correction des poids."],
+[207,"Et si la probabilité de succès changeait à chaque essai ?","Le nombre de succès n’a plus en général une loi binomiale à paramètre commun. L’espérance reste la somme des probabilités."],
+[208,"Zéro échec observé implique-t-il un risque nul ?","Dix succès de suite restent possibles avec 10 % de risque à chaque essai indépendant. Leur probabilité vaut 0,9¹⁰."],
+[209,"Peut-on intervertir les deux lois dans la divergence KL ?","La pondération des logarithmes change. Une divergence peut même être infinie dans un sens et finie dans l’autre."],
+[210,"Deux indices inutiles seuls le sont-ils ensemble ?","Avec deux bits indépendants équilibrés, chacun seul ne renseigne pas sur leur parité. Ensemble ils la déterminent."],
+[211,"Et si le bruit de test était lié au modèle appris ?","Le terme croisé entre erreur du modèle et bruit peut subsister. Vérifiez l’indépendance et le centrage avant de sommer les termes."],
+[212,"Et si les cent essais partageaient le même aléa ?","Cent copies du même résultat donnent une fréquence de 0 ou 1. Elles n’améliorent pas la précision d’un essai unique."],
+[213,"Et si les modèles étaient modifiés après chaque test ?","Une garantie valable pour une liste fixée à l’avance ne couvre pas automatiquement les essais adaptatifs. Réservez un test final indépendant."],
+[214,"Une température positive peut-elle inverser le classement ?","La division par une même constante positive préserve l’ordre. Elle peut néanmoins modifier les probabilités et la perte logarithmique."],
+[215,"Un passage retrouvé est-il forcément une preuve ?","Il peut employer les bons mots sans contenir l’information demandée. Relisez la phrase, son contexte et ses conditions."],
+[216,"Et si un vecteur de passage était nul ?","La similarité cosinus divise par une norme nulle. Il faut traiter ce cas avant le classement."],
+[217,"Deux citations suffisent-elles pour une phrase composée ?","Associez une preuve à chaque affirmation. Deux passages peuvent étayer la première et laisser la seconde sans appui."],
+[218,"Et si la réponse n’existait dans aucun passage ?","Signalez précisément l’information manquante. Pour une prévision locale, indiquez quelles mesures permettraient de répondre."],
+[219,"Un résultat numérique exact suffit-il à l’oral ?","Expliquez le sens des termes, les hypothèses et un cas limite. Le même nombre peut résulter de deux erreurs qui se compensent."],
+[229,"Et si la droite battait la référence sans respecter le contrat ?","On peut annoncer un gain relatif et refuser le déploiement. Le respect du seuil et la comparaison à la référence sont deux vérifications."],
+[231,"Et si une nouvelle étiquette contredisait une règle candidate ?","Une réponse fiable élimine les règles incompatibles. Si elle contredit toutes les règles, réexaminez la famille ou la qualité des observations."],
+[233,"La moyenne conservée impose-t-elle l’accord des relais ?","Des valeurs hautes et basses peuvent permuter à chaque tour sur un anneau pair. La moyenne reste fixe malgré l’oscillation."],
+[235,"Et si deux chiffres produisaient le même message ?","Une règle déterministe donnera la même réponse aux deux. Le meilleur choix dépend de leur fréquence et du coût des confusions."],
+[237,"Et si aucune déformation ne pouvait être réparée ?","Si une consigne fidèle se déforme avec une probabilité fixe positive à chaque étape et ne revient jamais, la fidélité tend vers zéro."],
+[239,"Un centre immobile prouve-t-il le meilleur découpage ?","Deux initialisations peuvent aboutir à des groupes stables de coûts distincts. Comparez les coûts et, ici, toutes les coupures."],
+[241,"Et si l’alerte ne changeait pas la somme des lectures ?","Le premier axe commun peut rester muet. Examinez aussi les différences entre capteurs."],
+[243,"Le perdant de la finale est-il toujours deuxième ?","Un meilleur candidat a pu perdre avant la finale face au gagnant. Comparez tous les adversaires directs du premier."],
+[245,"Et si la variance des colonnes ajoutées restait fixe ?","La somme attendue des carrés croît avec le nombre de colonnes centrées. Une pénalité limite finie demande une mise à l’échelle adaptée."],
+[247,"Un coefficient nul prouve-t-il qu’une mesure est inutile ?","Deux colonnes identiques peuvent se partager le même effet. Une solution peut attribuer tout le poids à l’autre copie."],
+[249,"Et si les six entraînements échouaient ensemble ?","Pour des échecs identiques de probabilité 1/2, le risque commun vaut 1/2. Le produit 1/64 réclame l’indépendance."],
+[251,"Faut-il ajouter le bruit à la variance prédite ?","Ajoutez sa variance pour une nouvelle lecture avec un bruit indépendant. Gardez la seule variance du signal si le signal est la cible."],
+[253,"Une petite erreur d’image assure-t-elle la bonne lecture ?","Une barre très proche du seuil peut faire basculer le chiffre. Comparez la reconstruction et le coût de classification."],
+[255,"Et si un lot contenait trois fois plus de données ?","Pour donner le même poids aux exemples à paramètre fixe, sa moyenne de gradients doit compter trois fois plus que celle du petit lot."],
+[257,"Et si le routeur de test était déjà connu ?","Le score évalue une nouvelle observation sur un appareil familier. Pour un nouvel appareil, réservez des routeurs entiers."],
+[259,"Le plus grand groupe doit-il être le plus mesuré ?","La dispersion compte aussi. À coût égal, le produit du poids par l’écart-type guide ici la répartition optimale."],
+[261,"Et si plusieurs distances égalaient le pivot ?","Réunissez les ex æquo dans un groupe central. Pour chercher à droite, retranchez tout le groupe et les éléments plus petits."],
+[263,"Une forte détection garantit-elle des alertes utiles ?","Face à une cible rare, un faible taux de fausses alertes peut produire plus de fausses détections que de vraies."],
+[265,"Et si les deux dés donnaient toujours le même résultat ?","Même avec deux dés équilibrés séparément, leur somme serait toujours paire. Les 36 couples ne seraient plus équiprobables."],
+[267,"Le seuil repère-t-il toutes les suites inventées ?","Une personne peut choisir douze zéros. Le critère d’alternance ne la repère pas. Mesurez aussi le rappel."],
+[269,"Et si la personne qui étiquette se trompait ?","Une réponse erronée peut éliminer la bonne règle. Répétez les mesures douteuses et autorisez un désaccord dans le modèle."],
+[271,"Et si trente élèves recopiaient le même tirage ?","La probabilité de zéro signal resterait 4 072/4 096. Il n’y aurait qu’une seule expérience indépendante."],
+[273,"Et si le coût de la vérification doublait ?","Pour deux points de vérification parfaite et cinq par erreur, la réponse directe est au moins aussi bonne dès que p atteint 0,6."],
+[275,"Une courbe passant par trois points suffit-elle pour prévoir ?","Une infinité de fonctions coïncident sur ces points. Pour conclure, il faut préciser la famille et éprouver la prévision sur des données nouvelles."],
+[277,"Et si les modèles utilisaient des jetons différents ?","Pour le même texte et les mêmes conventions, comparez le nombre de bits par octet. La perplexité par jeton dépend du découpage."],
+[279,"Deux lois de même moyenne sont-elles à distance nulle ?","Une moitié à 10 ms et l’autre à 40 ms donnent 25 ms de moyenne. Le transport vers un point unique en 25 coûte 15 ms par unité de masse."]
+]}
+</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const normaliser=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replaceAll("’","'");
+const favoris=new Set();
+let ensemble=[], choix=[], i=0;
+function montrer(){
+  const c=choix[i];
+  $("nombre").textContent=c?"Carte "+(i+1)+" sur "+choix.length:"Aucune carte";
+  $("etat").textContent=favoris.size+" à revoir";
+  $("question").textContent=c?c.q:"Aucune carte pour cette sélection";
+  $("situation").textContent=c?c.s:$("jeu").value==="marque"?"Marquez une carte « À revoir » dans le jeu complet ou assouplissez les filtres.":"Effacez un filtre ou essayez une autre page. Les corrigés sont associés à leur énoncé.";
+  $("situation").hidden=!!c&&!c.s;
+  $("repere").textContent=c?"Partie "+c.part+"  ·  "+(c.atlas?"Expérience  ·  "+c.titre+"  ·  ":"")+"p. "+c.n:"";
+  $("reponse").replaceChildren();
+  if(c) for(const [titre,texte] of c.exp){
+    const p=document.createElement("p"),b=document.createElement("strong");
+    b.textContent=titre+" ";p.append(b,texte);$("reponse").append(p)
+  }
+  $("reponse").hidden=true;
+  $("retourner").setAttribute("aria-expanded","false");
+  $("retourner").textContent="Voir la réponse";
+  $("marquer").setAttribute("aria-pressed",String(!!c&&favoris.has(c)));
+  $("marquer").textContent=c&&favoris.has(c)?"Retirer de la sélection":"À revoir";
+  for(const id of ["marquer","retourner"])$(id).disabled=!c;
+  for(const id of ["avant","apres","hasard"])$(id).disabled=choix.length<2;
+}
+function filtrer(){
+  const jeu=$("jeu").value, part=$("partie").value,n=Number($("page").value),mot=normaliser($("mot").value.trim());
+  choix=ensemble.filter(c=>(jeu==="tout"||jeu==="cours"&&!c.atlas||jeu==="atlas"&&c.atlas||jeu==="marque"&&favoris.has(c))&&(!part||c.part===part)&&(!n||c.n===n||c.suite===n)&&c.texte.includes(mot));
+  i=0;montrer()
+}
+try {
+  const {cas,questions}=JSON.parse($("donnees").textContent);
+  for(const [part] of cas)$("partie").add(new Option("Partie "+part,part));
+  const fins=[17,29,36,64,77,98,106,136,154,170,178,190,214,280];
+  ensemble=cas.map(([part,p,titre,q,h,s,c,r],i)=>({part,n:282+Math.floor(i/2),titre,q,s,atlas:true,exp:[["Hypothèse.",h],["Contre-exemple.",c],["À retenir.",r],["Reprendre le calcul.","Page "+p+" du guide."]]}));
+  for(const [n,q,r] of questions)ensemble.push({part:cas[fins.findIndex(f=>n<=f)][0],n,q,s:"",atlas:false,suite:n===153||n===219||n>=229?n+1:0,exp:[["Réponse.",r]]});
+  for(const c of ensemble)c.texte=normaliser([c.titre,c.q,c.s,...c.exp.flat()].join(" "));
+  if(ensemble.length!==252)throw Error();
+  $("tri").onsubmit=e=>{e.preventDefault();filtrer()};
+  $("tri").oninput=filtrer;
+  $("tri").onreset=()=>setTimeout(filtrer,0);
+  $("retourner").onclick=()=>{const r=$("reponse");r.hidden=!r.hidden;$("retourner").setAttribute("aria-expanded",String(!r.hidden));$("retourner").textContent=r.hidden?"Voir la réponse":"Revenir à la question"};
+  $("marquer").onclick=()=>{const c=choix[i];if(favoris.has(c))favoris.delete(c);else favoris.add(c);
+    if($("jeu").value==="marque"){filtrer();return}
+    $("marquer").setAttribute("aria-pressed",String(favoris.has(c)));$("marquer").textContent=favoris.has(c)?"Retirer de la sélection":"À revoir";$("etat").textContent=favoris.size+" à revoir"};
+  $("avant").onclick=()=>{i=(i+choix.length-1)%choix.length;montrer()};
+  $("apres").onclick=()=>{i=(i+1)%choix.length;montrer()};
+  $("hasard").onclick=()=>{i=(i+1+Math.floor(Math.random()*(choix.length-1)))%choix.length;montrer()};
+  filtrer();
+} catch(e) {
+  $("question").textContent="Les cartes sont indisponibles. Retrouvez les expériences dans l’atlas, pages 281 à 288.";
+  document.querySelectorAll("button,input,select").forEach(el=>el.disabled=true);
+}
+</script>
+</html>

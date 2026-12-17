@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="255" viewBox="0 0 920 255" role="img" aria-labelledby="titre info">
+  <title id="titre">Deux appariements possibles</title>
+  <desc id="info">Chaque ligne relie un départ à une destination. La hauteur distingue le départ de l’arrivée.</desc>
+  <rect x="1" y="1" width="918" height="253" rx="10" fill="#f3f8f8"/>
+  <text x="38" y="36" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="25">Dans le même ordre</text>
+  <path d="M38 96h390" stroke="#a4b8c2" fill="none" stroke-width="2"/>
+  <path d="M38 200h390" stroke="#a4b8c2" fill="none" stroke-width="2"/>
+  <path d="M56 96 L64.6 200" stroke="#006a64" fill="none" stroke-width="5"/>
+  <circle cx="56" cy="96" r="8" fill="#006a64"/>
+  <text x="39" y="80" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">10 ms</text>
+  <circle cx="64.6" cy="200" r="8" fill="#006a64"/>
+  <text x="47.599999999999994" y="234" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">11 ms</text>
+  <path d="M314 96 L400 200" stroke="#a4471e" fill="none" stroke-width="5"/>
+  <circle cx="314" cy="96" r="8" fill="#a4471e"/>
+  <text x="297" y="80" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">40 ms</text>
+  <circle cx="400" cy="200" r="8" fill="#a4471e"/>
+  <text x="383" y="234" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">50 ms</text>
+  <text x="483" y="36" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="25">Trajets croisés</text>
+  <path d="M483 96h390" stroke="#a4b8c2" fill="none" stroke-width="2"/>
+  <path d="M483 200h390" stroke="#a4b8c2" fill="none" stroke-width="2"/>
+  <path d="M501 96 L845 200" stroke="#006a64" fill="none" stroke-width="5"/>
+  <circle cx="501" cy="96" r="8" fill="#006a64"/>
+  <text x="484" y="80" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">10 ms</text>
+  <circle cx="845" cy="200" r="8" fill="#006a64"/>
+  <text x="828" y="234" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">50 ms</text>
+  <path d="M759 96 L509.6 200" stroke="#a4471e" fill="none" stroke-width="5"/>
+  <circle cx="759" cy="96" r="8" fill="#a4471e"/>
+  <text x="742" y="80" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">40 ms</text>
+  <circle cx="509.6" cy="200" r="8" fill="#a4471e"/>
+  <text x="492.6" y="234" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="19">11 ms</text>
+</svg>

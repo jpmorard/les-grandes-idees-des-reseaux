@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="278" viewBox="0 0 920 278" role="img" aria-labelledby="titre info">
+  <title id="titre">Un point non observé</title>
+  <desc id="info">La droite et la courbe traversent les trois observations. La dernière abscisse n’a pas été mesurée.</desc>
+  <rect x="1" y="1" width="918" height="276" rx="10" fill="#f3f8f8"/>
+  <text x="59" y="33" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">Trois mesures</text>
+  <text x="74" y="106" fill="#143449" font-family="Helvetica" font-size="24">(0, 0)    (1, 1)    (2, 2)</text>
+  <path d="M59 54V233H408" stroke="#143449" fill="none" stroke-width="3"/>
+  <text x="54" y="262" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="20">0</text>
+  <circle cx="59" cy="232" r="8" fill="#143449"/>
+  <text x="158" y="262" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="20">1</text>
+  <circle cx="163" cy="213" r="8" fill="#143449"/>
+  <text x="262" y="262" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="20">2</text>
+  <circle cx="267" cy="194" r="8" fill="#143449"/>
+  <text x="366" y="262" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="20">3</text>
+  <text x="364" y="188" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="31">?</text>
+  <text x="506" y="33" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">Deux prolongements</text>
+  <path d="M506 54V233H855" stroke="#143449" fill="none" stroke-width="3"/>
+  <path d="M506 232L818 175" stroke="#006a64" fill="none" stroke-width="4"/>
+  <path d="M506 232 L508.6 230.610328125 L511.2 229.290125 L513.8 228.037609375 L516.4 226.851 L519 225.728515625 L521.6 224.668375 L524.2 223.668796875 L526.8 222.728 L529.4 221.844203125 L532 221.015625 L534.6 220.240484375 L537.2 219.517 L539.8 218.84339062499998 L542.4 218.217875 L545 217.638671875 L547.6 217.10399999999998 L550.2 216.612078125 L552.8 216.161125 L555.4 215.749359375 L558 215.375 L560.6 215.036265625 L563.2 214.731375 L565.8 214.458546875 L568.4 214.216 L571 214.001953125 L573.6 213.814625 L576.2 213.652234375 L578.8 213.513 L581.4 213.395140625 L584 213.296875 L586.6 213.216421875 L589.2 213.152 L591.8 213.101828125 L594.4 213.064125 L597 213.037109375 L599.6 213.019 L602.2 213.00801562499998 L604.8 213.002375 L607.4 213.000296875 L610 213 L612.6 212.999703125 L615.2 212.997625 L617.8 212.99198437500002 L620.4 212.981 L623 212.962890625 L625.6 212.935875 L628.2 212.898171875 L630.8 212.848 L633.4 212.783578125 L636 212.703125 L638.6 212.604859375 L641.2 212.487 L643.8 212.347765625 L646.4 212.185375 L649 211.998046875 L651.6 211.784 L654.2 211.541453125 L656.8 211.268625 L659.4 210.963734375 L662 210.625 L664.6 210.25064062500002 L667.2 209.838875 L669.8 209.387921875 L672.4 208.896 L675 208.361328125 L677.6 207.782125 L680.2 207.156609375 L682.8 206.483 L685.4 205.759515625 L688 204.984375 L690.6 204.155796875 L693.2 203.272 L695.8 202.331203125 L698.4 201.331625 L701 200.271484375 L703.6 199.149 L706.2 197.962390625 L708.8 196.709875 L711.4 195.389671875 L714 194 L716.6 192.539078125 L719.2 191.00512500000002 L721.8 189.39635937499997 L724.4 187.71099999999998 L727 185.947265625 L729.6 184.103375 L732.2 182.17754687500002 L734.8 180.16799999999998 L737.4 178.072953125 L740 175.890625 L742.6 173.61923437500002 L745.2 171.257 L747.8 168.802140625 L750.4 166.252875 L753 163.607421875 L755.6 160.864 L758.2 158.02082812500004 L760.8 155.076125 L763.4000000000001 152.02810937499999 L766 148.875 L768.5999999999999 145.615015625 L771.2 142.24637500000003 L773.8 138.76729687499997 L776.4000000000001 135.176 L779 131.470703125 L781.5999999999999 127.649625 L784.2 123.71098437500002 L786.8 119.65299999999996 L789.4000000000001 115.473890625 L792 111.171875 L794.5999999999999 106.74517187500001 L797.2 102.19200000000004 L799.8 97.51057812499997 L802.4000000000001 92.69912499999998 L805 87.755859375 L807.5999999999999 82.679 L810.2 77.46676562500002 L812.8 72.11737499999995 L815.4000000000001 66.62904687499997 L818 61" stroke="#a4471e" fill="none" stroke-width="4"/>
+  <text x="501" y="262" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="20">0</text>
+  <circle cx="506" cy="232" r="8" fill="#143449"/>
+  <text x="605" y="262" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="20">1</text>
+  <circle cx="610" cy="213" r="8" fill="#143449"/>
+  <text x="709" y="262" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="20">2</text>
+  <circle cx="714" cy="194" r="8" fill="#143449"/>
+  <text x="813" y="262" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="20">3</text>
+  <text x="829" y="69" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="25">g</text>
+  <text x="688" y="81" fill="#a4471e" font-family="Helvetica" font-size="21">g(3) = 9</text>
+  <text x="829" y="181" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="25">f</text>
+  <text x="754" y="216" fill="#006a64" font-family="Helvetica" font-size="21">f(3) = 3</text>
+</svg>

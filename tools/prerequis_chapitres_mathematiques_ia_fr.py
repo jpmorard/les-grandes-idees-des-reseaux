@@ -8,7 +8,37 @@ import pymupdf as pdf
 SOURCE = "prerequis_chapitres_mathematiques_ia_fr.csv"
 PREVIEW = "prerequis_chapitres_mathematiques_ia_fr_apercu_regression.png"
 # Les corrigés, index, références et annexes restent des pages de consultation.
-PAGES = (*range(3, 154), *range(155, 167), *range(171, 220), 229, 231)
+PAGES = (
+    *range(3, 154),
+    *range(155, 167),
+    *range(171, 220),
+    229,
+    231,
+    233,
+    235,
+    237,
+    239,
+    241,
+    243,
+    245,
+    247,
+    249,
+    251,
+    253,
+    255,
+    257,
+    259,
+    261,
+    263,
+    265,
+    267,
+    269,
+    271,
+    273,
+    275,
+    277,
+    279,
+)
 COLOURS = {
     "Calcul": (0.02, 0.38, 0.37),
     "Représentation": (0.11, 0.32, 0.54),

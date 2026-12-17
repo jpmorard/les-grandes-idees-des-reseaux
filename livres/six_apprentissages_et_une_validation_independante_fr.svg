@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="235" viewBox="0 0 920 235" role="img" aria-labelledby="titre info">
+  <title id="titre">Des apprentissages séparés, un lot de validation commun</title>
+  <desc id="info">Six lots indépendants donnent six règles. Une même validation indépendante sert à les comparer. Le test reste fermé.</desc>
+  <rect x="1" y="1" width="918" height="233" rx="10" fill="#f3f8f8"/>
+  <rect x="28" y="16" width="96" height="43" rx="10" fill="#dae9ef"/>
+  <text x="47" y="44" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="22">Lot 1</text>
+  <path d="M76 60 v23 m-6 -7 l6 7 6 -7 m-6 56 v26 m-6 -7 l6 7 6 -7" stroke="#006a64" fill="none" stroke-width="3"/>
+  <rect x="28" y="88" width="96" height="45" rx="10" fill="#006a64"/>
+  <text x="36" y="117" fill="white" font-family="Helvetica" font-weight="bold" font-size="20">Règle 1</text>
+  <rect x="140" y="16" width="96" height="43" rx="10" fill="#dae9ef"/>
+  <text x="159" y="44" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="22">Lot 2</text>
+  <path d="M188 60 v23 m-6 -7 l6 7 6 -7 m-6 56 v26 m-6 -7 l6 7 6 -7" stroke="#006a64" fill="none" stroke-width="3"/>
+  <rect x="140" y="88" width="96" height="45" rx="10" fill="#006a64"/>
+  <text x="148" y="117" fill="white" font-family="Helvetica" font-weight="bold" font-size="20">Règle 2</text>
+  <rect x="252" y="16" width="96" height="43" rx="10" fill="#dae9ef"/>
+  <text x="271" y="44" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="22">Lot 3</text>
+  <path d="M300 60 v23 m-6 -7 l6 7 6 -7 m-6 56 v26 m-6 -7 l6 7 6 -7" stroke="#006a64" fill="none" stroke-width="3"/>
+  <rect x="252" y="88" width="96" height="45" rx="10" fill="#006a64"/>
+  <text x="260" y="117" fill="white" font-family="Helvetica" font-weight="bold" font-size="20">Règle 3</text>
+  <rect x="364" y="16" width="96" height="43" rx="10" fill="#dae9ef"/>
+  <text x="383" y="44" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="22">Lot 4</text>
+  <path d="M412 60 v23 m-6 -7 l6 7 6 -7 m-6 56 v26 m-6 -7 l6 7 6 -7" stroke="#006a64" fill="none" stroke-width="3"/>
+  <rect x="364" y="88" width="96" height="45" rx="10" fill="#006a64"/>
+  <text x="372" y="117" fill="white" font-family="Helvetica" font-weight="bold" font-size="20">Règle 4</text>
+  <rect x="476" y="16" width="96" height="43" rx="10" fill="#dae9ef"/>
+  <text x="495" y="44" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="22">Lot 5</text>
+  <path d="M524 60 v23 m-6 -7 l6 7 6 -7 m-6 56 v26 m-6 -7 l6 7 6 -7" stroke="#006a64" fill="none" stroke-width="3"/>
+  <rect x="476" y="88" width="96" height="45" rx="10" fill="#006a64"/>
+  <text x="484" y="117" fill="white" font-family="Helvetica" font-weight="bold" font-size="20">Règle 5</text>
+  <rect x="588" y="16" width="96" height="43" rx="10" fill="#dae9ef"/>
+  <text x="607" y="44" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="22">Lot 6</text>
+  <path d="M636 60 v23 m-6 -7 l6 7 6 -7 m-6 56 v26 m-6 -7 l6 7 6 -7" stroke="#006a64" fill="none" stroke-width="3"/>
+  <rect x="588" y="88" width="96" height="45" rx="10" fill="#006a64"/>
+  <text x="596" y="117" fill="white" font-family="Helvetica" font-weight="bold" font-size="20">Règle 6</text>
+  <rect x="28" y="170" width="656" height="46" rx="10" fill="#d4efeb"/>
+  <text x="147" y="201" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="24">Même validation pour les six règles</text>
+  <path d="M710 21 V217" stroke="#bfd3d7" fill="none" stroke-width="2"/>
+  <rect x="734" y="60" width="163" height="120" rx="10" fill="#fae7da"/>
+  <text x="786" y="110" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="25">Test</text>
+  <text x="760" y="145" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="22">en réserve</text>
+</svg>

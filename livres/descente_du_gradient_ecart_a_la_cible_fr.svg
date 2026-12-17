@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="282" viewBox="0 0 920 282" role="img" aria-labelledby="titre info">
+  <title id="titre">Changer le pas suffit-il pour atteindre la cible ?</title>
+  <desc id="info">L’écart à 20 ms part de −20 ms. En quatre mises à jour, son amplitude est divisée par 16 pour un pas de 0,75, reste identique pour 1 et fait plus que doubler pour 1,1.</desc>
+  <rect x="1" y="1" width="918" height="280" rx="10" fill="#f3f8f8"/>
+  <text text-anchor="middle" x="169" y="34" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="23">Pas de 0,75</text>
+  <path d="M64 49V207" stroke="#cfdee1" fill="none" stroke-width="1.3"/>
+  <text text-anchor="middle" x="64" y="232" fill="#143449" font-family="Helvetica" font-weight="normal" font-size="19">0</text>
+  <path d="M116 49V207" stroke="#cfdee1" fill="none" stroke-width="1.3"/>
+  <text text-anchor="middle" x="116" y="232" fill="#143449" font-family="Helvetica" font-weight="normal" font-size="19">1</text>
+  <path d="M168 49V207" stroke="#cfdee1" fill="none" stroke-width="1.3"/>
+  <text text-anchor="middle" x="168" y="232" fill="#143449" font-family="Helvetica" font-weight="normal" font-size="19">2</text>
+  <path d="M220 49V207" stroke="#cfdee1" fill="none" stroke-width="1.3"/>
+  <text text-anchor="middle" x="220" y="232" fill="#143449" font-family="Helvetica" font-weight="normal" font-size="19">3</text>
+  <path d="M272 49V207" stroke="#cfdee1" fill="none" stroke-width="1.3"/>
+  <text text-anchor="middle" x="272" y="232" fill="#143449" font-family="Helvetica" font-weight="normal" font-size="19">4</text>
+  <text text-anchor="middle" x="31" y="61" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="17">ms</text>
+  <path d="M54 90.6h228" stroke="#cfdee1" fill="none" stroke-width="1.3"/>
+  <text text-anchor="middle" x="31" y="96.6" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="17">+20</text>
+  <path d="M54 127h228" stroke="#7994a0" fill="none" stroke-width="2.5"/>
+  <text text-anchor="middle" x="31" y="133" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="17">0</text>
+  <path d="M54 163.4h228" stroke="#cfdee1" fill="none" stroke-width="1.3"/>
+  <text text-anchor="middle" x="31" y="169.4" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="17">−20</text>
+  <path d="M64 163.4 L116 108.8 L168 136.1 L220 122.45 L272 129.28" stroke="#006a64" fill="none" stroke-width="4"/>
+  <circle cx="64" cy="163.4" r="6.25" fill="#006a64"/>
+  <circle cx="116" cy="108.8" r="6.25" fill="#006a64"/>
+  <circle cx="168" cy="136.1" r="6.25" fill="#006a64"/>
+  <circle cx="220" cy="122.45" r="6.25" fill="#006a64"/>
+  <circle cx="272" cy="129.28" r="6.25" fill="#006a64"/>
+  <text text-anchor="middle" x="169" y="265" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="23">Se rapproche</text>
+  <text text-anchor="middle" x="468" y="34" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">Pas de 1</text>
+  <path d="M363 49V207" stroke="#cfdee1" fill="none" stroke-width="1.3"/>
+  <text text-anchor="middle" x="363" y="232" fill="#143449" font-family="Helvetica" font-weight="normal" font-size="19">0</text>
+  <path d="M415 49V207" stroke="#cfdee1" fill="none" stroke-width="1.3"/>
+  <text text-anchor="middle" x="415" y="232" fill="#143449" font-family="Helvetica" font-weight="normal" font-size="19">1</text>
+  <path d="M467 49V207" stroke="#cfdee1" fill="none" stroke-width="1.3"/>
+  <text text-anchor="middle" x="467" y="232" fill="#143449" font-family="Helvetica" font-weight="normal" font-size="19">2</text>
+  <path d="M519 49V207" stroke="#cfdee1" fill="none" stroke-width="1.3"/>
+  <text text-anchor="middle" x="519" y="232" fill="#143449" font-family="Helvetica" font-weight="normal" font-size="19">3</text>
+  <path d="M571 49V207" stroke="#cfdee1" fill="none" stroke-width="1.3"/>
+  <text text-anchor="middle" x="571" y="232" fill="#143449" font-family="Helvetica" font-weight="normal" font-size="19">4</text>
+  <text text-anchor="middle" x="330" y="61" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="17">ms</text>
+  <path d="M353 90.6h228" stroke="#cfdee1" fill="none" stroke-width="1.3"/>
+  <text text-anchor="middle" x="330" y="96.6" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="17">+20</text>
+  <path d="M353 127h228" stroke="#7994a0" fill="none" stroke-width="2.5"/>
+  <text text-anchor="middle" x="330" y="133" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="17">0</text>
+  <path d="M353 163.4h228" stroke="#cfdee1" fill="none" stroke-width="1.3"/>
+  <text text-anchor="middle" x="330" y="169.4" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="17">−20</text>
+  <path d="M363 163.4 L415 90.6 L467 163.4 L519 90.6 L571 163.4" stroke="#143449" fill="none" stroke-width="4"/>
+  <circle cx="363" cy="163.4" r="6.25" fill="#143449"/>
+  <circle cx="415" cy="90.6" r="6.25" fill="#143449"/>
+  <circle cx="467" cy="163.4" r="6.25" fill="#143449"/>
+  <circle cx="519" cy="90.6" r="6.25" fill="#143449"/>
+  <circle cx="571" cy="163.4" r="6.25" fill="#143449"/>
+  <text text-anchor="middle" x="468" y="265" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">Oscille</text>
+  <text text-anchor="middle" x="767" y="34" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="23">Pas de 1,1</text>
+  <path d="M662 49V207" stroke="#cfdee1" fill="none" stroke-width="1.3"/>
+  <text text-anchor="middle" x="662" y="232" fill="#143449" font-family="Helvetica" font-weight="normal" font-size="19">0</text>
+  <path d="M714 49V207" stroke="#cfdee1" fill="none" stroke-width="1.3"/>
+  <text text-anchor="middle" x="714" y="232" fill="#143449" font-family="Helvetica" font-weight="normal" font-size="19">1</text>
+  <path d="M766 49V207" stroke="#cfdee1" fill="none" stroke-width="1.3"/>
+  <text text-anchor="middle" x="766" y="232" fill="#143449" font-family="Helvetica" font-weight="normal" font-size="19">2</text>
+  <path d="M818 49V207" stroke="#cfdee1" fill="none" stroke-width="1.3"/>
+  <text text-anchor="middle" x="818" y="232" fill="#143449" font-family="Helvetica" font-weight="normal" font-size="19">3</text>
+  <path d="M870 49V207" stroke="#cfdee1" fill="none" stroke-width="1.3"/>
+  <text text-anchor="middle" x="870" y="232" fill="#143449" font-family="Helvetica" font-weight="normal" font-size="19">4</text>
+  <text text-anchor="middle" x="629" y="61" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="17">ms</text>
+  <path d="M652 90.6h228" stroke="#cfdee1" fill="none" stroke-width="1.3"/>
+  <text text-anchor="middle" x="629" y="96.6" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="17">+20</text>
+  <path d="M652 127h228" stroke="#7994a0" fill="none" stroke-width="2.5"/>
+  <text text-anchor="middle" x="629" y="133" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="17">0</text>
+  <path d="M652 163.4h228" stroke="#cfdee1" fill="none" stroke-width="1.3"/>
+  <text text-anchor="middle" x="629" y="169.4" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="17">−20</text>
+  <path d="M662 163.4 L714 83.32 L766 179.42 L818 64.1 L870 202.48" stroke="#a4471e" fill="none" stroke-width="4"/>
+  <circle cx="662" cy="163.4" r="6.25" fill="#a4471e"/>
+  <circle cx="714" cy="83.32" r="6.25" fill="#a4471e"/>
+  <circle cx="766" cy="179.42" r="6.25" fill="#a4471e"/>
+  <circle cx="818" cy="64.1" r="6.25" fill="#a4471e"/>
+  <circle cx="870" cy="202.48" r="6.25" fill="#a4471e"/>
+  <text text-anchor="middle" x="767" y="265" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="23">S’éloigne</text>
+</svg>

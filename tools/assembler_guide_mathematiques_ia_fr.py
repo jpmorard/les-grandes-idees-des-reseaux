@@ -1,4 +1,4 @@
-"""Rejouer l'édition 2.3 depuis les PDF publics de référence (PyMuPDF 1.26.7)."""
+"""Rejouer l'édition 2.6 depuis les PDF publics de référence (PyMuPDF 1.26.7)."""
 
 import argparse
 import hashlib
@@ -31,7 +31,7 @@ DATA = "https://github.com/Emmimal/correlation-blind/blob/main/results/tables/su
 PAPER = "https://proceedings.mlr.press/v70/guo17a/guo17a.pdf"
 WEB = "https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/"
 INK, TEAL, PALE = (0.08, 0.19, 0.30), (0.00, 0.37, 0.40), (0.92, 0.96, 0.96)
-EDITION = "2.3"
+EDITION = "2.6"
 EXPERIMENTS = [
     [
         181,
@@ -48,6 +48,10 @@ TRAFFIC = [
 PRACTICALS = [
     [start, start + 3, "tp_" + Path(source).stem + ".ipynb"]
     for start, _, source in EXPERIMENTS + TRAFFIC + proof.CHAPTERS
+]
+PRACTICALS += [
+    [start, start + 1, "tp_" + Path(source).stem + ".ipynb"]
+    for start, _, source in proof.CHALLENGES + proof.EXTENSIONS + proof.ADVANCED
 ]
 DIAGRAMS = [
     [181, "regression_droite_heures_creuses_fr.svg"],
@@ -71,8 +75,21 @@ DIAGRAMS = [
     [199, "hyperloglog_estimation_fr.svg"],
     [200, "hyperloglog_union_et_memoire_fr.svg"],
 ]
-DIAGRAMS += proof.FIGURES
-WORKSHOP_FILES = [name for _, name in DIAGRAMS] + [name for _, _, name in PRACTICALS]
+DIAGRAMS += proof.FIGURES + proof.CHALLENGE_FIGURES
+DIAGRAMS += [[n, name] for n, name, *_ in proof.atlas.PLANCHES]
+ANIMATIONS = [
+    "svm_des_anneaux_au_plan_separateur_fr.gif",
+    "k_moyennes_deux_initialisations_six_delais_fr.gif",
+    "acp_rotation_de_l_axe_et_variance_projetee_fr.gif",
+    "echantillonnage_precision_et_biais_de_collecte_fr.gif",
+]
+WEB_LAB = proof.WEB_LAB
+WORKSHOP_FILES = (
+    [name for _, name in DIAGRAMS]
+    + [name for _, _, name in PRACTICALS]
+    + ANIMATIONS
+    + [WEB_LAB, proof.atlas.FICHIER]
+)
 LABS = [
     (76, 82, "de_la_donnee_a_la_decision_pieges_de_la_science_des_donnees_fr.py"),
     (83, 94, "comprendre_les_statistiques_par_experimentation_fr.py"),
@@ -438,6 +455,18 @@ def guide(d):
         )
         for key in ("CreationDate", "ModDate"):
             d.xref_set_key(xref, "Params/" + key, "(D:20261215)")
+    for name in [*ANIMATIONS, WEB_LAB, proof.atlas.FICHIER]:
+        xref = d.embfile_add(
+            name,
+            (BOOKS / name).read_bytes(),
+            desc="252 cartes de révision · page 281"
+            if name == proof.atlas.FICHIER
+            else "Atelier web · page 266"
+            if name == WEB_LAB
+            else "Atelier animé · page 265",
+        )
+        for key in ("CreationDate", "ModDate"):
+            d.xref_set_key(xref, "Params/" + key, "(D:20261216)")
     insert_figures(d)
     toc = d.get_toc()
     exam(d)
@@ -582,12 +611,19 @@ def guide(d):
     replace(d[57], "en fin de guide", "en page 66", 66)
     erase(d[58], (60, 77, 535, 102))
     line(d[58], 65, 96, "Synthèse des 21 questions", 21, True)
+    page_ressources = d[67]
+    (fidle,) = [
+        q for q in page_ressources.get_links() if "/talks/fidle/" in q.get("uri", "")
+    ]
+    fidle["uri"] = "https://fidle.cnrs.fr/w3/formation.html"
+    page_ressources.update_link(fidle)
+    del page_ressources, fidle  # arrange() recharge chaque page après permutation.
     arch.workshops(d[67], line)
     line(
         d[67],
         65,
         784,
-        "Pièces jointes du PDF pour travailler hors ligne · 5 scripts, 20 notebooks, 61 SVG et un tableau CSV.",
+        "Pièces jointes · 5 scripts, 44 notebooks, 89 SVG, 4 GIF, 2 ateliers HTML et 1 tableau CSV.",
         9.5,
         True,
         TEAL,
@@ -616,6 +652,7 @@ def guide(d):
         draw_header=prereq.renderer(BOOKS, arch.PARTS),
     )
     for n, label, dest in [
+        (40, "Défi des capteurs", 251),
         (54, "Tester la droite en pointe", 181),
         (76, "Essayer le SVM", 185),
     ]:
@@ -678,6 +715,9 @@ def guide(d):
         198: 29,  # Adresses sur quelques bits
         199: 21,  # Logarithmes
         200: 37,  # Erreur type
+        41: 243,  # Le voisinage des relais
+        46: 247,  # Probabilités de transition
+        47: 243,  # Stationnarité et oscillations
         48: 65,
         65: 48,
         66: 58,
@@ -778,6 +818,7 @@ def guide(d):
                 if n >= 117:
                     (r,) = p.search_for(name)
                     p.insert_link({"kind": pdf.LINK_URI, "from": r, "uri": WEB + name})
+    proof.atlas.encadres(d, BOOKS, arch, line, prereq.read(BOOKS))
     return d.tobytes(garbage=4, deflate=True, no_new_id=True)
 
 
@@ -850,7 +891,40 @@ def validate(d, is_guide, outputs):
             assert {
                 arch.PAGE[k] for k, _, _ in EXPERIMENTS + TRAFFIC + proof.CHAPTERS
             } <= pages
-            assert {219, 221, 223, 226, 229, 231} <= pages
+            assert {
+                219,
+                221,
+                223,
+                226,
+                229,
+                231,
+                233,
+                235,
+                237,
+                239,
+                241,
+                243,
+                245,
+                247,
+                249,
+                251,
+                253,
+                255,
+                257,
+                259,
+                261,
+                263,
+                265,
+                267,
+                269,
+                271,
+                273,
+                275,
+                277,
+                279,
+                281,
+                289,
+            } <= pages
         if n in (54, 76):
             assert arch.PAGE[{54: 181, 76: 185}[n]] in pages
         if n == len(d):
@@ -878,6 +952,7 @@ def validate(d, is_guide, outputs):
     if is_guide:
         proof.validate(d, BOOKS)
         prereq.validate(d, BOOKS)
+        proof.atlas.verifier(d, BOOKS, arch)
         assert {n for _, _, n in d.get_toc()} == set(range(1, len(d) + 1))
         assert f"Édition {EDITION}" in d[0].get_text()
         assert d.embfile_count() == len(LABS) + len(FIGURES) + len(RESOURCES) + len(
@@ -958,6 +1033,13 @@ def build():
                     dict(page=n, path=name, sha256=sha(doc.embfile_get(name)))
                     for n, name in tr.FIGURES + DIAGRAMS
                 )
+                book["atelier_web"] = dict(
+                    page=266, path=WEB_LAB, sha256=sha(doc.embfile_get(WEB_LAB))
+                )
+                book["animations_gif"] = [
+                    dict(page=265, path=name, sha256=sha(doc.embfile_get(name)))
+                    for name in ANIMATIONS
+                ]
                 book["transformers"] = dict(
                     pages=[110, 134],
                     sections=[[110, 115], [117, 120], [125, 134]],
@@ -969,6 +1051,15 @@ def build():
                     generator_sha256=sha(Path(tr.__file__).read_bytes()),
                 )
                 lessons = prereq.read(BOOKS)
+                book["atlas_et_cartes"] = dict(
+                    pages=[281, 288],
+                    lecons=len(lessons),
+                    experiences=14,
+                    path=proof.atlas.FICHIER,
+                    sha256=sha(doc.embfile_get(proof.atlas.FICHIER)),
+                    generator=Path(proof.atlas.__file__).name,
+                    generator_sha256=sha(Path(proof.atlas.__file__).read_bytes()),
+                )
                 example = (
                     doc[170]
                     .get_pixmap(
@@ -1000,6 +1091,9 @@ def build():
                     ("experiences_regression_svm", EXPERIMENTS),
                     ("experiences_mesure_du_trafic", TRAFFIC),
                     ("demonstrations_et_consultation", proof.CHAPTERS),
+                    ("defis_purdue_et_kangourou", proof.CHALLENGES),
+                    ("defis_bac_et_prepa", proof.EXTENSIONS),
+                    ("defis_avances", proof.ADVANCED),
                 ):
                     book[key] = []
                     for start, label, source in chapters:
@@ -1023,6 +1117,11 @@ def build():
                     + [(155, 160, name) for name in RESOURCES]
                     + tr.ATELIERS
                     + PRACTICALS
+                    + [(arch.ORDER[280], arch.ORDER[287], proof.atlas.FICHIER)]
+                    + [
+                        (arch.ORDER[264], arch.ORDER[265], name)
+                        for name in [*ANIMATIONS, WEB_LAB]
+                    ]
                 )
                 for fig in book["figures_svg"]:
                     fig["page"] = arch.PAGE[fig["page"]]

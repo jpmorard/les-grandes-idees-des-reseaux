@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qui voit-on sur le graphique ? · Lire les mathématiques de l’IA</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#16344a;background:#f2f6f7;font:17px/1.53 system-ui,sans-serif}
+main{width:min(1080px,94%);margin:2rem auto 4rem}header,section{padding:clamp(16px,3vw,34px);border-radius:18px;margin:17px 0;background:white}
+header{background:#102e48;color:white;padding:clamp(22px,4vw,47px)}header p{max-width:76ch;color:#dcedf2;margin-bottom:0}
+small{font-size:.77rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#016a62}header small{color:#8edcd3}
+h1,h2,h3{line-height:1.13;text-wrap:balance;margin:.5em 0}h1{font-size:clamp(2rem,4vw,3rem)}h2{font-size:clamp(1.48rem,3vw,2.1rem)}
+button{cursor:pointer;border:1px solid #8da3b0;border-radius:.6em;padding:.6em .9em;background:white;color:#16344a;font:inherit;font-size:.95rem;font-weight:600}
+button[aria-pressed=true]{color:white;background:#06685f;border-color:#06685f}button:hover{border-color:#b84512}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #e07732;outline-offset:3px}
+.controls{display:flex;gap:.45rem;flex-wrap:wrap;margin:1.35rem 0}.grid{display:grid;grid-template-columns:1.2fr 1fr;gap:1.25rem;align-items:center}
+svg{display:block;width:100%;height:auto}.nums{display:grid;gap:.7rem;grid-template-columns:repeat(2,minmax(0,1fr))}.nums div{border-top:2px solid #c8dce2;padding:.65rem 0 .25rem;font-size:.93rem}
+b,output{font-variant-numeric:tabular-nums}output{color:#01645e;font-weight:750}.nums output{display:block;font-size:clamp(1.1rem,3vw,1.65rem)}
+.legend{display:flex;gap:1rem;font-size:.88rem;margin:.5rem 0;flex-wrap:wrap}.legend b:first-child{color:#006e67}.legend b:nth-child(2){color:#ae3d10}
+.message{background:#e8f6f2;border-left:4px solid #067167;padding:.85rem 1rem;margin:1em 0 .25em}
+input[type=range]{width:100%;accent-color:#036c64;margin:1.15rem 0}a{color:#005d72;text-underline-offset:.19em}
+details{margin-top:1.1rem}summary{cursor:pointer;color:#075b70;font-weight:650}li{margin:.65em 0}
+@media(max-width:720px){body{font-size:16px}.grid{display:block}.grid>div{margin-top:1rem}main{margin-top:.7rem}.controls button{flex-grow:1}}
+@media print{body{background:white}main{width:100%}header{color:#102e48;background:white}header p,header small{color:#102e48}section{break-inside:avoid}button[aria-pressed=false]{display:none}}
+</style></head>
+<body><main>
+<header><small>Lire les mathématiques de l’IA · Atelier de lecture critique</small>
+<h1>Qui voit-on sur le graphique ?</h1>
+<p>Deux expériences avec les données du guide. Choisissez d’abord votre réponse, puis changez une seule chose dans la figure. Les calculs fonctionnent hors ligne.</p></header>
+<noscript>Activez JavaScript dans votre navigateur pour refaire les calculs, ou consultez les pages 38 et 259 du guide.</noscript>
+<section><small>01 &nbsp; / &nbsp; Collecte · pages 171 à 174 et 259</small>
+<h2>Les poids suffisent-ils à corriger la collecte ?</h2>
+<p>Dans ce service fictif, 16 requêtes de nuit durent 8 ou 12 millisecondes et 4 requêtes de pointe durent 32 ou 48 millisecondes, à parts égales dans chaque groupe. La moyenne du service est 16 ms. Si la sonde oublie les requêtes lentes de chaque groupe, la pondération rétablit-elle cette valeur ?</p>
+<div id="filtres" role="group" aria-label="Règle de collecte" class="controls">
+<button aria-pressed="true">Tout le trafic</button><button aria-pressed="false">Nuit seule</button><button aria-pressed="false">Quatre de chaque</button><button aria-pressed="false">Les plus rapides</button></div>
+<div class="grid"><div><svg id="nuage" viewBox="0 0 510 278" role="img" aria-label="Délais de vingt requêtes et moyenne des observations retenues"></svg>
+<div class="legend"><b>● Nuit</b><b>◆ Pointe</b><span>× Écartée</span><span>━ Moyenne retenue</span></div></div>
+<div><div class="nums"><div>Observations<output id="taille"></output></div><div>Part de la nuit<output id="part"></output></div><div>Moyenne brute<output id="brute"></output></div><div>Après pondération<output id="poids"></output></div></div>
+<div class="message" aria-live="polite" id="bilan"></div></div></div>
+<details><summary>Refaire le calcul</summary><p id="calcul"></p><p>Lorsque quatre mesures de chaque groupe ont été conservées, la correction fonctionne ici parce que chaque groupe conserve sa moyenne. Quand toutes les observations lentes sont omises, même les bonnes proportions ne suffisent plus.</p></details>
+</section>
+<section><small>02 &nbsp; / &nbsp; Projection · pages 38, 40 et 241</small><h2>Un défaut peut-il disparaître ?</h2>
+<p>Une alerte se manifeste par une hausse d’une unité sur un capteur et une baisse d’une unité sur l’autre. Faites tourner l’axe. Quel angle conserve le plus de variance ? Que reste-t-il alors de l’alerte ?</p>
+<div class="grid"><div><svg id="axe" viewBox="0 0 440 332" role="img" aria-label="Quatre mesures, leur projection orthogonale et le déplacement qui signale un défaut"></svg>
+<div class="legend"><b>● Mesure</b><b>◆ Projection</b><span>↘ Défaut</span></div></div>
+<div><label for="angle">Angle de l’axe &nbsp; <output id="deg"></output></label>
+<input id="angle" type="range" min="-45" max="135" step="1" value="0">
+<div class="controls"><button id="commun">Axe commun</button><button id="contraste">Contraste</button></div>
+<div class="nums"><div>Variance conservée<output id="variance"></output></div><div>Défaut projeté<output id="defaut"></output></div></div><div id="explication" aria-live="polite" class="message"></div></div></div>
+<details><summary>Vérifier sans graphique</summary><p>Les points sont (−2, −1), (−1, −2), (1, 2) et (2, 1). Sur l’axe de direction unitaire (u, v), chaque coordonnée projetée vaut ux + vy. La variance de ces quatre valeurs vaut 2,5 + 4uv et la variance totale vaut 5. Le défaut se projette en u − v.</p></details></section>
+<section><small>03 &nbsp; / &nbsp; Revues et galeries</small><h2>Que faudrait-il vérifier avant de conclure ?</h2>
+<p>Ces lectures en ligne prolongent l’atelier. Les exemples ci-dessus sont originaux.</p>
+<h3>Trois lectures pour tester une affirmation</h3><ul>
+<li><a href="https://significancemagazine.com/yes-the-polls-were-wrong-but-it-s-time-we-understood-their-limitations/">Significance · Les limites des sondages</a>. Pourquoi contrôler les proportions sans contrôler les personnes retenues dans chaque groupe peut-il laisser un biais ?</li>
+<li><a href="https://hdsr.mitpress.mit.edu/pub/82q0yhk4/release/1">Harvard Data Science Review · Taille de population et erreur de sondage</a>. Quelle hypothèse sur le mécanisme de sélection resterait à justifier si l’on multipliait les observations par dix ?</li>
+<li><a href="https://distill.pub/2016/misread-tsne/">Distill · Lire une carte t-SNE</a>. Comparez les réglages de cette projection non linéaire. Les distances entre groupes sont-elles stables ? L’expérience 2 utilise une projection linéaire.</li></ul>
+<h3>Refaire les figures</h3><ul>
+<li><a href="https://observablehq.com/@d3/brushable-scatterplot-matrix">D3 · Sélection dans une matrice de graphiques</a> et <a href="https://vega.github.io/vega-lite/examples/interactive_crossfilter.html">Vega-Lite · Filtres liés</a>. Suivez les mêmes observations dans plusieurs vues.</li>
+<li><a href="https://plotly.com/python/pca-visualization/">Plotly · Projections en composantes principales</a>. Retrouvez les directions qui expliquent le plus de variance.</li>
+<li><a href="https://scikit-learn.org/stable/auto_examples/svm/plot_svm_kernels.html">Scikit-learn · Frontières de classification</a>. Comparez les effets des noyaux sur les mêmes points.</li>
+<li><a href="https://magazine.amstat.org/blog/2024/09/02/interpretdataviz/">Amstat News · Lecture des graphiques</a>. Demandez à deux lecteurs de décrire séparément une figure et comparez leurs réponses.</li></ul>
+<h3>Quatre collections de GIF</h3>
+<ul><li><a href="https://www.erinmazerolle.com/statistics/gifs.html#sampling-distributions">Échantillonnage et régression</a> · Comment évoluent les moyennes ?</li>
+<li><a href="https://www.ruder.io/optimizing-gradient-descent/#visualizationofalgorithms">Trajectoires des méthodes d’optimisation</a> · Où les pas oscillent-ils ?</li>
+<li><a href="https://github.com/vdumoulin/conv_arithmetic#convolution-animations">Convolutions animées</a> · Combien de fois le filtre tient-il dans l’image ?</li>
+<li><a href="https://github.com/ColCarroll/imcmc#quickstart-for-logos-and-gifs">Tirages par chaîne de Markov</a> · Comment une distribution apparaît-elle ?</li></ul></section>
+</main><script>
+"use strict";
+const el=id=>document.getElementById(id);
+const fmt=(n,d=1)=>n.toLocaleString("fr-FR",{minimumFractionDigits:d,maximumFractionDigits:d});
+const mean=a=>a.reduce((x,y)=>x+y,0)/a.length;
+const line=(x,y,X,Y,c="#c2d4d9",w=1)=>'<line x1="'+x+'" y1="'+y+'" x2="'+X+'" y2="'+Y+'" stroke="'+c+'" stroke-width="'+w+'"/>';
+const label=(x,y,t)=>'<text x="'+x+'" y="'+y+'" fill="#28485b" font-size="16" text-anchor="end">'+t+'</text>';
+const dot=(x,y,k)=>k===1?'<circle cx="'+x+'" cy="'+y+'" r="6.5" fill="#00756e"/>':'<path d="M'+x+' '+(y-8)+' l8 8 -8 8 -8 -8Z" fill="#b64718"/>';
+const data=Array.from({length:20},(_,i)=>(i<16?[8,12]:[32,48])[i%2]);
+const buttons=Array.from(document.querySelectorAll('#filtres button'));
+function filtre(j){
+ buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===j)));
+ const actif=i=>[true,i<16,i<4||i>=16,i%2===0][j];
+ const nuit=data.filter((_,i)=>actif(i)&&i<16),pointe=data.filter((_,i)=>actif(i)&&i>=16);
+ const n=nuit.length+pointe.length,m=mean([...nuit,...pointe]);
+ el("taille").value=n+" / 20";el("part").value=fmt(100*nuit.length/n,0)+" %";
+ el("brute").value=fmt(m)+" ms";el("poids").value=pointe.length?fmt(.8*mean(nuit)+.2*mean(pointe))+" ms":"Inconnue";
+ el("bilan").textContent=["Les vingt mesures sont visibles. La moyenne observée est celle du service.","Aucune observation de pointe. Son poids de 20 % ne révèle pas son délai moyen.","Les requêtes de pointe sont surreprésentées. Les poids rétablissent ici la moyenne du service.","Les proportions sont exactes, mais les deux groupes ont perdu leurs requêtes lentes. Il manque 3,2 ms."][j];
+ el("calcul").textContent=pointe.length?"0,8 × "+fmt(mean(nuit))+" + 0,2 × "+fmt(mean(pointe))+" = "+el("poids").value:"La seconde moyenne manque. La remplacer par zéro fausserait le calcul.";
+ const y=t=>242-4.1*t;let s=label(93,21,"Délai (ms)");
+ for(let k=0;k<=50;k+=10)s+=line(45,y(k),495,y(k))+label(37,y(k)+5,k);
+ data.forEach((t,i)=>{const x=60+i*22.2,Y=y(t);s+=actif(i)?dot(x,Y,i<16?1:2):line(x-5,Y-5,x+5,Y+5,"#7f909c",2)+line(x-5,Y+5,x+5,Y-5,"#7f909c",2)});
+ el("nuage").innerHTML=s+line(45,y(m),495,y(m),"#325ab4",2.5)+label(325,267,"Requêtes de nuit")+label(495,267,"Pointe");
+}
+buttons.forEach((b,i)=>b.onclick=()=>filtre(i));filtre(0);
+function proj(){
+ const d=+el("angle").value,r=d*Math.PI/180,u=Math.cos(r),v=Math.sin(r),a=x=>220+x*48,b=y=>166-y*48;
+ let s="";for(let i=-3;i<=3;i++)s+=line(a(-3),b(i),a(3),b(i))+line(a(i),b(-3),a(i),b(3));
+ s+=line(a(-3.2*u),b(-3.2*v),a(3.2*u),b(3.2*v),"#325ab4",3);
+ for(let [x,y] of [[-2,-1],[-1,-2],[1,2],[2,1]]){
+  let z=x*u+y*v;s+=line(a(x),b(y),a(z*u),b(z*v),"#778a9a",2)+dot(a(x),b(y),1)+dot(a(z*u),b(z*v),2);
+ }
+ el("axe").innerHTML=s+'<path d="M220 166 L268 214 M254 214 H268 V200" stroke="#572978" fill="none" stroke-width="4"/>';
+ el("deg").value=d+"°";el("variance").value=fmt(100*(2.5+4*u*v)/5)+" %";el("defaut").value=fmt(Math.abs(u-v)<1e-8?0:u-v,3);
+ el("explication").textContent=d===45?"La projection efface le défaut, même avec 90 % de variance conservée.":d===-45||d===135?"Le contraste rend le défaut maximal en valeur absolue. La part de variance tombe à 10 %.":"Déplacez l’axe. Cherchez une projection nulle du défaut et comparez les pourcentages.";
+}
+el("angle").oninput=proj;el("commun").onclick=()=>{el("angle").value=45;proj()};el("contraste").onclick=()=>{el("angle").value=-45;proj()};proj();
+</script></body></html>

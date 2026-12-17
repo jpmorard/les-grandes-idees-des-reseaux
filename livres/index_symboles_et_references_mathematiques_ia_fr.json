@@ -167,17 +167,38 @@
   ],
   "index": [
     [
+      "Abstention",
+      218,
+      273
+    ],
+    [
       "ACP",
-      40
+      40,
+      241
     ],
     [
       "Activation",
       70
     ],
     [
+      "Afficheur à sept segments",
+      235,
+      236
+    ],
+    [
       "Alerte",
       80,
       191
+    ],
+    [
+      "Alternance",
+      267,
+      268
+    ],
+    [
+      "Animation",
+      265,
+      266
     ],
     [
       "Anneaux",
@@ -189,14 +210,29 @@
       54
     ],
     [
+      "Apprentissage actif",
+      269,
+      270
+    ],
+    [
       "Argmin",
       28,
       191
     ],
     [
+      "Atlas des erreurs",
+      281,
+      282
+    ],
+    [
       "Attention",
       109,
       113
+    ],
+    [
+      "Autoencodeur",
+      253,
+      254
     ],
     [
       "Base de vecteurs",
@@ -255,6 +291,10 @@
     [
       "Cardinalité",
       187
+    ],
+    [
+      "Cartes de révision",
+      281
     ],
     [
       "Classement",
@@ -325,6 +365,16 @@
       140
     ],
     [
+      "Découpage par groupe",
+      257,
+      258
+    ],
+    [
+      "Dénombrement",
+      31,
+      266
+    ],
+    [
       "Densité",
       34,
       192
@@ -392,6 +442,16 @@
       229
     ],
     [
+      "Excès de risque",
+      249,
+      250
+    ],
+    [
+      "Expérience de pensée",
+      281,
+      282
+    ],
+    [
       "Exponentielle",
       12
     ],
@@ -399,6 +459,11 @@
       "F1, score",
       231,
       232
+    ],
+    [
+      "Fausse alerte",
+      268,
+      271
     ],
     [
       "Flux",
@@ -435,6 +500,11 @@
       200
     ],
     [
+      "Gradient distribué",
+      255,
+      256
+    ],
+    [
       "Gradient stochastique",
       206
     ],
@@ -455,6 +525,11 @@
     [
       "Identifiabilité",
       196
+    ],
+    [
+      "Incertitude de mesure",
+      184,
+      264
     ],
     [
       "Indépendance",
@@ -480,12 +555,22 @@
       200
     ],
     [
+      "K-moyennes",
+      239,
+      240
+    ],
+    [
       "Lagrange",
       204
     ],
     [
       "Laplacien",
       186
+    ],
+    [
+      "Lasso",
+      247,
+      248
     ],
     [
       "Logarithme",
@@ -504,7 +589,8 @@
     ],
     [
       "Markov, chaîne",
-      102
+      102,
+      238
     ],
     [
       "Markov, inégalité",
@@ -520,6 +606,11 @@
       196
     ],
     [
+      "Matrice de covariance",
+      38,
+      242
+    ],
+    [
       "Maximum de vraisemblance",
       191,
       208
@@ -532,6 +623,11 @@
       "Mémoire",
       121,
       134
+    ],
+    [
+      "Microlentille",
+      263,
+      264
     ],
     [
       "Moindres carrés",
@@ -560,6 +656,11 @@
       "Noyau de SVM",
       178,
       205
+    ],
+    [
+      "Noyau gaussien",
+      251,
+      252
     ],
     [
       "Olympiades",
@@ -591,6 +692,26 @@
       56
     ],
     [
+      "Perplexité",
+      277,
+      278
+    ],
+    [
+      "Perte d’information",
+      40,
+      236
+    ],
+    [
+      "Pivot de sélection",
+      261,
+      262
+    ],
+    [
+      "Plus proches voisins",
+      216,
+      243
+    ],
+    [
       "Poisson",
       207
     ],
@@ -605,6 +726,11 @@
       231
     ],
     [
+      "Preuve incorrecte",
+      275,
+      276
+    ],
+    [
       "Prévision",
       165,
       211
@@ -613,6 +739,11 @@
       "Probabilité conditionnelle",
       30,
       208
+    ],
+    [
+      "Processus gaussien",
+      251,
+      252
     ],
     [
       "Produit scalaire",
@@ -663,6 +794,11 @@
       200
     ],
     [
+      "Ridge",
+      198,
+      245
+    ],
+    [
       "Risque",
       78,
       213
@@ -671,6 +807,11 @@
       "Score de confiance",
       82,
       214
+    ],
+    [
+      "Sélection de variables",
+      257,
+      258
     ],
     [
       "Sigmoïde",
@@ -682,9 +823,19 @@
       214
     ],
     [
+      "Stratification",
+      259,
+      260
+    ],
+    [
       "Surapprentissage",
       45,
       164
+    ],
+    [
+      "Surlissage",
+      233,
+      234
     ],
     [
       "SVD",
@@ -714,9 +865,19 @@
       214
     ],
     [
+      "TPE",
+      267,
+      268
+    ],
+    [
       "Validation",
       165,
       214
+    ],
+    [
+      "Validation par groupes",
+      257,
+      258
     ],
     [
       "Variance",
@@ -724,9 +885,19 @@
       211
     ],
     [
+      "Variance expliquée",
+      40,
+      242
+    ],
+    [
       "Vraisemblance",
       35,
       191
+    ],
+    [
+      "Wasserstein, distance",
+      279,
+      280
     ]
   ],
   "references": [
@@ -766,6 +937,48 @@
         "https://www.deeplearningbook.org/contents/ml.html",
         "Distinguer les moyennes sur les échantillons et sur les mesures futures. Au § 5.2.2, repérer comment une préférence guide le choix d’une règle, comme dans le défi de la page 232.",
         211
+      ],
+      [
+        "Christophe Bertault · Espaces préhilbertiens réels",
+        "https://christophebertault.fr/documents/coursetexercices/Cours%20-%20Espaces%20prehilbertiens%20reels.pdf#page=12",
+        "Cours de première année de classe préparatoire. Lire la preuve sur la distance à un sous-espace. Rechercher ensuite le terme croisé qui disparaît dans le calcul des résidus.",
+        194
+      ],
+      [
+        "Jean Rax · Une variante de l’inégalité de Markov",
+        "https://jrax.fr/exos/probas/probas-markovf.html",
+        "Chercher le changement de variable avant de lire l’indication. Appliquer le même geste à l’écart entre une fréquence et sa moyenne.",
+        212
+      ],
+      [
+        "M. Molin · Programmes de colles de mathématiques en MPSI",
+        "https://www.molin-mathematiques.fr/info/Programmes-de-kholles",
+        "Le principe de l’interrogation orale en classe préparatoire structure nos six questions. Énoncer une hypothèse, justifier une étape et résister à une variante.",
+        219
+      ],
+      [
+        "M. Molin · Matrices et applications linéaires",
+        "https://www.molin-mathematiques.fr/cours/Cours-Matrices-et-applications-lineaires#page=8",
+        "Rapprocher l’écriture par colonnes de l’image d’une base. Essayer de retrouver deux coefficients quand les colonnes deviennent proportionnelles.",
+        196
+      ],
+      [
+        "Jonathan Scarlett · National University of Singapore, CS5339",
+        "https://www.comp.nus.edu.sg/~scarlett/CS5339_notes/04-LinReg_Notes.pdf#page=5",
+        "Note 4, pages 5 à 9. Comparer un ajustement parfait à une estimation ridge. Refaire le calcul du risque sur deux lectures.",
+        245
+      ],
+      [
+        "FUN-MOOC · Méthodes de sondage et d’enquête",
+        "https://www.fun-mooc.fr/fr/cours/methodes-de-sondage-et-denquete/",
+        "Comparer tirage simple et sondage stratifié. Séparer le calcul des poids de celui des effectifs à recueillir.",
+        259
+      ],
+      [
+        "FUN-MOOC · Des probabilités à l’estimation bayésienne",
+        "https://www.fun-mooc.fr/fr/cours/des-probabilites-a-lestimation-bayesienne/",
+        "Modules 11 à 13. Passer de la vraisemblance à une loi après observation et calculer un risque moyen.",
+        260
       ]
     ],
     [
@@ -798,33 +1011,57 @@
         "https://arxiv.org/abs/2005.11401",
         "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks, 2020. Section 2. Repérer le rôle de chaque modèle et ce que notre recherche par mots simplifie.",
         215
+      ],
+      [
+        "Li, Han et Wu · Réseaux de neurones sur graphes",
+        "https://arxiv.org/abs/1801.07606",
+        "Deeper Insights into Graph Convolutional Networks for Semi-Supervised Learning (2018). Comparez le lissage étudié par les auteurs à notre simple moyenne de voisins.",
+        234
+      ],
+      [
+        "Munich · Kernels and Gaussian Processes, 2017",
+        "https://cvg.cit.tum.de/_media/teaching/ws2017/ml4cv/ex7_kernels_gps.pdf#page=1",
+        "Exercices 1 et 2. Construire un noyau, puis faire varier la longueur caractéristique d’un processus gaussien.",
+        251
+      ],
+      [
+        "CNRS · FIDLE, atelier K3AE4",
+        "https://fidle.cnrs.fr/done/04-ExtAE-with-MNIST==K3AE4.done==.html",
+        "Comparer les deux sorties du réseau qui débruite et classe des chiffres. Faire le lien avec le seuil de l’afficheur.",
+        253
+      ],
+      [
+        "IDRIS · FIDLE, calcul distribué",
+        "https://www.youtube.com/watch?v=AWdyVhnQKa4&t=5719s",
+        "Séquence 17, à partir de 1 h 35 min 19 s. Distinguer partage des données et partage du modèle. Comparer deux tailles de lots.",
+        255
+      ],
+      [
+        "Inria · Scikit-learn, regrouper les observations",
+        "https://inria.github.io/scikit-learn-mooc/python_scripts/cross_validation_grouping.html",
+        "Des chiffres écrits par la même personne peuvent se ressembler. Traduire la séparation par auteur en séparation par appareil.",
+        257
+      ],
+      [
+        "Inria · Scikit-learn, sélection de variables",
+        "https://inria.github.io/scikit-learn-mooc/python_scripts/feature_selection_ex_01.html",
+        "Exercice 1. Choisir les variables avant ou après le partage des données. Refaire l’expérience avec des étiquettes aléatoires.",
+        258
+      ],
+      [
+        "Jannick Trunkenwald · Didactique des probabilités, 2023",
+        "https://theses-doctorat.u-paris.fr/gedfs/these/2024/2/26194141/vd_Trunkenwald_Jannick.pdf#page=3",
+        "Thèse, Université Paris Cité. Confronter l’approche fréquentiste et le dénombrement pour une expérience aléatoire.",
+        265
+      ],
+      [
+        "Marc Lalaude-Labayle · L’enseignement de l’algèbre linéaire, 2016",
+        "https://theses.fr/2016PAUU3044.pdf#page=175",
+        "Thèse, université de Pau. Représenter le même vecteur par une flèche et par des coordonnées. Passer du dessin à la preuve.",
+        266
       ]
     ],
     [
-      [
-        "Christophe Bertault · Espaces préhilbertiens réels",
-        "https://christophebertault.fr/documents/coursetexercices/Cours%20-%20Espaces%20prehilbertiens%20reels.pdf#page=12",
-        "Cours de première année de classe préparatoire. Lire la preuve sur la distance à un sous-espace. Rechercher ensuite le terme croisé qui disparaît dans le calcul des résidus.",
-        194
-      ],
-      [
-        "Jean Rax · Une variante de l’inégalité de Markov",
-        "https://jrax.fr/exos/probas/probas-markovf.html",
-        "Chercher le changement de variable avant de lire l’indication. Appliquer le même geste à l’écart entre une fréquence et sa moyenne.",
-        212
-      ],
-      [
-        "M. Molin · Programmes de colles de mathématiques en MPSI",
-        "https://www.molin-mathematiques.fr/info/Programmes-de-kholles",
-        "Le principe de l’interrogation orale en classe préparatoire structure nos six questions. Énoncer une hypothèse, justifier une étape et résister à une variante.",
-        219
-      ],
-      [
-        "M. Molin · Matrices et applications linéaires",
-        "https://www.molin-mathematiques.fr/cours/Cours-Matrices-et-applications-lineaires#page=8",
-        "Rapprocher l’écriture par colonnes de l’image d’une base. Essayer de retrouver deux coefficients quand les colonnes deviennent proportionnelles.",
-        196
-      ],
       [
         "Olympiades de mathématiques · Nantes, 2012",
         "https://pedagogie.ac-nantes.fr/medias/fichier/partie_acad_olympiades_2012_serie_non_s_1339403685611.pdf#page=1",
@@ -836,6 +1073,72 @@
         "https://euler.ac-versailles.fr/IMG/pdf/sujet_academique_vf_rectifiee.pdf#page=2",
         "Exercice académique 4. La recherche d’un classement sous contraintes et la question de son unicité inspirent notre second défi. Les deux adaptations sont propres au guide.",
         231
+      ],
+      [
+        "Purdue University · Problem of the Week, automne 2014",
+        "https://web.archive.org/web/20241027214228/https://www.math.purdue.edu/pow2/fall2014/pdf/solution5.pdf",
+        "Problème 5, corrigé archivé. Le problème porte sur cinq nombres en cercle. Le cas à quatre relais et la recherche du point chaud prolongent la question.",
+        233
+      ],
+      [
+        "Kangourou des mathématiques · Sujet C, 2024",
+        "https://www.mathkang.org/pdf/kangourou2024c.pdf#page=3",
+        "Question 18. Le décompte des barres inspire notre capteur. Le calcul du meilleur score et le choix des bits sont propres au guide.",
+        235
+      ],
+      [
+        "Baccalauréat · Antilles-Guyane, juin 2026, jour 2",
+        "https://www.education.gouv.fr/sites/default/files/document/baccalaureat-general-2026-mathematiques-jour-2-517928.pdf#page=2",
+        "Exercice 1, pages 2 à 4. Suivre une transmission. Distinguer une consigne corrigée en chemin d’une consigne restée fidèle.",
+        237
+      ],
+      [
+        "Lycée Fermat · MPI, Intelligence artificielle",
+        "https://cahier-de-prepa.fr/mpi-fermat/download?id=942&v=a380e#page=21",
+        "Exercice de cours 3.6, page 21. Chercher comment le choix des centres de départ change les groupes obtenus.",
+        239
+      ],
+      [
+        "CentraleSupélec · PC, mathématiques 1, 2022",
+        "https://www.concours-centrale-supelec.fr/sites/default/files/documents/M043.pdf#page=4",
+        "Questions 32 à 35. Retrouver la variance expliquée par le premier axe lorsque toutes les corrélations sont égales.",
+        241
+      ],
+      [
+        "CentraleSupélec · MPI, informatique, 2024",
+        "https://www.concours-centrale-supelec.fr/sites/default/files/2025-01/I016.pdf#page=5",
+        "Questions 13 et 14. Garder la trace des duels pour retrouver le deuxième voisin sans refaire le tournoi.",
+        243
+      ],
+      [
+        "Cambridge · Mathematical Tripos, Part III, juin 2025",
+        "https://www.maths.cam.ac.uk/postgrad/part-iii/files/pastpapers/2025/III_Paper_205.pdf#page=5",
+        "Épreuve 205, question 5. Relier une solution exacte de norme minimale à la régression ridge par ajout de colonnes aléatoires.",
+        246
+      ],
+      [
+        "Saharon Rosset · Université de Tel-Aviv, 2024-2025",
+        "https://www.tau.ac.il/~saharon/StatsLearn2024-5/Example_final1_2024-5.pdf#page=1",
+        "Statistical Learning, examen blanc 1, question 1. Dupliquer une variable et comparer les contraintes de ridge et du lasso.",
+        247
+      ],
+      [
+        "Institut Weizmann · Théorie de l’apprentissage, 2015",
+        "https://www.wisdom.weizmann.ac.il/~ethanf/teaching/ItSLT_15/ex/ex1.pdf#page=1",
+        "Feuille 1, problème 3. Passer d’un excès de risque moyen à une garantie probabiliste par répétition et validation.",
+        249
+      ],
+      [
+        "Agrégation de mathématiques · Modélisation, option A",
+        "https://agreg.org/data/uploads/textes/public2015-A5.pdf#page=4",
+        "Texte public A5, pages 4 et 5. Retrouver l’algorithme Find et comparer son coût moyen à un cas défavorable.",
+        261
+      ],
+      [
+        "Agrégation de physique · Composition de 2023",
+        "https://agregation-physique.org/fichiers/Annales%20Agr%C3%A9gation%20Physique/2023/Composition%20de%20physique%20%E2%80%94%20Sujet%20%E2%80%94%202023.pdf#page=23",
+        "Question 52, détection de microlentilles. Revenir aux questions 27 à 31 pour la démarche de simulation des incertitudes.",
+        263
       ]
     ]
   ]

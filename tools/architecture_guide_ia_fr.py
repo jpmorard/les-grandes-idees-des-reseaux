@@ -187,7 +187,7 @@ PARTS = [
         "XIV",
         "Consultation et mise à l’épreuve",
         "Interroger le guide, retrouver une formule et défendre une solution.",
-        list(range(225, 243)),
+        list(range(225, 301)),
     ],
     [
         "Annexes",
@@ -197,7 +197,7 @@ PARTS = [
     ],
 ]
 ORDER = [1, 2] + [n for _, _, _, ns in PARTS for n in ns]
-assert sorted(ORDER) == list(range(1, 243))
+assert sorted(ORDER) == list(range(1, 301))
 PAGE = {old: i for i, old in enumerate(ORDER, 1)}
 PART = {n: label for label, _, _, ns in PARTS for n in ns}
 QUESTIONS = [
@@ -264,6 +264,12 @@ ROUTES = [
         f"à la page {PAGE[151]}.",
     ),
 ]
+COMPLEMENTS = [
+    (190, 268, "Sondage", 269),
+    (278, 338, "Rang", 271),
+    (349, 425, "Alertes", 273),
+    (437, 535, "Animations", 275),
+]
 SHORTCUTS = [
     (
         "Expérimenter",
@@ -274,6 +280,9 @@ SHORTCUTS = [
             ("Régression et collecte", 181),
             ("SVM et noyaux", 185),
             *((title, n) for _, title, n in TRAFFIC_LINKS),
+            ("K-moyennes · MPI", 249),
+            ("Ridge · Cambridge", 255),
+            ("Débruitage · FIDLE", 263),
         ],
     ),
     (
@@ -287,6 +296,9 @@ SHORTCUTS = [
             ("Dualité", 213),
             ("Lois", 217),
             ("Test", 221),
+            ("ACP · PC", 251),
+            ("Lasso", 257),
+            ("Garantie", 259),
         ],
     ),
     (
@@ -294,11 +306,14 @@ SHORTCUTS = [
         309,
         434,
         [
-            ("Test de lecture", 151),
             ("Oral de prépa", 229),
             ("Épreuve", 239),
             ("Défis des Olympiades", 241),
-            ("Réponses", 61),
+            ("Défi de Purdue", 243),
+            ("Défi du Kangourou", 245),
+            ("Relais · Bac", 247),
+            ("Lots · IDRIS", 265),
+            ("Routeurs · Inria", 267),
             ("Sujets ENSI", 66),
         ],
     ),
@@ -308,10 +323,13 @@ SHORTCUTS = [
         535,
         [
             ("RAG", 225),
+            ("Tournoi", 253),
+            ("Noyaux", 261),
             ("Signes", 231),
             ("Index", 233),
             ("Sources", 236),
             ("Collection", 58),
+            ("Oral TPE", 277),
             ("AGILAB", 68),
         ],
     ),
@@ -411,16 +429,20 @@ def plan(p, line, erase):
         link((59, y - 11, 449, y + 14.5), ns[0])
         link((450, y - 11, 536, y + 14.5), ns[0])
 
-    title(599, "Accès directs")
+    line(p, 60, 593, "Accès directs", 15, True)
+    for x, end, caption, source in COMPLEMENTS:
+        fit(x, end - 23, 592, caption, 9.5, teal, True)
+        right(end, 592, str(PAGE[source]), 9.5)
+        link((x - 2, 581, end + 2, 597), source)
     for caption, x, end, entries in SHORTCUTS:
-        line(p, x, 617, caption.upper(), 9.2, True, teal)
-        p.draw_line((x, 623), (end, 623), color=rule, width=0.8)
+        line(p, x, 609, caption.upper(), 9.2, True, teal)
+        p.draw_line((x, 614), (end, 614), color=rule, width=0.8)
         for i, (text, target) in enumerate(entries):
-            y = 638 + 17.5 * i
-            width = bold.text_length(str(PAGE[target]), fontsize=10.1)
-            fit(x, end - width - 8, y, text, 10.1, ink)
-            right(end, y, str(PAGE[target]), 10.1)
-            link((x - 1, y - 12, end + 1, y + 5), target)
+            y = 626 + 13.4 * i
+            width = bold.text_length(str(PAGE[target]), fontsize=9.6)
+            fit(x, end - width - 7, y, text, 9.6, ink)
+            right(end, y, str(PAGE[target]), 9.6)
+            link((x - 1, y - 10.4, end + 1, y + 2.95), target)
 
     p.draw_rect((60, 738, 535, 762), color=None, fill=(0.93, 0.96, 0.965), radius=0.16)
     line(p, 69, 753.5, "Corrigés", 10, True, teal)
@@ -437,12 +459,27 @@ def plan(p, line, erase):
         color=None,
         fill=(1, 1, 1),
     )
-    edge = line(
-        p, 80, 781.5, "Vidéo de Céline De Luca sur l’apprentissage", 10.2, True, teal
-    )
+    edge = line(p, 80, 781.5, "Vidéo de Céline De Luca", 9.7, True, teal)
     p.insert_link(
         {"kind": pdf.LINK_URI, "from": pdf.Rect(59, 768, edge + 3, 788), "uri": VIDEO}
     )
+    for i, (label, src) in enumerate(
+        [
+            ("Choix", 279),
+            ("Essais", 281),
+            ("Abstention", 283),
+            ("Preuves", 285),
+            ("Perplexité", 287),
+            ("Transport", 289),
+            ("Atlas", 291),
+            ("Images", 299),
+        ]
+    ):
+        x = 210 + 83 * (i % 4)
+        y = 774 + 16 * (i // 4)
+        end = line(p, x, y, f"{label} {PAGE[src]}", 9.4, True, teal)
+        assert end <= x + 80
+        link((x - 2, y - 10, end + 2, y + 4), src)
 
 
 def validate_plan(p):
@@ -465,10 +502,12 @@ def validate_plan(p):
     for first, _, label, _, _ in ROUTES:
         destination(label, groups[first])
     destination("Testez votre lecture", 151)
+    for x, end, caption, source in COMPLEMENTS:
+        destination(caption, source, clip=pdf.Rect(x - 3, 580, end + 3, 599))
     for _, x, end, entries in SHORTCUTS:
         for text, source in entries:
             # Restreindre la recherche à la colonne. « Test » apparaît dans deux colonnes.
-            box = destination(text, source, clip=pdf.Rect(x - 1, 625, end + 1, 735))
+            box = destination(text, source, clip=pdf.Rect(x - 1, 615, end + 1, 735))
             assert p.get_textbox(box).strip().endswith(str(PAGE[source])), text
     for code, source in [("Q1 à Q9", 61), ("Q10 à Q21", 62)]:
         destination(code, source)

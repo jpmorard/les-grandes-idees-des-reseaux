@@ -213,3 +213,27 @@ page,domaine,page_1,action_1,page_2,action_2,page_3,action_3
 219,Raisonnement,137,Lire une hypothèse,196,Déterminer le rang,199,Lire une jacobienne
 229,Raisonnement,93,Repérer une fuite,171,Ajuster une droite,173,Définir la population
 231,Raisonnement,5,Lire une fraction,80,Lire précision et rappel,137,Tester une affirmation
+233,Représentation,101,Lire un voisinage,102,Lire une transition,103,Tester la convergence
+235,Raisonnement,5,Lire une fraction,78,Choisir une réponse,80,Interpréter un score
+237,Incertitude,18,Suivre une suite,30,Changer de condition,102,Lire une transition
+239,Variations,28,Chercher un minimum,37,Calculer une moyenne,192,Additionner les carrés
+241,Représentation,11,Projeter un point,38,Lire une covariance,40,Choisir un axe
+243,Raisonnement,10,Mesurer une distance,13,Lire un logarithme,216,Classer les passages
+245,Variations,11,Projeter un vecteur,198,Pénaliser la norme,211,Décomposer le risque
+247,Représentation,10,Mesurer une norme,196,Repérer une dépendance,198,Choisir une pénalité
+249,Incertitude,32,Calculer une espérance,212,Majorer un risque,213,Comparer des règles
+251,Incertitude,30,Conditionner,38,Lire une covariance,178,Construire un noyau
+253,Raisonnement,78,Définir un coût,192,Calculer une perte,235,Lire les sept barres
+255,Variations,23,Calculer un gradient,37,Pondérer une moyenne,206,Choisir un pas
+257,Raisonnement,93,Repérer une fuite,173,Définir la population,213,Séparer la validation
+259,Incertitude,32,Calculer une variance,173,Définir la population,208,Appliquer Bayes
+261,Raisonnement,13,Lire un logarithme,216,Classer les passages,243,Compter les duels
+263,Incertitude,30,Changer de condition,80,Calculer la précision,184,Combiner des mesures
+265,Représentation,31,Dénombrer,176,Ajouter une hauteur,239,Déplacer un centre
+267,Raisonnement,31,Compter les suites,80,Distinguer deux taux,257,Séparer les auteurs
+269,Raisonnement,31,Compter,213,Généraliser,231,Associer les mots
+271,Incertitude,13,Lire un logarithme,35,Vérifier le tirage,267,Compter les alertes
+273,Raisonnement,78,Calculer un risque,82,Vérifier le score,218,Justifier un refus
+275,Raisonnement,19,Lire la pente,35,Tester un produit,151,Réfuter une règle
+277,Incertitude,13,Changer de base,125,Compter les octets,209,Lire une entropie
+279,Incertitude,10,Mesurer un écart,37,Prendre une moyenne,209,Lire la divergence

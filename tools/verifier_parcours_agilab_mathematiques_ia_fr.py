@@ -49,8 +49,8 @@ def check_content(bank):
         report["status"] == "curriculum_ready"
         and report["learner_mastery"] == "not_assessed"
     )
-    assert report["linked_case_count"] == len(cases) == 105
-    assert report["ready_competency_count"] == 42
+    assert report["linked_case_count"] == len(cases) == 180
+    assert report["ready_competency_count"] == 67
     pages = []
     files = set()
     with pdf.open(stream=guide, filetype="pdf") as doc:
@@ -87,7 +87,52 @@ def check_results(bank):
     growth = annual(60)
     test = [now - past for now, past in zip(y[60:], y[48:60], strict=True)]
     gain = mean(abs(d) - abs(d - growth) for d in test)
+    # Recalcul par les chemins de longueur deux, puis par les tailles des classes.
+    ring = [0, 4, 0, 4, 2]
+    two = [(ring[i - 2] + 2 * ring[i] + ring[(i + 2) % 5]) / 4 for i in range(5)]
+    four = [0, 4, 0, 4]
+    mix = [(four[i - 1] + 2 * four[i] + four[(i + 1) % 4]) / 4 for i in range(4)]
+
+    def cout(*groupes):
+        return sum((x - mean(g)) ** 2 for g in groupes for x in g)
+
     values = {
+        "fidelite": (100 * (0.35 + 0.59 * 0.96), 100 * (0.35 + 0.59 * 0.70)),
+        "centres": (cout([1, 2], [6, 7, 13, 14]), cout([1, 2, 6, 7], [13, 14])),
+        "acp": (100 * (0.8 + 0.2 / 12), 100 * (0.6 + 0.4 / 4)),
+        "tournoi": (7 + 3 - 1, 1023 + 10 - 1),
+        "ridge": (
+            mean([(x - 1) ** 2 for x in [0, 1]]),
+            mean([(x - 3) ** 2 for x in [1, 2]]),
+        ),
+        "copies": (hypot(1, 1), max(1, 1)),
+        "garantie": (0.5**6, 0.25**2),
+        "gaussien": (2 * 0.5 / 1.25, 1 - 1 / 1.25),
+        "debruitage": ((1 - 0.49) ** 2 / 7, (1 - 0.75) ** 2),
+        "lots": (mean([-4, 2, 2, 2]), mean([-4, -4, 2])),
+        "groupes": (
+            mean([abs(x - 20) for x in [10, 30]]),
+            mean([abs(10 - 12), abs(30 - 26)]),
+        ),
+        "sondage": (mean([10] * 4 + [40]), mean([10] * 3 + [40])),
+        "pivot": (6 - 3 - 1, 9 - 5 - 1),
+        "alertes": (100 / (1 + 999.9 / 90), 100 / (1 + 30 / 90)),
+        "animer": tuple(
+            sum(a + b == s for a in range(1, 7) for b in range(1, 7)) for s in (7, 8)
+        ),
+        "actif": (len({(0, 1), (1, 0)}), (64 - 1).bit_length()),
+        "classe": tuple(
+            next(i for i in range(1, 1000) if (1 - p) ** i <= 0.05)
+            for p in (24 / 4096, 0.5)
+        ),
+        "abstention": tuple(100 * (5 - c) / 5 for c in (1, 2)),
+        "reparer": (3 + 6, 3 - 6),
+        "perplexite": (5 / 4, 9 / 6),
+        "transport": (min((1 + 10) / 2, (40 + 29) / 2), mean([25 - 10, 40 - 25])),
+        "atlas": (100 * 0.1, 100 * 0.1**2),
+        "hasard": (2 * (11 + 1), 2),
+        "relais": (max(two) - min(two), max(mix) - min(mix)),
+        "afficheur": (100 * mean([1, 1, 1, 0, 1, 0, 1, 1, 1, 0]), 100 * (1 - 1 / 10)),
         "flux": (100 * 901 / (901 + 99), 100 * (1 - 2 * 0.5**4)),
         "fusion": (
             (100 / 4 + 110 / 16) / (1 / 4 + 1 / 16),
@@ -154,8 +199,8 @@ def check_results(bank):
         for suffix, expected in zip(("", "_transfert"), pair, strict=True):
             actual = questions[key + suffix]["expected"]
             assert isclose(expected, actual, abs_tol=0.0005), (key, expected, actual)
-    assert len(values) * 2 == 84
-    print("84 résultats recalculés indépendamment")
+    assert len(values) * 2 == 134
+    print("134 résultats recalculés indépendamment")
 
 
 def check_scores(bank):
@@ -196,7 +241,7 @@ def check_scores(bank):
                 rationale="Reprendre les calculs",
                 scores={k: 0 for k in q["criteria"]},
             )
-    assert (numeric, variants, reviews) == (84, 42, 21)
+    assert (numeric, variants, reviews) == (134, 67, 46)
     sessions.review_practical(
         session,
         bank,

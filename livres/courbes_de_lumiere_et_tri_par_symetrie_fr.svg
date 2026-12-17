@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="246" viewBox="0 0 920 246" role="img" aria-labelledby="titre info">
+  <title id="titre">Deux pics de même amplitude</title>
+  <desc id="info">Courbe A de valeurs 1, 2, 4, 2, 1. Courbe B de valeurs 1, 1, 4, 3, 1. Les maxima ont la même hauteur.</desc>
+  <rect x="1" y="1" width="918" height="244" rx="10" fill="#f3f8f8"/>
+  <text x="73" y="37" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="24">A    Pic symétrique</text>
+  <path d="M73 60 V198 H422" stroke="#98b2b5" fill="none" stroke-width="2"/>
+  <path d="M87 173 L167 141 L247 77 L327 141 L407 173" stroke="#006a64" fill="none" stroke-width="4"/>
+  <circle cx="87" cy="173" r="6" fill="#006a64"/>
+  <text x="81" y="159" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="21">1</text>
+  <circle cx="167" cy="141" r="6" fill="#006a64"/>
+  <text x="161" y="127" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="21">2</text>
+  <circle cx="247" cy="77" r="6" fill="#006a64"/>
+  <text x="241" y="63" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="21">4</text>
+  <circle cx="327" cy="141" r="6" fill="#006a64"/>
+  <text x="321" y="127" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="21">2</text>
+  <circle cx="407" cy="173" r="6" fill="#006a64"/>
+  <text x="401" y="159" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="21">1</text>
+  <text x="153" y="227" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="20">Temps de mesure</text>
+  <text x="516" y="37" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="24">B    Pic asymétrique</text>
+  <path d="M516 60 V198 H865" stroke="#98b2b5" fill="none" stroke-width="2"/>
+  <path d="M530 173 L610 173 L690 77 L770 109 L850 173" stroke="#a4471e" fill="none" stroke-width="4"/>
+  <circle cx="530" cy="173" r="6" fill="#a4471e"/>
+  <text x="524" y="159" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="21">1</text>
+  <circle cx="610" cy="173" r="6" fill="#a4471e"/>
+  <text x="604" y="159" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="21">1</text>
+  <circle cx="690" cy="77" r="6" fill="#a4471e"/>
+  <text x="684" y="63" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="21">4</text>
+  <circle cx="770" cy="109" r="6" fill="#a4471e"/>
+  <text x="764" y="95" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="21">3</text>
+  <circle cx="850" cy="173" r="6" fill="#a4471e"/>
+  <text x="844" y="159" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="21">1</text>
+  <text x="596" y="227" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="20">Temps de mesure</text>
+</svg>

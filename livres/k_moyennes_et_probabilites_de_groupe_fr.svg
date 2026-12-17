@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="282" viewBox="0 0 920 282" role="img" aria-labelledby="titre info">
+  <title id="titre">À mi-chemin, faut-il trancher ?</title>
+  <desc id="info">Avec deux groupes de centres 6 et 8 ms, les k-moyennes tranchent à 7 ms. Un mélange gaussien partage cette observation à parts égales. À 6 ms, le premier groupe reçoit environ 88 %.</desc>
+  <rect x="1" y="1" width="918" height="280" rx="10" fill="#f3f8f8"/>
+  <text text-anchor="middle" x="100" y="38" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">Délai</text>
+  <text text-anchor="middle" x="317" y="38" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">K-moyennes</text>
+  <text text-anchor="middle" x="664" y="38" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">Probabilité par groupe</text>
+  <text text-anchor="middle" x="100" y="88" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="24">6 ms</text>
+  <rect x="208" y="56" width="218" height="46" rx="10" fill="#cfe9e5"/>
+  <text text-anchor="middle" x="317" y="87" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="21">A</text>
+  <rect x="467" y="56" width="352" height="46" rx="10" fill="#006a64"/>
+  <rect x="822" y="56" width="48" height="46" rx="10" fill="#a4471e"/>
+  <text text-anchor="middle" x="643" y="87" fill="white" font-family="Helvetica" font-weight="bold" font-size="22">88 %</text>
+  <text text-anchor="middle" x="846" y="87" fill="white" font-family="Helvetica" font-weight="bold" font-size="18">12 %</text>
+  <text text-anchor="middle" x="100" y="150" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="24">7 ms</text>
+  <rect x="208" y="118" width="218" height="46" rx="10" fill="#cfe9e5"/>
+  <text text-anchor="middle" x="317" y="149" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="21">A par convention</text>
+  <rect x="467" y="118" width="200" height="46" rx="10" fill="#006a64"/>
+  <rect x="670" y="118" width="200" height="46" rx="10" fill="#a4471e"/>
+  <text text-anchor="middle" x="567" y="149" fill="white" font-family="Helvetica" font-weight="bold" font-size="22">50 %</text>
+  <text text-anchor="middle" x="770" y="149" fill="white" font-family="Helvetica" font-weight="bold" font-size="22">50 %</text>
+  <text text-anchor="middle" x="100" y="212" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="24">8 ms</text>
+  <rect x="208" y="180" width="218" height="46" rx="10" fill="#f6dccb"/>
+  <text text-anchor="middle" x="317" y="211" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="21">B</text>
+  <rect x="467" y="180" width="48" height="46" rx="10" fill="#006a64"/>
+  <rect x="518" y="180" width="352" height="46" rx="10" fill="#a4471e"/>
+  <text text-anchor="middle" x="491" y="211" fill="white" font-family="Helvetica" font-weight="bold" font-size="18">12 %</text>
+  <text text-anchor="middle" x="694" y="211" fill="white" font-family="Helvetica" font-weight="bold" font-size="22">88 %</text>
+  <text text-anchor="middle" x="265" y="267" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="22">A   /   centre à 6 ms</text>
+  <text text-anchor="middle" x="662" y="267" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="22">B   /   centre à 8 ms</text>
+</svg>

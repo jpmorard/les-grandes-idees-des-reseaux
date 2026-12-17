@@ -38,14 +38,18 @@ Commencer par le [parcours de curiosité et de raisonnement](parcours_curiosite_
 observer, chercher une idée, expérimenter, puis relier ce que l'on a compris.
 Quelques lectures de mathématiques et de réseaux accompagnent ce chemin.
 
+**[Lire les mathématiques de l’IA en ligne](livres/lecture_mathematiques_ia_fr/README.md)** · [Voir les quatre expériences en images](livres/README.md#expériences-en-images) · [Réviser avec 252 cartes](livres/README.md#réviser-avec-latlas-des-erreurs)
+
 Le [guide de mathématiques et ses ateliers](livres/README.md#guide-de-mathématiques-et-ateliers)
-propose trois parcours, cinq scripts Python et vingt notebooks. Deux expériences permettent
+propose trois parcours, cinq scripts Python et quarante-quatre notebooks. Deux expériences permettent
 de [tester une régression en pointe et de visualiser la séparation par un SVM](livres/README.md#deux-modèles-à-lépreuve).
 Trois autres ateliers apprennent à [échantillonner le trafic, fusionner des mesures et compter les flux distincts](livres/README.md#mesurer-le-trafic).
-Sept notebooks relient ensuite [les preuves aux calculs](livres/README.md#du-calcul-à-la-preuve).
-Pour [s’entraîner à argumenter](livres/README.md#consultation-et-entraînement), choisissez une question d’oral ou l’un des deux défis inspirés des Olympiades.
+Les [cours FIDLE du CNRS](https://fidle.cnrs.fr/w3/formation.html) accompagnent deux expériences sur les [autoencodeurs et le calcul distribué](livres/README.md#cours-fidle-du-cnrs-et-de-lidris).
 
-Le [parcours AGILAB du guide](livres/README.md#parcours-agilab) réunit 105 exercices en français. [Télécharger la banque Learning & Assessment](livres/parcours_agilab_mathematiques_ia_fr.json).
+Sept notebooks relient ensuite [les preuves aux calculs](livres/README.md#du-calcul-à-la-preuve).
+Pour [s’entraîner à argumenter](livres/README.md#consultation-et-entraînement), choisissez une question d’oral ou l’un des vingt-six défis. En binôme, [apprenez à distinguer une suite inventée de douze lancers](livres/distinguer_une_suite_inventee_de_douze_lancers_tpe_fr.md). Les [quatre animations et l’atelier web](livres/README.md#prévoir-avant-de-lancer-une-animation) permettent aussi d’explorer une projection ou un biais de collecte.
+
+Le [parcours AGILAB du guide](livres/README.md#parcours-agilab) réunit 180 questions en français. [Télécharger la banque Learning & Assessment](livres/parcours_agilab_mathematiques_ia_fr.json).
 
 Le [cahier de travaux pratiques](travaux_pratiques_reseaux_fr.md) rassemble
 les laboratoires L00 à L28. Les quatre collections ci-dessous apportent
