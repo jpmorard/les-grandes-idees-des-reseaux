@@ -2,13 +2,13 @@
 
 Édition 2.6 · 300 pages · [Guide en PDF](https://raw.githubusercontent.com/jpmorard/les-grandes-idees-des-reseaux/main/livres/Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf)
 
-Choisissez une leçon ci-dessous. Cliquez sur sa page pour agrandir les formules. Pour chercher un titre ou un numéro, utilisez la recherche de votre navigateur.
+Ces cahiers reprennent la pagination du PDF. Sélectionnez une leçon puis cliquez sur la page pour agrandir ses formules.
 
 [Reprendre les bases](mathematiques_ia_fr_p001_a_010.md#page-3) | [Analyser des données](mathematiques_ia_fr_p021_a_030.md#page-30) | [Lire un article d’IA](mathematiques_ia_fr_p061_a_070.md#page-65) | [Tester sa lecture](mathematiques_ia_fr_p151_a_160.md#page-153)
 
 [RAG](mathematiques_ia_fr_p211_a_220.md#page-215) | [Symboles](mathematiques_ia_fr_p221_a_230.md#page-221) | [Index](mathematiques_ia_fr_p221_a_230.md#page-223) | [Références](mathematiques_ia_fr_p221_a_230.md#page-226) | [Défis](mathematiques_ia_fr_p231_a_240.md#page-231) | [Atlas des erreurs](mathematiques_ia_fr_p281_a_290.md#page-281) | [Expériences en images](mathematiques_ia_fr_p281_a_290.md#page-289) | [Corrigés](mathematiques_ia_fr_p291_a_300.md#page-291)
 
-Pour chercher dans le texte, garder des signets et manipuler les figures, ouvrez le [lecteur interactif](index.html) dans un navigateur. Sur GitHub, téléchargez le dépôt et ouvrez ce fichier dans son dossier décompressé.
+Le [lecteur web des six volumes](index.html) propose les 300 pages du guide en lecture adaptable ou en fac-similé, avec recherche, signets et figures interactives. Sur GitHub, téléchargez le dépôt puis ouvrez le fichier `livres/lecture_mathematiques_ia_fr/index.html` dans le dossier décompressé.
 
 ## Ouverture
 

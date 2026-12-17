@@ -1,5 +1,7 @@
 # Les Grandes Idées des Réseaux — livres, TP et code source
 
+**[Ouvrir la bibliothèque des six volumes](https://jpmorard.github.io/les-grandes-idees-des-reseaux/)** · [Consulter le guide de mathématiques](https://jpmorard.github.io/les-grandes-idees-des-reseaux/livres/lecture_collection_fr/index.html#v=maths&p=2) · [Lire hors connexion](lecture_web_collection_reseaux_fr.md)
+
 <p align="center"><a href="cover.svg"><img src="cover.svg" width="420" alt="Couverture générale de l’œuvre Les Grandes Idées des Réseaux"></a></p>
 
 Le dépôt compagnon du livre de **Jean-Pierre MORARD** : comprendre un
@@ -38,7 +40,7 @@ Commencer par le [parcours de curiosité et de raisonnement](parcours_curiosite_
 observer, chercher une idée, expérimenter, puis relier ce que l'on a compris.
 Quelques lectures de mathématiques et de réseaux accompagnent ce chemin.
 
-**[Lire les mathématiques de l’IA en ligne](livres/lecture_mathematiques_ia_fr/README.md)** · [Voir les quatre expériences en images](livres/README.md#expériences-en-images) · [Réviser avec 252 cartes](livres/README.md#réviser-avec-latlas-des-erreurs)
+**[Lire les mathématiques de l’IA en ligne](https://jpmorard.github.io/les-grandes-idees-des-reseaux/livres/lecture_collection_fr/index.html#v=maths&p=2)** · [Feuilleter les cahiers sur GitHub](livres/lecture_mathematiques_ia_fr/README.md) · [Voir les quatre expériences en images](livres/README.md#expériences-en-images) · [Réviser avec 252 cartes](livres/README.md#réviser-avec-latlas-des-erreurs)
 
 Le [guide de mathématiques et ses ateliers](livres/README.md#guide-de-mathématiques-et-ateliers)
 propose trois parcours, cinq scripts Python et quarante-quatre notebooks. Deux expériences permettent

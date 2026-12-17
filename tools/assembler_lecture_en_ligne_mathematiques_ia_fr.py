@@ -16,9 +16,13 @@ import pymupdf as pdf
 from PIL import Image, __version__ as version_pillow
 
 if __package__:
+    from . import assembler_lecture_collection_reseaux_fr as collection
+    from . import composition_web_mathematiques_ia_fr as composition
     from . import atlas_erreurs_et_cartes_de_revision_mathematiques_ia_fr as atlas
     from .verifier_liens_pdf_collection import BASE
 else:
+    import assembler_lecture_collection_reseaux_fr as collection
+    import composition_web_mathematiques_ia_fr as composition
     import atlas_erreurs_et_cartes_de_revision_mathematiques_ia_fr as atlas
     from verifier_liens_pdf_collection import BASE
 
@@ -107,7 +111,8 @@ def contenu(doc, livre):
     titres = {n: propre(t) for niveau, t, n in doc.get_toc() if niveau == 2}
     parties = {n: propre(t) for niveau, t, n in doc.get_toc() if niveau == 1}
     assert set(titres) == set(range(1, len(doc) + 1)) and 1 in parties
-    _, questions = atlas.donnees(LIVRES)
+    cas, questions = atlas.donnees(LIVRES)
+    ecran = composition.composer(doc, LIVRES, titres, cas)
     figures = {}
     for planche, (feuillet, nom, source, titre, note, url) in enumerate(atlas.PLANCHES):
         svg = doc.embfile_get(nom)
@@ -222,6 +227,7 @@ def contenu(doc, livre):
                 aides=aides,
                 carte=questions.get(n),
                 image=vignette(n),
+                **ecran.get(n, {}),
             )
         )
     return dict(
@@ -255,7 +261,7 @@ def markdown(data):
         "",
         f"Édition {data['edition']} · {len(pages)} pages · [Guide en PDF]({BASE}{GUIDE})",
         "",
-        "Choisissez une leçon ci-dessous. Cliquez sur sa page pour agrandir les formules. Pour chercher un titre ou un numéro, utilisez la recherche de votre navigateur.",
+        "Ces cahiers reprennent la pagination du PDF. Sélectionnez une leçon puis cliquez sur la page pour agrandir ses formules.",
         "",
         " | ".join(
             lien(n, t)
@@ -281,7 +287,7 @@ def markdown(data):
             ]
         ),
         "",
-        "Pour chercher dans le texte, garder des signets et manipuler les figures, ouvrez le [lecteur interactif](index.html) dans un navigateur. Sur GitHub, téléchargez le dépôt et ouvrez ce fichier dans son dossier décompressé.",
+        "Le [lecteur web des six volumes](index.html) propose les 300 pages du guide en lecture adaptable ou en fac-similé, avec recherche, signets et figures interactives. Sur GitHub, téléchargez le dépôt puis ouvrez le fichier `livres/lecture_mathematiques_ia_fr/index.html` dans le dossier décompressé.",
         "",
     ]
     cahiers = {}
@@ -354,11 +360,8 @@ def construire(ecrire=False, recalcul=False):
         info = json.loads((SORTIE / INVENTAIRE).read_text(encoding="utf-8"))
         if info["fichiers"] != {f: h for f, h in ancien.items() if f != INVENTAIRE}:
             raise ValueError("Des pages ont été modifiées en dehors du générateur.")
-    livre = next(
-        x
-        for x in json.loads(PUBLICATION.read_text(encoding="utf-8"))["books"]
-        if x["pdf"] == GUIDE
-    )
+    livres = json.loads(PUBLICATION.read_text(encoding="utf-8"))["books"]
+    livre = next(x for x in livres if x["pdf"] == GUIDE)
     contenu_pdf = (LIVRES / GUIDE).read_bytes()
     if sha(contenu_pdf) != livre["sha256"]:
         raise ValueError("Le PDF et le catalogue ne correspondent pas.")
@@ -371,11 +374,28 @@ def construire(ecrire=False, recalcul=False):
         data = contenu(doc, livre)
         sorties = markdown(data)
         modele = MODELE.read_text(encoding="utf-8")
-        assert modele.count("__DONNEES__") == 1
-        bloc = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace(
-            "<", r"\u003c"
-        )
-        sorties["index.html"] = modele.replace("__DONNEES__", bloc).encode()
+        for cle, suffixe in (("__CSS__", "css"), ("__CODE__", "js")):
+            composant = DOSSIER / f"lecteur_collection_reseaux_fr.{suffixe}"
+            assert modele.count(cle) == 1
+            modele = modele.replace(cle, composant.read_text(encoding="utf-8"))
+        # Les anciens favoris #p=N, y compris les quatre expériences, restent valables.
+        url = os.path.relpath(collection.SORTIE / "index.html", SORTIE)
+        sorties["index.html"] = f"""<!doctype html>
+<html lang="fr"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lire les mathématiques de l’IA</title>
+<a href="{url}#v=maths&amp;p=2">Lire les mathématiques de l’IA dans la collection</a>
+<script>
+const page=new URLSearchParams(location.hash.slice(1));
+page.set("v","maths");
+if(!page.has("p")){{
+ let n=2;
+ try{{n=Number(localStorage.getItem("maths-ia-{data["edition"]}-page"))||2}}catch{{}}
+ page.set("p",n)
+}}
+location.replace("{url}#"+page);
+</script></html>
+""".encode()
         for n, p in enumerate(doc, 1):
             nom = vignette(n)
             sorties[nom] = (
@@ -393,6 +413,7 @@ def construire(ecrire=False, recalcul=False):
     differences = [f for f, b in sorties.items() if sha(b) != ancien.get(f)]
     if set(ancien) - set(sorties):
         raise ValueError("Contrôler les fichiers qui ne figurent plus dans le guide.")
+    collection.construire(livres, data, modele, ecrire, recalcul)
     if differences:
         if not ecrire:
             raise ValueError(
