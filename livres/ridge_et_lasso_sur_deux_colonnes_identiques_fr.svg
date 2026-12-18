@@ -1,23 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="293" viewBox="0 0 920 293" role="img" aria-labelledby="titre info">
+<svg xml:lang="fr" xmlns="http://www.w3.org/2000/svg" width="920" height="293" viewBox="0 0 920 293" role="img" aria-labelledby="titre info">
   <title id="titre">Les deux contraintes de la régression</title>
   <desc id="info">À gauche, le disque de rayon 1 pour ridge. À droite, le losange dont les quatre sommets sont sur les axes pour le lasso.</desc>
-  <rect x="1" y="1" width="918" height="291" rx="10" fill="#f3f8f8"/>
-  <text x="194" y="32" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="24">Ridge</text>
-  <circle cx="227" cy="158" r="95" fill="#d5efea" stroke="#006a64" stroke-width="4"/>
-  <path d="M104 158 h246 m-7 -6 l7 6 -7 6 M227 274 V44 m-6 7 l6 -7 6 7" stroke="#143449" fill="none" stroke-width="2"/>
-  <text x="358" y="164" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">b1</text>
-  <text x="243" y="57" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">b2</text>
-  <text x="316" y="184" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="19">1</text>
-  <text x="202" y="71" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="19">1</text>
-  <text x="106" y="184" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="19">-1</text>
-  <text x="197" y="262" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="19">-1</text>
-  <text x="647" y="32" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="24">Lasso</text>
-  <path d="M680 63 L775 158 L680 253 L585 158 Z" fill="#ffeadf" stroke="#a4471e" stroke-width="4"/>
-  <path d="M557 158 h246 m-7 -6 l7 6 -7 6 M680 274 V44 m-6 7 l6 -7 6 7" stroke="#143449" fill="none" stroke-width="2"/>
-  <text x="811" y="164" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">b1</text>
-  <text x="696" y="57" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">b2</text>
-  <text x="769" y="184" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="19">1</text>
-  <text x="655" y="71" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="19">1</text>
-  <text x="559" y="184" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="19">-1</text>
-  <text x="650" y="262" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="19">-1</text>
+  <rect x="1" y="1" width="918" height="291" rx="10" fill="#ffffff"/>
+  <text x="194" y="32" fill="#00645e" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="24">Ridge</text>
+  <circle cx="227" cy="158" r="95" fill="#d5efea" stroke="#00645e" stroke-width="4"/>
+  <path d="M104 158 h246 m-7 -6 l7 6 -7 6 M227 274 V44 m-6 7 l6 -7 6 7" stroke="#10283f" fill="none" stroke-width="2"/>
+  <text x="358" y="164" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">b1</text>
+  <text x="243" y="57" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">b2</text>
+  <text x="316" y="184" fill="#00645e" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="20">1</text>
+  <text x="202" y="71" fill="#00645e" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="20">1</text>
+  <text x="106" y="184" fill="#00645e" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="20">-1</text>
+  <text x="197" y="262" fill="#00645e" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="20">-1</text>
+  <text x="647" y="32" fill="#ab3d12" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="24">Lasso</text>
+  <path d="M680 63 L775 158 L680 253 L585 158 Z" fill="#ffeadf" stroke="#ab3d12" stroke-width="4"/>
+  <path d="M557 158 h246 m-7 -6 l7 6 -7 6 M680 274 V44 m-6 7 l6 -7 6 7" stroke="#10283f" fill="none" stroke-width="2"/>
+  <text x="811" y="164" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">b1</text>
+  <text x="696" y="57" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">b2</text>
+  <text x="769" y="184" fill="#ab3d12" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="20">1</text>
+  <text x="655" y="71" fill="#ab3d12" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="20">1</text>
+  <text x="559" y="184" fill="#ab3d12" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="20">-1</text>
+  <text x="650" y="262" fill="#ab3d12" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="20">-1</text>
 </svg>

@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="244" viewBox="0 0 920 244" role="img" aria-labelledby="titre legende">
+<svg xml:lang="fr" xmlns="http://www.w3.org/2000/svg" width="920" height="244" viewBox="0 0 920 244" role="img" aria-labelledby="titre legende">
   <title id="titre">Dix chiffres sur un afficheur à sept segments</title>
   <desc id="legende">Le 1 utilise les deux barres de droite. Le 7 ajoute celle du haut. Le 2, le 3 et le 5 ont les trois mêmes horizontales. Le 6 et le 9 ont chacun six segments.</desc>
-  <rect x="1" y="1" width="918" height="242" rx="16" fill="#f3f8f8"/>
-  <g font-family="Helvetica" font-weight="bold" font-size="23">
+  <rect x="1" y="1" width="918" height="242" rx="16" fill="#ffffff"/>
+  <g font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">
     <g transform="translate(40 28)">
       <path d="M6 0 H42" stroke="#214c79" stroke-width="9" stroke-linecap="round"/>
       <path d="M48 6 V42" stroke="#00685d" stroke-width="9" stroke-linecap="round"/>
@@ -11,7 +11,7 @@
       <path d="M0 54 V90" stroke="#00685d" stroke-width="9" stroke-linecap="round"/>
       <path d="M0 6 V42" stroke="#00685d" stroke-width="9" stroke-linecap="round"/>
       <path d="M6 48 H42" stroke="#c0cfd3" stroke-width="2" stroke-linecap="round"/>
-      <text x="17.6" font-family="Helvetica" font-weight="bold" y="134" fill="#143449">0</text>
+      <text x="17.6" font-family="Helvetica, Arial, sans-serif" font-weight="bold" y="134" fill="#10283f">0</text>
     </g>
     <g transform="translate(128 28)">
       <path d="M6 0 H42" stroke="#c0cfd3" stroke-width="2" stroke-linecap="round"/>
@@ -21,7 +21,7 @@
       <path d="M0 54 V90" stroke="#c0cfd3" stroke-width="2" stroke-linecap="round"/>
       <path d="M0 6 V42" stroke="#c0cfd3" stroke-width="2" stroke-linecap="round"/>
       <path d="M6 48 H42" stroke="#c0cfd3" stroke-width="2" stroke-linecap="round"/>
-      <text x="17.6" font-family="Helvetica" font-weight="bold" y="134" fill="#143449">1</text>
+      <text x="17.6" font-family="Helvetica, Arial, sans-serif" font-weight="bold" y="134" fill="#10283f">1</text>
     </g>
     <g transform="translate(216 28)">
       <path d="M6 0 H42" stroke="#214c79" stroke-width="9" stroke-linecap="round"/>
@@ -31,7 +31,7 @@
       <path d="M0 54 V90" stroke="#00685d" stroke-width="9" stroke-linecap="round"/>
       <path d="M0 6 V42" stroke="#c0cfd3" stroke-width="2" stroke-linecap="round"/>
       <path d="M6 48 H42" stroke="#214c79" stroke-width="9" stroke-linecap="round"/>
-      <text x="17.6" font-family="Helvetica" font-weight="bold" y="134" fill="#143449">2</text>
+      <text x="17.6" font-family="Helvetica, Arial, sans-serif" font-weight="bold" y="134" fill="#10283f">2</text>
     </g>
     <g transform="translate(304 28)">
       <path d="M6 0 H42" stroke="#214c79" stroke-width="9" stroke-linecap="round"/>
@@ -41,7 +41,7 @@
       <path d="M0 54 V90" stroke="#c0cfd3" stroke-width="2" stroke-linecap="round"/>
       <path d="M0 6 V42" stroke="#c0cfd3" stroke-width="2" stroke-linecap="round"/>
       <path d="M6 48 H42" stroke="#214c79" stroke-width="9" stroke-linecap="round"/>
-      <text x="17.6" font-family="Helvetica" font-weight="bold" y="134" fill="#143449">3</text>
+      <text x="17.6" font-family="Helvetica, Arial, sans-serif" font-weight="bold" y="134" fill="#10283f">3</text>
     </g>
     <g transform="translate(392 28)">
       <path d="M6 0 H42" stroke="#c0cfd3" stroke-width="2" stroke-linecap="round"/>
@@ -51,7 +51,7 @@
       <path d="M0 54 V90" stroke="#c0cfd3" stroke-width="2" stroke-linecap="round"/>
       <path d="M0 6 V42" stroke="#00685d" stroke-width="9" stroke-linecap="round"/>
       <path d="M6 48 H42" stroke="#214c79" stroke-width="9" stroke-linecap="round"/>
-      <text x="17.6" font-family="Helvetica" font-weight="bold" y="134" fill="#143449">4</text>
+      <text x="17.6" font-family="Helvetica, Arial, sans-serif" font-weight="bold" y="134" fill="#10283f">4</text>
     </g>
     <g transform="translate(480 28)">
       <path d="M6 0 H42" stroke="#214c79" stroke-width="9" stroke-linecap="round"/>
@@ -61,7 +61,7 @@
       <path d="M0 54 V90" stroke="#c0cfd3" stroke-width="2" stroke-linecap="round"/>
       <path d="M0 6 V42" stroke="#00685d" stroke-width="9" stroke-linecap="round"/>
       <path d="M6 48 H42" stroke="#214c79" stroke-width="9" stroke-linecap="round"/>
-      <text x="17.6" font-family="Helvetica" font-weight="bold" y="134" fill="#143449">5</text>
+      <text x="17.6" font-family="Helvetica, Arial, sans-serif" font-weight="bold" y="134" fill="#10283f">5</text>
     </g>
     <g transform="translate(568 28)">
       <path d="M6 0 H42" stroke="#214c79" stroke-width="9" stroke-linecap="round"/>
@@ -71,7 +71,7 @@
       <path d="M0 54 V90" stroke="#00685d" stroke-width="9" stroke-linecap="round"/>
       <path d="M0 6 V42" stroke="#00685d" stroke-width="9" stroke-linecap="round"/>
       <path d="M6 48 H42" stroke="#214c79" stroke-width="9" stroke-linecap="round"/>
-      <text x="17.6" font-family="Helvetica" font-weight="bold" y="134" fill="#143449">6</text>
+      <text x="17.6" font-family="Helvetica, Arial, sans-serif" font-weight="bold" y="134" fill="#10283f">6</text>
     </g>
     <g transform="translate(656 28)">
       <path d="M6 0 H42" stroke="#214c79" stroke-width="9" stroke-linecap="round"/>
@@ -81,7 +81,7 @@
       <path d="M0 54 V90" stroke="#c0cfd3" stroke-width="2" stroke-linecap="round"/>
       <path d="M0 6 V42" stroke="#c0cfd3" stroke-width="2" stroke-linecap="round"/>
       <path d="M6 48 H42" stroke="#c0cfd3" stroke-width="2" stroke-linecap="round"/>
-      <text x="17.6" font-family="Helvetica" font-weight="bold" y="134" fill="#143449">7</text>
+      <text x="17.6" font-family="Helvetica, Arial, sans-serif" font-weight="bold" y="134" fill="#10283f">7</text>
     </g>
     <g transform="translate(744 28)">
       <path d="M6 0 H42" stroke="#214c79" stroke-width="9" stroke-linecap="round"/>
@@ -91,7 +91,7 @@
       <path d="M0 54 V90" stroke="#00685d" stroke-width="9" stroke-linecap="round"/>
       <path d="M0 6 V42" stroke="#00685d" stroke-width="9" stroke-linecap="round"/>
       <path d="M6 48 H42" stroke="#214c79" stroke-width="9" stroke-linecap="round"/>
-      <text x="17.6" font-family="Helvetica" font-weight="bold" y="134" fill="#143449">8</text>
+      <text x="17.6" font-family="Helvetica, Arial, sans-serif" font-weight="bold" y="134" fill="#10283f">8</text>
     </g>
     <g transform="translate(832 28)">
       <path d="M6 0 H42" stroke="#214c79" stroke-width="9" stroke-linecap="round"/>
@@ -101,11 +101,11 @@
       <path d="M0 54 V90" stroke="#c0cfd3" stroke-width="2" stroke-linecap="round"/>
       <path d="M0 6 V42" stroke="#00685d" stroke-width="9" stroke-linecap="round"/>
       <path d="M6 48 H42" stroke="#214c79" stroke-width="9" stroke-linecap="round"/>
-      <text x="17.6" font-family="Helvetica" font-weight="bold" y="134" fill="#143449">9</text>
+      <text x="17.6" font-family="Helvetica, Arial, sans-serif" font-weight="bold" y="134" fill="#10283f">9</text>
     </g>
     <path d="M30 183 H890" stroke="#bed2d5" stroke-width="2"/>
-    <text x="89.3" font-family="Helvetica" font-weight="bold" y="221" fill="#214c79">H · horizontales</text>
-    <text x="394.7" font-family="Helvetica" font-weight="bold" y="221" fill="#00685d">V · verticales</text>
-    <text x="661.5" font-family="Helvetica" font-weight="bold" y="221" fill="#42565c">Gris fin · éteint</text>
+    <text x="89.3" font-family="Helvetica, Arial, sans-serif" font-weight="bold" y="221" fill="#214c79">H · horizontales</text>
+    <text x="394.7" font-family="Helvetica, Arial, sans-serif" font-weight="bold" y="221" fill="#00685d">V · verticales</text>
+    <text x="661.5" font-family="Helvetica, Arial, sans-serif" font-weight="bold" y="221" fill="#42565c">Gris fin · éteint</text>
   </g>
 </svg>

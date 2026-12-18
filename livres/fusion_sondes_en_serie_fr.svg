@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="titre description">
 <title id="titre">Une même quantité mesurée en deux points</title>
 <desc id="description">Deux sondes en série donnent 100 et 110 Mbit/s. Les écarts-types sont de 2 et 4 Mbit/s sur le banc d'essai.</desc>
-<rect x="0" y="0" width="1000" height="360" fill="#f7fafb"/>
-<text x="26" y="39" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">Même trafic, même intervalle</text>
-<path d="M 28 108 L 954 108" stroke="#486275" stroke-width="4" fill="none"/>
-<path d="M 939.5239733884806 114.815031441056 L 954 108 L 939.5239733884806 101.184968558944 Z" stroke="#486275" stroke-width="2" fill="#486275"/>
-<rect x="125" y="71" width="270" height="74" fill="#006e71"/>
+<rect x="0" y="0" width="1000" height="360" fill="#ffffff"/>
+<text x="26" y="39" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#10283f">Même trafic, même intervalle</text>
+<path d="M 28 108 L 954 108" stroke="#2b465e" stroke-width="4" fill="none"/>
+<path d="M 939.5239733884806 114.815031441056 L 954 108 L 939.5239733884806 101.184968558944 Z" stroke="#2b465e" stroke-width="2" fill="#2b465e"/>
+<rect x="125" y="71" width="270" height="74" fill="#00645e"/>
 <text x="143" y="119" font-family="Helvetica, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff">A      100 Mbit/s</text>
-<rect x="610" y="71" width="270" height="74" fill="#b64823"/>
+<rect x="610" y="71" width="270" height="74" fill="#ab3d12"/>
 <text x="628" y="119" font-family="Helvetica, Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff">B      110 Mbit/s</text>
-<text x="26" y="195" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">Sur le banc d'essai, un écart-type de chaque côté de la valeur vraie</text>
-<path d="M 199 230 V 268 M 199 249 H 321 M 321 230 V 268" stroke="#006e71" stroke-width="5" fill="none"/>
-<circle cx="260" cy="249" r="9" fill="#006e71"/>
-<text x="213" y="312" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#006e71">2 Mbit/s</text>
-<path d="M 623 230 V 268 M 623 249 H 867 M 867 230 V 268" stroke="#b64823" stroke-width="5" fill="none"/>
-<circle cx="745" cy="249" r="9" fill="#b64823"/>
-<text x="698" y="312" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#b64823">4 Mbit/s</text>
+<text x="26" y="195" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#10283f">Sur le banc d'essai, un écart-type de chaque côté de la valeur vraie</text>
+<path d="M 199 230 V 268 M 199 249 H 321 M 321 230 V 268" stroke="#00645e" stroke-width="5" fill="none"/>
+<circle cx="260" cy="249" r="9" fill="#00645e"/>
+<text x="213" y="312" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#00645e">2 Mbit/s</text>
+<path d="M 623 230 V 268 M 623 249 H 867 M 867 230 V 268" stroke="#ab3d12" stroke-width="5" fill="none"/>
+<circle cx="745" cy="249" r="9" fill="#ab3d12"/>
+<text x="698" y="312" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#ab3d12">4 Mbit/s</text>
 </svg>

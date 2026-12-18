@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="titre description">
 <title id="titre">Deux collectes à l’épreuve</title>
 <desc id="description">Sur le même test, la droite élargie perd en heures creuses et gagne en pointe.</desc>
-<rect x="0" y="0" width="1000" height="360" fill="#f7fafb"/>
-<text x="24" y="38" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#123149">Erreur absolue moyenne (ms)</text>
-<rect x="530" y="21" width="32" height="17" fill="#006e71"/>
-<text x="574" y="38" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#006e71">Nuit</text>
-<rect x="711" y="21" width="32" height="17" fill="#b64823"/>
-<text x="755" y="38" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#b64823">Collecte élargie</text>
-<text x="24" y="106" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#123149">Heures creuses</text>
-<rect x="244" y="75" width="0" height="21" fill="#006e71"/>
-<text x="256" y="94" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#006e71">0 ms</text>
-<rect x="244" y="107" width="125" height="21" fill="#b64823"/>
-<text x="381" y="126" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#b64823">3,57 ms</text>
-<text x="24" y="199" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#123149">Pointe</text>
-<rect x="244" y="168" width="630" height="21" fill="#006e71"/>
-<text x="886" y="187" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#006e71">18 ms</text>
-<rect x="244" y="200" width="85" height="21" fill="#b64823"/>
-<text x="341" y="219" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#b64823">2,43 ms</text>
-<text x="24" y="292" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#123149">Ensemble du test</text>
-<rect x="244" y="261" width="315" height="21" fill="#006e71"/>
-<text x="571" y="280" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#006e71">9 ms</text>
-<rect x="244" y="293" width="105" height="21" fill="#b64823"/>
-<text x="361" y="312" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#b64823">3 ms</text>
-<path d="M 244 65 L 244 326" stroke="#536b79" stroke-width="2" fill="none"/>
+<rect x="0" y="0" width="1000" height="360" fill="#ffffff"/>
+<text x="24" y="38" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#10283f">Erreur absolue moyenne (ms)</text>
+<rect x="530" y="21" width="32" height="17" fill="#00645e"/>
+<text x="574" y="38" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#00645e">Nuit</text>
+<rect x="711" y="21" width="32" height="17" fill="#ab3d12"/>
+<text x="755" y="38" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#ab3d12">Collecte élargie</text>
+<text x="24" y="106" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="bold" fill="#10283f">Heures creuses</text>
+<rect x="244" y="75" width="0" height="21" fill="#00645e"/>
+<text x="256" y="94" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="bold" fill="#00645e">0 ms</text>
+<rect x="244" y="107" width="125" height="21" fill="#ab3d12"/>
+<text x="381" y="126" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="bold" fill="#ab3d12">3,57 ms</text>
+<text x="24" y="199" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="bold" fill="#10283f">Pointe</text>
+<rect x="244" y="168" width="630" height="21" fill="#00645e"/>
+<text x="886" y="187" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="bold" fill="#00645e">18 ms</text>
+<rect x="244" y="200" width="85" height="21" fill="#ab3d12"/>
+<text x="341" y="219" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="bold" fill="#ab3d12">2,43 ms</text>
+<text x="24" y="292" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="bold" fill="#10283f">Ensemble du test</text>
+<rect x="244" y="261" width="315" height="21" fill="#00645e"/>
+<text x="571" y="280" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="bold" fill="#00645e">9 ms</text>
+<rect x="244" y="293" width="105" height="21" fill="#ab3d12"/>
+<text x="361" y="312" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="bold" fill="#ab3d12">3 ms</text>
+<path d="M 244 65 L 244 326" stroke="#2b465e" stroke-width="2" stroke-linejoin="round" fill="none"/>
 </svg>

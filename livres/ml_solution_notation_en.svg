@@ -31,24 +31,24 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
   <desc id="figure-desc">Diagram by Jean-Pierre MORARD. Five learning settings are shown. Supervised learning shows the input cloud with observed target tags. Unsupervised learning shows the same inputs with inferred structure. Self-supervised Transformer pretraining derives context and target tokens from a sequence. Reinforcement learning uses state transitions and rewards. Semi-supervised learning combines labeled pairs and unlabeled inputs. Each path gives the object learned, its objective, and a plain-language explanation of the notation.</desc>
   <style>
     text { font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif; }
-    .title { font-size: 70px; font-weight: 700; letter-spacing: -1.6px; }
+    .title { font-size: 64px; font-weight: 700; letter-spacing: -1.6px; }
     .subtitle { font-size: 29px; font-weight: 500; }
     .byline { font-size: 23px; font-weight: 650; }
     .column { font-size: 24px; font-weight: 700; }
     .setting { font-size: 34px; font-weight: 700; }
-    .description { font-size: 24px; font-weight: 500; fill: #334B60; }
+    .description { font-size: 24px; font-weight: 500; fill: #2b465e; }
     .visual-label { font-size: 22px; font-weight: 650; }
     .visual-note { font-size: 22px; font-weight: 600; }
     .badge { font-size: 18px; font-weight: 700; fill: #FFFFFF; }
-    .notation { font-size: 20px; font-weight: 500; fill: #334B60; }
+    .notation { font-size: 20px; font-weight: 500; fill: #2b465e; }
     .notation-symbol { font-family: "Cambria Math", "STIX Two Math", "DejaVu Sans", serif; font-weight: 700; fill: #182F42; }
   </style>
-  <rect width="2080" height="1270" fill="#F4F7FA" />
-  <rect width="2080" height="192" fill="#142D43" />
+  <rect width="2080" height="1270" fill="#F7FAFD" />
+  <rect width="2080" height="192" fill="#10283f" />
   <path d="M0 191H2080" stroke="#B8D7E2" stroke-width="2" />
   <rect x="86" y="46" width="7" height="105" rx="3.5" fill="#91CCD7" />
-    <text x="115" y="111" class="title" fill="#F7FCFD">ML solution</text>
-    <text x="118" y="153" class="subtitle" fill="#E1EEF2">Choose a learning objective from the available signal.</text>
+    <text x="115" y="101" class="title" fill="#F7FCFD">ML solution</text>
+    <text x="118" y="158" class="subtitle" fill="#E1EEF2">Choose a learning objective from the available signal.</text>
 
   <g transform="translate(480 0)" role="img" aria-label="Five paths from available information to a learning objective">
     <g fill="none" stroke-width="2.6" stroke-linecap="round">
@@ -79,7 +79,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
     <rect x="90" y="260" width="1902" height="178" rx="17" fill="none" stroke="#BED8E2" stroke-width="1.8" />
     <path d="M604 260V438M1073 325V413" stroke="#BED8E2" stroke-width="1.65" />
     <path d="M52 288Q52 316 90 316" fill="none" stroke="#185B72" stroke-width="2.6" />
-    <circle cx="90" cy="316" r="16" fill="#185B72" stroke="#F4F7FA" stroke-width="2" />
+    <circle cx="90" cy="316" r="16" fill="#185B72" stroke="#F7FAFD" stroke-width="2" />
     <text x="90" y="323" class="badge" text-anchor="middle">1</text>
 
   <g role="img" aria-label="Observed input–target pairings between the X and Y sets">
@@ -143,7 +143,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
     <rect x="90" y="450" width="1902" height="178" rx="17" fill="none" stroke="#C0DBD4" stroke-width="1.8" />
     <path d="M604 450V628M1073 515V603" stroke="#C0DBD4" stroke-width="1.65" />
     <path d="M52 478Q52 506 90 506" fill="none" stroke="#23655F" stroke-width="2.6" />
-    <circle cx="90" cy="506" r="16" fill="#23655F" stroke="#F4F7FA" stroke-width="2" />
+    <circle cx="90" cy="506" r="16" fill="#23655F" stroke="#F7FAFD" stroke-width="2" />
     <text x="90" y="513" class="badge" text-anchor="middle">2</text>
 
   <g role="img" aria-label="Observed inputs with an unobserved structure to infer">
@@ -185,7 +185,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
     <rect x="90" y="640" width="1902" height="178" rx="17" fill="none" stroke="#C7DCC7" stroke-width="1.8" />
     <path d="M604 640V818M1073 705V793" stroke="#C7DCC7" stroke-width="1.65" />
     <path d="M52 668Q52 696 90 696" fill="none" stroke="#365D43" stroke-width="2.6" />
-    <circle cx="90" cy="696" r="16" fill="#365D43" stroke="#F4F7FA" stroke-width="2" />
+    <circle cx="90" cy="696" r="16" fill="#365D43" stroke="#F7FAFD" stroke-width="2" />
     <text x="90" y="703" class="badge" text-anchor="middle">3</text>
 
   <g role="img" aria-label="One observed sequence supplies context and target tokens">
@@ -231,7 +231,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
     <rect x="90" y="830" width="1902" height="178" rx="17" fill="none" stroke="#D5CDE6" stroke-width="1.8" />
     <path d="M604 830V1008M1073 895V983" stroke="#D5CDE6" stroke-width="1.65" />
     <path d="M52 858Q52 886 90 886" fill="none" stroke="#514279" stroke-width="2.6" />
-    <circle cx="90" cy="886" r="16" fill="#514279" stroke="#F4F7FA" stroke-width="2" />
+    <circle cx="90" cy="886" r="16" fill="#514279" stroke="#F7FAFD" stroke-width="2" />
     <text x="90" y="893" class="badge" text-anchor="middle">4</text>
 
   <g role="img" aria-label="An action yields a next state and reward, and the next state feeds the next decision">
@@ -270,7 +270,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
     <rect x="90" y="1020" width="1902" height="178" rx="17" fill="none" stroke="#E0D3B4" stroke-width="1.8" />
     <path d="M604 1020V1198M1073 1085V1173" stroke="#E0D3B4" stroke-width="1.65" />
     <path d="M52 1048Q52 1076 90 1076" fill="none" stroke="#765420" stroke-width="2.6" />
-    <circle cx="90" cy="1076" r="16" fill="#765420" stroke="#F4F7FA" stroke-width="2" />
+    <circle cx="90" cy="1076" r="16" fill="#765420" stroke="#F7FAFD" stroke-width="2" />
     <text x="90" y="1083" class="badge" text-anchor="middle">5</text>
   <g role="img" aria-label="Labeled pairs and unlabeled inputs in the shared input cloud">
     <text x="347" y="1055" class="visual-label" text-anchor="middle" fill="#765420">Labeled pairs + unlabeled inputs</text>

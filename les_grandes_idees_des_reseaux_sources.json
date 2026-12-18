@@ -18,18 +18,18 @@
     },
     {
       "path": "assets/innovation_portefeuille_dix_pistes_renouvellement_fr.svg",
-      "bytes": 6428,
-      "sha256": "943980ad67df1e775e3563065220453061d18fff4d5cdc8db59af3a4af92faf4"
+      "bytes": 6442,
+      "sha256": "00718b5c47ce00e2af31c78b35dfd9bcd216cbfba649a3ed138719dec723b4fa"
     },
     {
       "path": "assets/innovation_risques_marche_produit_technologie_3d_fr.svg",
-      "bytes": 5099,
-      "sha256": "da38877756c204150b81bc1fdfa247f264dd33e5230be26a85d23e5cc17e5731"
+      "bytes": 5113,
+      "sha256": "2281c9dea95790ade95f9a116c460543d728047b3b8ca224455d94e3fbfdc575"
     },
     {
       "path": "assets/ml_svd_rpca_mimo_map.svg",
-      "bytes": 8902,
-      "sha256": "d4b90d9de7372267e73a58425be6956a87233ba15124bbd635abc3d58c8df60e"
+      "bytes": 8916,
+      "sha256": "62cbe320efcde77c982a529515f7b7ba5fa2b725d943390d852476ae0926d034"
     },
     {
       "path": "chiffrement_homomorphe_labs/README.md",
@@ -143,8 +143,8 @@
     },
     {
       "path": "cover.svg",
-      "bytes": 10748,
-      "sha256": "f3cf69a6d5f26ecc1f5098360f1bcea26383772895d84aca260b29dae774720f"
+      "bytes": 10762,
+      "sha256": "fc3db64eb384d3691484fb6ccbebdf31b4cfd43b62fe5c768175ef385e1f7308"
     },
     {
       "path": "machine_learning_labs/README.md",

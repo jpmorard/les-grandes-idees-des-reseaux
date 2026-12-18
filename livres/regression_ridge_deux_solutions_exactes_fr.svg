@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="234" viewBox="0 0 920 234" role="img" aria-labelledby="titre info">
+<svg xml:lang="fr" xmlns="http://www.w3.org/2000/svg" width="920" height="234" viewBox="0 0 920 234" role="img" aria-labelledby="titre info">
   <title id="titre">Même lecture, deux répartitions du poids</title>
   <desc id="info">Deux triplets de coefficients reproduisent 0,01. Comparez la somme de leurs carrés.</desc>
-  <rect x="1" y="1" width="918" height="232" rx="10" fill="#f3f8f8"/>
-  <text x="38" y="40" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">Coefficients</text>
-  <text x="540" y="40" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">Contributions à la lecture</text>
-  <text x="39" y="90" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="24">(1       0       0)</text>
-  <rect x="313" y="58" width="497" height="48" rx="10" fill="#006a64"/>
-  <text x="533.5" y="89" fill="white" font-family="Helvetica" font-weight="bold" font-size="21">0,010</text>
-  <text x="828" y="90" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="21">0,01</text>
-  <text x="39" y="172" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="24">(0,5    0,3    0,4)</text>
-  <rect x="313" y="140" width="247" height="48" rx="10" fill="#006a64"/>
-  <text x="408.5" y="171" fill="white" font-family="Helvetica" font-weight="bold" font-size="21">0,005</text>
-  <rect x="563" y="140" width="87" height="48" rx="10" fill="#a4471e"/>
-  <text x="572.6" y="171" fill="white" font-family="Helvetica" font-weight="bold" font-size="21">0,0018</text>
-  <rect x="653" y="140" width="157" height="48" rx="10" fill="#143449"/>
-  <text x="697.6" y="171" fill="white" font-family="Helvetica" font-weight="bold" font-size="21">0,0032</text>
-  <text x="828" y="172" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="21">0,01</text>
+  <rect x="1" y="1" width="918" height="232" rx="10" fill="#ffffff"/>
+  <text x="38" y="40" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Coefficients</text>
+  <text x="540" y="40" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Contributions à la lecture</text>
+  <text x="39" y="90" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="24">(1       0       0)</text>
+  <rect x="313" y="58" width="497" height="48" rx="10" fill="#00645e"/>
+  <text x="533.5" y="89" fill="white" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">0,010</text>
+  <text x="828" y="90" fill="#00645e" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">0,01</text>
+  <text x="39" y="172" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="24">(0,5    0,3    0,4)</text>
+  <rect x="313" y="140" width="247" height="48" rx="10" fill="#00645e"/>
+  <text x="408.5" y="171" fill="white" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">0,005</text>
+  <rect x="563" y="140" width="87" height="48" rx="10" fill="#ab3d12"/>
+  <text x="572.6" y="171" fill="white" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">0,0018</text>
+  <rect x="653" y="140" width="157" height="48" rx="10" fill="#10283f"/>
+  <text x="697.6" y="171" fill="white" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">0,0032</text>
+  <text x="828" y="172" fill="#00645e" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">0,01</text>
 </svg>

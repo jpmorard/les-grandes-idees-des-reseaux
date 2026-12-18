@@ -1,34 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="270" viewBox="0 0 920 270" role="img" aria-labelledby="titre info">
+<svg xml:lang="fr" xmlns="http://www.w3.org/2000/svg" width="920" height="270" viewBox="0 0 920 270" role="img" aria-labelledby="titre info">
   <title id="titre">Quatre règles après deux observations</title>
   <desc id="info">Pour 010, 101, 011 et 100, les lignes valent 0101, 0110, 1001 et 1010.</desc>
-  <rect x="1" y="1" width="918" height="268" rx="10" fill="#f3f8f8"/>
+  <rect x="1" y="1" width="918" height="268" rx="10" fill="#ffffff"/>
   <rect x="172" y="12" width="126" height="244" rx="10" fill="#dcefeb"/>
-  <text x="211" y="46" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="27">010</text>
-  <text x="227" y="98" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="27">0</text>
-  <text x="74" y="98" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="25">A</text>
-  <text x="227" y="144" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="27">0</text>
-  <text x="74" y="144" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="25">B</text>
-  <text x="227" y="190" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="27">1</text>
-  <text x="74" y="190" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="25">C</text>
-  <text x="227" y="236" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="27">1</text>
-  <text x="74" y="236" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="25">D</text>
+  <text x="211" y="46" fill="#00645e" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="27">010</text>
+  <text x="227" y="98" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="27">0</text>
+  <text x="74" y="98" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="25">A</text>
+  <text x="227" y="144" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="27">0</text>
+  <text x="74" y="144" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="25">B</text>
+  <text x="227" y="190" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="27">1</text>
+  <text x="74" y="190" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="25">C</text>
+  <text x="227" y="236" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="27">1</text>
+  <text x="74" y="236" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="25">D</text>
   <rect x="349" y="12" width="126" height="244" rx="10" fill="#dcefeb"/>
-  <text x="388" y="46" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="27">101</text>
-  <text x="404" y="98" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="27">1</text>
-  <text x="404" y="144" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="27">1</text>
-  <text x="404" y="190" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="27">0</text>
-  <text x="404" y="236" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="27">0</text>
+  <text x="388" y="46" fill="#00645e" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="27">101</text>
+  <text x="404" y="98" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="27">1</text>
+  <text x="404" y="144" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="27">1</text>
+  <text x="404" y="190" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="27">0</text>
+  <text x="404" y="236" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="27">0</text>
   <rect x="526" y="12" width="126" height="244" rx="10" fill="#fbe8d9"/>
-  <text x="565" y="46" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="27">011</text>
-  <text x="581" y="98" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="27">0</text>
-  <text x="581" y="144" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="27">1</text>
-  <text x="581" y="190" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="27">0</text>
-  <text x="581" y="236" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="27">1</text>
+  <text x="565" y="46" fill="#ab3d12" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="27">011</text>
+  <text x="581" y="98" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="27">0</text>
+  <text x="581" y="144" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="27">1</text>
+  <text x="581" y="190" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="27">0</text>
+  <text x="581" y="236" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="27">1</text>
   <rect x="703" y="12" width="126" height="244" rx="10" fill="#fbe8d9"/>
-  <text x="742" y="46" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="27">100</text>
-  <text x="758" y="98" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="27">1</text>
-  <text x="758" y="144" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="27">0</text>
-  <text x="758" y="190" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="27">1</text>
-  <text x="758" y="236" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="27">0</text>
-  <text x="45" y="45" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="24">Règle</text>
+  <text x="742" y="46" fill="#ab3d12" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="27">100</text>
+  <text x="758" y="98" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="27">1</text>
+  <text x="758" y="144" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="27">0</text>
+  <text x="758" y="190" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="27">1</text>
+  <text x="758" y="236" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="27">0</text>
+  <text x="45" y="45" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="24">Règle</text>
 </svg>

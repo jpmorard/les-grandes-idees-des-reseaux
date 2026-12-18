@@ -1,24 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="239" viewBox="0 0 920 239" role="img" aria-labelledby="titre info">
+<svg xml:lang="fr" xmlns="http://www.w3.org/2000/svg" width="920" height="239" viewBox="0 0 920 239" role="img" aria-labelledby="titre info">
   <title id="titre">Deux lots pour une même mise à jour</title>
   <desc id="info">La machine A traite une observation de valeur 4. La machine B traite trois observations de valeur -2. Chacune envoie une moyenne.</desc>
-  <rect x="1" y="1" width="918" height="237" rx="10" fill="#f3f8f8"/>
-  <text x="37" y="34" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">Machine</text>
-  <text x="282" y="34" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">Valeurs observées</text>
-  <text x="675" y="34" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">Message</text>
-  <text x="77" y="96" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="26">A</text>
+  <rect x="1" y="1" width="918" height="237" rx="10" fill="#ffffff"/>
+  <text x="37" y="34" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Machine</text>
+  <text x="282" y="34" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Valeurs observées</text>
+  <text x="675" y="34" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Message</text>
+  <text x="77" y="96" fill="#ab3d12" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="26">A</text>
   <rect x="175" y="55" width="417" height="68" rx="10" fill="#fbe8de"/>
-  <rect x="341" y="65" width="85" height="48" rx="10" fill="#a4471e"/>
-  <text x="371" y="97" fill="white" font-family="Helvetica" font-weight="bold" font-size="25">4</text>
-  <path d="M604 89 h55 m-7 -7 l7 7 -7 7" stroke="#143449" fill="none" stroke-width="3"/>
-  <text x="677" y="96" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="23">Gradient de A</text>
-  <text x="77" y="188" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="26">B</text>
+  <rect x="341" y="65" width="85" height="48" rx="10" fill="#ab3d12"/>
+  <text x="371" y="97" fill="white" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="25">4</text>
+  <path d="M604 89 h55 m-7 -7 l7 7 -7 7" stroke="#10283f" fill="none" stroke-width="3"/>
+  <text x="677" y="96" fill="#ab3d12" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Gradient de A</text>
+  <text x="77" y="188" fill="#00645e" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="26">B</text>
   <rect x="175" y="147" width="417" height="68" rx="10" fill="#d5efea"/>
-  <rect x="215" y="157" width="85" height="48" rx="10" fill="#006a64"/>
-  <text x="245" y="189" fill="white" font-family="Helvetica" font-weight="bold" font-size="25">-2</text>
-  <rect x="341" y="157" width="85" height="48" rx="10" fill="#006a64"/>
-  <text x="371" y="189" fill="white" font-family="Helvetica" font-weight="bold" font-size="25">-2</text>
-  <rect x="467" y="157" width="85" height="48" rx="10" fill="#006a64"/>
-  <text x="497" y="189" fill="white" font-family="Helvetica" font-weight="bold" font-size="25">-2</text>
-  <path d="M604 181 h55 m-7 -7 l7 7 -7 7" stroke="#143449" fill="none" stroke-width="3"/>
-  <text x="677" y="188" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="23">Gradient de B</text>
+  <rect x="215" y="157" width="85" height="48" rx="10" fill="#00645e"/>
+  <text x="245" y="189" fill="white" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="25">-2</text>
+  <rect x="341" y="157" width="85" height="48" rx="10" fill="#00645e"/>
+  <text x="371" y="189" fill="white" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="25">-2</text>
+  <rect x="467" y="157" width="85" height="48" rx="10" fill="#00645e"/>
+  <text x="497" y="189" fill="white" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="25">-2</text>
+  <path d="M604 181 h55 m-7 -7 l7 7 -7 7" stroke="#10283f" fill="none" stroke-width="3"/>
+  <text x="677" y="188" fill="#00645e" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Gradient de B</text>
 </svg>

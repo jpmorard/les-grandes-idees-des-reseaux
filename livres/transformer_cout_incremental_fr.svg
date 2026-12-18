@@ -1,47 +1,48 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="302" viewBox="0 0 480 151" role="img" aria-labelledby="titre explication" xml:lang="fr">
 <title id="titre">Trois nouvelles lignes après huit jetons</title>
 <desc id="explication">Neuf, dix et onze scores donnent trente comparaisons.</desc>
-<rect width="480" height="151" fill="#f3f8f9"/>
-<rect width="4" height="151" fill="#00736f"/>
-<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#15334b">Trois nouvelles lignes après huit jetons</text>
-<text x="13" y="52" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Ligne 9</text>
-<rect x="82" y="37" width="25" height="20" fill="#15334b"/>
-<rect x="110" y="37" width="25" height="20" fill="#15334b"/>
-<rect x="138" y="37" width="25" height="20" fill="#15334b"/>
-<rect x="166" y="37" width="25" height="20" fill="#15334b"/>
-<rect x="194" y="37" width="25" height="20" fill="#15334b"/>
-<rect x="222" y="37" width="25" height="20" fill="#15334b"/>
-<rect x="250" y="37" width="25" height="20" fill="#15334b"/>
-<rect x="278" y="37" width="25" height="20" fill="#15334b"/>
-<rect x="306" y="37" width="25" height="20" fill="#00736f"/>
-<rect x="334" y="37" width="25" height="20" fill="#d4ebe8"/>
-<rect x="362" y="37" width="25" height="20" fill="#d4ebe8"/>
-<text x="408" y="52" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">9</text>
-<text x="13" y="81" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Ligne 10</text>
-<rect x="82" y="66" width="25" height="20" fill="#15334b"/>
-<rect x="110" y="66" width="25" height="20" fill="#15334b"/>
-<rect x="138" y="66" width="25" height="20" fill="#15334b"/>
-<rect x="166" y="66" width="25" height="20" fill="#15334b"/>
-<rect x="194" y="66" width="25" height="20" fill="#15334b"/>
-<rect x="222" y="66" width="25" height="20" fill="#15334b"/>
-<rect x="250" y="66" width="25" height="20" fill="#15334b"/>
-<rect x="278" y="66" width="25" height="20" fill="#15334b"/>
-<rect x="306" y="66" width="25" height="20" fill="#00736f"/>
-<rect x="334" y="66" width="25" height="20" fill="#00736f"/>
-<rect x="362" y="66" width="25" height="20" fill="#d4ebe8"/>
-<text x="408" y="81" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">10</text>
-<text x="13" y="110" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Ligne 11</text>
-<rect x="82" y="95" width="25" height="20" fill="#15334b"/>
-<rect x="110" y="95" width="25" height="20" fill="#15334b"/>
-<rect x="138" y="95" width="25" height="20" fill="#15334b"/>
-<rect x="166" y="95" width="25" height="20" fill="#15334b"/>
-<rect x="194" y="95" width="25" height="20" fill="#15334b"/>
-<rect x="222" y="95" width="25" height="20" fill="#15334b"/>
-<rect x="250" y="95" width="25" height="20" fill="#15334b"/>
-<rect x="278" y="95" width="25" height="20" fill="#15334b"/>
-<rect x="306" y="95" width="25" height="20" fill="#00736f"/>
-<rect x="334" y="95" width="25" height="20" fill="#00736f"/>
-<rect x="362" y="95" width="25" height="20" fill="#00736f"/>
-<text x="408" y="110" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">11</text>
-<text x="16" y="139" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">Les huit premières clés restent accessibles à chaque nouvelle ligne.</text>
+<rect width="480" height="151" fill="#ffffff"/>
+<rect width="480" height="29" fill="#eaf4f5"/>
+<rect y="6" width="4" height="17" rx="1" fill="#00645e"/>
+<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13.6" font-weight="bold" fill="#10283f">Trois nouvelles lignes après huit jetons</text>
+<text x="13" y="52" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">Ligne 9</text>
+<rect rx="2" x="82" y="37" width="25" height="20" fill="#10283f"/>
+<rect rx="2" x="110" y="37" width="25" height="20" fill="#10283f"/>
+<rect rx="2" x="138" y="37" width="25" height="20" fill="#10283f"/>
+<rect rx="2" x="166" y="37" width="25" height="20" fill="#10283f"/>
+<rect rx="2" x="194" y="37" width="25" height="20" fill="#10283f"/>
+<rect rx="2" x="222" y="37" width="25" height="20" fill="#10283f"/>
+<rect rx="2" x="250" y="37" width="25" height="20" fill="#10283f"/>
+<rect rx="2" x="278" y="37" width="25" height="20" fill="#10283f"/>
+<rect rx="2" x="306" y="37" width="25" height="20" fill="#00645e"/>
+<rect rx="2" x="334" y="37" width="25" height="20" fill="#d8efea"/>
+<rect rx="2" x="362" y="37" width="25" height="20" fill="#d8efea"/>
+<text x="408" y="52" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">9</text>
+<text x="13" y="81" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">Ligne 10</text>
+<rect rx="2" x="82" y="66" width="25" height="20" fill="#10283f"/>
+<rect rx="2" x="110" y="66" width="25" height="20" fill="#10283f"/>
+<rect rx="2" x="138" y="66" width="25" height="20" fill="#10283f"/>
+<rect rx="2" x="166" y="66" width="25" height="20" fill="#10283f"/>
+<rect rx="2" x="194" y="66" width="25" height="20" fill="#10283f"/>
+<rect rx="2" x="222" y="66" width="25" height="20" fill="#10283f"/>
+<rect rx="2" x="250" y="66" width="25" height="20" fill="#10283f"/>
+<rect rx="2" x="278" y="66" width="25" height="20" fill="#10283f"/>
+<rect rx="2" x="306" y="66" width="25" height="20" fill="#00645e"/>
+<rect rx="2" x="334" y="66" width="25" height="20" fill="#00645e"/>
+<rect rx="2" x="362" y="66" width="25" height="20" fill="#d8efea"/>
+<text x="408" y="81" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">10</text>
+<text x="13" y="110" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">Ligne 11</text>
+<rect rx="2" x="82" y="95" width="25" height="20" fill="#10283f"/>
+<rect rx="2" x="110" y="95" width="25" height="20" fill="#10283f"/>
+<rect rx="2" x="138" y="95" width="25" height="20" fill="#10283f"/>
+<rect rx="2" x="166" y="95" width="25" height="20" fill="#10283f"/>
+<rect rx="2" x="194" y="95" width="25" height="20" fill="#10283f"/>
+<rect rx="2" x="222" y="95" width="25" height="20" fill="#10283f"/>
+<rect rx="2" x="250" y="95" width="25" height="20" fill="#10283f"/>
+<rect rx="2" x="278" y="95" width="25" height="20" fill="#10283f"/>
+<rect rx="2" x="306" y="95" width="25" height="20" fill="#00645e"/>
+<rect rx="2" x="334" y="95" width="25" height="20" fill="#00645e"/>
+<rect rx="2" x="362" y="95" width="25" height="20" fill="#00645e"/>
+<text x="408" y="110" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">11</text>
+<text x="16" y="139" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">Les huit premières clés restent accessibles à chaque nouvelle ligne.</text>
 </svg>

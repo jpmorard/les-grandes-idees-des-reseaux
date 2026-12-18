@@ -5,6 +5,7 @@ import hashlib
 import json
 import re
 from urllib.parse import unquote, urlsplit
+from xml.etree import ElementTree
 
 import pymupdf as pdf
 from PIL import Image
@@ -15,6 +16,73 @@ if __package__:
 else:
     import assembler_lecture_en_ligne_mathematiques_ia_fr as lecture
     import verifier_liens_pdf_collection as verif
+
+
+def verifier_libelles_svg(pg):
+    """Contrôler les boîtes de texte après chargement des polices et transformations."""
+    root = lecture.LIVRES.parent
+    dessins = [
+        *sorted(lecture.LIVRES.glob("*.svg")),
+        *sorted((root / "assets").glob("*.svg")),
+        root / "cover.svg",
+    ]
+    for fichier in dessins:
+        pg.goto(fichier.as_uri())
+        erreurs = pg.evaluate("""async () => {
+          await document.fonts.ready;
+          const svg=document.querySelector("svg"), cadre=svg.viewBox.baseVal;
+          const inverse=svg.getScreenCTM().inverse();
+          const mots=[...svg.querySelectorAll("text")].filter(t=>t.textContent.trim()).map(t=>{
+            const {x,y,width,height}=t.getBBox(),m=inverse.multiply(t.getScreenCTM());
+            const a=new DOMPoint(x,y).matrixTransform(m);
+            const b=new DOMPoint(x+width,y+height).matrixTransform(m);
+            return [a.x,a.y,b.x,b.y,t.textContent.trim()]
+          });
+          const erreurs=[];
+          for(const [k,[x,y,u,v,s]] of mots.entries()){
+            if(x<-.1||y<-.1||u>cadre.width+.1||v>cadre.height+.1)erreurs.push([s,"hors cadre"]);
+            for(const [a,b,c,d,z] of mots.slice(k+1)){
+              const largeur=Math.min(c,u)-Math.max(x,a), hauteur=Math.min(d,v)-Math.max(y,b);
+              // Les boîtes de fonte comprennent les réserves d'accents et les jambages.
+              if(largeur>1&&hauteur>Math.min(v-y,d-b)*.21)erreurs.push([s,z])
+            }
+          }
+          return erreurs
+        }""")
+        assert not erreurs, (fichier.name, erreurs)
+    print(len(dessins), "SVG contrôlés dans Chromium")
+
+
+def verifier_libelles_pdf(doc, pages):
+    """Les mots du dessin doivent rester dans leur cadre, sans superposition."""
+    for page, fiche in zip(doc, pages, strict=True):
+        nombre = sum(b[0] == "svg" for b in fiche.get("flux", []))
+        if not nombre:
+            continue
+        cadres = [
+            pdf.Rect(box) * page.transformation_matrix
+            for _, _, parent, box in page.get_xobjects()
+            if not parent and pdf.Rect(box).width > 350 and pdf.Rect(box).height > 45
+        ]
+        assert len(cadres) == nombre, fiche["n"]
+        for cadre in cadres:
+            mots = [
+                (pdf.Rect(w[:4]), w[4])
+                for w in page.get_text("words")
+                if cadre.contains(pdf.Rect(w[:4]).tl)
+            ]
+            assert mots, fiche["n"]
+            for i, (zone, texte) in enumerate(mots):
+                assert "\ufffd" not in texte and "\x00" not in texte
+                assert zone.x1 <= cadre.x1 + 1 and zone.y1 <= cadre.y1 + 1, (
+                    fiche["n"],
+                    texte,
+                )
+                for autre, libelle in mots[i + 1 :]:
+                    collision = zone & autre
+                    assert collision.width <= 2 or collision.height <= 0.48 * min(
+                        zone.height, autre.height
+                    ), (fiche["n"], texte, libelle)
 
 
 def verifier_collection(catalogue, livres):
@@ -29,6 +97,7 @@ def verifier_collection(catalogue, livres):
         assert (racine / livre["couverture"]).is_file()
         with pdf.open(lecture.LIVRES / fichier) as doc:
             assert len(doc) == len(livre["pages"]) == livres[fichier]["pages"]
+            verifier_libelles_pdf(doc, livre["pages"])
             for p, fiche in zip(doc, livre["pages"], strict=True):
                 pages += 1
                 assert p.number + 1 == fiche["n"] and fiche["t"] and fiche["txt"]
@@ -47,7 +116,7 @@ def verifier_collection(catalogue, livres):
                 if id_livre != "maths":
                     assert p.number == 0 or fiche["flux"]
                     with Image.open(racine / fiche["image"]) as image:
-                        assert image.width >= 1190 and image.height >= 1683
+                        assert image.width >= 1785 and image.height >= 2525
                         image.load()
                 for pdf_lien, zone in zip(p.get_links(), fiche["liens"], strict=True):
                     liens += 1
@@ -116,6 +185,82 @@ def parcourir_pages(browser):
         pg.close()
 
 
+def verifier_illustrations(catalogue):
+    """Toutes les étapes affichées et tous les schémas sont issus des originaux."""
+    racine = lecture.collection.SORTIE
+    dessins = [
+        b
+        for v in catalogue.values()
+        for p in v["pages"]
+        for b in p.get("flux", [])
+        if b[0] == "svg"
+    ]
+    assert len(dessins) == len({b[1] for b in dessins}) == 93
+    for b in dessins:
+        svg = ElementTree.parse(racine / b[1])
+        assert b[2] == svg.findtext("{http://www.w3.org/2000/svg}desc").strip()
+        assert b[3] == svg.findtext("{http://www.w3.org/2000/svg}title").strip()
+    films = catalogue["maths"]["animations"]
+    assert len(films) == 4
+    compte = 0
+    for film in films:
+        with Image.open(racine / film["gif"]) as gif:
+            assert len(film["images"]) == gif.n_frames
+            for i, (path, duree) in enumerate(film["images"]):
+                gif.seek(i)
+                assert duree == gif.info["duration"]
+                with Image.open(racine / path) as img:
+                    assert img.size == gif.size
+                    assert img.convert("RGB").tobytes() == gif.convert("RGB").tobytes()
+                compte += 1
+    print(len(dessins), "dessins et", compte, "étapes vérifiés")
+
+
+def manipuler_illustrations(pg):
+    url = (lecture.collection.SORTIE / "index.html").as_uri()
+    pg.set_viewport_size(dict(width=360, height=800))
+    for ident, n in [("maths", 5), ("reseaux", 475), ("ia", 224), ("maths", 289)]:
+        pg.goto(f"{url}#v={ident}&p={n}")
+        pg.wait_for_function(
+            "n=>document.getElementById('numero').value===String(n)", arg=n
+        )
+        bouton = pg.locator("#contenu .planche .ouvrirImage").first
+        bouton.click()
+        pg.wait_for_function(
+            "document.querySelector('#loupeImage img')?.naturalWidth>0"
+        )
+        assert pg.locator("#loupeImage .visuel").bounding_box()["height"] > 25
+        pg.keyboard.press("+")
+        assert pg.locator("#loupeImage output").inner_text() == "150 %"
+        assert pg.locator("#loupeImage>div").evaluate("e=>e.scrollWidth>e.clientWidth")
+        pg.click("#loupeImage button[title='Adapter au cadre']")
+        pg.click("#loupeImage button[aria-label='Fermer']")
+        assert not pg.locator("#loupeImage").is_visible()
+        assert bouton.evaluate("e=>document.activeElement===e")
+    for n in (40, 176, 239, 259):
+        pg.goto(f"{url}#v=maths&p={n}")
+        pg.wait_for_function(
+            "n=>document.getElementById('numero').value===String(n)", arg=n
+        )
+        pg.wait_for_selector(".film")
+        pg.click(".pupitre button")
+        pg.wait_for_function("document.querySelector('.pupitre input').value!=='0'")
+        pg.click(".pupitre button")
+        assert pg.inner_text(".pupitre button") == "Lire"
+        pg.press(".pupitre input", "End")
+        pg.wait_for_function("document.querySelector('.film img').naturalWidth===960")
+        assert pg.inner_text(".pupitre button") == "Rejouer"
+        assert pg.locator(".pupitre button").last.is_disabled()
+        pg.click(".arretImage")
+        assert pg.locator("#loupeImage img").get_attribute("src") == pg.locator(
+            ".film img"
+        ).get_attribute("src")
+        pg.keyboard.press("Escape")
+        pg.press(".pupitre input", "Home")
+        assert pg.locator(".pupitre input").input_value() == "0"
+    print("Zoom, clavier, focus et arrêt sur image vérifiés")
+
+
 def bibliotheque(pg):
     url = (lecture.collection.SORTIE / "index.html").as_uri()
     pg.goto(url)
@@ -178,6 +323,7 @@ def verifier():
     html = (collection / "index.html").read_text()
     catalogue = json.loads(html.split('id="donnees">')[1].split("</script>")[0])
     verifier_collection(catalogue, books)
+    verifier_illustrations(catalogue)
     data = catalogue["maths"]
     manifest = books[lecture.GUIDE]
     assert (
@@ -243,7 +389,7 @@ def verifier():
             assert fiche["n"] == p.number + 1 and fiche["t"] and fiche["txt"]
             assert len(fiche["liens"]) == len(p.get_links())
             with Image.open(collection / nom) as img:
-                assert img.width >= 1190 and img.height >= 1683, nom
+                assert img.width >= 1785 and img.height >= 2525, nom
                 img.load()
             for url, *_ in fiche["liens"] + [[u] for u in fiche["aides"].values()]:
                 if url.startswith("#p="):
@@ -275,8 +421,10 @@ def navigateur():
             errors = []
             pg.on("pageerror", lambda e: errors.append(str(e)))
             pg.context.set_offline(True)
+            verifier_libelles_svg(pg)
             parcourir_pages(browser)
             bibliotheque(pg)
+            manipuler_illustrations(pg)
             pg.goto(ancien + "#p=2")
             pg.wait_for_selector("#contenu .chapitre")
             assert pg.locator("html").get_attribute("lang") == "fr"

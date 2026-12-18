@@ -1,16 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="302" viewBox="0 0 480 151" role="img" aria-labelledby="titre explication" xml:lang="fr">
 <title id="titre">Volume logique selon le nombre de têtes KV</title>
 <desc id="explication">À 8 192 positions, MHA occupe quatre Gio, GQA un Gio et MQA 128 Mio.</desc>
-<rect width="480" height="151" fill="#f3f8f9"/>
-<rect width="4" height="151" fill="#00736f"/>
-<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#15334b">Volume logique selon le nombre de têtes KV</text>
-<text x="15" y="51" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">MHA   32</text>
-<rect x="98" y="36" width="280" height="20" fill="#15334b"/>
-<text x="390" y="51" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">4 Gio</text>
-<text x="15" y="86" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">GQA     8</text>
-<rect x="98" y="71" width="70" height="20" fill="#00736f"/>
-<text x="180" y="86" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">1 Gio</text>
-<text x="15" y="121" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">MQA     1</text>
-<rect x="98" y="106" width="8.75" height="20" fill="#b3491b"/>
-<text x="118.75" y="121" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">128 Mio</text>
+<rect width="480" height="151" fill="#ffffff"/>
+<rect width="480" height="29" fill="#eaf4f5"/>
+<rect y="6" width="4" height="17" rx="1" fill="#00645e"/>
+<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13.6" font-weight="bold" fill="#10283f">Volume logique selon le nombre de têtes KV</text>
+<text x="15" y="51" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">MHA   32</text>
+<rect x="98" y="36" width="280" height="20" fill="#10283f"/>
+<text x="390" y="51" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">4 Gio</text>
+<text x="15" y="86" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">GQA     8</text>
+<rect rx="2" x="98" y="71" width="70" height="20" fill="#00645e"/>
+<text x="180" y="86" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">1 Gio</text>
+<text x="15" y="121" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">MQA     1</text>
+<rect x="98" y="106" width="8.75" height="20" fill="#ab3d12"/>
+<text x="118.75" y="121" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">128 Mio</text>
 </svg>

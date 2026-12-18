@@ -1,76 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="282" viewBox="0 0 920 282" role="img" aria-labelledby="titre info">
+<svg xml:lang="fr" xmlns="http://www.w3.org/2000/svg" width="920" height="282" viewBox="0 0 920 282" role="img" aria-labelledby="titre info">
   <title id="titre">Même droite, même erreur en service ?</title>
   <desc id="info">Pour la droite de nuit, l’erreur absolue moyenne est nulle en heures creuses et vaut 18 ms en pointe. Quand la part de pointe passe de 0 à 40 puis 50 %, l’erreur devient 0, 7,2 puis 9 ms.</desc>
-  <rect x="1" y="1" width="918" height="280" rx="10" fill="#f3f8f8"/>
-  <text text-anchor="middle" x="160" y="36" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">Part de pointe</text>
-  <text text-anchor="middle" x="486" y="36" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">10 requêtes</text>
-  <text text-anchor="middle" x="783" y="36" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">Erreur moyenne</text>
-  <text text-anchor="middle" x="160" y="89" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="25">0 %</text>
-  <rect x="259" y="59" width="39" height="39" rx="10" fill="#c6e5e3"/>
-  <text text-anchor="middle" x="278.5" y="87" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">C</text>
-  <rect x="305" y="59" width="39" height="39" rx="10" fill="#c6e5e3"/>
-  <text text-anchor="middle" x="324.5" y="87" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">C</text>
-  <rect x="351" y="59" width="39" height="39" rx="10" fill="#c6e5e3"/>
-  <text text-anchor="middle" x="370.5" y="87" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">C</text>
-  <rect x="397" y="59" width="39" height="39" rx="10" fill="#c6e5e3"/>
-  <text text-anchor="middle" x="416.5" y="87" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">C</text>
-  <rect x="443" y="59" width="39" height="39" rx="10" fill="#c6e5e3"/>
-  <text text-anchor="middle" x="462.5" y="87" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">C</text>
-  <rect x="489" y="59" width="39" height="39" rx="10" fill="#c6e5e3"/>
-  <text text-anchor="middle" x="508.5" y="87" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">C</text>
-  <rect x="535" y="59" width="39" height="39" rx="10" fill="#c6e5e3"/>
-  <text text-anchor="middle" x="554.5" y="87" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">C</text>
-  <rect x="581" y="59" width="39" height="39" rx="10" fill="#c6e5e3"/>
-  <text text-anchor="middle" x="600.5" y="87" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">C</text>
-  <rect x="627" y="59" width="39" height="39" rx="10" fill="#c6e5e3"/>
-  <text text-anchor="middle" x="646.5" y="87" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">C</text>
-  <rect x="673" y="59" width="39" height="39" rx="10" fill="#c6e5e3"/>
-  <text text-anchor="middle" x="692.5" y="87" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">C</text>
-  <text text-anchor="middle" x="783" y="89" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="25">0 ms</text>
-  <text text-anchor="middle" x="160" y="148" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="25">40 %</text>
-  <rect x="259" y="118" width="39" height="39" rx="10" fill="#a4471e"/>
-  <text text-anchor="middle" x="278.5" y="146" fill="white" font-family="Helvetica" font-weight="bold" font-size="21">P</text>
-  <rect x="305" y="118" width="39" height="39" rx="10" fill="#a4471e"/>
-  <text text-anchor="middle" x="324.5" y="146" fill="white" font-family="Helvetica" font-weight="bold" font-size="21">P</text>
-  <rect x="351" y="118" width="39" height="39" rx="10" fill="#a4471e"/>
-  <text text-anchor="middle" x="370.5" y="146" fill="white" font-family="Helvetica" font-weight="bold" font-size="21">P</text>
-  <rect x="397" y="118" width="39" height="39" rx="10" fill="#a4471e"/>
-  <text text-anchor="middle" x="416.5" y="146" fill="white" font-family="Helvetica" font-weight="bold" font-size="21">P</text>
-  <rect x="443" y="118" width="39" height="39" rx="10" fill="#c6e5e3"/>
-  <text text-anchor="middle" x="462.5" y="146" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">C</text>
-  <rect x="489" y="118" width="39" height="39" rx="10" fill="#c6e5e3"/>
-  <text text-anchor="middle" x="508.5" y="146" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">C</text>
-  <rect x="535" y="118" width="39" height="39" rx="10" fill="#c6e5e3"/>
-  <text text-anchor="middle" x="554.5" y="146" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">C</text>
-  <rect x="581" y="118" width="39" height="39" rx="10" fill="#c6e5e3"/>
-  <text text-anchor="middle" x="600.5" y="146" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">C</text>
-  <rect x="627" y="118" width="39" height="39" rx="10" fill="#c6e5e3"/>
-  <text text-anchor="middle" x="646.5" y="146" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">C</text>
-  <rect x="673" y="118" width="39" height="39" rx="10" fill="#c6e5e3"/>
-  <text text-anchor="middle" x="692.5" y="146" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">C</text>
-  <text text-anchor="middle" x="783" y="148" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="25">7,2 ms</text>
-  <text text-anchor="middle" x="160" y="207" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="25">50 %</text>
-  <rect x="259" y="177" width="39" height="39" rx="10" fill="#a4471e"/>
-  <text text-anchor="middle" x="278.5" y="205" fill="white" font-family="Helvetica" font-weight="bold" font-size="21">P</text>
-  <rect x="305" y="177" width="39" height="39" rx="10" fill="#a4471e"/>
-  <text text-anchor="middle" x="324.5" y="205" fill="white" font-family="Helvetica" font-weight="bold" font-size="21">P</text>
-  <rect x="351" y="177" width="39" height="39" rx="10" fill="#a4471e"/>
-  <text text-anchor="middle" x="370.5" y="205" fill="white" font-family="Helvetica" font-weight="bold" font-size="21">P</text>
-  <rect x="397" y="177" width="39" height="39" rx="10" fill="#a4471e"/>
-  <text text-anchor="middle" x="416.5" y="205" fill="white" font-family="Helvetica" font-weight="bold" font-size="21">P</text>
-  <rect x="443" y="177" width="39" height="39" rx="10" fill="#a4471e"/>
-  <text text-anchor="middle" x="462.5" y="205" fill="white" font-family="Helvetica" font-weight="bold" font-size="21">P</text>
-  <rect x="489" y="177" width="39" height="39" rx="10" fill="#c6e5e3"/>
-  <text text-anchor="middle" x="508.5" y="205" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">C</text>
-  <rect x="535" y="177" width="39" height="39" rx="10" fill="#c6e5e3"/>
-  <text text-anchor="middle" x="554.5" y="205" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">C</text>
-  <rect x="581" y="177" width="39" height="39" rx="10" fill="#c6e5e3"/>
-  <text text-anchor="middle" x="600.5" y="205" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">C</text>
-  <rect x="627" y="177" width="39" height="39" rx="10" fill="#c6e5e3"/>
-  <text text-anchor="middle" x="646.5" y="205" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">C</text>
-  <rect x="673" y="177" width="39" height="39" rx="10" fill="#c6e5e3"/>
-  <text text-anchor="middle" x="692.5" y="205" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="21">C</text>
-  <text text-anchor="middle" x="783" y="207" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="25">9 ms</text>
-  <text text-anchor="middle" x="226" y="261" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="22">C   /   heures creuses    0 ms</text>
-  <text text-anchor="middle" x="678" y="261" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="22">P   /   pointe    18 ms</text>
+  <rect x="1" y="1" width="918" height="280" rx="10" fill="#ffffff"/>
+  <text text-anchor="middle" x="160" y="36" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Part de pointe</text>
+  <text text-anchor="middle" x="486" y="36" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">10 requêtes</text>
+  <text text-anchor="middle" x="783" y="36" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Erreur moyenne</text>
+  <text text-anchor="middle" x="160" y="89" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="25">0 %</text>
+  <rect x="259" y="59" width="39" height="39" rx="10" fill="#d8efea"/>
+  <text text-anchor="middle" x="278.5" y="87" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">C</text>
+  <rect x="305" y="59" width="39" height="39" rx="10" fill="#d8efea"/>
+  <text text-anchor="middle" x="324.5" y="87" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">C</text>
+  <rect x="351" y="59" width="39" height="39" rx="10" fill="#d8efea"/>
+  <text text-anchor="middle" x="370.5" y="87" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">C</text>
+  <rect x="397" y="59" width="39" height="39" rx="10" fill="#d8efea"/>
+  <text text-anchor="middle" x="416.5" y="87" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">C</text>
+  <rect x="443" y="59" width="39" height="39" rx="10" fill="#d8efea"/>
+  <text text-anchor="middle" x="462.5" y="87" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">C</text>
+  <rect x="489" y="59" width="39" height="39" rx="10" fill="#d8efea"/>
+  <text text-anchor="middle" x="508.5" y="87" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">C</text>
+  <rect x="535" y="59" width="39" height="39" rx="10" fill="#d8efea"/>
+  <text text-anchor="middle" x="554.5" y="87" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">C</text>
+  <rect x="581" y="59" width="39" height="39" rx="10" fill="#d8efea"/>
+  <text text-anchor="middle" x="600.5" y="87" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">C</text>
+  <rect x="627" y="59" width="39" height="39" rx="10" fill="#d8efea"/>
+  <text text-anchor="middle" x="646.5" y="87" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">C</text>
+  <rect x="673" y="59" width="39" height="39" rx="10" fill="#d8efea"/>
+  <text text-anchor="middle" x="692.5" y="87" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">C</text>
+  <text text-anchor="middle" x="783" y="89" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="25">0 ms</text>
+  <text text-anchor="middle" x="160" y="148" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="25">40 %</text>
+  <rect x="259" y="118" width="39" height="39" rx="10" fill="#ab3d12"/>
+  <text text-anchor="middle" x="278.5" y="146" fill="white" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">P</text>
+  <rect x="305" y="118" width="39" height="39" rx="10" fill="#ab3d12"/>
+  <text text-anchor="middle" x="324.5" y="146" fill="white" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">P</text>
+  <rect x="351" y="118" width="39" height="39" rx="10" fill="#ab3d12"/>
+  <text text-anchor="middle" x="370.5" y="146" fill="white" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">P</text>
+  <rect x="397" y="118" width="39" height="39" rx="10" fill="#ab3d12"/>
+  <text text-anchor="middle" x="416.5" y="146" fill="white" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">P</text>
+  <rect x="443" y="118" width="39" height="39" rx="10" fill="#d8efea"/>
+  <text text-anchor="middle" x="462.5" y="146" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">C</text>
+  <rect x="489" y="118" width="39" height="39" rx="10" fill="#d8efea"/>
+  <text text-anchor="middle" x="508.5" y="146" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">C</text>
+  <rect x="535" y="118" width="39" height="39" rx="10" fill="#d8efea"/>
+  <text text-anchor="middle" x="554.5" y="146" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">C</text>
+  <rect x="581" y="118" width="39" height="39" rx="10" fill="#d8efea"/>
+  <text text-anchor="middle" x="600.5" y="146" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">C</text>
+  <rect x="627" y="118" width="39" height="39" rx="10" fill="#d8efea"/>
+  <text text-anchor="middle" x="646.5" y="146" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">C</text>
+  <rect x="673" y="118" width="39" height="39" rx="10" fill="#d8efea"/>
+  <text text-anchor="middle" x="692.5" y="146" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">C</text>
+  <text text-anchor="middle" x="783" y="148" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="25">7,2 ms</text>
+  <text text-anchor="middle" x="160" y="207" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="25">50 %</text>
+  <rect x="259" y="177" width="39" height="39" rx="10" fill="#ab3d12"/>
+  <text text-anchor="middle" x="278.5" y="205" fill="white" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">P</text>
+  <rect x="305" y="177" width="39" height="39" rx="10" fill="#ab3d12"/>
+  <text text-anchor="middle" x="324.5" y="205" fill="white" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">P</text>
+  <rect x="351" y="177" width="39" height="39" rx="10" fill="#ab3d12"/>
+  <text text-anchor="middle" x="370.5" y="205" fill="white" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">P</text>
+  <rect x="397" y="177" width="39" height="39" rx="10" fill="#ab3d12"/>
+  <text text-anchor="middle" x="416.5" y="205" fill="white" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">P</text>
+  <rect x="443" y="177" width="39" height="39" rx="10" fill="#ab3d12"/>
+  <text text-anchor="middle" x="462.5" y="205" fill="white" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">P</text>
+  <rect x="489" y="177" width="39" height="39" rx="10" fill="#d8efea"/>
+  <text text-anchor="middle" x="508.5" y="205" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">C</text>
+  <rect x="535" y="177" width="39" height="39" rx="10" fill="#d8efea"/>
+  <text text-anchor="middle" x="554.5" y="205" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">C</text>
+  <rect x="581" y="177" width="39" height="39" rx="10" fill="#d8efea"/>
+  <text text-anchor="middle" x="600.5" y="205" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">C</text>
+  <rect x="627" y="177" width="39" height="39" rx="10" fill="#d8efea"/>
+  <text text-anchor="middle" x="646.5" y="205" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">C</text>
+  <rect x="673" y="177" width="39" height="39" rx="10" fill="#d8efea"/>
+  <text text-anchor="middle" x="692.5" y="205" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21.5">C</text>
+  <text text-anchor="middle" x="783" y="207" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="25">9 ms</text>
+  <text text-anchor="middle" x="226" y="261" fill="#00645e" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="22.5">C   /   heures creuses    0 ms</text>
+  <text text-anchor="middle" x="678" y="261" fill="#ab3d12" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="22.5">P   /   pointe    18 ms</text>
 </svg>

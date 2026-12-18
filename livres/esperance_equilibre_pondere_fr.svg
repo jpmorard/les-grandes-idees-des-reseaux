@@ -1,38 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="376" viewBox="0 0 480 188" role="img" aria-labelledby="titre explication" xml:lang="fr">
 <title id="titre">Pourquoi la moyenne penche vers 6</title>
 <desc id="explication">Quatre observations de même poids, 2, 6, 6 et 6, se compensent autour de 5.</desc>
-<rect width="480" height="188" fill="#f3f8f9"/>
-<rect width="4" height="188" fill="#00736f"/>
-<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#15334b">Pourquoi la moyenne penche vers 6</text>
-<circle cx="114" cy="128" r="10" fill="#b3491b"/>
-<circle cx="258" cy="128" r="10" fill="#00736f"/>
-<circle cx="258" cy="105" r="10" fill="#00736f"/>
-<circle cx="258" cy="82" r="10" fill="#00736f"/>
-<path d="M42 143 L330 143" fill="none" stroke="#15334b" stroke-width="2"/>
-<path d="M42 143 L42 149" fill="none" stroke="#15334b" stroke-width="1"/>
-<text x="39" y="164" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">0</text>
-<path d="M78 143 L78 149" fill="none" stroke="#15334b" stroke-width="1"/>
-<text x="75" y="164" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">1</text>
-<path d="M114 143 L114 149" fill="none" stroke="#15334b" stroke-width="1"/>
-<text x="111" y="164" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">2</text>
-<path d="M150 143 L150 149" fill="none" stroke="#15334b" stroke-width="1"/>
-<text x="147" y="164" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">3</text>
-<path d="M186 143 L186 149" fill="none" stroke="#15334b" stroke-width="1"/>
-<text x="183" y="164" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">4</text>
-<path d="M222 143 L222 149" fill="none" stroke="#15334b" stroke-width="1"/>
-<text x="219" y="164" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">5</text>
-<path d="M258 143 L258 149" fill="none" stroke="#15334b" stroke-width="1"/>
-<text x="255" y="164" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">6</text>
-<path d="M294 143 L294 149" fill="none" stroke="#15334b" stroke-width="1"/>
-<text x="291" y="164" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">7</text>
-<path d="M330 143 L330 149" fill="none" stroke="#15334b" stroke-width="1"/>
-<text x="327" y="164" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">8</text>
-<path d="M222 55 L222 141" fill="none" stroke="#15334b" stroke-width="1.5"/>
-<text x="174" y="47" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Moyenne = 5</text>
-<text x="63" y="85" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#b3491b" font-weight="bold">1 fois 2</text>
-<text x="275" y="85" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#00736f" font-weight="bold">3 fois 6</text>
-<text x="349" y="58" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Écarts à 5</text>
-<text x="349" y="81" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#b3491b" font-weight="bold">Une fois -3</text>
-<text x="349" y="101" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#00736f" font-weight="bold">Trois fois +1</text>
-<text x="349" y="133" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">-3 + 3 = 0</text>
+<rect width="480" height="188" fill="#ffffff"/>
+<rect width="480" height="29" fill="#eaf4f5"/>
+<rect y="6" width="4" height="17" rx="1" fill="#00645e"/>
+<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13.6" font-weight="bold" fill="#10283f">Pourquoi la moyenne penche vers 6</text>
+<circle cx="114" cy="128" r="10" fill="#ab3d12"/>
+<circle cx="258" cy="128" r="10" fill="#00645e"/>
+<circle cx="258" cy="105" r="10" fill="#00645e"/>
+<circle cx="258" cy="82" r="10" fill="#00645e"/>
+<path d="M42 143 L330 143" fill="none" stroke="#10283f" stroke-width="2"/>
+<path d="M42 143 L42 149" fill="none" stroke="#10283f" stroke-width="1"/>
+<text x="39" y="164" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">0</text>
+<path d="M78 143 L78 149" fill="none" stroke="#10283f" stroke-width="1"/>
+<text x="75" y="164" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">1</text>
+<path d="M114 143 L114 149" fill="none" stroke="#10283f" stroke-width="1"/>
+<text x="111" y="164" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">2</text>
+<path d="M150 143 L150 149" fill="none" stroke="#10283f" stroke-width="1"/>
+<text x="147" y="164" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">3</text>
+<path d="M186 143 L186 149" fill="none" stroke="#10283f" stroke-width="1"/>
+<text x="183" y="164" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">4</text>
+<path d="M222 143 L222 149" fill="none" stroke="#10283f" stroke-width="1"/>
+<text x="219" y="164" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">5</text>
+<path d="M258 143 L258 149" fill="none" stroke="#10283f" stroke-width="1"/>
+<text x="255" y="164" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">6</text>
+<path d="M294 143 L294 149" fill="none" stroke="#10283f" stroke-width="1"/>
+<text x="291" y="164" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">7</text>
+<path d="M330 143 L330 149" fill="none" stroke="#10283f" stroke-width="1"/>
+<text x="327" y="164" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">8</text>
+<path d="M222 55 L222 141" fill="none" stroke="#10283f" stroke-width="1.5"/>
+<text x="174" y="47" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">Moyenne = 5</text>
+<text x="63" y="85" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#ab3d12" font-weight="bold">1 fois 2</text>
+<text x="275" y="85" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#00645e" font-weight="bold">3 fois 6</text>
+<text x="349" y="58" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">Écarts à 5</text>
+<text x="349" y="81" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#ab3d12" font-weight="bold">Une fois -3</text>
+<text x="349" y="101" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#00645e" font-weight="bold">Trois fois +1</text>
+<text x="349" y="133" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">-3 + 3 = 0</text>
 </svg>

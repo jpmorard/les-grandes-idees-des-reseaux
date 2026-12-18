@@ -18,13 +18,13 @@ SORTIES = [
     "echantillonnage_precision_et_biais_de_collecte_fr.gif",
 ]
 LIVRES = Path(__file__).resolve().parents[1] / "livres"
-ENCRE = "#102f49"
-VERT = "#00756e"
-BLEU = "#305fb1"
-ROUX = "#b64718"
-GRIS = "#455e73"
-CLAIR = "#d4e4eb"
-FOND = "#f6fafb"
+ENCRE = "#10283f"
+VERT = "#00645e"
+BLEU = "#205488"
+ROUX = "#ab3d12"
+GRIS = "#304960"
+CLAIR = "#c7d7e1"
+FOND = "#f3f8fa"
 
 
 @lru_cache(maxsize=30)
@@ -45,7 +45,8 @@ def texte(d, x, y, s, t=20, c=ENCRE, b=False, align="lm"):
 def page(rep, titre, note):
     im = Image.new("RGB", (960, 562), FOND)
     d = ImageDraw.Draw(im)
-    texte(d, 34, 29, "MATHÉMATIQUES DE L’IA     /     " + rep, 16, VERT, True)
+    d.rounded_rectangle((34, 16, 41, 39), 3, fill=VERT)
+    texte(d, 55, 28, rep, 17, VERT, True)
     texte(d, 34, 75, titre, 31, ENCRE, True)
     d.rounded_rectangle((24, 108, 936, 480), 18, fill="white", outline=CLAIR, width=2)
     d.line((36, 495, 924, 495), fill=CLAIR, width=2)
@@ -107,11 +108,11 @@ def anneaux(i):
                 r == 3,
             )
     d.line((536, 139, 536, 448), fill=CLAIR, width=2)
-    texte(d, 573, 156, "Rayon 1   •   rayon 3", 24, ENCRE, True)
+    texte(d, 573, 156, "Hauteur finale   z = x² + y²", 21, ENCRE, True)
     for j, (r, c) in enumerate(((3, ROUX), (1, VERT))):
         y = 215 + 57 * j
         point(d, 586, y, c, 10, r == 3)
-        texte(d, 616, y, "Hauteur   " + dec(h * r * r), 22, c, True)
+        texte(d, 616, y, f"Rayon {r}    z = " + dec(h * r * r), 21, c, True)
     texte(
         d,
         573,
@@ -125,7 +126,13 @@ def anneaux(i):
         d,
         573,
         391,
-        "Au départ, tout est à plat." if i < 27 else "Deux marges égales à 4.",
+        "Au départ, tout est à plat."
+        if not i
+        else "L’écart se creuse."
+        if i < 26
+        else "Deux marges égales à 4."
+        if i == 27
+        else "Les niveaux sont 1 et 9.",
         20,
         GRIS,
     )
@@ -173,7 +180,8 @@ def groupes(i):
             True,
             "rm",
         )
-        d.line((70, y, 892, y), fill=CLAIR, width=4)
+        d.line((70, y, x(milieu), y), fill="#a2d4c8", width=5)
+        d.line((x(milieu), y, 892, y), fill="#f3bea4", width=5)
         d.line((x(milieu), y - 44, x(milieu), y + 46), fill=GRIS, width=2)
         for centre, c in [(u, VERT), (v, ROUX)]:
             p = x(centre)
@@ -215,9 +223,12 @@ def projection(i):
     assert abs(var - (2.5 + 4 * u * v)) < 1e-10
     texte(d, 514, 159, f"Angle de l’axe   {angle}°", 24, BLEU, True)
     texte(d, 514, 224, "Variance projetée   " + dec(var), 21, ENCRE, True)
+    # La graduation indique le maximum théorique, 4,5 sur 5.
     d.rounded_rectangle((515, 266, 870, 289), 8, fill=CLAIR)
     d.rounded_rectangle((515, 266, 515 + 355 * var / 5, 289), 8, fill=BLEU)
-    texte(d, 514, 330, dec(100 * var / 5, 1) + " % de la variance", 23, ENCRE, True)
+    d.line((835, 258, 835, 297), fill=ENCRE, width=3)
+    texte(d, 514, 324, dec(100 * var / 5, 1) + " % de la variance", 22, ENCRE, True)
+    texte(d, 514, 362, "Maximum de 90 % à 45°", 19, VERT, True)
     for k, (nom, c) in enumerate([("Mesure", VERT), ("Projection", ROUX)]):
         point(d, 529 + 158 * k, 408, c, 9, k == 1)
         texte(d, 550 + 158 * k, 408, nom, 19, c, True)
@@ -261,7 +272,9 @@ def collecte(i):
         d.line((129, y, 893, y), fill=CLAIR, width=2)
         for k, val in enumerate(mesures):
             point(d, x(val), y - 6 - (k % 7) * 7, c, 4, j == 1)
-    d.line((x(16), 212, x(16), 412), fill=BLEU, width=3)
+    for y in range(208, 415, 11):
+        d.line((x(16), y, x(16), y + 6), fill=BLEU, width=3)
+    texte(d, x(16) + 10, 290, "Cible", 16, BLEU, True)
     for v in (6, 10, 16, 22, 28, 34, 40):
         texte(d, x(v), 441, f"{v} ms", 17, BLEU if v == 16 else GRIS, True, "mm")
 
@@ -273,13 +286,17 @@ def animations():
         SORTIES,
         (anneaux, groupes, projection, collecte),
         (28, 23, 61, 9),
-        (95, 130, 100, 650),
+        (130, 160, 110, 900),
         strict=True,
     ):
         frames = [fonction(i) for i in range(n)]
+        for k, frame in enumerate(frames):
+            dessin = ImageDraw.Draw(frame)
+            texte(dessin, 923, 29, f"{k + 1:02d} / {n}", 17, ENCRE, True, "rm")
+            dessin.line((36, 495, 36 + 888 * k / (n - 1), 495), fill=VERT, width=4)
         durees = [pas] * n
         durees[0] = 1300
-        durees[-1] = 2500
+        durees[-1] = 3200
         if fonction == projection:
             durees[30] = 2100
         elif fonction == anneaux:

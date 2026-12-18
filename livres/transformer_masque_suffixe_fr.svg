@@ -1,53 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="302" viewBox="0 0 480 151" role="img" aria-labelledby="titre explication" xml:lang="fr">
 <title id="titre">Deux lignes, cinq clés et trois positions déjà traitées</title>
 <desc id="explication">Le mauvais masque ouvre une puis deux positions. Le bon en ouvre quatre puis cinq.</desc>
-<rect width="480" height="151" fill="#f3f8f9"/>
-<rect width="4" height="151" fill="#00736f"/>
-<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#15334b">Deux lignes, cinq clés et trois positions déjà traitées</text>
-<text x="18" y="45" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#b3491b" font-weight="bold">Décalage oublié</text>
-<text x="18" y="72" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">Q4</text>
-<rect x="48" y="57" width="32" height="21" fill="#b3491b"/>
-<text x="54" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K1</text>
-<rect x="83" y="57" width="32" height="21" fill="#d4ebe8"/>
-<text x="89" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K2</text>
-<rect x="118" y="57" width="32" height="21" fill="#d4ebe8"/>
-<text x="124" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K3</text>
-<rect x="153" y="57" width="32" height="21" fill="#d4ebe8"/>
-<text x="159" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K4</text>
-<rect x="188" y="57" width="32" height="21" fill="#d4ebe8"/>
-<text x="194" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K5</text>
-<text x="18" y="98" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">Q5</text>
-<rect x="48" y="83" width="32" height="21" fill="#b3491b"/>
-<text x="54" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K1</text>
-<rect x="83" y="83" width="32" height="21" fill="#b3491b"/>
-<text x="89" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K2</text>
-<rect x="118" y="83" width="32" height="21" fill="#d4ebe8"/>
-<text x="124" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K3</text>
-<rect x="153" y="83" width="32" height="21" fill="#d4ebe8"/>
-<text x="159" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K4</text>
-<rect x="188" y="83" width="32" height="21" fill="#d4ebe8"/>
-<text x="194" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K5</text>
-<text x="248" y="45" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#00736f" font-weight="bold">Positions absolues</text>
-<text x="248" y="72" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">Q4</text>
-<rect x="278" y="57" width="32" height="21" fill="#00736f"/>
-<text x="284" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K1</text>
-<rect x="313" y="57" width="32" height="21" fill="#00736f"/>
-<text x="319" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K2</text>
-<rect x="348" y="57" width="32" height="21" fill="#00736f"/>
-<text x="354" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K3</text>
-<rect x="383" y="57" width="32" height="21" fill="#00736f"/>
-<text x="389" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K4</text>
-<rect x="418" y="57" width="32" height="21" fill="#d4ebe8"/>
-<text x="424" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K5</text>
-<text x="248" y="98" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">Q5</text>
-<rect x="278" y="83" width="32" height="21" fill="#00736f"/>
-<text x="284" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K1</text>
-<rect x="313" y="83" width="32" height="21" fill="#00736f"/>
-<text x="319" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K2</text>
-<rect x="348" y="83" width="32" height="21" fill="#00736f"/>
-<text x="354" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K3</text>
-<rect x="383" y="83" width="32" height="21" fill="#00736f"/>
-<text x="389" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K4</text>
-<rect x="418" y="83" width="32" height="21" fill="#00736f"/>
-<text x="424" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K5</text>
+<rect width="480" height="151" fill="#ffffff"/>
+<rect width="480" height="29" fill="#eaf4f5"/>
+<rect y="6" width="4" height="17" rx="1" fill="#00645e"/>
+<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13.6" font-weight="bold" fill="#10283f">Deux lignes, cinq clés et trois positions déjà traitées</text>
+<text x="18" y="45" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#ab3d12" font-weight="bold">Décalage oublié</text>
+<text x="18" y="72" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">Q4</text>
+<rect rx="2" x="48" y="57" width="32" height="21" fill="#ab3d12"/>
+<text x="54" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">K1</text>
+<rect rx="2" x="83" y="57" width="32" height="21" fill="#d8efea"/>
+<text x="89" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">K2</text>
+<rect rx="2" x="118" y="57" width="32" height="21" fill="#d8efea"/>
+<text x="124" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">K3</text>
+<rect rx="2" x="153" y="57" width="32" height="21" fill="#d8efea"/>
+<text x="159" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">K4</text>
+<rect rx="2" x="188" y="57" width="32" height="21" fill="#d8efea"/>
+<text x="194" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">K5</text>
+<text x="18" y="98" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">Q5</text>
+<rect rx="2" x="48" y="83" width="32" height="21" fill="#ab3d12"/>
+<rect rx="2" x="83" y="83" width="32" height="21" fill="#ab3d12"/>
+<rect rx="2" x="118" y="83" width="32" height="21" fill="#d8efea"/>
+<rect rx="2" x="153" y="83" width="32" height="21" fill="#d8efea"/>
+<rect rx="2" x="188" y="83" width="32" height="21" fill="#d8efea"/>
+<text x="248" y="45" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#00645e" font-weight="bold">Positions absolues</text>
+<text x="248" y="72" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">Q4</text>
+<rect rx="2" x="278" y="57" width="32" height="21" fill="#00645e"/>
+<text x="284" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">K1</text>
+<rect rx="2" x="313" y="57" width="32" height="21" fill="#00645e"/>
+<text x="319" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">K2</text>
+<rect rx="2" x="348" y="57" width="32" height="21" fill="#00645e"/>
+<text x="354" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">K3</text>
+<rect rx="2" x="383" y="57" width="32" height="21" fill="#00645e"/>
+<text x="389" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">K4</text>
+<rect rx="2" x="418" y="57" width="32" height="21" fill="#d8efea"/>
+<text x="424" y="124" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">K5</text>
+<text x="248" y="98" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">Q5</text>
+<rect rx="2" x="278" y="83" width="32" height="21" fill="#00645e"/>
+<rect rx="2" x="313" y="83" width="32" height="21" fill="#00645e"/>
+<rect rx="2" x="348" y="83" width="32" height="21" fill="#00645e"/>
+<rect rx="2" x="383" y="83" width="32" height="21" fill="#00645e"/>
+<rect rx="2" x="418" y="83" width="32" height="21" fill="#00645e"/>
 </svg>

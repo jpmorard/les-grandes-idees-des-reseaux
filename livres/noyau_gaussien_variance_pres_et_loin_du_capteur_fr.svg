@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="252" viewBox="0 0 920 252" role="img" aria-labelledby="titre info">
+<svg xml:lang="fr" xmlns="http://www.w3.org/2000/svg" width="920" height="252" viewBox="0 0 920 252" role="img" aria-labelledby="titre info">
   <title id="titre">L’influence de la mesure diminue avec la distance</title>
   <desc id="info">Une mesure vaut 2 à l’origine. À la position voisine la covariance avec l’origine vaut 0,5. Plus loin elle tend vers zéro.</desc>
-  <rect x="1" y="1" width="918" height="250" rx="10" fill="#f3f8f8"/>
+  <rect x="1" y="1" width="918" height="250" rx="10" fill="#ffffff"/>
   <path d="M108 38 V195 H885" stroke="#8aa7aa" fill="none" stroke-width="3"/>
-  <path d="M108 59.00 L115.4 59.11 L122.8 59.43 L130.2 59.98 L137.6 60.73 L145 61.69 L152.4 62.86 L159.8 64.23 L167.2 65.79 L174.60000000000002 67.53 L182 69.46 L189.4 71.55 L196.8 73.80 L204.2 76.20 L211.60000000000002 78.74 L219 81.40 L226.4 84.19 L233.8 87.07 L241.20000000000002 90.05 L248.6 93.11 L256 96.24 L263.4 99.43 L270.8 102.66 L278.20000000000005 105.93 L285.6 109.21 L293 112.51 L300.4 115.81 L307.8 119.10 L315.20000000000005 122.36 L322.6 125.60 L330 128.80 L337.4 131.95 L344.8 135.05 L352.20000000000005 138.09 L359.6 141.06 L367 143.96 L374.40000000000003 146.78 L381.8 149.51 L389.2 152.16 L396.6 154.72 L404 157.19 L411.40000000000003 159.56 L418.8 161.84 L426.2 164.02 L433.6 166.10 L441 168.09 L448.40000000000003 169.98 L455.8 171.77 L463.20000000000005 173.47 L470.6 175.08 L478 176.59 L485.40000000000003 178.02 L492.8 179.37 L500.20000000000005 180.63 L507.6 181.80 L515 182.91 L522.4000000000001 183.93 L529.8 184.89 L537.2 185.78 L544.6 186.60 L552 187.37 L559.4000000000001 188.07 L566.8 188.72 L574.2 189.32 L581.6 189.87 L589 190.37 L596.4000000000001 190.83 L603.8 191.25 L611.2 191.63 L618.6 191.98 L626 192.30 L633.4 192.59 L640.8000000000001 192.85 L648.2 193.09 L655.6 193.30 L663 193.49 L670.4 193.66 L677.8000000000001 193.82 L685.2 193.95 L692.6 194.08 L700 194.19 L707.4 194.29 L714.8000000000001 194.37 L722.2 194.45 L729.6 194.52 L737 194.58 L744.4 194.63 L751.8000000000001 194.68 L759.2 194.72 L766.6 194.76 L774 194.79 L781.4 194.82 L788.8000000000001 194.84 L796.2 194.87 L803.6 194.88 L811 194.90 L818.4000000000001 194.91 L825.8000000000001 194.93 L833.2 194.94 L840.6 194.95 L848 194.95" stroke="#006a64" fill="none" stroke-width="5"/>
-  <text x="30" y="27" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="22">Covariance avec la mesure</text>
+  <path d="M108 59.00 L115.4 59.11 L122.8 59.43 L130.2 59.98 L137.6 60.73 L145 61.69 L152.4 62.86 L159.8 64.23 L167.2 65.79 L174.60000000000002 67.53 L182 69.46 L189.4 71.55 L196.8 73.80 L204.2 76.20 L211.60000000000002 78.74 L219 81.40 L226.4 84.19 L233.8 87.07 L241.20000000000002 90.05 L248.6 93.11 L256 96.24 L263.4 99.43 L270.8 102.66 L278.20000000000005 105.93 L285.6 109.21 L293 112.51 L300.4 115.81 L307.8 119.10 L315.20000000000005 122.36 L322.6 125.60 L330 128.80 L337.4 131.95 L344.8 135.05 L352.20000000000005 138.09 L359.6 141.06 L367 143.96 L374.40000000000003 146.78 L381.8 149.51 L389.2 152.16 L396.6 154.72 L404 157.19 L411.40000000000003 159.56 L418.8 161.84 L426.2 164.02 L433.6 166.10 L441 168.09 L448.40000000000003 169.98 L455.8 171.77 L463.20000000000005 173.47 L470.6 175.08 L478 176.59 L485.40000000000003 178.02 L492.8 179.37 L500.20000000000005 180.63 L507.6 181.80 L515 182.91 L522.4000000000001 183.93 L529.8 184.89 L537.2 185.78 L544.6 186.60 L552 187.37 L559.4000000000001 188.07 L566.8 188.72 L574.2 189.32 L581.6 189.87 L589 190.37 L596.4000000000001 190.83 L603.8 191.25 L611.2 191.63 L618.6 191.98 L626 192.30 L633.4 192.59 L640.8000000000001 192.85 L648.2 193.09 L655.6 193.30 L663 193.49 L670.4 193.66 L677.8000000000001 193.82 L685.2 193.95 L692.6 194.08 L700 194.19 L707.4 194.29 L714.8000000000001 194.37 L722.2 194.45 L729.6 194.52 L737 194.58 L744.4 194.63 L751.8000000000001 194.68 L759.2 194.72 L766.6 194.76 L774 194.79 L781.4 194.82 L788.8000000000001 194.84 L796.2 194.87 L803.6 194.88 L811 194.90 L818.4000000000001 194.91 L825.8000000000001 194.93 L833.2 194.94 L840.6 194.95 L848 194.95" stroke="#00645e" fill="none" stroke-width="5"/>
+  <text x="30" y="27" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="22.5">Covariance avec la mesure</text>
   <path d="M108 59 V195" stroke="#90aaae" fill="none" stroke-width="2"/>
-  <circle cx="108" cy="59" r="8" fill="#a4471e"/>
-  <text x="121" y="45" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="23">1</text>
+  <circle cx="108" cy="59" r="8" fill="#ab3d12"/>
+  <text x="75" y="66" fill="#ab3d12" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">1</text>
   <path d="M326 127 V195" stroke="#90aaae" fill="none" stroke-width="2"/>
-  <circle cx="326" cy="127" r="8" fill="#a4471e"/>
-  <text x="339" y="113" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="23">0,5</text>
-  <circle cx="788" cy="195" r="8" fill="#a4471e"/>
-  <text x="801" y="181" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="23">presque 0</text>
-  <text x="55" y="228" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">Capteur</text>
-  <text x="264" y="228" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">Point voisin</text>
-  <text x="727" y="228" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">Point éloigné</text>
+  <circle cx="326" cy="127" r="8" fill="#ab3d12"/>
+  <text x="339" y="113" fill="#ab3d12" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">0,5</text>
+  <circle cx="788" cy="195" r="8" fill="#ab3d12"/>
+  <text x="799" y="168" fill="#ab3d12" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">presque 0</text>
+  <text x="55" y="228" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Capteur</text>
+  <text x="264" y="228" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Point voisin</text>
+  <text x="727" y="228" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Point éloigné</text>
 </svg>

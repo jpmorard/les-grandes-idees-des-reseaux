@@ -7,6 +7,7 @@ import hashlib
 import json
 import os
 import tempfile
+from xml.etree import ElementTree
 
 import pymupdf as pdf
 from PIL import Image, __version__ as version_pillow
@@ -20,7 +21,7 @@ LIVRES = Path(__file__).resolve().parents[1] / "livres"
 SORTIE = LIVRES / "lecture_collection_fr"
 INVENTAIRE = "empreintes_lecture_collection_reseaux_fr.json"
 IDENTIFIANTS = ("parcours", "idees", "reseaux", "ia", "ensi", "maths")
-RENDU = f"PyMuPDF {pdf.VersionBind}, Pillow {version_pillow}, WebP 2x Q85 M3"
+RENDU = f"PyMuPDF {pdf.VersionBind}, Pillow {version_pillow}, WebP 3x sans perte M4"
 
 
 def sha(contenu):
@@ -183,6 +184,111 @@ def blocs_livre(page):
     return flux or [["visuel", 36, 40, 562, 799, ""]]
 
 
+def bloc_svg(figure):
+    source = LIVRES / figure["path"]
+    raw = source.read_bytes()
+    assert sha(raw) == figure["sha256"]
+    svg = ElementTree.fromstring(raw)
+    titre = svg.findtext("{http://www.w3.org/2000/svg}title")
+    description = svg.findtext("{http://www.w3.org/2000/svg}desc")
+    assert titre and description, source
+    return [
+        "svg",
+        (Path("..") / source.name).as_posix(),
+        description.strip(),
+        titre.strip(),
+    ]
+
+
+def illustrations_guide(doc, livre, pages):
+    """Retrouver les 20 dessins vectoriels inclus dans des extraits de page.
+
+    Les 69 autres sont déjà dans le flux Markdown. Les deux compléments
+    historiques ont leur propre entrée dans le catalogue.
+    """
+    planches = [*livre["figures_svg"]]
+    for cle in ("supplement", "figure_supplement"):
+        info = livre[cle]
+        planches.append(dict(info["figure"], page=info["page"]))
+    for figure in planches:
+        n = figure["page"]
+        flux = pages[n - 1]["flux"]
+        bloc = bloc_svg(figure)
+        existant = next((b for b in flux if b[:2] == bloc[:2]), None)
+        if existant:
+            existant[:] = bloc
+            continue
+        page = doc[n - 1]
+        cadres = sorted(
+            (
+                pdf.Rect(box) * page.transformation_matrix
+                for _, _, parent, box in page.get_xobjects()
+                if not parent
+                and pdf.Rect(box).width > 450
+                and pdf.Rect(box).height > 48
+            ),
+            key=lambda r: r.y0,
+        )
+        rang = sum(b[0] == "svg" for b in flux)
+        cadre = cadres[rang]
+        (ancien,) = [
+            b
+            for b in flux
+            if b[0] == "visuel" and b[2] < (cadre.y0 + cadre.y1) / 2 < b[4]
+        ]
+        i = flux.index(ancien)
+        elements = []
+        # Certains encadrés de notation précèdent immédiatement le tracé.
+        if ancien[2] < cadre.y0 - 12:
+            zone = pdf.Rect(0, ancien[2], page.rect.width, cadre.y0)
+            note = composition.nettoyer(page.get_text(clip=zone))
+            assert note.startswith("Notation"), (n, note)
+            elements.append(["note", note])
+        assert ancien[4] <= cadre.y1 + 12, (n, ancien, cadre)
+        flux[i : i + 1] = [*elements, bloc]
+    assert sum(b[0] == "svg" for p in pages for b in p.get("flux", [])) == len(planches)
+
+
+def complement(page, figure):
+    """Conserver les paragraphes, les attributions et les renvois autour du SVG."""
+    (cadre,) = [
+        pdf.Rect(box) * page.transformation_matrix
+        for _, _, parent, box in page.get_xobjects()
+        if not parent
+    ]
+    avant, apres = [], []
+    for _, y, _, bas, texte, *_ in page.get_text("blocks", sort=True):
+        if y < 100 or bas > 799:
+            continue
+        contenu = composition.nettoyer(texte)
+        if bas < cadre.y0:
+            avant.append(["p", contenu])
+        elif y > cadre.y1:
+            style = "h" if not apres else "legende" if bas - y < 14 else "p"
+            apres.append([style, contenu])
+    assert avant and apres
+    return [*avant, bloc_svg(figure), *apres]
+
+
+def sequences(livre, sorties):
+    """Une image indépendante par étape, lisible sans serveur et sans lecture forcée."""
+    films = []
+    for item in livre["animations_gif"]:
+        source = LIVRES / item["path"]
+        assert sha(source.read_bytes()) == item["sha256"]
+        images = []
+        with Image.open(source) as gif:
+            for i in range(gif.n_frames):
+                gif.seek(i)
+                nom = f"pages/{source.stem}_etape_{i + 1:02}.webp"
+                buf = BytesIO()
+                gif.convert("RGB").save(buf, "WEBP", lossless=True, method=4)
+                sorties[nom] = buf.getvalue()
+                images.append([nom, gif.info["duration"]])
+        films.append(dict(gif=(Path("..") / source.name).as_posix(), images=images))
+    return films
+
+
 def volume(doc, meta, ident, fichiers):
     signets = [(niveau, composition.nettoyer(t), n) for niveau, t, n in doc.get_toc()]
     parties = {1: "Couverture", **{n: t for niveau, t, n in signets if niveau == 1}}
@@ -201,6 +307,9 @@ def volume(doc, meta, ident, fichiers):
             and composition.cle(flux[0][1]) == composition.cle(titre)
         ):
             flux = flux[1:] or flux
+        extra = meta.get("figure_supplement")
+        if extra and n == extra.get("pdf_page"):
+            flux = complement(p, extra["figure"])
         pied = p.get_textbox(pdf.Rect(0, 800, p.rect.width, p.rect.height))
         folio = next((int(s) for s in pied.splitlines() if s.strip().isdecimal()), None)
         zones = []
@@ -246,10 +355,10 @@ def volume(doc, meta, ident, fichiers):
 
 
 def raster(page):
-    pix = page.get_pixmap(matrix=pdf.Matrix(2, 2), alpha=False)
+    pix = page.get_pixmap(matrix=pdf.Matrix(3, 3), alpha=False)
     buf = BytesIO()
     Image.frombytes("RGB", (pix.width, pix.height), pix.samples).save(
-        buf, "WEBP", quality=85, method=3
+        buf, "WEBP", lossless=True, method=4
     )
     return buf.getvalue()
 
@@ -260,7 +369,7 @@ def etat():
     return {
         f.relative_to(SORTIE).as_posix(): sha(f.read_bytes())
         for f in SORTIE.rglob("*")
-        if f.is_file()
+        if f.is_file() and f.name != ".DS_Store"
     }
 
 
@@ -285,6 +394,9 @@ def construire(livres, guide, modele, ecrire=False, recalcul=False):
         assert sources[ident] == livre["sha256"], fichier
         if ident == "maths":
             v = guide
+            v["animations"] = sequences(livre, sorties)
+            with pdf.open(chemin) as doc:
+                illustrations_guide(doc, livre, v["pages"])
             for fiche in v["pages"]:
                 fiche["image"] = (
                     Path("..") / "lecture_mathematiques_ia_fr" / fiche["image"]

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="cover-title cover-desc" height="297mm" role="img" version="1.1" viewBox="0 0 1240 1754" width="210mm">
+<svg xml:lang="fr" xmlns="http://www.w3.org/2000/svg" aria-labelledby="cover-title cover-desc" height="297mm" role="img" version="1.1" viewBox="0 0 1240 1754" width="210mm">
   <title id="cover-title">Les Grandes Idées des Réseaux</title>
   <desc id="cover-desc">Couverture de l’œuvre Les Grandes Idées des Réseaux de Jean-Pierre Morard. Un message traverse un réseau distribué avec plusieurs chemins et un relais satellite.</desc>
 
@@ -10,8 +10,8 @@
   </defs>
 
 
-  <rect fill="#061826" height="1754" width="1240" />
-  <circle cx="1080" cy="1500" fill="#0A2C39" fill-opacity="0.48" r="670" />
+  <rect fill="#071b30" height="1754" width="1240" />
+  <circle cx="1080" cy="1500" fill="#123e52" fill-opacity="0.48" r="670" />
   <circle cx="1115" cy="1515" fill="#0E4650" fill-opacity="0.18" r="500" />
 
   <g font-family="Inter, DejaVu Sans, sans-serif">
@@ -24,12 +24,12 @@
       <tspan x="100" y="342" fill="#FFFFFF" font-size="78" font-weight="700" font-family="Arial, Helvetica, sans-serif">DES RÉSEAUX</tspan>
     </text>
 
-    <line stroke="#38BDF8" stroke-width="6" x1="104" x2="270" y1="418" y2="418" />
+    <line stroke="#67dcff" stroke-width="7" x1="104" x2="270" y1="418" y2="418" />
 
     <text fill="#E7F6FA" font-size="33" font-weight="500" x="104" y="492" font-family="Arial, Helvetica, sans-serif">
       Des signaux aux services, des pannes aux décisions
     </text>
-    <text fill="#B8DCE5" font-size="24" font-weight="400" x="104" y="546" font-family="Arial, Helvetica, sans-serif">
+    <text fill="#d0ecfa" font-size="24" font-weight="400" x="104" y="546" font-family="Arial, Helvetica, sans-serif">
       Physique · protocoles · architectures · résilience · simulation · IA
     </text>
     <text fill="#A7F3D0" font-size="18" font-weight="700" letter-spacing="2.2" x="104" y="590" font-family="Arial, Helvetica, sans-serif">
@@ -45,9 +45,9 @@
   <g aria-label="Un message traverse un réseau mondial distribué" fill="none" stroke-linecap="round" stroke-linejoin="round">
 
 
-    <circle cx="730" cy="1138" fill="#092A39" r="356" stroke="#7DD3FC" stroke-opacity="0.34" stroke-width="3" />
+    <circle cx="730" cy="1138" fill="#092A39" r="356" stroke="#7DD3FC" stroke-opacity="0.57" stroke-width="3" />
 
-    <g clip-path="url(#cover-globe-clip)" stroke="#7DD3FC" stroke-opacity="0.13" stroke-width="2">
+    <g clip-path="url(#cover-globe-clip)" stroke="#7DD3FC" stroke-opacity="0.21" stroke-width="2">
       <ellipse cx="730" cy="1138" rx="174" ry="356" />
       <ellipse cx="730" cy="1138" rx="286" ry="356" />
       <path d="M 388 1037 C 545 1090, 915 1090, 1072 1037" />
@@ -56,7 +56,7 @@
     </g>
 
 
-    <g stroke="#7DD3FC" stroke-opacity="0.28" stroke-width="3">
+    <g stroke="#7DD3FC" stroke-opacity="0.47" stroke-width="3">
       <path d="M 390 1138 L 492 1007 L 628 878" />
       <path d="M 390 1138 L 522 1260 L 690 1392" />
       <path d="M 492 1007 L 645 1082 L 628 878" />
@@ -98,7 +98,7 @@
     </g>
 
 
-    <path d="M 438 1380 C 610 746, 940 672, 1126 1030" stroke="#A7F3D0" stroke-opacity="0.34" stroke-width="3" />
+    <path d="M 438 1380 C 610 746, 940 672, 1126 1030" stroke="#A7F3D0" stroke-opacity="0.57" stroke-width="3" />
     <path d="M 628 878 L 947 760 L 955 1008" stroke="#A7F3D0" stroke-opacity="0.72" stroke-width="3" />
     <g transform="translate(947 760) rotate(-18)" stroke="#A7F3D0" stroke-width="3">
       <rect fill="#0B3542" height="28" rx="4" width="38" x="-19" y="-14" />
@@ -109,7 +109,7 @@
 
 
     <g stroke="#C084FC" stroke-linecap="round" stroke-width="4">
-      <circle cx="1110" cy="858" fill="#C084FC" r="9" stroke="#061826" stroke-width="4" />
+      <circle cx="1110" cy="858" fill="#C084FC" r="9" stroke="#071b30" stroke-width="4" />
       <path d="M 1088 839 A 30 30 0 0 0 1088 877" />
       <path d="M 1070 824 A 52 52 0 0 0 1070 892" stroke-opacity="0.72" />
       <path d="M 1051 808 A 75 75 0 0 0 1051 908" stroke-opacity="0.42" />
@@ -124,7 +124,7 @@
     </g>
 
 
-    <g fill="#A7F3D0" stroke="#061826" stroke-width="4">
+    <g fill="#A7F3D0" stroke="#071b30" stroke-width="4">
       <circle cx="492" cy="1007" r="13" />
       <circle cx="522" cy="1260" r="11" />
       <circle cx="628" cy="878" r="12" />
@@ -142,7 +142,7 @@
     </g>
 
 
-    <circle cx="390" cy="1138" fill="#FBBF24" r="18" stroke="#061826" stroke-width="6" />
+    <circle cx="390" cy="1138" fill="#FBBF24" r="18" stroke="#071b30" stroke-width="6" />
     <circle cx="390" cy="1138" fill="#FFF7D6" r="6" stroke="none" />
   </g>
 

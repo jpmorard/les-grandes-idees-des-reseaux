@@ -1,37 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="208" viewBox="0 0 480 104" role="img" aria-labelledby="titre explication" xml:lang="fr">
 <title id="titre">Comparer les trajectoires du débit en Mbit/s</title>
 <desc id="explication">Sur les quatre minutes, le modèle et la référence de la veille ne s’écartent pas au même moment de la mesure.</desc>
-<rect width="480" height="104" fill="#f3f8f9"/>
-<rect width="4" height="104" fill="#00736f"/>
-<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#15334b">Comparer les trajectoires du débit en Mbit/s</text>
-<path d="M35 80.6 L95 58.4" fill="none" stroke="#15334b" stroke-width="1.8"/>
-<circle cx="35" cy="80.6" r="2.7" fill="#15334b"/>
-<path d="M95 58.4 L155 36.2" fill="none" stroke="#15334b" stroke-width="1.8"/>
-<circle cx="95" cy="58.4" r="2.7" fill="#15334b"/>
-<path d="M155 36.2 L215 58.4" fill="none" stroke="#15334b" stroke-width="1.8"/>
-<circle cx="155" cy="36.2" r="2.7" fill="#15334b"/>
-<circle cx="215" cy="58.4" r="2.7" fill="#15334b"/>
-<path d="M260 39 L284 39" fill="none" stroke="#15334b" stroke-width="2"/>
-<text x="293" y="43" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Débit observé</text>
-<path d="M35 84.3 L95 62.1" fill="none" stroke="#00736f" stroke-width="1.8"/>
-<circle cx="35" cy="84.3" r="2.7" fill="#00736f"/>
-<path d="M95 62.1 L155 43.6" fill="none" stroke="#00736f" stroke-width="1.8"/>
-<circle cx="95" cy="62.1" r="2.7" fill="#00736f"/>
-<path d="M155 43.6 L215 58.4" fill="none" stroke="#00736f" stroke-width="1.8"/>
-<circle cx="155" cy="43.6" r="2.7" fill="#00736f"/>
-<circle cx="215" cy="58.4" r="2.7" fill="#00736f"/>
-<path d="M260 58 L284 58" fill="none" stroke="#00736f" stroke-width="2"/>
-<text x="293" y="62" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#00736f" font-weight="bold">Même heure hier</text>
-<path d="M35 76.9 L95 65.8" fill="none" stroke="#b3491b" stroke-width="1.8"/>
-<circle cx="35" cy="76.9" r="2.7" fill="#b3491b"/>
-<path d="M95 65.8 L155 39.9" fill="none" stroke="#b3491b" stroke-width="1.8"/>
-<circle cx="95" cy="65.8" r="2.7" fill="#b3491b"/>
-<path d="M155 39.9 L215 65.8" fill="none" stroke="#b3491b" stroke-width="1.8"/>
-<circle cx="155" cy="39.9" r="2.7" fill="#b3491b"/>
-<circle cx="215" cy="65.8" r="2.7" fill="#b3491b"/>
-<path d="M260 77 L284 77" fill="none" stroke="#b3491b" stroke-width="2"/>
-<text x="293" y="81" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#b3491b" font-weight="bold">Modèle candidat</text>
-<text x="17" y="101" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">8 h 01</text>
-<text x="193" y="101" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">8 h 04</text>
-<text x="263" y="96" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#15334b">L’écart vertical mesure l’erreur absolue.</text>
+<rect width="480" height="104" fill="#ffffff"/>
+<rect width="480" height="29" fill="#eaf4f5"/>
+<rect y="6" width="4" height="17" rx="1" fill="#00645e"/>
+<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13.6" font-weight="bold" fill="#10283f">Comparer les trajectoires du débit en Mbit/s</text>
+<path d="M35 80.6 L95 58.4" fill="none" stroke="#10283f" stroke-width="1.8"/>
+<circle cx="35" cy="80.6" r="2.7" fill="#10283f"/>
+<path d="M95 58.4 L155 36.2" fill="none" stroke="#10283f" stroke-width="1.8"/>
+<circle cx="95" cy="58.4" r="2.7" fill="#10283f"/>
+<path d="M155 36.2 L215 58.4" fill="none" stroke="#10283f" stroke-width="1.8"/>
+<circle cx="155" cy="36.2" r="2.7" fill="#10283f"/>
+<circle cx="215" cy="58.4" r="2.7" fill="#10283f"/>
+<path d="M260 39 L284 39" fill="none" stroke="#10283f" stroke-width="2"/>
+<text x="293" y="43" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">Débit observé</text>
+<path d="M35 84.3 L95 62.1" fill="none" stroke="#00645e" stroke-width="1.8"/>
+<circle cx="35" cy="84.3" r="2.7" fill="#00645e"/>
+<path d="M95 62.1 L155 43.6" fill="none" stroke="#00645e" stroke-width="1.8"/>
+<circle cx="95" cy="62.1" r="2.7" fill="#00645e"/>
+<path d="M155 43.6 L215 58.4" fill="none" stroke="#00645e" stroke-width="1.8"/>
+<circle cx="155" cy="43.6" r="2.7" fill="#00645e"/>
+<circle cx="215" cy="58.4" r="2.7" fill="#00645e"/>
+<path d="M260 58 L284 58" fill="none" stroke="#00645e" stroke-width="2"/>
+<text x="293" y="62" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#00645e" font-weight="bold">Même heure hier</text>
+<path d="M35 76.9 L95 65.8" fill="none" stroke="#ab3d12" stroke-width="1.8"/>
+<circle cx="35" cy="76.9" r="2.7" fill="#ab3d12"/>
+<path d="M95 65.8 L155 39.9" fill="none" stroke="#ab3d12" stroke-width="1.8"/>
+<circle cx="95" cy="65.8" r="2.7" fill="#ab3d12"/>
+<path d="M155 39.9 L215 65.8" fill="none" stroke="#ab3d12" stroke-width="1.8"/>
+<circle cx="155" cy="39.9" r="2.7" fill="#ab3d12"/>
+<circle cx="215" cy="65.8" r="2.7" fill="#ab3d12"/>
+<path d="M260 77 L284 77" fill="none" stroke="#ab3d12" stroke-width="2"/>
+<text x="293" y="81" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#ab3d12" font-weight="bold">Modèle candidat</text>
+<text x="17" y="101" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">8 h 01</text>
+<text x="193" y="101" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">8 h 04</text>
+<text x="263" y="96" font-family="Helvetica, Arial, sans-serif" font-size="10.6" fill="#10283f">L’écart vertical mesure l’erreur absolue.</text>
 </svg>

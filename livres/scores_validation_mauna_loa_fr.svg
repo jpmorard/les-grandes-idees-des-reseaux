@@ -1,27 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="234" viewBox="0 0 480 117" role="img" aria-labelledby="titre explication" xml:lang="fr">
 <title id="titre">Erreur absolue moyenne en ppm, même échelle sur les deux années</title>
 <desc id="explication">B obtient la plus petite erreur absolue moyenne sur chacune des années de validation.</desc>
-<rect width="480" height="117" fill="#f3f8f9"/>
-<rect width="4" height="117" fill="#00736f"/>
-<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#15334b">Erreur absolue moyenne en ppm, même échelle sur les deux années</text>
-<text x="16" y="42" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">2019</text>
-<text x="16" y="60" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">A</text>
-<rect x="32" y="49" width="149.63400000000001" height="12" fill="#15334b"/>
-<text x="186.63400000000001" y="60" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">2,934</text>
-<text x="16" y="81" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">B</text>
-<rect x="32" y="70" width="39.933" height="12" fill="#00736f"/>
-<text x="76.93299999999999" y="81" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">0,783</text>
-<text x="16" y="102" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">C</text>
-<rect x="32" y="91" width="49.878" height="12" fill="#b3491b"/>
-<text x="86.878" y="102" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">0,978</text>
-<text x="248" y="42" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">2020</text>
-<text x="248" y="60" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">A</text>
-<rect x="264" y="49" width="130.764" height="12" fill="#15334b"/>
-<text x="399.764" y="60" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">2,564</text>
-<text x="248" y="81" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">B</text>
-<rect x="264" y="70" width="9.486" height="12" fill="#00736f"/>
-<text x="278.486" y="81" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">0,186</text>
-<text x="248" y="102" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">C</text>
-<rect x="264" y="91" width="18.87" height="12" fill="#b3491b"/>
-<text x="287.87" y="102" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">0,370</text>
+<rect width="480" height="117" fill="#ffffff"/>
+<rect width="480" height="29" fill="#eaf4f5"/>
+<rect y="6" width="4" height="17" rx="1" fill="#00645e"/>
+<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13.6" font-weight="bold" fill="#10283f">Erreur absolue moyenne en ppm, même échelle sur les deux années</text>
+<text x="16" y="42" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">2019</text>
+<text x="16" y="60" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">A</text>
+<rect x="32" y="49" width="149.63400000000001" height="12" fill="#10283f"/>
+<text x="186.63400000000001" y="60" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">2,934</text>
+<text x="16" y="81" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">B</text>
+<rect rx="2" x="32" y="70" width="39.933" height="12" fill="#00645e"/>
+<text x="76.93299999999999" y="81" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">0,783</text>
+<text x="16" y="102" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">C</text>
+<rect rx="2" x="32" y="91" width="49.878" height="12" fill="#ab3d12"/>
+<text x="86.878" y="102" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">0,978</text>
+<text x="248" y="42" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">2020</text>
+<text x="248" y="60" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">A</text>
+<rect rx="2" x="264" y="49" width="130.764" height="12" fill="#10283f"/>
+<text x="399.764" y="60" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">2,564</text>
+<text x="248" y="81" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">B</text>
+<rect x="264" y="70" width="9.486" height="12" fill="#00645e"/>
+<text x="278.486" y="81" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">0,186</text>
+<text x="248" y="102" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">C</text>
+<rect x="264" y="91" width="18.87" height="12" fill="#ab3d12"/>
+<text x="287.87" y="102" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">0,370</text>
 </svg>

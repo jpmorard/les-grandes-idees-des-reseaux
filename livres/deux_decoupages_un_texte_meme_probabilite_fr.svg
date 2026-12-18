@@ -1,27 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="229" viewBox="0 0 920 229" role="img" aria-labelledby="titre info">
+<svg xml:lang="fr" xmlns="http://www.w3.org/2000/svg" width="920" height="229" viewBox="0 0 920 229" role="img" aria-labelledby="titre info">
   <title id="titre">Même chaîne de quatre octets</title>
   <desc id="info">AB puis CD pour A. Quatre lettres isolées pour B. Les probabilités portent sur les jetons lus.</desc>
-  <rect x="1" y="1" width="918" height="227" rx="10" fill="#f3f8f8"/>
-  <text x="42" y="53" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="27">A</text>
+  <rect x="1" y="1" width="918" height="227" rx="10" fill="#ffffff"/>
+  <text x="42" y="53" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="27">A</text>
   <rect x="110" y="21" width="372" height="54" rx="10" fill="#d7edeb"/>
-  <text x="188" y="57" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="29">A</text>
-  <text x="380" y="57" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="29">B</text>
-  <text x="276" y="106" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="22">1/4</text>
+  <text x="188" y="57" fill="#00645e" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="29">A</text>
+  <text x="380" y="57" fill="#00645e" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="29">B</text>
+  <text x="276" y="106" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="22.5">1/4</text>
   <rect x="494" y="21" width="372" height="54" rx="10" fill="#d7edeb"/>
-  <text x="572" y="57" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="29">C</text>
-  <text x="764" y="57" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="29">D</text>
-  <text x="660" y="106" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="22">1/4</text>
-  <text x="42" y="160" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="27">B</text>
+  <text x="572" y="57" fill="#00645e" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="29">C</text>
+  <text x="764" y="57" fill="#00645e" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="29">D</text>
+  <text x="660" y="106" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="22.5">1/4</text>
+  <text x="42" y="160" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="27">B</text>
   <rect x="110" y="128" width="180" height="54" rx="10" fill="#fbe7d7"/>
-  <text x="188" y="164" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="29">A</text>
-  <text x="180" y="213" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="22">1/2</text>
+  <text x="188" y="164" fill="#ab3d12" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="29">A</text>
+  <text x="180" y="213" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="22.5">1/2</text>
   <rect x="302" y="128" width="180" height="54" rx="10" fill="#fbe7d7"/>
-  <text x="380" y="164" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="29">B</text>
-  <text x="372" y="213" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="22">1/2</text>
+  <text x="380" y="164" fill="#ab3d12" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="29">B</text>
+  <text x="372" y="213" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="22.5">1/2</text>
   <rect x="494" y="128" width="180" height="54" rx="10" fill="#fbe7d7"/>
-  <text x="572" y="164" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="29">C</text>
-  <text x="564" y="213" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="22">1/2</text>
+  <text x="572" y="164" fill="#ab3d12" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="29">C</text>
+  <text x="564" y="213" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="22.5">1/2</text>
   <rect x="686" y="128" width="180" height="54" rx="10" fill="#fbe7d7"/>
-  <text x="764" y="164" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="29">D</text>
-  <text x="756" y="213" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="22">1/2</text>
+  <text x="764" y="164" fill="#ab3d12" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="29">D</text>
+  <text x="756" y="213" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="22.5">1/2</text>
 </svg>

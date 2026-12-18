@@ -1,51 +1,52 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="376" viewBox="0 0 480 188" role="img" aria-labelledby="titre explication" xml:lang="fr">
 <title id="titre">Quand les deux états échangent leurs places</title>
 <desc id="explication">Avec transition certaine vers l’autre état, la loi uniforme est stable, mais un départ certain mène à une oscillation.</desc>
-<rect width="480" height="188" fill="#f3f8f9"/>
-<rect width="4" height="188" fill="#00736f"/>
-<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#15334b">Quand les deux états échangent leurs places</text>
+<rect width="480" height="188" fill="#ffffff"/>
+<rect width="480" height="29" fill="#eaf4f5"/>
+<rect y="6" width="4" height="17" rx="1" fill="#00645e"/>
+<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13.6" font-weight="bold" fill="#10283f">Quand les deux états échangent leurs places</text>
 <path d="M37 149 L262 149" fill="none" stroke="#92adb7" stroke-width="1"/>
 <path d="M37 149 L37 42" fill="none" stroke="#92adb7" stroke-width="1"/>
-<text x="35" y="166" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">0</text>
-<path d="M37 49 L72 149" fill="none" stroke="#b3491b" stroke-width="1.8"/>
-<path d="M37 99 L72 99" fill="none" stroke="#00736f" stroke-width="2"/>
-<circle cx="37" cy="49" r="3" fill="#b3491b"/>
-<circle cx="37" cy="99" r="3" fill="#00736f"/>
-<text x="70" y="166" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">1</text>
-<path d="M72 149 L107 49" fill="none" stroke="#b3491b" stroke-width="1.8"/>
-<path d="M72 99 L107 99" fill="none" stroke="#00736f" stroke-width="2"/>
-<circle cx="72" cy="149" r="3" fill="#b3491b"/>
-<circle cx="72" cy="99" r="3" fill="#00736f"/>
-<text x="105" y="166" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">2</text>
-<path d="M107 49 L142 149" fill="none" stroke="#b3491b" stroke-width="1.8"/>
-<path d="M107 99 L142 99" fill="none" stroke="#00736f" stroke-width="2"/>
-<circle cx="107" cy="49" r="3" fill="#b3491b"/>
-<circle cx="107" cy="99" r="3" fill="#00736f"/>
-<text x="140" y="166" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">3</text>
-<path d="M142 149 L177 49" fill="none" stroke="#b3491b" stroke-width="1.8"/>
-<path d="M142 99 L177 99" fill="none" stroke="#00736f" stroke-width="2"/>
-<circle cx="142" cy="149" r="3" fill="#b3491b"/>
-<circle cx="142" cy="99" r="3" fill="#00736f"/>
-<text x="175" y="166" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">4</text>
-<path d="M177 49 L212 149" fill="none" stroke="#b3491b" stroke-width="1.8"/>
-<path d="M177 99 L212 99" fill="none" stroke="#00736f" stroke-width="2"/>
-<circle cx="177" cy="49" r="3" fill="#b3491b"/>
-<circle cx="177" cy="99" r="3" fill="#00736f"/>
-<text x="210" y="166" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">5</text>
-<path d="M212 149 L247 49" fill="none" stroke="#b3491b" stroke-width="1.8"/>
-<path d="M212 99 L247 99" fill="none" stroke="#00736f" stroke-width="2"/>
-<circle cx="212" cy="149" r="3" fill="#b3491b"/>
-<circle cx="212" cy="99" r="3" fill="#00736f"/>
-<text x="245" y="166" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">6</text>
-<circle cx="247" cy="49" r="3" fill="#b3491b"/>
-<circle cx="247" cy="99" r="3" fill="#00736f"/>
-<text x="19" y="53" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">1</text>
-<text x="14" y="103" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">0,5</text>
-<text x="19" y="152" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">0</text>
-<text x="52" y="39" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#15334b" font-weight="bold">Probabilité du premier état</text>
-<text x="280" y="62" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#b3491b" font-weight="bold">Départ certain</text>
-<text x="280" y="81" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">La probabilité alterne entre 1 et 0.</text>
-<text x="280" y="110" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#00736f" font-weight="bold">Départ à parts égales</text>
-<text x="280" y="129" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">Elle reste à 0,5 à chaque étape.</text>
-<text x="280" y="165" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#15334b">Le temps avance de gauche à droite.</text>
+<text x="35" y="166" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">0</text>
+<path d="M37 49 L72 149" fill="none" stroke="#ab3d12" stroke-width="1.8"/>
+<path d="M37 99 L72 99" fill="none" stroke="#00645e" stroke-width="2"/>
+<circle cx="37" cy="49" r="3" fill="#ab3d12"/>
+<circle cx="37" cy="99" r="3" fill="#00645e"/>
+<text x="70" y="166" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">1</text>
+<path d="M72 149 L107 49" fill="none" stroke="#ab3d12" stroke-width="1.8"/>
+<path d="M72 99 L107 99" fill="none" stroke="#00645e" stroke-width="2"/>
+<circle cx="72" cy="149" r="3" fill="#ab3d12"/>
+<circle cx="72" cy="99" r="3" fill="#00645e"/>
+<text x="105" y="166" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">2</text>
+<path d="M107 49 L142 149" fill="none" stroke="#ab3d12" stroke-width="1.8"/>
+<path d="M107 99 L142 99" fill="none" stroke="#00645e" stroke-width="2"/>
+<circle cx="107" cy="49" r="3" fill="#ab3d12"/>
+<circle cx="107" cy="99" r="3" fill="#00645e"/>
+<text x="140" y="166" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">3</text>
+<path d="M142 149 L177 49" fill="none" stroke="#ab3d12" stroke-width="1.8"/>
+<path d="M142 99 L177 99" fill="none" stroke="#00645e" stroke-width="2"/>
+<circle cx="142" cy="149" r="3" fill="#ab3d12"/>
+<circle cx="142" cy="99" r="3" fill="#00645e"/>
+<text x="175" y="166" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">4</text>
+<path d="M177 49 L212 149" fill="none" stroke="#ab3d12" stroke-width="1.8"/>
+<path d="M177 99 L212 99" fill="none" stroke="#00645e" stroke-width="2"/>
+<circle cx="177" cy="49" r="3" fill="#ab3d12"/>
+<circle cx="177" cy="99" r="3" fill="#00645e"/>
+<text x="210" y="166" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">5</text>
+<path d="M212 149 L247 49" fill="none" stroke="#ab3d12" stroke-width="1.8"/>
+<path d="M212 99 L247 99" fill="none" stroke="#00645e" stroke-width="2"/>
+<circle cx="212" cy="149" r="3" fill="#ab3d12"/>
+<circle cx="212" cy="99" r="3" fill="#00645e"/>
+<text x="245" y="166" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">6</text>
+<circle cx="247" cy="49" r="3" fill="#ab3d12"/>
+<circle cx="247" cy="99" r="3" fill="#00645e"/>
+<text x="19" y="53" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">1</text>
+<text x="14" y="103" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">0,5</text>
+<text x="19" y="152" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">0</text>
+<text x="52" y="39" font-family="Helvetica, Arial, sans-serif" font-size="10.6" fill="#10283f" font-weight="bold">Probabilité du premier état</text>
+<text x="280" y="62" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#ab3d12" font-weight="bold">Départ certain</text>
+<text x="280" y="81" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">La probabilité alterne entre 1 et 0.</text>
+<text x="280" y="110" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#00645e" font-weight="bold">Départ à parts égales</text>
+<text x="280" y="129" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">Elle reste à 0,5 à chaque étape.</text>
+<text x="280" y="165" font-family="Helvetica, Arial, sans-serif" font-size="10.6" fill="#10283f">Le temps avance de gauche à droite.</text>
 </svg>

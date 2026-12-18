@@ -1,30 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="titre description">
 <title id="titre">Une entrée et deux branches</title>
 <desc id="description">Le débit est conservé à la bifurcation. Les branches B et C ont une destination commune. Les potentiels vont de zéro à un.</desc>
-<rect x="0" y="0" width="1000" height="360" fill="#f7fafb"/>
-<text x="22" y="36" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">Débits estimés en Mbit/s</text>
-<text x="657" y="36" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="bold" fill="#486275">Variances en (Mbit/s)²</text>
-<path d="M 116 188 L 380 188" stroke="#006e71" stroke-width="4" fill="none"/>
-<path d="M 365.5239733884806 194.815031441056 L 380 188 L 365.5239733884806 181.184968558944 Z" stroke="#006e71" stroke-width="2" fill="#006e71"/>
-<path d="M 456 175 L 568 90 H 767" stroke="#b64823" stroke-width="5" fill="none"/>
-<path d="M 766 90 L 898 170" stroke="#b64823" stroke-width="4" fill="none"/>
-<path d="M 882.087890941181 168.3252506754001 L 898 170 L 889.1523759234398 156.66885045467302 Z" stroke="#b64823" stroke-width="2" fill="#b64823"/>
-<path d="M 456 201 L 568 286 H 767" stroke="#b64823" stroke-width="5" fill="none"/>
-<path d="M 766 286 L 898 206" stroke="#b64823" stroke-width="4" fill="none"/>
-<path d="M 889.1523759234398 219.33114954532698 L 898 206 L 882.087890941181 207.6747493245999 Z" stroke="#b64823" stroke-width="2" fill="#b64823"/>
-<circle cx="82" cy="188" r="33" fill="#123149"/>
+<rect x="0" y="0" width="1000" height="360" fill="#ffffff"/>
+<text x="22" y="36" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#10283f">Débits estimés en Mbit/s</text>
+<text x="657" y="36" font-family="Helvetica, Arial, sans-serif" font-size="21.5" font-weight="bold" fill="#2b465e">Variances en (Mbit/s)²</text>
+<path d="M 116 188 L 380 188" stroke="#00645e" stroke-width="4" fill="none"/>
+<path d="M 365.5239733884806 194.815031441056 L 380 188 L 365.5239733884806 181.184968558944 Z" stroke="#00645e" stroke-width="2" fill="#00645e"/>
+<path d="M 456 175 L 568 90 H 767" stroke="#ab3d12" stroke-width="5" fill="none"/>
+<path d="M 766 90 L 898 170" stroke="#ab3d12" stroke-width="4" fill="none"/>
+<path d="M 882.087890941181 168.3252506754001 L 898 170 L 889.1523759234398 156.66885045467302 Z" stroke="#ab3d12" stroke-width="2" fill="#ab3d12"/>
+<path d="M 456 201 L 568 286 H 767" stroke="#ab3d12" stroke-width="5" fill="none"/>
+<path d="M 766 286 L 898 206" stroke="#ab3d12" stroke-width="4" fill="none"/>
+<path d="M 889.1523759234398 219.33114954532698 L 898 206 L 882.087890941181 207.6747493245999 Z" stroke="#ab3d12" stroke-width="2" fill="#ab3d12"/>
+<circle cx="82" cy="188" r="33" fill="#10283f"/>
 <text x="73" y="197" font-family="Helvetica, Arial, sans-serif" font-size="29" font-weight="bold" fill="#ffffff">0</text>
-<circle cx="421" cy="188" r="33" fill="#123149"/>
+<circle cx="421" cy="188" r="33" fill="#10283f"/>
 <text x="412" y="197" font-family="Helvetica, Arial, sans-serif" font-size="29" font-weight="bold" fill="#ffffff">w</text>
-<circle cx="936" cy="188" r="33" fill="#123149"/>
+<circle cx="936" cy="188" r="33" fill="#10283f"/>
 <text x="927" y="197" font-family="Helvetica, Arial, sans-serif" font-size="29" font-weight="bold" fill="#ffffff">1</text>
-<text x="158" y="161" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#006e71">A     100</text>
-<text x="158" y="226" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#486275">Variance 4</text>
-<text x="596" y="77" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#b64823">B     63</text>
-<text x="588" y="128" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#486275">Variance 4</text>
-<text x="596" y="267" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#b64823">C     45</text>
-<text x="588" y="324" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#486275">Variance 8</text>
-<text x="25" y="257" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#123149">Départ</text>
-<text x="346" y="257" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#123149">Bifurcation</text>
-<text x="845" y="278" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#123149">Arrivée</text>
+<text x="158" y="161" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#00645e">A     100</text>
+<text x="158" y="226" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="bold" fill="#2b465e">Variance 4</text>
+<text x="596" y="77" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#ab3d12">B     63</text>
+<text x="588" y="128" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="bold" fill="#2b465e">Variance 4</text>
+<text x="596" y="267" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#ab3d12">C     45</text>
+<text x="588" y="324" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="bold" fill="#2b465e">Variance 8</text>
+<text x="25" y="257" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="bold" fill="#10283f">Départ</text>
+<text x="346" y="257" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="bold" fill="#10283f">Bifurcation</text>
+<text x="845" y="278" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="bold" fill="#10283f">Arrivée</text>
 </svg>

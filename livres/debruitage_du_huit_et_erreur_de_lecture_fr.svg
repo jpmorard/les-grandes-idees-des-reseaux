@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="278" viewBox="0 0 920 278" role="img" aria-labelledby="titre info">
+<svg xml:lang="fr" xmlns="http://www.w3.org/2000/svg" width="920" height="278" viewBox="0 0 920 278" role="img" aria-labelledby="titre info">
   <title id="titre">Débruiter les sept segments du chiffre huit</title>
   <desc id="info">Un 8 de référence, un 8 dont la barre centrale est atténuée et un 8 dont les sept barres sont uniformément atténuées.</desc>
-  <rect x="1" y="1" width="918" height="276" rx="10" fill="#f3f8f8"/>
-  <text x="93" y="34" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="25">Référence</text>
+  <rect x="1" y="1" width="918" height="276" rx="10" fill="#ffffff"/>
+  <text x="93" y="34" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="25">Référence</text>
   <rect x="126" y="53" width="72" height="12" fill="#071d25" rx="3"/>
   <rect x="113" y="66" width="12" height="56" fill="#071d25" rx="3"/>
   <rect x="199" y="66" width="12" height="56" fill="#071d25" rx="3"/>
@@ -10,8 +10,8 @@
   <rect x="113" y="136" width="12" height="56" fill="#071d25" rx="3"/>
   <rect x="199" y="136" width="12" height="56" fill="#071d25" rx="3"/>
   <rect x="126" y="193" width="72" height="12" fill="#071d25" rx="3"/>
-  <text x="109" y="249" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">Tout à 1</text>
-  <text x="448" y="34" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="25">A</text>
+  <text x="109" y="249" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Tout à 1</text>
+  <text x="448" y="34" fill="#00645e" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="25">A</text>
   <rect x="424" y="53" width="72" height="12" fill="#071d25" rx="3"/>
   <rect x="411" y="66" width="12" height="56" fill="#071d25" rx="3"/>
   <rect x="497" y="66" width="12" height="56" fill="#071d25" rx="3"/>
@@ -19,9 +19,9 @@
   <rect x="411" y="136" width="12" height="56" fill="#071d25" rx="3"/>
   <rect x="497" y="136" width="12" height="56" fill="#071d25" rx="3"/>
   <rect x="424" y="193" width="72" height="12" fill="#071d25" rx="3"/>
-  <text x="364" y="249" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="23">Milieu à 0,49</text>
-  <path d="M503 129 h63" stroke="#a4471e" fill="none" stroke-width="3"/>
-  <text x="746" y="34" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="25">B</text>
+  <text x="364" y="249" fill="#ab3d12" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Milieu à 0,49</text>
+  <path d="M503 129 h63" stroke="#ab3d12" fill="none" stroke-width="3"/>
+  <text x="746" y="34" fill="#00645e" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="25">B</text>
   <rect x="722" y="53" width="72" height="12" fill="#426567" rx="3"/>
   <rect x="709" y="66" width="12" height="56" fill="#426567" rx="3"/>
   <rect x="795" y="66" width="12" height="56" fill="#426567" rx="3"/>
@@ -29,5 +29,5 @@
   <rect x="709" y="136" width="12" height="56" fill="#426567" rx="3"/>
   <rect x="795" y="136" width="12" height="56" fill="#426567" rx="3"/>
   <rect x="722" y="193" width="72" height="12" fill="#426567" rx="3"/>
-  <text x="683" y="249" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">Tout à 0,75</text>
+  <text x="683" y="249" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Tout à 0,75</text>
 </svg>

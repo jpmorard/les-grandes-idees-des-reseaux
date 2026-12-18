@@ -856,8 +856,8 @@ def companion(d):
     return d.tobytes(garbage=3, deflate=True, no_new_id=True, use_objstms=1)
 
 
-def validate(d, is_guide, outputs):
-    assert len(d) == (len(arch.ORDER) if is_guide else 224)
+def validate(d, is_guide, outputs, *, is_network=False):
+    assert len(d) == (len(arch.ORDER) if is_guide else 479 if is_network else 224)
     count = 0
     for p in d:
         for q in p.get_links():
@@ -972,7 +972,7 @@ def validate(d, is_guide, outputs):
             assert d[arch.PAGE[number] - 1].get_xobjects(), name
         for _, _, name in LABS:
             assert d.embfile_get(name) == (BOOKS / name).read_bytes()
-    else:
+    elif not is_network:
         assert count == 9
         for n, target in [(63, 181), (65, 185)]:
             assert any(
@@ -981,8 +981,43 @@ def validate(d, is_guide, outputs):
             )
 
 
+def actualiser_complements(doc, book):
+    """Réinsérer les quatre planches des PDF de référence à leur échelle initiale."""
+    for key in ("supplement", "figure_supplement"):
+        entry = book.get(key, {})
+        if "figure" not in entry:
+            continue
+        figure = entry["figure"]
+        raw = (BOOKS / figure["path"]).read_bytes()
+        page = doc[entry.get("pdf_page", entry["page"]) - 1]
+        # Le formulaire de la figure est le seul de cette largeur.
+        objects = page.get_xobjects()
+        (wrapper,) = [
+            x
+            for x, _, parent, box in objects
+            if not parent and pdf.Rect(box).width > 450
+        ]
+        ((target, bounds),) = [
+            (x, pdf.Rect(box)) for x, _, parent, box in objects if parent == wrapper
+        ]
+        data = subprocess.check_output(["rsvg-convert", "--format=pdf"], input=raw)
+        with pdf.open(stream=data, filetype="pdf") as svg:
+            assert len(svg) == 1 and not svg[0].get_images()
+            assert abs(svg[0].rect.width - bounds.width) < 0.02
+            assert abs(svg[0].rect.height - bounds.height) < 0.02
+            # Importer les polices et les tracés avec leurs ressources. Le cadre,
+            # la transformation et les liens de la page originale restent intacts.
+            tmp = doc.new_page(width=bounds.width, height=bounds.height)
+            form = tmp.show_pdf_page(tmp.rect, svg, 0)
+            doc.xref_copy(form, target)
+            doc.delete_page(-1)
+        figure["sha256"] = sha(raw)
+
+
 def build():
     meta = json.loads(base(MANIFEST))
+    cover = (ROOT / meta["work_cover"]["repository_path"]).read_bytes()
+    meta["work_cover"].update(sha256=sha(cover), bytes=len(cover))
     outputs = {}
     for book in meta["books"]:
         name = book["pdf"]
@@ -992,13 +1027,21 @@ def build():
             for supplement in supplements:
                 source = supplement["source"]
                 source["sha256"] = sha((BOOKS / source["path"]).read_bytes())
-        if not name.startswith(("Lire_", "IA_pour")):
+        if not name.startswith(("Lire_", "IA_pour", "Reseaux_")):
             continue
         path = BOOKS / name
         raw = base(path)
         assert sha(raw) == book["sha256"]
         is_guide = name.startswith("Lire_")
         with pdf.open(stream=raw, filetype="pdf") as src:
+            actualiser_complements(src, book)
+            if name.startswith("Reseaux_"):
+                data = src.tobytes(
+                    garbage=3, deflate=True, no_new_id=True, use_objstms=1
+                )
+                book.update(sha256=sha(data), bytes=len(data))
+                outputs[path] = data
+                continue
             data = guide(src) if is_guide else companion(src)
         outputs[path] = data
         book["navigation"] = dict(
@@ -1149,7 +1192,9 @@ def build():
                 )
                 book["embedded_files"] = doc.embfile_count()
                 for key, entry in book.items():
-                    if not key.endswith(("_supplement", "_chapter", "_chapters")):
+                    if key != "supplement" and not key.endswith(
+                        ("_supplement", "_chapter", "_chapters")
+                    ):
                         continue
                     for field in ("page", "pdf_page", "anchor_page", "anchor_pdf_page"):
                         if field in entry:
@@ -1173,12 +1218,17 @@ def build():
                 preview.update(
                     bytes=len(png), sha256=sha(png), width=pix.width, height=pix.height
                 )
-    # Contrôler les renvois sur la paire en mémoire, même si les PDF sur disque
+    # Contrôler les renvois sur les trois volumes en mémoire, même si les PDF sur disque
     # correspondent encore à l’édition précédente.
     for path, data in outputs.items():
         if path.suffix == ".pdf":
             with pdf.open(stream=data, filetype="pdf") as doc:
-                validate(doc, path.name == parcours.PDF, outputs)
+                validate(
+                    doc,
+                    path.name == parcours.PDF,
+                    outputs,
+                    is_network=path.name.startswith("Reseaux_"),
+                )
     outputs[MANIFEST] = (json.dumps(meta, ensure_ascii=False, indent=2) + "\n").encode()
     liens.verify(ROOT, outputs=outputs)
     return outputs

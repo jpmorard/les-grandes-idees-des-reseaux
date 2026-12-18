@@ -1,45 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="titre description">
 <title id="titre">Un paquet ou une communication entière</title>
 <desc id="description">Dans le premier lotissement, A et C sont présents des deux côtés. Le deuxième préserve les flux entiers.</desc>
-<rect x="0" y="0" width="1000" height="360" fill="#f7fafb"/>
-<text x="24" y="38" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#123149">Chaque case représente un paquet</text>
-<text x="341" y="91" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#006e71">Apprentissage</text>
-<text x="708" y="91" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#b64823">Test</text>
+<rect x="0" y="0" width="1000" height="360" fill="#ffffff"/>
+<text x="24" y="38" font-family="Helvetica, Arial, sans-serif" font-size="25" font-weight="bold" fill="#10283f">Chaque case représente un paquet</text>
+<text x="341" y="91" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#00645e">Apprentissage</text>
+<text x="708" y="91" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#ab3d12">Test</text>
 <path d="M 645 55 V 284" stroke="#c0cfd6" stroke-width="3" fill="none"/>
-<text x="24" y="150" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#123149">Par paquet</text>
-<rect x="327" y="112" width="60" height="55" fill="#006e71"/>
+<text x="24" y="150" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#10283f">Par paquet</text>
+<rect rx="4" x="327" y="112" width="60" height="55" fill="#00645e"/>
 <text x="346" y="150" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffffff">A</text>
-<rect x="397" y="112" width="60" height="55" fill="#006e71"/>
+<rect rx="4" x="397" y="112" width="60" height="55" fill="#00645e"/>
 <text x="416" y="150" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffffff">A</text>
-<rect x="467" y="112" width="60" height="55" fill="#123149"/>
+<rect rx="4" x="467" y="112" width="60" height="55" fill="#10283f"/>
 <text x="486" y="150" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffffff">B</text>
-<rect x="537" y="112" width="60" height="55" fill="#b64823"/>
+<rect rx="4" x="537" y="112" width="60" height="55" fill="#ab3d12"/>
 <text x="556" y="150" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffffff">C</text>
-<rect x="675" y="112" width="60" height="55" fill="#006e71"/>
+<rect rx="4" x="675" y="112" width="60" height="55" fill="#00645e"/>
 <text x="694" y="150" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffffff">A</text>
-<rect x="745" y="112" width="60" height="55" fill="#b64823"/>
+<rect rx="4" x="745" y="112" width="60" height="55" fill="#ab3d12"/>
 <text x="764" y="150" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffffff">C</text>
-<rect x="815" y="112" width="60" height="55" fill="#b64823"/>
+<rect rx="4" x="815" y="112" width="60" height="55" fill="#ab3d12"/>
 <text x="834" y="150" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffffff">C</text>
-<rect x="885" y="112" width="60" height="55" fill="#006e71"/>
+<rect rx="4" x="885" y="112" width="60" height="55" fill="#00645e"/>
 <text x="904" y="150" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffffff">A</text>
-<text x="24" y="243" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#123149">Par flux</text>
-<rect x="327" y="205" width="60" height="55" fill="#006e71"/>
+<text x="24" y="243" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#10283f">Par flux</text>
+<rect rx="4" x="327" y="205" width="60" height="55" fill="#00645e"/>
 <text x="346" y="243" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffffff">A</text>
-<rect x="397" y="205" width="60" height="55" fill="#006e71"/>
+<rect rx="4" x="397" y="205" width="60" height="55" fill="#00645e"/>
 <text x="416" y="243" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffffff">A</text>
-<rect x="467" y="205" width="60" height="55" fill="#006e71"/>
+<rect rx="4" x="467" y="205" width="60" height="55" fill="#00645e"/>
 <text x="486" y="243" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffffff">A</text>
-<rect x="537" y="205" width="60" height="55" fill="#006e71"/>
+<rect rx="4" x="537" y="205" width="60" height="55" fill="#00645e"/>
 <text x="556" y="243" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffffff">A</text>
-<rect x="675" y="205" width="60" height="55" fill="#123149"/>
+<rect rx="4" x="675" y="205" width="60" height="55" fill="#10283f"/>
 <text x="694" y="243" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffffff">B</text>
-<rect x="745" y="205" width="60" height="55" fill="#b64823"/>
+<rect rx="4" x="745" y="205" width="60" height="55" fill="#ab3d12"/>
 <text x="764" y="243" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffffff">C</text>
-<rect x="815" y="205" width="60" height="55" fill="#b64823"/>
+<rect rx="4" x="815" y="205" width="60" height="55" fill="#ab3d12"/>
 <text x="834" y="243" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffffff">C</text>
-<rect x="885" y="205" width="60" height="55" fill="#b64823"/>
+<rect rx="4" x="885" y="205" width="60" height="55" fill="#ab3d12"/>
 <text x="904" y="243" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffffff">C</text>
-<text x="24" y="327" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">Identifiants communs aux deux lots</text>
-<text x="482" y="327" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#486275">A et C en haut, aucun en bas.</text>
+<text x="24" y="327" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#10283f">Identifiants communs aux deux lots</text>
+<text x="482" y="327" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#2b465e">A et C en haut, aucun en bas.</text>
 </svg>

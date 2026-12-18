@@ -92,9 +92,15 @@ function globe(){
  }
  const pts=[[-1.16,-.48],[-.54,-.74],[.24,-.47],[.96,-.74],[1.24,.15],[.36,.28],[-.57,.05],[-1.1,.44],[.02,.74],[.76,.58]].map(v=>sph(...v));
  for(const [i,j] of [[0,1],[0,6],[1,2],[1,6],[2,5],[2,3],[2,6],[2,4],[3,4],[4,5],[4,9],[5,6],[5,8],[5,9],[6,7],[6,8],[7,8],[8,9]]){
-  g+=chemin(1,t=>pts[i].map((x,k)=>x+(pts[j][k]-x)*t),encre,1.1,.64)
+  g+=chemin(1,t=>pts[i].map((x,k)=>x+(pts[j][k]-x)*t),encre,1,.48)
  }
- pts.forEach(([x,y],i)=>{g+=repere(x,y,[2,6,9].includes(i)?6.2:4.7,i%3?encre:orange)});
+ // Un trajet d’ouest en est parmi les liaisons possibles.
+ const trajet=[0,6,5,4];
+ const relais=trajet.map(i=>pts[i]);
+ for(const [couleur,epaisseur] of [["var(--papier)",5],[mer,2.7]]){
+  g+=chemin(relais.length-1,t=>relais[Math.round(t*(relais.length-1))],couleur,epaisseur,1,'stroke-linejoin="round"')
+ }
+ pts.forEach(([x,y],i)=>{g+=repere(x,y,[2,6,9].includes(i)?6.2:4.7,trajet.includes(i)?mer:i%3?encre:orange)});
  $("monde").innerHTML=g
 }
 function jaquette(id,i){
@@ -111,6 +117,19 @@ function jaquette(id,i){
  }
  if(i===4)art=suite(21,k=>chemin(80,t=>[101+81*Math.cos(t*tau),190+56*Math.sin(2*t*tau+k*.078)],accent,.9,.7));
  if(i===5)art=suite(23,k=>chemin(52,t=>[219*t-10,186+(k-11)*4.3+30*Math.cos(6*t+k*.108)],accent,.84,.83))+suite(15,k=>chemin(25,t=>[k*15.3-7,186+(t*22-11)*4.3+30*Math.cos(6*(k*15.3+3)/219+t*22*.108)],accent,.75,.6));
+ // Mettre en évidence un signal ou un chemin propre à chaque discipline.
+ const courbes=[
+  t=>[t*226-10,203+Math.sin(5.4*t+9*.076)*34],
+  t=>[100+73*Math.cos(t*tau),191+27*Math.sin(t*tau)],
+  t=>[108+(t-.5)*208,160+130*Math.abs(t-.5)],
+  t=>[[20,191],[74,163],[128,205],[182,177]][Math.round(t*3)],
+  t=>[101+81*Math.cos(t*tau),190+56*Math.sin(2*t*tau+.78)],
+  t=>[219*t-10,186+30*Math.cos(6*t+11*.108)]
+ ];
+ const trajet=courbes[i];
+ const jalons=i===3?[0,1/3,2/3,1]:i===2?[.16,.5,.84]:[.16,.45,.72];
+ art+='<g stroke-linejoin="round">'+chemin(i===3?3:80,trajet,c,3.8,.9)+chemin(i===3?3:80,trajet,"#fff",1.65)+'</g>';
+ for(const t of jalons)art+=point(...trajet(t),5,c)+point(...trajet(t),3.2,"#fff");
  return '<svg viewBox="0 0 200 286" aria-hidden="true"><rect width="200" height="286" fill="'+c+'"/>'+
  texte(23,9.3,pad(i+1)+"   /   "+genre.toUpperCase(),"Arial,sans-serif",accent)+
  titre.map((t,j)=>texte(55+j*24,t.length>=15?20:22,t)).join("")+
@@ -288,9 +307,7 @@ $("marquer").onclick=()=>{
 };
 function experience(source,f){
  const section=element("section");section.className="experience";section.id="essai-"+source;
- const titre=element("h2",f.titre),image=element("img");
- image.src=f.chemin;image.alt=f.desc;image.loading="lazy";
- const agrandir=lien(f.chemin);agrandir.title="Agrandir le dessin";agrandir.append(image);
+ const titre=element("h2",f.titre);
  const [lib,min,max,pas,initial]=[
   ["Rang conservé",1,2,1,1],["Pas du gradient",0,1.1,.05,.75],
   ["Délai observé (ms)",5,9,.1,7],["Part des requêtes en pointe (%)",0,100,1,40]
@@ -299,7 +316,9 @@ function experience(source,f){
  Object.assign(curseur,{type:"range",id:"reglage-"+source,min,max,step:pas,value:initial});
  label.htmlFor=curseur.id;sortie.setAttribute("for",curseur.id);
  trace.setAttribute("aria-hidden","true");
- section.append(titre,agrandir,element("p",f.note),label,curseur,trace,sortie);
+ section.append(titre);
+ if(page!==f.planche)section.append(illustration(f.chemin,f.desc,null,f.titre));
+ section.append(element("p",f.note),label,curseur,trace,sortie);
  function calcul(){
   const v=Number(curseur.value);
   label.textContent=lib+" · "+fr(v);
@@ -308,6 +327,7 @@ function experience(source,f){
   const mot=(x,y,t,c="#143449")=>'<text x="'+x+'" y="'+y+'" text-anchor="middle" fill="'+c+'" font-size="16" font-weight="600">'+t+'</text>';
   const mer="#00685f",brun="#a4471e";
   if(f.id===0){
+   dessin+=mot(56,44,"Rang "+v)+mot(303,44,v===1?"90 %":"100 %");
    const cases=v===1?[1.5,1.5,1.5,1.5]:[2,1,1,2];
    cases.forEach((c,i)=>{
     const x=121+(i%2)*61,y=4+Math.floor(i/2)*45;
@@ -316,18 +336,25 @@ function experience(source,f){
    resultat=v===1?"90 % de la somme des carrés. Les quatre pixels se confondent.":"100 % de la somme des carrés. Le contraste de la diagonale réapparaît."
   }else if(f.id===1){
    const ecarts=Array.from({length:5},(_,k)=>-20*(1-2*v)**k);
-   const points=ecarts.map((d,i)=>[29+75*i,47-d]);
-   dessin+='<path d="M12 47H348" stroke="#799097"/><polyline fill="none" stroke="'+mer+'" stroke-width="3" points="'+points.map(x=>x.join(",")).join(" ")+'"/>';
-   for(const [x,y] of points)dessin+='<circle cx="'+x+'" cy="'+y+'" r="4" fill="'+brun+'"/>';
+   const points=ecarts.map((d,i)=>[44+74*i,50-d*.75]);
+   for(const [y,t] of [[20,"+40"],[50,"0"],[80,"−40"]]){
+    dessin+='<path d="M37 '+y+'H350" stroke="'+(y===50?"#587480":"#d6e0e5")+'" />'+mot(17,y+5,t)
+   }
+   dessin+='<path d="M44 10V88" stroke="#799097"/><polyline fill="none" stroke="'+mer+'" stroke-width="3" points="'+points.map(x=>x.join(",")).join(" ")+'"/>';
+   for(const [x,y] of points)dessin+='<circle cx="'+x+'" cy="'+y+'" r="5" stroke="white" stroke-width="1.5" fill="'+brun+'"/>';
    resultat="Écarts à 20 ms après chaque étape, en ms. "+ecarts.map(fr).join(" → ")+". Facteur multiplicatif "+fr(1-2*v)+"."
   }else{
    const a=f.id===2?1/(1+Math.exp(2*(v-7))):v/100;
    dessin+=rect(10,31,340,35,"#dbe6e8")+rect(10,31,340*a,35,f.id===2?mer:brun);
    if(f.id===2){
-    dessin+=mot(180,22,"Probabilité du groupe A");
+    dessin+=mot(180,22,"Probabilité de chaque groupe");
+    dessin+=mot(64,88,"A · "+fr(100*a)+" %",mer)+mot(293,88,"B · "+fr(100*(1-a))+" %");
+    dessin+='<path d="M180 28V70" stroke="#39566a" stroke-dasharray="3 3"/>';
     resultat="Groupe A · "+fr(100*a)+" %. Groupe B · "+fr(100*(1-a))+" %. Les k-moyennes choisissent "+(v<=7?"A":"B")+(v===7?" par convention.":".")
    }else{
     dessin+=mot(180,22,"Erreur absolue moyenne")+mot(29,88,"0 ms")+mot(326,88,"18 ms");
+    dessin+=mot(180,88,fr(18*a)+" ms",brun);
+    dessin+='<path d="M'+(10+340*a)+' 28v42" stroke="#143449" stroke-width="2"/>';
     resultat="Avec "+fr(v)+" % de requêtes en pointe, la droite de nuit donne une erreur moyenne de "+fr(18*a)+" ms."
    }
   }
@@ -339,10 +366,55 @@ function experience(source,f){
  return section
 }
 
-function illustration(source,label,box){
+function commande(texte,nom,action){
+ const b=element("button",texte);
+ b.type="button";b.title=nom;b.setAttribute("aria-label",nom);b.onclick=action;
+ return b
+}
+function agrandir(vue,titre,description){
+ const dialog=$("loupeImage"),zone=dialog.querySelector("div");
+ const fermer=dialog.querySelector('button[aria-label="Fermer"]');
+ const barre=element("header"),legende=element("footer"),taille=element("output");
+ const niveaux=[1,1.5,2,3,4],ajuster=commande("Ajuster","Adapter au cadre",()=>changer(0));
+ let index=0;
+ const moins=commande("−","Réduire le dessin",()=>changer(index-1));
+ const plus=commande("+","Agrandir le dessin",()=>changer(index+1));
+ taille.setAttribute("aria-label","Niveau de zoom");
+ function changer(n){
+  const largeur=vue.offsetWidth,hauteur=vue.offsetHeight;
+  const x=largeur?(zone.scrollLeft+zone.clientWidth/2-vue.offsetLeft)/largeur:.5;
+  const y=hauteur?(zone.scrollTop+zone.clientHeight/2-vue.offsetTop)/hauteur:.5;
+  index=Math.max(0,Math.min(n,niveaux.length-1));
+  const pct=100*niveaux[index];
+  vue.style.width=pct+"%";
+  taille.textContent=pct+" %";
+  moins.disabled=index===0;plus.disabled=index===niveaux.length-1;
+  zone.scrollTo(vue.offsetLeft+vue.offsetWidth*x-zone.clientWidth/2,
+                vue.offsetTop+vue.offsetHeight*y-zone.clientHeight/2)
+ }
+ zone.tabIndex=0;
+ zone.setAttribute("aria-label","Dessin agrandi. Utilisez les flèches pour vous déplacer.");
+ zone.ondblclick=()=>changer(index?0:2);
+ zone.replaceChildren(vue);
+ barre.append(moins,taille,plus,ajuster,fermer);
+ legende.append(element("strong",titre));
+ if(description&&titre!==description)legende.append(document.createTextNode(description));
+ dialog.replaceChildren(barre,zone,legende);
+ dialog.onkeydown=e=>{
+  if(e.ctrlKey||e.altKey||e.metaKey)return;
+  const n={"+":index+1,"=":index+1,"-":index-1,"0":0}[e.key];
+  if(typeof n==="number"){e.preventDefault();changer(n)}
+ };
+ dialog.onclose=()=>{zone.replaceChildren();zone.ondblclick=null;dialog.onkeydown=null};
+ dialog.showModal();
+ changer(0);zone.scrollTo(0,0);
+ zone.focus({preventScroll:true})
+}
+function illustration(source,label,box,titre){
+ const schema=source.endsWith(".svg");
  function image(){
   const cadre=element("span",undefined,"visuel"),img=element("img");
-  img.alt=label;img.src=source;
+  img.alt=label;
   if(box){
    const [x,y,x2,y2]=box,w=x2-x,h=y2-y;
    cadre.classList.add("coupe");
@@ -352,20 +424,102 @@ function illustration(source,label,box){
    Object.assign(img.style,{left:(-100*x/w)+"%",top:(-100*y/h)+"%",width:(595.3*100/w)+"%",height:(841.89*100/h)+"%"})
   }
   img.onerror=()=>{$("absent").hidden=false};
-  cadre.append(img);return cadre
+  img.src=source;cadre.append(img);return cadre
  }
  const fig=element("figure"),bouton=element("button",undefined,"ouvrirImage");
- bouton.title="Agrandir l’illustration";bouton.setAttribute("aria-label",bouton.title+" · "+label);
- bouton.style.cssText="display:block;width:100%;margin:auto;cursor:zoom-in";
+ bouton.title="Agrandir l’illustration";
+ bouton.setAttribute("aria-haspopup","dialog");
+ bouton.setAttribute("aria-label",bouton.title+" · "+(titre||label));
  bouton.append(image());fig.append(bouton);
- bouton.onclick=()=>{
-  const vue=image(),dialog=$("loupeImage");
-  vue.style.width=box?Math.max(360,2.4*(box[2]-box[0]))+"px":"max(760px,77vw)";
-  dialog.querySelector("div").replaceChildren(vue);dialog.showModal();
-  dialog.querySelector("div").scrollTo(0,0)
- };
- if(!box)fig.append(element("figcaption",label));
+ bouton.onclick=()=>agrandir(image(),titre||pages[page-1].t,box?"":label);
+ if(schema){
+  fig.className="planche";
+  const entete=element("span",undefined,"enTeteFigure");
+  const loupe=element("span","Agrandir");
+  loupe.insertAdjacentHTML("afterbegin",'<svg aria-hidden="true"><use href="#loupe"/></svg>');
+  entete.append(element("span","FIGURE  ·  P. "+page),loupe);
+  bouton.prepend(entete);
+  const caption=element("figcaption",label);
+  fig.append(caption)
+ }else if(!box)fig.append(element("figcaption",label));
  return fig
+}
+// Les étapes sont les images exactes des GIF, avec leurs durées d’origine.
+const films=[
+ [176,"Séparer les anneaux","Suivez les disques et les losanges. À quelle hauteur placer le plan entre les deux groupes ?"],
+ [239,"Comparer deux départs des k-moyennes","Suivez les triangles. La séparation finale des six points dépend-elle des centres de départ ?"],
+ [40,"Faire tourner l’axe de projection","Repérez l’angle auquel les projections conservent le plus de variance."],
+ [259,"Distinguer précision et biais","Comparez les deux nuages à la verticale de 16 ms. Lequel se rapproche de la cible ?"]
+];
+function repereFilm(id,k,n){
+ const x=k/(n-1);
+ if(id===0){
+  const u=Math.min(k/(n-2),1),z=u*u*(3-2*u);
+  return k===n-1?"Le plan à 5 est à égale distance de 1 et de 9.":"Hauteurs des deux anneaux · "+fr(z)+" et "+fr(9*z)
+ }
+ if(id===1)return k===n-1?"Les deux partages sont stables. Le second a le coût le plus faible.":k<=4?"Observez les centres de départ.":"Les centres se rapprochent des moyennes des groupes.";
+ if(id===2){
+  const angle=Math.round(-45+180*x);
+  return "Axe à "+angle+"° · "+fr(50+40*Math.sin(2*angle*Math.PI/180))+" % de la variance conservée."
+ }
+ const effectif=2**(k+1);
+ return effectif+" mesures par moyenne"+(k===n-1?" · La nuit seule, les moyennes se resserrent autour de 10 ms.":"")
+}
+function animation(id){
+ const [,titre,consigne]=films[id],{images,gif}=catalogue.maths.animations[id];
+ const bloc=element("section",undefined,"film"),photo=element("img");
+ const commandes=element("div",undefined,"pupitre"),curseur=element("input"),position=element("span");
+ const explication=element("p",undefined,"indice"),cadre=element("button",undefined,"arretImage");
+ let etape=0,horloge=null;
+ const jouer=commande("Lire","Lire l’animation",()=>horloge===null?lire():pause());
+ const avant=commande("‹","Image précédente",()=>aller(etape-1));
+ const apres=commande("›","Image suivante",()=>aller(etape+1));
+ Object.assign(curseur,{type:"range",min:0,max:images.length-1,step:1,value:0});
+ curseur.setAttribute("aria-label","Étape de l’animation");
+ position.setAttribute("aria-hidden","true");
+ function pause(){
+  clearTimeout(horloge);horloge=null;
+  jouer.textContent=etape===images.length-1?"Rejouer":"Lire";
+  jouer.setAttribute("aria-label",jouer.title=jouer.textContent+" l’animation")
+ }
+ function montrer(k){
+  etape=k;photo.src=images[k][0];curseur.value=k;
+  position.textContent=(k+1)+" / "+images.length;
+  avant.disabled=!k;apres.disabled=k===images.length-1;
+  explication.textContent=repereFilm(id,k,images.length);
+  photo.alt=titre+" · "+explication.textContent;
+  curseur.setAttribute("aria-valuetext","Image "+(k+1)+" sur "+images.length+". "+explication.textContent);
+  if(!apres.disabled)new Image().src=images[k+1][0]
+ }
+ function aller(k){montrer(k);pause()}
+ function lire(){
+  if(apres.disabled)montrer(0);
+  jouer.textContent="Pause";jouer.setAttribute("aria-label",jouer.title="Mettre l’animation en pause");
+  function suite(){
+   horloge=setTimeout(()=>{
+    if(!bloc.isConnected||!bloc.getClientRects().length||document.hidden){pause();return}
+    if(!photo.complete){suite();return}
+    montrer(etape+1);
+    if(apres.disabled)pause();else suite()
+   },images[etape][1])
+  }
+  suite()
+ }
+ photo.onerror=()=>{pause();$("absent").hidden=false};
+ Object.assign(photo,{width:960,height:562});
+ curseur.oninput=()=>aller(Number(curseur.value));
+ cadre.setAttribute("aria-label","Agrandir l’image actuelle");
+ cadre.append(photo);
+ cadre.onclick=()=>{
+  pause();
+  const vue=element("span",undefined,"visuel");
+  vue.append(photo.cloneNode());agrandir(vue,titre,explication.textContent)
+ };
+ commandes.append(jouer,avant,curseur,apres,position);
+ const ouvrir=lien(gif,"Ouvrir le GIF");
+ bloc.append(element("h2",titre),element("p",consigne),cadre,commandes,explication,ouvrir);
+ montrer(0);
+ return bloc
 }
 function mathml(xml){
  const arbre=new DOMParser().parseFromString(xml,"application/xml").documentElement;
@@ -448,7 +602,7 @@ function lectureWeb(v,p){
     eq.setAttribute("aria-label","Formule mathématique");dest.append(eq);break
    }
    case "visuel":dest.append(illustration(p.image,alt||"Formule originale, page "+p.n,[a,b,c,d]));break;
-   case "svg":dest.append(illustration(a,b));break;
+   case "svg":dest.append(illustration(a,b,null,c));break;
    case "ref":{
     const ref=element("section",undefined,"reference");
     ref.append(lien(b,a+" ↗"),element("p",c),lien(adresse(volume,d),"Revenir au calcul · p. "+d));dest.append(ref);break
@@ -461,6 +615,14 @@ function lectureWeb(v,p){
     dest.append(ligne);break
    }
    case "lien":dest.append(chapitre(a,b));break
+  }
+ }
+ if(volume==="maths"){
+  const id=films.findIndex(([n])=>n===p.n);
+  if(id>=0)dest.append(animation(id));
+  if(p.n===265){
+   dest.append(element("h2","Quatre expériences à parcourir image par image"));
+   for(const [n,t] of films)dest.append(chapitre(n,t))
   }
  }
 }
@@ -568,6 +730,7 @@ $("grossir").onclick=()=>{dimension(taille+1);memoriser("lgir-taille",taille)};
 $("zoom").onchange=()=>{$("feuille").style.width=parseInt($("zoom").value,10)+"%"};
 function direction(n){if(valide(n))location.hash=adresse(volume,n)}
 function afficher(){
+ if($("loupeImage").open)$("loupeImage").close();
  const hash=location.hash.slice(1);
  if(["","collection","parcours","volumes","principal"].includes(hash)){
   $("lecteur").hidden=true;$("accueil").hidden=false;

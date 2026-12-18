@@ -1,32 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="308" viewBox="0 0 920 308" role="img" aria-labelledby="titre info">
+<svg xml:lang="fr" xmlns="http://www.w3.org/2000/svg" width="920" height="308" viewBox="0 0 920 308" role="img" aria-labelledby="titre info">
   <title id="titre">Deux chemins vers une consigne fidèle</title>
   <desc id="info">Au premier relais, on attend 9 600 consignes fidèles et 400 déformées. Une consigne fidèle le reste dans 94 % des cas. Une consigne déformée est corrigée dans 35 % des cas.</desc>
-  <rect x="1" y="1" width="918" height="306" rx="10" fill="#f3f8f8"/>
-  <text x="48" y="35" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">Premier relais</text>
-  <text x="371" y="35" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">Transition</text>
-  <text x="648" y="35" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">Deuxième relais</text>
+  <rect x="1" y="1" width="918" height="306" rx="10" fill="#ffffff"/>
+  <text x="48" y="35" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Premier relais</text>
+  <text x="371" y="35" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Transition</text>
+  <text x="648" y="35" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Deuxième relais</text>
   <rect x="27" y="76" width="235" height="60" rx="10" fill="#dfeaec"/>
-  <text x="44" y="114" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">9 600 fidèles</text>
-  <path d="M262 106 L334 79 H392 M484 79 H593 m-12 -7 l12 7 -12 7" stroke="#006a64" fill="none" stroke-width="3"/>
-  <text x="404" y="87" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="22">94 %</text>
+  <text x="44" y="114" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">9 600 fidèles</text>
+  <path d="M262 106 L334 79 H392 M484 79 H593 m-12 -7 l12 7 -12 7" stroke="#00645e" fill="none" stroke-width="3"/>
+  <text x="404" y="87" fill="#00645e" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="22.5">94 %</text>
   <rect x="609" y="56" width="275" height="46" rx="10" fill="#d7efe9"/>
-  <text x="632" y="87" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="23">Fidèle</text>
-  <text x="827" y="87" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="25">?</text>
-  <path d="M262 106 L334 133 H392 M484 133 H593 m-12 -7 l12 7 -12 7" stroke="#a4471e" fill="none" stroke-width="3"/>
-  <text x="404" y="141" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="22">6 %</text>
+  <text x="632" y="87" fill="#00645e" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Fidèle</text>
+  <text x="827" y="87" fill="#00645e" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="25">?</text>
+  <path d="M262 106 L334 133 H392 M484 133 H593 m-12 -7 l12 7 -12 7" stroke="#ab3d12" fill="none" stroke-width="3"/>
+  <text x="404" y="141" fill="#ab3d12" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="22.5">6 %</text>
   <rect x="609" y="110" width="275" height="46" rx="10" fill="#fbeade"/>
-  <text x="632" y="141" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="23">Déformée</text>
-  <text x="827" y="141" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="25">?</text>
+  <text x="632" y="141" fill="#ab3d12" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Déformée</text>
+  <text x="827" y="141" fill="#ab3d12" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="25">?</text>
   <rect x="27" y="201" width="235" height="60" rx="10" fill="#dfeaec"/>
-  <text x="44" y="239" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">400 déformées</text>
-  <path d="M262 231 L334 204 H392 M484 204 H593 m-12 -7 l12 7 -12 7" stroke="#006a64" fill="none" stroke-width="3"/>
-  <text x="404" y="212" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="22">35 %</text>
+  <text x="44" y="239" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">400 déformées</text>
+  <path d="M262 231 L334 204 H392 M484 204 H593 m-12 -7 l12 7 -12 7" stroke="#00645e" fill="none" stroke-width="3"/>
+  <text x="404" y="212" fill="#00645e" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="22.5">35 %</text>
   <rect x="609" y="181" width="275" height="46" rx="10" fill="#d7efe9"/>
-  <text x="632" y="212" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="23">Fidèle</text>
-  <text x="827" y="212" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="25">?</text>
-  <path d="M262 231 L334 258 H392 M484 258 H593 m-12 -7 l12 7 -12 7" stroke="#a4471e" fill="none" stroke-width="3"/>
-  <text x="404" y="266" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="22">65 %</text>
+  <text x="632" y="212" fill="#00645e" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Fidèle</text>
+  <text x="827" y="212" fill="#00645e" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="25">?</text>
+  <path d="M262 231 L334 258 H392 M484 258 H593 m-12 -7 l12 7 -12 7" stroke="#ab3d12" fill="none" stroke-width="3"/>
+  <text x="404" y="266" fill="#ab3d12" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="22.5">65 %</text>
   <rect x="609" y="235" width="275" height="46" rx="10" fill="#fbeade"/>
-  <text x="632" y="266" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="23">Déformée</text>
-  <text x="827" y="266" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="25">?</text>
+  <text x="632" y="266" fill="#ab3d12" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Déformée</text>
+  <text x="827" y="266" fill="#ab3d12" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="25">?</text>
 </svg>

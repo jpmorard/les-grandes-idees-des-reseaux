@@ -1,24 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="242" viewBox="0 0 480 121" role="img" aria-labelledby="titre explication" xml:lang="fr">
 <title id="titre">Deux demi-droites pour retrouver la taille du signal</title>
 <desc id="explication">La somme de ReLU(x) et ReLU(-x) vaut la valeur absolue de x.</desc>
-<rect width="480" height="121" fill="#f3f8f9"/>
-<rect width="4" height="121" fill="#00736f"/>
-<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#15334b">Deux demi-droites pour retrouver la taille du signal</text>
+<rect width="480" height="121" fill="#ffffff"/>
+<rect width="480" height="29" fill="#eaf4f5"/>
+<rect y="6" width="4" height="17" rx="1" fill="#00645e"/>
+<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13.6" font-weight="bold" fill="#10283f">Deux demi-droites pour retrouver la taille du signal</text>
 <path d="M32 101 L138 101" fill="none" stroke="#92adb7" stroke-width="1"/>
 <path d="M85 101 L85 48" fill="none" stroke="#92adb7" stroke-width="1"/>
-<path d="M37 101 L85 101" fill="none" stroke="#00736f" stroke-width="2.8"/>
-<path d="M85 101 L133 53" fill="none" stroke="#00736f" stroke-width="2.8"/>
-<text x="54" y="44" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#15334b" font-weight="bold">ReLU(x)</text>
+<path d="M37 101 L85 101" fill="none" stroke="#00645e" stroke-width="2.8"/>
+<path d="M85 101 L133 53" fill="none" stroke="#00645e" stroke-width="2.8"/>
+<text x="54" y="44" font-family="Helvetica, Arial, sans-serif" font-size="10.6" fill="#10283f" font-weight="bold">ReLU(x)</text>
 <path d="M189 101 L295 101" fill="none" stroke="#92adb7" stroke-width="1"/>
 <path d="M242 101 L242 48" fill="none" stroke="#92adb7" stroke-width="1"/>
-<path d="M194 53 L242 101" fill="none" stroke="#b3491b" stroke-width="2.8"/>
-<path d="M242 101 L290 101" fill="none" stroke="#b3491b" stroke-width="2.8"/>
-<text x="211" y="44" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#15334b" font-weight="bold">ReLU(-x)</text>
+<path d="M194 53 L242 101" fill="none" stroke="#ab3d12" stroke-width="2.8"/>
+<path d="M242 101 L290 101" fill="none" stroke="#ab3d12" stroke-width="2.8"/>
+<text x="211" y="44" font-family="Helvetica, Arial, sans-serif" font-size="10.6" fill="#10283f" font-weight="bold">ReLU(-x)</text>
 <path d="M346 101 L452 101" fill="none" stroke="#92adb7" stroke-width="1"/>
 <path d="M399 101 L399 48" fill="none" stroke="#92adb7" stroke-width="1"/>
-<path d="M351 53 L399 101" fill="none" stroke="#00736f" stroke-width="2.8"/>
-<path d="M399 101 L447 53" fill="none" stroke="#00736f" stroke-width="2.8"/>
-<text x="368" y="44" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#15334b" font-weight="bold">Valeur absolue</text>
-<text x="156" y="81" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#15334b" font-weight="bold">+</text>
-<text x="315" y="81" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#15334b" font-weight="bold">=</text>
+<path d="M351 53 L399 101" fill="none" stroke="#00645e" stroke-width="2.8"/>
+<path d="M399 101 L447 53" fill="none" stroke="#00645e" stroke-width="2.8"/>
+<text x="368" y="44" font-family="Helvetica, Arial, sans-serif" font-size="10.6" fill="#10283f" font-weight="bold">Valeur absolue</text>
+<text x="156" y="81" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#10283f" font-weight="bold">+</text>
+<text x="315" y="81" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#10283f" font-weight="bold">=</text>
 </svg>

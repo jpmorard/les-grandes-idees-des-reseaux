@@ -1,28 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="302" viewBox="0 0 480 151" role="img" aria-labelledby="titre explication" xml:lang="fr">
 <title id="titre">Une position dans une couche de huit têtes KV</title>
 <desc id="explication">Deux séries de huit vecteurs occupent ensemble quatre kibioctets.</desc>
-<rect width="480" height="151" fill="#f3f8f9"/>
-<rect width="4" height="151" fill="#00736f"/>
-<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#15334b">Une position dans une couche de huit têtes KV</text>
-<text x="18" y="57" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Clés</text>
-<rect x="89" y="40" width="36" height="24" fill="#15334b"/>
-<rect x="128" y="40" width="36" height="24" fill="#15334b"/>
-<rect x="167" y="40" width="36" height="24" fill="#15334b"/>
-<rect x="206" y="40" width="36" height="24" fill="#15334b"/>
-<rect x="245" y="40" width="36" height="24" fill="#15334b"/>
-<rect x="284" y="40" width="36" height="24" fill="#15334b"/>
-<rect x="323" y="40" width="36" height="24" fill="#15334b"/>
-<rect x="362" y="40" width="36" height="24" fill="#15334b"/>
-<text x="18" y="96" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Valeurs</text>
-<rect x="89" y="79" width="36" height="24" fill="#00736f"/>
-<rect x="128" y="79" width="36" height="24" fill="#00736f"/>
-<rect x="167" y="79" width="36" height="24" fill="#00736f"/>
-<rect x="206" y="79" width="36" height="24" fill="#00736f"/>
-<rect x="245" y="79" width="36" height="24" fill="#00736f"/>
-<rect x="284" y="79" width="36" height="24" fill="#00736f"/>
-<rect x="323" y="79" width="36" height="24" fill="#00736f"/>
-<rect x="362" y="79" width="36" height="24" fill="#00736f"/>
-<text x="412" y="58" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">2 Kio</text>
-<text x="412" y="97" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#00736f" font-weight="bold">2 Kio</text>
-<text x="18" y="132" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">8 têtes × 128 composantes × 2 octets, pour chaque ligne.</text>
+<rect width="480" height="151" fill="#ffffff"/>
+<rect width="480" height="29" fill="#eaf4f5"/>
+<rect y="6" width="4" height="17" rx="1" fill="#00645e"/>
+<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13.6" font-weight="bold" fill="#10283f">Une position dans une couche de huit têtes KV</text>
+<text x="18" y="57" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">Clés</text>
+<rect rx="2" x="89" y="40" width="36" height="24" fill="#10283f"/>
+<rect rx="2" x="128" y="40" width="36" height="24" fill="#10283f"/>
+<rect rx="2" x="167" y="40" width="36" height="24" fill="#10283f"/>
+<rect rx="2" x="206" y="40" width="36" height="24" fill="#10283f"/>
+<rect rx="2" x="245" y="40" width="36" height="24" fill="#10283f"/>
+<rect rx="2" x="284" y="40" width="36" height="24" fill="#10283f"/>
+<rect rx="2" x="323" y="40" width="36" height="24" fill="#10283f"/>
+<rect rx="2" x="362" y="40" width="36" height="24" fill="#10283f"/>
+<text x="18" y="96" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">Valeurs</text>
+<rect rx="2" x="89" y="79" width="36" height="24" fill="#00645e"/>
+<rect rx="2" x="128" y="79" width="36" height="24" fill="#00645e"/>
+<rect rx="2" x="167" y="79" width="36" height="24" fill="#00645e"/>
+<rect rx="2" x="206" y="79" width="36" height="24" fill="#00645e"/>
+<rect rx="2" x="245" y="79" width="36" height="24" fill="#00645e"/>
+<rect rx="2" x="284" y="79" width="36" height="24" fill="#00645e"/>
+<rect rx="2" x="323" y="79" width="36" height="24" fill="#00645e"/>
+<rect rx="2" x="362" y="79" width="36" height="24" fill="#00645e"/>
+<text x="412" y="58" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">2 Kio</text>
+<text x="412" y="97" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#00645e" font-weight="bold">2 Kio</text>
+<text x="18" y="132" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">8 têtes × 128 composantes × 2 octets, pour chaque ligne.</text>
 </svg>

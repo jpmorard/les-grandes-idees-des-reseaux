@@ -3,7 +3,6 @@
 import argparse
 import hashlib
 import html
-from io import BytesIO
 import json
 import os
 from pathlib import Path
@@ -13,7 +12,6 @@ from urllib.parse import unquote
 from xml.etree import ElementTree
 
 import pymupdf as pdf
-from PIL import Image, __version__ as version_pillow
 
 if __package__:
     from . import assembler_lecture_collection_reseaux_fr as collection
@@ -35,7 +33,7 @@ PUBLICATION = LIVRES / "les_grandes_idees_des_reseaux_publication_fr.json"
 GUIDE = "Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf"
 INVENTAIRE = "empreintes_lecture_mathematiques_ia_fr.json"
 GITHUB = "https://github.com/jpmorard/les-grandes-idees-des-reseaux/blob/main/livres/"
-RENDU = f"PyMuPDF {pdf.VersionBind}, Pillow {version_pillow}, WebP 2x Q87 M3"
+RENDU = collection.RENDU
 
 
 def sha(data):
@@ -59,13 +57,7 @@ def destination(n):
     return f"{cahier(n)}#page-{n}"
 
 
-def raster(page):
-    pix = page.get_pixmap(matrix=pdf.Matrix(2, 2), alpha=False)
-    buf = BytesIO()
-    Image.frombytes("RGB", (pix.width, pix.height), pix.samples).save(
-        buf, "WEBP", quality=87, method=3
-    )
-    return buf.getvalue()
+raster = collection.raster
 
 
 def liens(page, titres):
@@ -349,7 +341,7 @@ def etat():
     return {
         str(p.relative_to(SORTIE)): sha(p.read_bytes())
         for p in SORTIE.rglob("*")
-        if p.is_file()
+        if p.is_file() and p.name != ".DS_Store"
     }
 
 

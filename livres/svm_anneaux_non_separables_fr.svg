@@ -1,36 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="titre description">
 <title id="titre">Séparer deux anneaux</title>
 <desc id="description">Quatre disques à une unité du centre et quatre losanges à trois unités. Les segments de chaque classe passent par le centre.</desc>
-<rect x="0" y="0" width="1000" height="360" fill="#f7fafb"/>
-<circle cx="253" cy="179" r="129" fill="none" stroke="#c8d9dc" stroke-width="3" stroke-dasharray="6 5"/>
-<circle cx="253" cy="179" r="43" fill="none" stroke="#c8d9dc" stroke-width="3" stroke-dasharray="6 5"/>
-<path d="M 63 179 L 452 179" stroke="#536b79" stroke-width="2" fill="none"/>
-<path d="M 253 13 L 253 341" stroke="#536b79" stroke-width="2" fill="none"/>
-<text x="459" y="186" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#536b79">x</text>
-<text x="270" y="28" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#536b79">y</text>
-<path d="M 210 179 L 296 179" stroke="#006e71" stroke-width="6" fill="none"/>
-<path d="M 253 50 L 253 308" stroke="#b64823" stroke-width="5" fill="none"/>
-<circle cx="253" cy="179" r="7" fill="#ffffff" stroke="#123149" stroke-width="3"/>
-<text x="264" y="207" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#123149">O</text>
-<circle cx="210" cy="179" r="8" fill="#006e71" stroke="#006e71" stroke-width="2"/>
-<circle cx="253" cy="136" r="8" fill="#006e71" stroke="#006e71" stroke-width="2"/>
-<path d="M 124 168 l 11 11 l -11 11 l -11 -11 Z" stroke="#b64823" stroke-width="2" fill="#b64823"/>
-<path d="M 253 39 l 11 11 l -11 11 l -11 -11 Z" stroke="#b64823" stroke-width="2" fill="#b64823"/>
-<circle cx="296" cy="179" r="8" fill="#006e71" stroke="#006e71" stroke-width="2"/>
-<circle cx="253" cy="222" r="8" fill="#006e71" stroke="#006e71" stroke-width="2"/>
-<path d="M 382 168 l 11 11 l -11 11 l -11 -11 Z" stroke="#b64823" stroke-width="2" fill="#b64823"/>
-<path d="M 253 297 l 11 11 l -11 11 l -11 -11 Z" stroke="#b64823" stroke-width="2" fill="#b64823"/>
-<text x="110" y="215" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="normal" fill="#536b79">-3</text>
-<text x="376" y="215" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="normal" fill="#536b79">3</text>
-<text x="507" y="66" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#123149">Les deux niveaux du signal</text>
-<circle cx="518" cy="118" r="8" fill="#006e71" stroke="#006e71" stroke-width="2"/>
-<text x="546" y="126" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#006e71">Faible</text>
-<text x="666" y="126" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#123149">Rayon de 1</text>
-<path d="M 518 155 l 11 11 l -11 11 l -11 -11 Z" stroke="#b64823" stroke-width="2" fill="#b64823"/>
-<text x="546" y="174" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#b64823">Fort</text>
-<text x="666" y="174" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#123149">Rayon de 3</text>
-<path d="M 506 205 L 958 205" stroke="#c8d9dc" stroke-width="2" fill="none"/>
-<text x="507" y="247" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#123149">Deux segments, un même milieu</text>
-<text x="507" y="279" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#123149">La droite devrait placer O des</text>
-<text x="507" y="311" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#123149">deux côtés à la fois.</text>
+<rect x="0" y="0" width="1000" height="360" fill="#ffffff"/>
+<circle cx="253" cy="179" r="129" fill="none" stroke="#b6c8d4" stroke-width="3" stroke-dasharray="6 5"/>
+<circle cx="253" cy="179" r="43" fill="none" stroke="#b6c8d4" stroke-width="3" stroke-dasharray="6 5"/>
+<path d="M 63 179 L 452 179" stroke="#2b465e" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<path d="M 253 13 L 253 341" stroke="#2b465e" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="459" y="186" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="bold" fill="#2b465e">x</text>
+<text x="270" y="28" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="bold" fill="#2b465e">y</text>
+<path d="M 210 179 L 296 179" stroke="#00645e" stroke-width="6" fill="none"/>
+<path d="M 253 50 L 253 308" stroke="#ab3d12" stroke-width="5" fill="none"/>
+<circle cx="253" cy="179" r="7" fill="#ffffff" stroke="#10283f" stroke-width="3"/>
+<text x="264" y="207" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="bold" fill="#10283f">O</text>
+<circle cx="210" cy="179" r="8" fill="#00645e" stroke="#00645e" stroke-width="2"/>
+<circle cx="253" cy="136" r="8" fill="#00645e" stroke="#00645e" stroke-width="2"/>
+<path d="M 124 168 l 11 11 l -11 11 l -11 -11 Z" stroke="#ab3d12" stroke-width="2" fill="#ab3d12"/>
+<path d="M 253 39 l 11 11 l -11 11 l -11 -11 Z" stroke="#ab3d12" stroke-width="2" fill="#ab3d12"/>
+<circle cx="296" cy="179" r="8" fill="#00645e" stroke="#00645e" stroke-width="2"/>
+<circle cx="253" cy="222" r="8" fill="#00645e" stroke="#00645e" stroke-width="2"/>
+<path d="M 382 168 l 11 11 l -11 11 l -11 -11 Z" stroke="#ab3d12" stroke-width="2" fill="#ab3d12"/>
+<path d="M 253 297 l 11 11 l -11 11 l -11 -11 Z" stroke="#ab3d12" stroke-width="2" fill="#ab3d12"/>
+<text x="110" y="215" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#2b465e">-3</text>
+<text x="376" y="215" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#2b465e">3</text>
+<text x="507" y="66" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="bold" fill="#10283f">Les deux niveaux du signal</text>
+<circle cx="518" cy="118" r="8" fill="#00645e" stroke="#00645e" stroke-width="2"/>
+<text x="546" y="126" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#00645e">Faible</text>
+<text x="666" y="126" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#10283f">Rayon de 1</text>
+<path d="M 518 155 l 11 11 l -11 11 l -11 -11 Z" stroke="#ab3d12" stroke-width="2" fill="#ab3d12"/>
+<text x="546" y="174" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#ab3d12">Fort</text>
+<text x="666" y="174" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#10283f">Rayon de 3</text>
+<path d="M 506 205 L 958 205" stroke="#b6c8d4" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="507" y="247" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#10283f">Deux segments, un même milieu</text>
+<text x="507" y="279" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#10283f">La droite devrait placer O des</text>
+<text x="507" y="311" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#10283f">deux côtés à la fois.</text>
 </svg>

@@ -1,34 +1,51 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="302" viewBox="0 0 480 151" role="img" aria-labelledby="titre explication" xml:lang="fr">
 <title id="titre">Chaque ligne gagne une clé accessible</title>
 <desc id="explication">Les rangs 1 à 4 voient respectivement une, deux, trois et quatre clés.</desc>
-<rect width="480" height="151" fill="#f3f8f9"/>
-<rect width="4" height="151" fill="#00736f"/>
-<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#15334b">Chaque ligne gagne une clé accessible</text>
-<text x="19" y="54" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Q1</text>
-<text x="62" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K1</text>
-<rect x="55" y="39" width="29" height="22" fill="#00736f"/>
-<rect x="87" y="39" width="29" height="22" fill="#d4ebe8"/>
-<rect x="119" y="39" width="29" height="22" fill="#d4ebe8"/>
-<rect x="151" y="39" width="29" height="22" fill="#d4ebe8"/>
-<text x="19" y="79" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Q2</text>
-<text x="94" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K2</text>
-<rect x="55" y="64" width="29" height="22" fill="#00736f"/>
-<rect x="87" y="64" width="29" height="22" fill="#00736f"/>
-<rect x="119" y="64" width="29" height="22" fill="#d4ebe8"/>
-<rect x="151" y="64" width="29" height="22" fill="#d4ebe8"/>
-<text x="19" y="104" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Q3</text>
-<text x="126" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K3</text>
-<rect x="55" y="89" width="29" height="22" fill="#00736f"/>
-<rect x="87" y="89" width="29" height="22" fill="#00736f"/>
-<rect x="119" y="89" width="29" height="22" fill="#00736f"/>
-<rect x="151" y="89" width="29" height="22" fill="#d4ebe8"/>
-<text x="19" y="129" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Q4</text>
-<text x="158" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">K4</text>
-<rect x="55" y="114" width="29" height="22" fill="#00736f"/>
-<rect x="87" y="114" width="29" height="22" fill="#00736f"/>
-<rect x="119" y="114" width="29" height="22" fill="#00736f"/>
-<rect x="151" y="114" width="29" height="22" fill="#00736f"/>
-<text x="205" y="61" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#00736f" font-weight="bold">Vert foncé   Position accessible</text>
-<text x="205" y="85" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Vert clair   Position future exclue</text>
-<text x="205" y="117" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">La requête 3 peut lire K1, K2 et K3.</text>
+<rect width="480" height="151" fill="#ffffff"/>
+<rect width="480" height="29" fill="#eaf4f5"/>
+<rect y="6" width="4" height="17" rx="1" fill="#00645e"/>
+<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13.6" font-weight="bold" fill="#10283f">Chaque ligne gagne une clé accessible</text>
+<text x="19" y="54" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">Q1</text>
+<text x="62" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">K1</text>
+<rect rx="2" x="55" y="39" width="29" height="22" fill="#00645e"/>
+<rect rx="2" x="87" y="39" width="29" height="22" fill="#d8efea"/>
+<rect rx="2" x="119" y="39" width="29" height="22" fill="#d8efea"/>
+<rect rx="2" x="151" y="39" width="29" height="22" fill="#d8efea"/>
+<text x="19" y="79" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">Q2</text>
+<text x="94" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">K2</text>
+<rect rx="2" x="55" y="64" width="29" height="22" fill="#00645e"/>
+<rect rx="2" x="87" y="64" width="29" height="22" fill="#00645e"/>
+<rect rx="2" x="119" y="64" width="29" height="22" fill="#d8efea"/>
+<rect rx="2" x="151" y="64" width="29" height="22" fill="#d8efea"/>
+<text x="19" y="104" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">Q3</text>
+<text x="126" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">K3</text>
+<rect rx="2" x="55" y="89" width="29" height="22" fill="#00645e"/>
+<rect rx="2" x="87" y="89" width="29" height="22" fill="#00645e"/>
+<rect rx="2" x="119" y="89" width="29" height="22" fill="#00645e"/>
+<rect rx="2" x="151" y="89" width="29" height="22" fill="#d8efea"/>
+<text x="19" y="129" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">Q4</text>
+<text x="158" y="35" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">K4</text>
+<rect rx="2" x="55" y="114" width="29" height="22" fill="#00645e"/>
+<rect rx="2" x="87" y="114" width="29" height="22" fill="#00645e"/>
+<rect rx="2" x="119" y="114" width="29" height="22" fill="#00645e"/>
+<rect rx="2" x="151" y="114" width="29" height="22" fill="#00645e"/>
+<text x="205" y="61" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#00645e" font-weight="bold">Case cochée · clé accessible</text>
+<text x="205" y="85" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">Tiret · clé future exclue</text>
+<text x="205" y="117" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">La requête 3 peut lire K1, K2 et K3.</text>
+<path d="M64 50l3 3 6 -7" fill="none" stroke="white" stroke-width="2"/>
+<path d="M96 50h10" stroke="#556979" stroke-width="1.5"/>
+<path d="M128 50h10" stroke="#556979" stroke-width="1.5"/>
+<path d="M160 50h10" stroke="#556979" stroke-width="1.5"/>
+<path d="M64 75l3 3 6 -7" fill="none" stroke="white" stroke-width="2"/>
+<path d="M96 75l3 3 6 -7" fill="none" stroke="white" stroke-width="2"/>
+<path d="M128 75h10" stroke="#556979" stroke-width="1.5"/>
+<path d="M160 75h10" stroke="#556979" stroke-width="1.5"/>
+<path d="M64 100l3 3 6 -7" fill="none" stroke="white" stroke-width="2"/>
+<path d="M96 100l3 3 6 -7" fill="none" stroke="white" stroke-width="2"/>
+<path d="M128 100l3 3 6 -7" fill="none" stroke="white" stroke-width="2"/>
+<path d="M160 100h10" stroke="#556979" stroke-width="1.5"/>
+<path d="M64 125l3 3 6 -7" fill="none" stroke="white" stroke-width="2"/>
+<path d="M96 125l3 3 6 -7" fill="none" stroke="white" stroke-width="2"/>
+<path d="M128 125l3 3 6 -7" fill="none" stroke="white" stroke-width="2"/>
+<path d="M160 125l3 3 6 -7" fill="none" stroke="white" stroke-width="2"/>
 </svg>

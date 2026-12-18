@@ -1,24 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="titre description">
 <title id="titre">Une seule erreur très coûteuse</title>
 <desc id="description">Le bilan par flux, le bilan pondéré par le nombre de paquets et le rappel conduisent à des diagnostics différents.</desc>
-<rect x="0" y="0" width="1000" height="360" fill="#f7fafb"/>
-<text x="26" y="41" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#123149">Règle « toujours court »</text>
-<rect x="590" y="20" width="24" height="24" fill="#006e71"/>
-<text x="624" y="41" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">Réussite</text>
-<rect x="794" y="20" width="24" height="24" fill="#b64823"/>
-<text x="828" y="41" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">Échec</text>
-<text x="26" y="102" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#123149">Flux bien classés</text>
-<text x="26" y="130" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="normal" fill="#486275">99 sur 100</text>
-<rect x="279" y="80" width="572" height="46" fill="#b64823"/>
-<rect x="279" y="80" width="566.28" height="46" fill="#006e71"/>
-<text x="873" y="113" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#006e71">99 %</text>
-<text x="26" y="193" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#123149">Paquets des flux</text>
-<text x="26" y="221" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="normal" fill="#486275">bien classés</text>
-<rect x="279" y="171" width="572" height="46" fill="#b64823"/>
-<rect x="279" y="171" width="56.628" height="46" fill="#006e71"/>
-<text x="873" y="204" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#b64823">9,9 %</text>
-<text x="26" y="284" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#123149">Gros flux repérés</text>
-<text x="26" y="312" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="normal" fill="#486275">0 sur 1</text>
-<rect x="279" y="262" width="572" height="46" fill="#b64823"/>
-<text x="873" y="295" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#b64823">0 %</text>
+<rect x="0" y="0" width="1000" height="360" fill="#ffffff"/>
+<text x="26" y="41" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#10283f">Règle « toujours court »</text>
+<rect x="590" y="20" width="24" height="24" fill="#00645e"/>
+<text x="624" y="41" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#10283f">Réussite</text>
+<rect x="794" y="20" width="24" height="24" fill="#ab3d12"/>
+<text x="828" y="41" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#10283f">Échec</text>
+<text x="26" y="102" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#10283f">Flux bien classés</text>
+<text x="26" y="130" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="normal" fill="#2b465e">99 sur 100</text>
+<rect x="279" y="80" width="572" height="46" fill="#ab3d12"/>
+<rect x="279" y="80" width="566.28" height="46" fill="#00645e"/>
+<text x="873" y="113" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#00645e">99 %</text>
+<text x="26" y="193" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#10283f">Paquets des flux</text>
+<text x="26" y="221" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="normal" fill="#2b465e">bien classés</text>
+<rect x="279" y="171" width="572" height="46" fill="#ab3d12"/>
+<rect x="279" y="171" width="56.628" height="46" fill="#00645e"/>
+<text x="873" y="204" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#ab3d12">9,9 %</text>
+<text x="26" y="284" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#10283f">Gros flux repérés</text>
+<text x="26" y="312" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="normal" fill="#2b465e">0 sur 1</text>
+<rect x="279" y="262" width="572" height="46" fill="#ab3d12"/>
+<text x="873" y="295" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#ab3d12">0 %</text>
 </svg>

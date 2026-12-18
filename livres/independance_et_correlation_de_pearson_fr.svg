@@ -4,21 +4,21 @@
   <defs>
     <style>
       text { font-family: "Avenir Next", "DejaVu Sans", sans-serif; }
-      .titre { font-size: 53px; font-weight: 750; fill: #f9fcff; }
+      .titre { font-size: 48px; font-weight: 700; fill: #f9fcff; }
       .sous-titre { font-size: 25px; fill: #d7e8f2; font-weight: 500; }
-      .titre-carte { font-size: 32px; font-weight: 750; fill: #183143; }
+      .titre-carte { font-size: 32px; font-weight: 700; fill: #10283f; }
       .corps { font-size: 23px; font-weight: 500; fill: #304959; }
-      .repere { font-size: 17px; font-weight: 600; fill: #506575; }
-      .axe { fill: none; stroke: #5b7485; stroke-width: 1.8; }
-      .grille { fill: none; stroke: #e6edf0; stroke-width: 1.5; }
-      .ajustement { fill: none; stroke: #346d91; stroke-width: 2.4; stroke-dasharray: 8 6; }
-      .coefficient { font-size: 24px; font-weight: 720; fill: #183143; }
+      .repere { font-size: 18px; font-weight: 600; fill: #2b465e; }
+      .axe { fill: none; stroke: #3b576b; stroke-width: 1.8; }
+      .grille { fill: none; stroke: #c5d6e0; stroke-width: 1.5; }
+      .ajustement { fill: none; stroke: #1d508e; stroke-width: 2.4; stroke-dasharray: 8 6; }
+      .coefficient { font-size: 24px; font-weight: 720; fill: #10283f; }
       .repere-notion { font-weight: 730; fill: #f9fcff; }
       .guide { fill: none; stroke-width: 1.8; stroke-dasharray: 4 5; }
       .formule { font-family: "STIX Two Text", "DejaVu Serif", serif; font-size: 22px; font-style: italic; }
     </style>
     <marker id="fleche" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto" markerUnits="strokeWidth">
-      <path d="M 1 1 L 5 3 L 1 5" fill="none" stroke="#5b7485" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 1 1 L 5 3 L 1 5" fill="none" stroke="#3b576b" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
     </marker>
     <g id="colonne" fill="#b9c9d1">
       <circle cy="0" r="4.3"/><circle cy="25" r="4.3"/><circle cy="50" r="4.3"/><circle cy="75" r="4.3"/><circle cy="100" r="4.3"/>
@@ -98,6 +98,6 @@
 
   <rect x="52" y="652" width="1176" height="84" rx="14" fill="#dfeaf1"/>
   <path class="ajustement" d="M 81 682 H 129"/>
-  <text x="145" y="690" font-size="22" font-weight="640" fill="#183143">En bleu pointillé, la droite d’ajustement est horizontale dans les deux cas.</text>
-  <text x="81" y="719" font-size="21" font-weight="640" fill="#183143">Indépendance ⇒ ρ = 0 si Pearson est défini. La réciproque est fausse.</text>
+  <text x="145" y="690" font-size="22" font-weight="640" fill="#10283f">En bleu pointillé, la droite d’ajustement est horizontale dans les deux cas.</text>
+  <text x="81" y="719" font-size="21" font-weight="640" fill="#10283f">Indépendance ⇒ ρ = 0 si Pearson est défini. La réciproque est fausse.</text>
 </svg>

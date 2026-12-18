@@ -1,50 +1,51 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="376" viewBox="0 0 480 188" role="img" aria-labelledby="titre explication" xml:lang="fr">
 <title id="titre">Transmettre les mêmes 12 000 bits</title>
 <desc id="explication">À 1, 2 et 4 Mbit/s, la durée de transmission vaut respectivement 12, 6 et 3 ms.</desc>
-<rect width="480" height="188" fill="#f3f8f9"/>
-<rect width="4" height="188" fill="#00736f"/>
-<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#15334b">Transmettre les mêmes 12 000 bits</text>
-<text x="17" y="58" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">1 Mbit/s</text>
-<rect x="98" y="46" width="24" height="16" fill="#00736f"/>
-<rect x="123" y="46" width="24" height="16" fill="#00736f"/>
-<rect x="148" y="46" width="24" height="16" fill="#00736f"/>
-<rect x="173" y="46" width="24" height="16" fill="#00736f"/>
-<rect x="198" y="46" width="24" height="16" fill="#00736f"/>
-<rect x="223" y="46" width="24" height="16" fill="#00736f"/>
-<rect x="248" y="46" width="24" height="16" fill="#00736f"/>
-<rect x="273" y="46" width="24" height="16" fill="#00736f"/>
-<rect x="298" y="46" width="24" height="16" fill="#00736f"/>
-<rect x="323" y="46" width="24" height="16" fill="#00736f"/>
-<rect x="348" y="46" width="24" height="16" fill="#00736f"/>
-<rect x="373" y="46" width="24" height="16" fill="#00736f"/>
-<text x="408" y="58" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">12 ms</text>
-<text x="17" y="96" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">2 Mbit/s</text>
-<rect x="98" y="84" width="11.5" height="16" fill="#15334b"/>
-<rect x="110.5" y="84" width="11.5" height="16" fill="#15334b"/>
-<rect x="123" y="84" width="11.5" height="16" fill="#15334b"/>
-<rect x="135.5" y="84" width="11.5" height="16" fill="#15334b"/>
-<rect x="148" y="84" width="11.5" height="16" fill="#15334b"/>
-<rect x="160.5" y="84" width="11.5" height="16" fill="#15334b"/>
-<rect x="173" y="84" width="11.5" height="16" fill="#15334b"/>
-<rect x="185.5" y="84" width="11.5" height="16" fill="#15334b"/>
-<rect x="198" y="84" width="11.5" height="16" fill="#15334b"/>
-<rect x="210.5" y="84" width="11.5" height="16" fill="#15334b"/>
-<rect x="223" y="84" width="11.5" height="16" fill="#15334b"/>
-<rect x="235.5" y="84" width="11.5" height="16" fill="#15334b"/>
-<text x="258" y="96" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">6 ms</text>
-<text x="17" y="134" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">4 Mbit/s</text>
-<rect x="98" y="122" width="5.25" height="16" fill="#b3491b"/>
-<rect x="104.25" y="122" width="5.25" height="16" fill="#b3491b"/>
-<rect x="110.5" y="122" width="5.25" height="16" fill="#b3491b"/>
-<rect x="116.75" y="122" width="5.25" height="16" fill="#b3491b"/>
-<rect x="123" y="122" width="5.25" height="16" fill="#b3491b"/>
-<rect x="129.25" y="122" width="5.25" height="16" fill="#b3491b"/>
-<rect x="135.5" y="122" width="5.25" height="16" fill="#b3491b"/>
-<rect x="141.75" y="122" width="5.25" height="16" fill="#b3491b"/>
-<rect x="148" y="122" width="5.25" height="16" fill="#b3491b"/>
-<rect x="154.25" y="122" width="5.25" height="16" fill="#b3491b"/>
-<rect x="160.5" y="122" width="5.25" height="16" fill="#b3491b"/>
-<rect x="166.75" y="122" width="5.25" height="16" fill="#b3491b"/>
-<text x="183" y="134" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">3 ms</text>
-<text x="17" y="169" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">Chaque rectangle représente 1 000 bits. Doubler le débit divise la durée par deux.</text>
+<rect width="480" height="188" fill="#ffffff"/>
+<rect width="480" height="29" fill="#eaf4f5"/>
+<rect y="6" width="4" height="17" rx="1" fill="#00645e"/>
+<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13.6" font-weight="bold" fill="#10283f">Transmettre les mêmes 12 000 bits</text>
+<text x="17" y="58" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">1 Mbit/s</text>
+<rect x="98" y="46" width="24" height="16" fill="#00645e"/>
+<rect x="123" y="46" width="24" height="16" fill="#00645e"/>
+<rect x="148" y="46" width="24" height="16" fill="#00645e"/>
+<rect x="173" y="46" width="24" height="16" fill="#00645e"/>
+<rect x="198" y="46" width="24" height="16" fill="#00645e"/>
+<rect x="223" y="46" width="24" height="16" fill="#00645e"/>
+<rect x="248" y="46" width="24" height="16" fill="#00645e"/>
+<rect x="273" y="46" width="24" height="16" fill="#00645e"/>
+<rect x="298" y="46" width="24" height="16" fill="#00645e"/>
+<rect x="323" y="46" width="24" height="16" fill="#00645e"/>
+<rect x="348" y="46" width="24" height="16" fill="#00645e"/>
+<rect x="373" y="46" width="24" height="16" fill="#00645e"/>
+<text x="408" y="58" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">12 ms</text>
+<text x="17" y="96" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">2 Mbit/s</text>
+<rect x="98" y="84" width="11.5" height="16" fill="#10283f"/>
+<rect x="110.5" y="84" width="11.5" height="16" fill="#10283f"/>
+<rect x="123" y="84" width="11.5" height="16" fill="#10283f"/>
+<rect x="135.5" y="84" width="11.5" height="16" fill="#10283f"/>
+<rect x="148" y="84" width="11.5" height="16" fill="#10283f"/>
+<rect x="160.5" y="84" width="11.5" height="16" fill="#10283f"/>
+<rect x="173" y="84" width="11.5" height="16" fill="#10283f"/>
+<rect x="185.5" y="84" width="11.5" height="16" fill="#10283f"/>
+<rect x="198" y="84" width="11.5" height="16" fill="#10283f"/>
+<rect x="210.5" y="84" width="11.5" height="16" fill="#10283f"/>
+<rect x="223" y="84" width="11.5" height="16" fill="#10283f"/>
+<rect x="235.5" y="84" width="11.5" height="16" fill="#10283f"/>
+<text x="258" y="96" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">6 ms</text>
+<text x="17" y="134" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">4 Mbit/s</text>
+<rect x="98" y="122" width="5.25" height="16" fill="#ab3d12"/>
+<rect x="104.25" y="122" width="5.25" height="16" fill="#ab3d12"/>
+<rect x="110.5" y="122" width="5.25" height="16" fill="#ab3d12"/>
+<rect x="116.75" y="122" width="5.25" height="16" fill="#ab3d12"/>
+<rect x="123" y="122" width="5.25" height="16" fill="#ab3d12"/>
+<rect x="129.25" y="122" width="5.25" height="16" fill="#ab3d12"/>
+<rect x="135.5" y="122" width="5.25" height="16" fill="#ab3d12"/>
+<rect x="141.75" y="122" width="5.25" height="16" fill="#ab3d12"/>
+<rect x="148" y="122" width="5.25" height="16" fill="#ab3d12"/>
+<rect x="154.25" y="122" width="5.25" height="16" fill="#ab3d12"/>
+<rect x="160.5" y="122" width="5.25" height="16" fill="#ab3d12"/>
+<rect x="166.75" y="122" width="5.25" height="16" fill="#ab3d12"/>
+<text x="183" y="134" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">3 ms</text>
+<text x="17" y="169" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">Chaque rectangle représente 1 000 bits. Doubler le débit divise la durée par deux.</text>
 </svg>

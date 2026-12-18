@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="224" viewBox="0 0 920 224" role="img" aria-labelledby="titre info">
+<svg xml:lang="fr" xmlns="http://www.w3.org/2000/svg" width="920" height="224" viewBox="0 0 920 224" role="img" aria-labelledby="titre info">
   <title id="titre">Part du trafic et part de l’échantillon</title>
   <desc id="info">La nuit représente quatre cinquièmes des requêtes mais la moitié des mesures. Les écarts-types sont de 2 et 8 millisecondes.</desc>
-  <rect x="1" y="1" width="918" height="222" rx="10" fill="#f3f8f8"/>
-  <text x="26" y="56" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">Trafic</text>
-  <rect x="162" y="21" width="573" height="52" rx="10" fill="#006a64"/>
-  <rect x="738" y="21" width="144" height="52" rx="10" fill="#a4471e"/>
-  <text x="182" y="55" fill="white" font-family="Helvetica" font-weight="bold" font-size="22">Nuit 80 %</text>
-  <text x="751" y="55" fill="white" font-family="Helvetica" font-weight="bold" font-size="20">Pointe 20 %</text>
-  <text x="26" y="126" fill="#143449" font-family="Helvetica" font-weight="bold" font-size="23">Collecte</text>
-  <rect x="162" y="91" width="357" height="52" rx="10" fill="#006a64"/>
-  <rect x="522" y="91" width="360" height="52" rx="10" fill="#a4471e"/>
-  <text x="182" y="125" fill="white" font-family="Helvetica" font-weight="bold" font-size="22">Nuit 50 %</text>
-  <text x="535" y="125" fill="white" font-family="Helvetica" font-weight="bold" font-size="20">Pointe 50 %</text>
-  <text x="55" y="192" fill="#006a64" font-family="Helvetica" font-weight="bold" font-size="23">Écart-type de nuit    2 ms</text>
-  <text x="455" y="192" fill="#a4471e" font-family="Helvetica" font-weight="bold" font-size="23">Écart-type en pointe    8 ms</text>
+  <rect x="1" y="1" width="918" height="222" rx="10" fill="#ffffff"/>
+  <text x="26" y="56" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Trafic</text>
+  <rect x="162" y="21" width="573" height="52" rx="10" fill="#00645e"/>
+  <rect x="738" y="21" width="144" height="52" rx="10" fill="#ab3d12"/>
+  <text x="182" y="55" fill="white" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="22.5">Nuit 80 %</text>
+  <text x="751" y="55" fill="white" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21">Pointe 20 %</text>
+  <text x="26" y="126" fill="#10283f" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Collecte</text>
+  <rect x="162" y="91" width="357" height="52" rx="10" fill="#00645e"/>
+  <rect x="522" y="91" width="360" height="52" rx="10" fill="#ab3d12"/>
+  <text x="182" y="125" fill="white" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="22.5">Nuit 50 %</text>
+  <text x="535" y="125" fill="white" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="21">Pointe 50 %</text>
+  <text x="55" y="192" fill="#00645e" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Écart-type de nuit    2 ms</text>
+  <text x="455" y="192" fill="#ab3d12" font-family="Helvetica, Arial, sans-serif" font-weight="bold" font-size="23">Écart-type en pointe    8 ms</text>
 </svg>

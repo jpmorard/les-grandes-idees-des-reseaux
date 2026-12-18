@@ -1,43 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="titre description">
 <title id="titre">La droite de nuit</title>
-<desc id="description">Les quatre mesures nocturnes suivent une droite. La zone de pointe reste vide.</desc>
-<rect x="0" y="0" width="1000" height="360" fill="#f7fafb"/>
-<text x="23" y="31" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#123149">Délai (ms)</text>
-<rect x="320" y="45" width="256" height="255" fill="#fff0de"/>
-<path d="M 64 300 L 576 300" stroke="#c8d9dc" stroke-width="2" fill="none"/>
-<text x="18" y="307" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#536b79">0</text>
-<path d="M 64 220 L 576 220" stroke="#c8d9dc" stroke-width="2" fill="none"/>
-<text x="18" y="227" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#536b79">10</text>
-<path d="M 64 140 L 576 140" stroke="#c8d9dc" stroke-width="2" fill="none"/>
-<text x="18" y="147" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#536b79">20</text>
-<path d="M 64 60 L 576 60" stroke="#c8d9dc" stroke-width="2" fill="none"/>
-<text x="18" y="67" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#536b79">30</text>
-<path d="M 64 45 L 64 300" stroke="#536b79" stroke-width="2" fill="none"/>
-<path d="M 64 300 L 580 300" stroke="#536b79" stroke-width="2" fill="none"/>
-<text x="115" y="330" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="normal" fill="#536b79">10</text>
-<text x="179" y="330" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="normal" fill="#536b79">20</text>
-<text x="243" y="330" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="normal" fill="#536b79">30</text>
-<text x="307" y="330" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="normal" fill="#536b79">40</text>
-<text x="371" y="330" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="normal" fill="#536b79">50</text>
-<text x="435" y="330" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="normal" fill="#536b79">60</text>
-<text x="499" y="330" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="normal" fill="#536b79">70</text>
-<text x="563" y="330" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="normal" fill="#536b79">80</text>
-<text x="232" y="31" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#123149">Charge offerte (%)</text>
-<path d="M 128 204 L 320 156" stroke="#006e71" stroke-width="5" fill="none"/>
-<path d="M 320 156 L 329.7 153.57 M 337.46 151.63 L 347.16 149.21 M 354.93 147.27 L 364.63 144.84 M 372.39 142.9 L 382.09 140.48 M 389.85 138.54 L 399.55 136.11 M 407.31 134.17 L 417.01 131.75 M 424.78 129.81 L 434.48 127.38 M 442.24 125.44 L 451.94 123.02 M 459.7 121.07 L 469.4 118.65 M 477.16 116.71 L 486.86 114.28 M 494.63 112.34 L 504.33 109.92 M 512.09 107.98 L 521.79 105.55 M 529.55 103.61 L 539.25 101.19 M 547.01 99.25 L 556.71 96.82 M 564.48 94.88 L 574.18 92.46" stroke="#006e71" stroke-width="4" fill="none"/>
-<circle cx="128" cy="204" r="8" fill="#006e71" stroke="#ffffff" stroke-width="2"/>
-<circle cx="192" cy="188" r="8" fill="#006e71" stroke="#ffffff" stroke-width="2"/>
-<circle cx="256" cy="172" r="8" fill="#006e71" stroke="#ffffff" stroke-width="2"/>
-<circle cx="320" cy="156" r="8" fill="#006e71" stroke="#ffffff" stroke-width="2"/>
-<text x="351" y="270" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#b64823">Zone sans mesure</text>
-<circle cx="576" cy="92" r="9" fill="#ffffff" stroke="#006e71" stroke-width="4"/>
-<text x="527" y="75" font-family="Helvetica, Arial, sans-serif" font-size="36" font-weight="bold" fill="#b64823">?</text>
-<text x="630" y="65" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#006e71">La nuit</text>
-<text x="630" y="101" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#123149">4 mesures de 10 à 40 %</text>
-<text x="630" y="137" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#123149">Pente de 2 ms par pas</text>
-<text x="630" y="173" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#123149">de 10 points de charge.</text>
-<path d="M 630 212 L 965 212" stroke="#c8d9dc" stroke-width="2" fill="none"/>
-<text x="630" y="257" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#b64823">À 80 %</text>
-<text x="630" y="295" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#123149">La ligne en pointillé</text>
-<text x="630" y="327" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#123149">prolonge la tendance.</text>
+<desc id="description">Les quatre mesures nocturnes suivent une droite. À 80 % de charge, le point creux indique une prévision. Il se situe hors de la plage mesurée.</desc>
+<rect x="0" y="0" width="1000" height="360" fill="#ffffff"/>
+<text x="23" y="31" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="bold" fill="#10283f">Délai (ms)</text>
+<rect x="320" y="45" width="256" height="255" fill="#fff1df"/>
+<path d="M320 45V300" fill="none" stroke="#ab3d12" stroke-dasharray="6 6" stroke-width="2"/>
+<path d="M 64 300 L 576 300" stroke="#b6c8d4" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="18" y="307" font-family="Helvetica, Arial, sans-serif" font-size="21.5" font-weight="normal" fill="#2b465e">0</text>
+<path d="M 64 220 L 576 220" stroke="#b6c8d4" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="18" y="227" font-family="Helvetica, Arial, sans-serif" font-size="21.5" font-weight="normal" fill="#2b465e">10</text>
+<path d="M 64 140 L 576 140" stroke="#b6c8d4" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="18" y="147" font-family="Helvetica, Arial, sans-serif" font-size="21.5" font-weight="normal" fill="#2b465e">20</text>
+<path d="M 64 60 L 576 60" stroke="#b6c8d4" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="18" y="67" font-family="Helvetica, Arial, sans-serif" font-size="21.5" font-weight="normal" fill="#2b465e">30</text>
+<path d="M 64 45 L 64 300" stroke="#2b465e" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<path d="M 64 300 L 580 300" stroke="#2b465e" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="115" y="330" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#2b465e">10</text>
+<text x="179" y="330" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#2b465e">20</text>
+<text x="243" y="330" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#2b465e">30</text>
+<text x="307" y="330" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#2b465e">40</text>
+<text x="371" y="330" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#2b465e">50</text>
+<text x="435" y="330" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#2b465e">60</text>
+<text x="499" y="330" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#2b465e">70</text>
+<text x="563" y="330" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="normal" fill="#2b465e">80</text>
+<text x="305" y="31" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="bold" fill="#10283f">Charge offerte (%)</text>
+<path d="M 128 204 L 320 156" stroke="#00645e" stroke-width="5" fill="none"/>
+<path d="M 320 156 L 329.7 153.57 M 337.46 151.63 L 347.16 149.21 M 354.93 147.27 L 364.63 144.84 M 372.39 142.9 L 382.09 140.48 M 389.85 138.54 L 399.55 136.11 M 407.31 134.17 L 417.01 131.75 M 424.78 129.81 L 434.48 127.38 M 442.24 125.44 L 451.94 123.02 M 459.7 121.07 L 469.4 118.65 M 477.16 116.71 L 486.86 114.28 M 494.63 112.34 L 504.33 109.92 M 512.09 107.98 L 521.79 105.55 M 529.55 103.61 L 539.25 101.19 M 547.01 99.25 L 556.71 96.82 M 564.48 94.88 L 574.18 92.46" stroke="#00645e" stroke-width="4" fill="none"/>
+<circle cx="128" cy="204" r="8" fill="#00645e" stroke="#ffffff" stroke-width="2"/>
+<circle cx="192" cy="188" r="8" fill="#00645e" stroke="#ffffff" stroke-width="2"/>
+<circle cx="256" cy="172" r="8" fill="#00645e" stroke="#ffffff" stroke-width="2"/>
+<circle cx="320" cy="156" r="8" fill="#00645e" stroke="#ffffff" stroke-width="2"/>
+<text x="351" y="270" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="bold" fill="#ab3d12">Zone sans mesure</text>
+<circle cx="576" cy="92" r="9" fill="#ffffff" stroke="#00645e" stroke-width="4"/>
+<text x="565" y="70" font-family="Helvetica, Arial, sans-serif" font-size="36" font-weight="bold" fill="#ab3d12">?</text>
+<text x="630" y="65" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#00645e">La nuit</text>
+<text x="630" y="101" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#10283f">4 mesures de 10 à 40 %</text>
+<text x="630" y="137" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#10283f">Pente de 2 ms par pas</text>
+<text x="630" y="173" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#10283f">de 10 points de charge.</text>
+<path d="M 630 212 L 965 212" stroke="#b6c8d4" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="630" y="257" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#ab3d12">À 80 % de charge</text>
+<text x="630" y="295" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#10283f">La droite se prolonge</text>
+<text x="630" y="327" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#10283f">au-delà des mesures.</text>
 </svg>

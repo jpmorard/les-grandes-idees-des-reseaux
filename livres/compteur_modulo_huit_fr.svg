@@ -1,12 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="468" viewBox="0 0 480 234" role="img" aria-labelledby="titre explication" xml:lang="fr">
 <title id="titre">Comment un compteur à trois bits passe de 6 à 1</title>
 <desc id="explication">Le trajet suit trois flèches de 6 à 7 puis à 0 et enfin à 1.</desc>
-<rect width="480" height="234" fill="#f3f8f9"/>
-<rect width="4" height="234" fill="#00736f"/>
-<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#15334b">Comment un compteur à trois bits passe de 6 à 1</text>
-<path d="M130.04 56.67 L153.96 66.33" fill="none" stroke="#b3491b" stroke-width="2"/>
-<path d="M153.96 66.33 L147.01 67.14" fill="none" stroke="#b3491b" stroke-width="2"/>
-<path d="M153.96 66.33 L149.52 60.92" fill="none" stroke="#b3491b" stroke-width="2"/>
+<rect width="480" height="234" fill="#ffffff"/>
+<rect width="480" height="29" fill="#eaf4f5"/>
+<rect y="6" width="4" height="17" rx="1" fill="#00645e"/>
+<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13.6" font-weight="bold" fill="#10283f">Comment un compteur à trois bits passe de 6 à 1</text>
+<path d="M130.04 56.67 L153.96 66.33" fill="none" stroke="#ab3d12" stroke-width="2"/>
+<path d="M153.96 66.33 L147.01 67.14" fill="none" stroke="#ab3d12" stroke-width="2"/>
+<path d="M153.96 66.33 L149.52 60.92" fill="none" stroke="#ab3d12" stroke-width="2"/>
 <path d="M173.67 86.04 L183.33 109.96" fill="none" stroke="#92adb7" stroke-width="2"/>
 <path d="M183.33 109.96 L177.92 105.52" fill="none" stroke="#92adb7" stroke-width="2"/>
 <path d="M183.33 109.96 L184.14 103.01" fill="none" stroke="#92adb7" stroke-width="2"/>
@@ -22,32 +23,32 @@
 <path d="M58.33 161.96 L48.67 138.04" fill="none" stroke="#92adb7" stroke-width="2"/>
 <path d="M48.67 138.04 L54.08 142.48" fill="none" stroke="#92adb7" stroke-width="2"/>
 <path d="M48.67 138.04 L47.86 144.99" fill="none" stroke="#92adb7" stroke-width="2"/>
-<path d="M48.67 109.96 L58.33 86.04" fill="none" stroke="#b3491b" stroke-width="2"/>
-<path d="M58.33 86.04 L59.14 92.99" fill="none" stroke="#b3491b" stroke-width="2"/>
-<path d="M58.33 86.04 L52.92 90.48" fill="none" stroke="#b3491b" stroke-width="2"/>
-<path d="M78.04 66.33 L101.96 56.67" fill="none" stroke="#b3491b" stroke-width="2"/>
-<path d="M101.96 56.67 L97.52 62.08" fill="none" stroke="#b3491b" stroke-width="2"/>
-<path d="M101.96 56.67 L95.01 55.86" fill="none" stroke="#b3491b" stroke-width="2"/>
-<circle cx="116" cy="51" r="12" fill="#b3491b"/>
-<text x="113" y="55" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">0</text>
-<circle cx="168" cy="72" r="12" fill="#b3491b"/>
-<text x="165" y="76" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">1</text>
-<circle cx="189" cy="124" r="12" fill="#d4ebe8"/>
-<text x="186" y="128" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">2</text>
-<circle cx="168" cy="176" r="12" fill="#d4ebe8"/>
-<text x="165" y="180" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">3</text>
-<circle cx="116" cy="197" r="12" fill="#d4ebe8"/>
-<text x="113" y="201" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">4</text>
-<circle cx="64" cy="176" r="12" fill="#d4ebe8"/>
-<text x="61" y="180" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">5</text>
-<circle cx="43" cy="124" r="12" fill="#b3491b"/>
-<text x="40" y="128" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">6</text>
-<circle cx="64" cy="72" r="12" fill="#b3491b"/>
-<text x="61" y="76" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#ffffff" font-weight="bold">7</text>
-<text x="91" y="128" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">modulo 8</text>
-<text x="234" y="67" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#15334b" font-weight="bold">Départ en 6</text>
-<text x="234" y="96" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">1. Un cran mène à 7.</text>
-<text x="234" y="119" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">2. Le compteur revient à 0.</text>
-<text x="234" y="142" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">3. Le dernier cran mène à 1.</text>
-<text x="234" y="180" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#b3491b" font-weight="bold">6 + 3 = 9 = 8 + 1</text>
+<path d="M48.67 109.96 L58.33 86.04" fill="none" stroke="#ab3d12" stroke-width="2"/>
+<path d="M58.33 86.04 L59.14 92.99" fill="none" stroke="#ab3d12" stroke-width="2"/>
+<path d="M58.33 86.04 L52.92 90.48" fill="none" stroke="#ab3d12" stroke-width="2"/>
+<path d="M78.04 66.33 L101.96 56.67" fill="none" stroke="#ab3d12" stroke-width="2"/>
+<path d="M101.96 56.67 L97.52 62.08" fill="none" stroke="#ab3d12" stroke-width="2"/>
+<path d="M101.96 56.67 L95.01 55.86" fill="none" stroke="#ab3d12" stroke-width="2"/>
+<circle cx="116" cy="51" r="12" fill="#ab3d12"/>
+<text x="113" y="55" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#ffffff" font-weight="bold">0</text>
+<circle cx="168" cy="72" r="12" fill="#ab3d12"/>
+<text x="165" y="76" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#ffffff" font-weight="bold">1</text>
+<circle cx="189" cy="124" r="12" fill="#d8efea"/>
+<text x="186" y="128" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">2</text>
+<circle cx="168" cy="176" r="12" fill="#d8efea"/>
+<text x="165" y="180" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">3</text>
+<circle cx="116" cy="197" r="12" fill="#d8efea"/>
+<text x="113" y="201" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">4</text>
+<circle cx="64" cy="176" r="12" fill="#d8efea"/>
+<text x="61" y="180" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">5</text>
+<circle cx="43" cy="124" r="12" fill="#ab3d12"/>
+<text x="40" y="128" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#ffffff" font-weight="bold">6</text>
+<circle cx="64" cy="72" r="12" fill="#ab3d12"/>
+<text x="61" y="76" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#ffffff" font-weight="bold">7</text>
+<text x="91" y="128" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">modulo 8</text>
+<text x="234" y="67" font-family="Helvetica, Arial, sans-serif" font-size="13.6" fill="#10283f" font-weight="bold">Départ en 6</text>
+<text x="234" y="96" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">1. Un cran mène à 7.</text>
+<text x="234" y="119" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">2. Le compteur revient à 0.</text>
+<text x="234" y="142" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">3. Le dernier cran mène à 1.</text>
+<text x="234" y="180" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#ab3d12" font-weight="bold">6 + 3 = 9 = 8 + 1</text>
 </svg>

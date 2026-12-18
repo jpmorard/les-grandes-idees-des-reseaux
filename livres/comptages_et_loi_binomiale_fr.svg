@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="titre description">
 <title id="titre">Quatre essais indépendants</title>
 <desc id="description">La probabilité de zéro échec est de 81 sur 256. Le mode, un échec, a pour probabilité 108 sur 256.</desc>
-<rect x="0" y="0" width="1000" height="360" fill="#f7fafb"/>
-<text x="48" y="43" font-family="Helvetica, Arial, sans-serif" font-size="27" font-weight="bold" fill="#123149">Probabilité pour 4 essais avec p = 1/4</text>
-<path d="M 38 293 H955" stroke="#123149" stroke-width="3" fill="none"/>
-<rect x="74" y="144.57999999999998" width="105" height="147.42000000000002" fill="#006e71"/>
-<text x="76" y="130.57999999999998" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#006e71">81/256</text>
-<text x="73" y="334" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">0 échec</text>
-<rect x="256" y="95.44" width="105" height="196.56" fill="#b64823"/>
-<text x="258" y="81.44" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#b64823">108/256</text>
-<text x="255" y="334" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">1 échec</text>
-<rect x="438" y="193.72" width="105" height="98.28" fill="#006e71"/>
-<text x="440" y="179.72" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#006e71">54/256</text>
-<text x="437" y="334" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">2 échecs</text>
-<rect x="620" y="270.16" width="105" height="21.839999999999975" fill="#006e71"/>
-<text x="622" y="256.16" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#006e71">12/256</text>
-<text x="619" y="334" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">3 échecs</text>
-<rect x="802" y="290.18" width="105" height="1.8199999999999932" fill="#006e71"/>
-<text x="804" y="276.18" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#006e71">1/256</text>
-<text x="801" y="334" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#123149">4 échecs</text>
+<rect x="0" y="0" width="1000" height="360" fill="#ffffff"/>
+<text x="48" y="43" font-family="Helvetica, Arial, sans-serif" font-size="27" font-weight="bold" fill="#10283f">Probabilité pour 4 essais avec p = 1/4</text>
+<path d="M 38 293 H955" stroke="#10283f" stroke-width="3" fill="none"/>
+<rect x="74" y="144.57999999999998" width="105" height="147.42000000000002" fill="#00645e"/>
+<text x="76" y="130.57999999999998" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#00645e">81/256</text>
+<text x="73" y="334" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#10283f">0 échec</text>
+<rect x="256" y="95.44" width="105" height="196.56" fill="#ab3d12"/>
+<text x="258" y="81.44" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#ab3d12">108/256</text>
+<text x="255" y="334" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#10283f">1 échec</text>
+<rect x="438" y="193.72" width="105" height="98.28" fill="#00645e"/>
+<text x="440" y="179.72" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#00645e">54/256</text>
+<text x="437" y="334" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#10283f">2 échecs</text>
+<rect x="620" y="270.16" width="105" height="21.839999999999975" fill="#00645e"/>
+<text x="622" y="256.16" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#00645e">12/256</text>
+<text x="619" y="334" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#10283f">3 échecs</text>
+<rect x="802" y="290.18" width="105" height="1.8199999999999932" fill="#00645e"/>
+<text x="804" y="276.18" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#00645e">1/256</text>
+<text x="801" y="334" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="bold" fill="#10283f">4 échecs</text>
 </svg>

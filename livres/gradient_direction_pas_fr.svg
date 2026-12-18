@@ -1,40 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="376" viewBox="0 0 480 188" role="img" aria-labelledby="titre explication" xml:lang="fr">
 <title id="titre">Une direction de descente, deux longueurs de pas</title>
 <desc id="explication">Deux mises à jour comparées à partir du même gradient conduisent à (1,08 ; 1,04) et (1,16 ; 1,08).</desc>
-<rect width="480" height="188" fill="#f3f8f9"/>
-<rect width="4" height="188" fill="#00736f"/>
-<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#15334b">Une direction de descente, deux longueurs de pas</text>
+<rect width="480" height="188" fill="#ffffff"/>
+<rect width="480" height="29" fill="#eaf4f5"/>
+<rect y="6" width="4" height="17" rx="1" fill="#00645e"/>
+<text x="16" y="21" font-family="Helvetica, Arial, sans-serif" font-size="13.6" font-weight="bold" fill="#10283f">Une direction de descente, deux longueurs de pas</text>
 <path d="M32 153 L220 153" fill="none" stroke="#92adb7" stroke-width="1"/>
 <path d="M32 153 L32 37" fill="none" stroke="#92adb7" stroke-width="1"/>
-<text x="18" y="45" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">b</text>
-<text x="7" y="76" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#15334b">1,08</text>
-<text x="7" y="116" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#15334b">1,04</text>
-<text x="223" y="156" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">w</text>
-<text x="27" y="171" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#15334b">1,00</text>
-<text x="67" y="171" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#15334b">1,04</text>
-<text x="107" y="171" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#15334b">1,08</text>
-<text x="147" y="171" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#15334b">1,12</text>
-<text x="187" y="171" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#15334b">1,16</text>
+<text x="18" y="45" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">b</text>
+<text x="7" y="76" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#10283f">1,08</text>
+<text x="7" y="116" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#10283f">1,04</text>
+<text x="223" y="156" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">w</text>
+<text x="27" y="171" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#10283f">1,00</text>
+<text x="67" y="171" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#10283f">1,04</text>
+<text x="107" y="171" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#10283f">1,08</text>
+<text x="147" y="171" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#10283f">1,12</text>
+<text x="187" y="171" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#10283f">1,16</text>
 <path d="M32 113 L112 113" fill="none" stroke="#92adb7" stroke-width="1"/>
 <path d="M112 113 L112 153" fill="none" stroke="#92adb7" stroke-width="1"/>
 <path d="M32 73 L192 73" fill="none" stroke="#92adb7" stroke-width="1"/>
 <path d="M192 73 L192 153" fill="none" stroke="#92adb7" stroke-width="1"/>
-<path d="M32 153 L192 73" fill="none" stroke="#00736f" stroke-width="2"/>
-<path d="M192 73 L188.01 78.75" fill="none" stroke="#00736f" stroke-width="2"/>
-<path d="M192 73 L185 72.75" fill="none" stroke="#00736f" stroke-width="2"/>
-<path d="M32 153 L112 113" fill="none" stroke="#b3491b" stroke-width="2"/>
-<path d="M112 113 L108.01 118.75" fill="none" stroke="#b3491b" stroke-width="2"/>
-<path d="M112 113 L105 112.75" fill="none" stroke="#b3491b" stroke-width="2"/>
-<circle cx="32" cy="153" r="3" fill="#15334b"/>
-<circle cx="112" cy="113" r="3" fill="#b3491b"/>
-<circle cx="192" cy="73" r="3" fill="#00736f"/>
-<text x="37" y="131" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">Départ</text>
-<text x="69" y="96" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#b3491b" font-weight="bold">Pas de 0,01</text>
-<text x="129" y="58" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">Pas de 0,02</text>
-<text x="248" y="56" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b" font-weight="bold">Au point (1, 1)</text>
-<text x="248" y="77" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">Le gradient vaut (-8, -4).</text>
-<text x="248" y="103" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">Le pas de 0,01 ajoute 0,08 à w</text>
-<text x="248" y="119" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">et 0,04 à b. On atteint (1,08, 1,04).</text>
-<text x="248" y="149" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">Avec le double du pas, on parcourt</text>
-<text x="248" y="165" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#15334b">deux fois la distance au départ.</text>
+<path d="M32 153 L192 73" fill="none" stroke="#00645e" stroke-width="2"/>
+<path d="M192 73 L188.01 78.75" fill="none" stroke="#00645e" stroke-width="2"/>
+<path d="M192 73 L185 72.75" fill="none" stroke="#00645e" stroke-width="2"/>
+<path d="M32 153 L112 113" fill="none" stroke="#ab3d12" stroke-width="2"/>
+<path d="M112 113 L108.01 118.75" fill="none" stroke="#ab3d12" stroke-width="2"/>
+<path d="M112 113 L105 112.75" fill="none" stroke="#ab3d12" stroke-width="2"/>
+<circle cx="32" cy="153" r="3" fill="#10283f"/>
+<circle cx="112" cy="113" r="3" fill="#ab3d12"/>
+<circle cx="192" cy="73" r="3" fill="#00645e"/>
+<text x="37" y="131" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">Départ</text>
+<text x="69" y="96" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#ab3d12" font-weight="bold">Pas de 0,01</text>
+<text x="129" y="58" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">Pas de 0,02</text>
+<text x="248" y="56" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f" font-weight="bold">Au point (1, 1)</text>
+<text x="248" y="77" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">Le gradient vaut (-8, -4).</text>
+<text x="248" y="103" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">Le pas de 0,01 ajoute 0,08 à w</text>
+<text x="248" y="119" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">et 0,04 à b. On atteint (1,08, 1,04).</text>
+<text x="248" y="149" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">Avec le double du pas, on parcourt</text>
+<text x="248" y="165" font-family="Helvetica, Arial, sans-serif" font-size="11.35" fill="#10283f">deux fois la distance au départ.</text>
 </svg>

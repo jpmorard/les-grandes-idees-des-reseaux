@@ -197,7 +197,7 @@ figcaption{font-size:.79em;margin-top:10px;text-align:center}
 #reperes a:hover,#reperes a.actif{color:var(--vert)}
 #reperes a.actif{font-weight:650}
 #cadre{max-width:100%;overflow:auto;box-shadow:var(--ombre);background:white;border:1px solid var(--filet)}
-#feuille{position:relative;aspect-ratio:1191/1684}
+#feuille{position:relative;aspect-ratio:1786/2526}
 #image{width:100%;display:block}
 #zones{position:absolute;inset:0}
 #zones a{position:absolute}
@@ -242,10 +242,48 @@ body:has(dialog[open]),body:has(.ouvert){overflow:hidden}
 #resultats b,#resultats small{display:block}
 #resultats small{font-weight:600;color:var(--vert);margin-bottom:4px}
 #resultats p{font-size:.9rem;color:var(--gris);margin-top:4px;overflow-wrap:anywhere}
-#loupeImage{padding:0;background:white;max-height:93dvh}
-#loupeImage>div{overflow:auto;max-height:91dvh;padding:48px 20px 22px}
-#loupeImage button{position:absolute;top:6px;right:9px;z-index:2;background:#ecf0f3;color:#193044}
-#loupeImage .visuel{overflow:hidden;position:relative;margin:auto}
+/* Dessins vectoriels, extraits de page et séquences à explorer. */
+.ouvrirImage,.arretImage{display:block;width:100%;margin:auto;cursor:zoom-in}
+#contenu .planche,.experience .planche{background:var(--papier);border:1px solid var(--filet);border-radius:11px;padding:0;overflow:hidden;margin:1.3em 0;break-inside:avoid}
+.planche .ouvrirImage{border-radius:0;padding:0;outline-offset:-3px}
+.enTeteFigure{display:flex;align-items:center;justify-content:space-between;padding:8px 16px;gap:6px;color:var(--vert);font:650 .83rem/1.5 var(--interface);background:var(--fond)}
+.enTeteFigure>span:first-child{letter-spacing:.1em;font-size:.71rem}
+.enTeteFigure>span:last-child{display:flex;align-items:center;gap:6px}
+.enTeteFigure svg:has(>use){width:16px;height:16px}
+.planche .ouvrirImage:hover .enTeteFigure{background:var(--leger)}
+#contenu .planche:has(figcaption) .visuel,.experience .planche .visuel{display:block;border:none;background:#fff;padding:clamp(5px,1vw,14px);border-radius:0}
+.planche figcaption{text-align:left;font:normal .97rem/1.55 var(--interface);color:var(--prose);border-top:1px solid var(--filet);padding:13px 17px;margin:0}
+.experience .planche img{margin:0}
+.film{border-block:1px solid var(--filet);margin:1.8rem 0;padding:0 0 1rem}
+#contenu .film h2{margin-top:1em}
+.arretImage img{display:block;width:100%;height:auto;border-radius:8px}
+.pupitre{display:flex;align-items:center;gap:8px;margin:.75rem 0;color:var(--texte);font:600 .94rem var(--interface)}
+.pupitre button,#loupeImage button{background:var(--fond2);color:var(--vert);min-width:40px;height:40px;font-size:1.5rem;line-height:1}
+.pupitre button:first-child{background:var(--vert);color:var(--papier);min-width:78px;font-size:.9rem}
+.pupitre input{flex:1;min-width:0;margin:0;height:32px;accent-color:var(--vert);cursor:pointer}
+.pupitre span{font-variant-numeric:tabular-nums;min-width:54px;text-align:right;font-size:.84rem}
+.film .indice,.film a{font:500 .96rem/1.5 var(--interface)}
+#contenu .film .indice{color:var(--prose);margin:0}
+#loupeImage{width:96vw;max-width:96vw;padding:0;max-height:94dvh}
+#loupeImage[open]{display:flex;flex-direction:column}
+#loupeImage header{display:flex;align-items:center;gap:7px;flex:none;padding:8px 12px;border-bottom:1px solid var(--filet)}
+#loupeImage header button:nth-last-child(2){font-size:.92rem;padding:0 10px}
+#loupeImage header button:last-child{margin-left:auto}
+#loupeImage output{font-size:.94rem;font-variant-numeric:tabular-nums;min-width:58px;text-align:center}
+#loupeImage>div{position:relative;overflow:auto;background:white;overscroll-behavior:contain}
+#loupeImage>div:focus-visible{outline:2px solid var(--vert);outline-offset:-2px}
+#loupeImage .visuel{overflow:hidden;position:relative;margin:auto;display:block}
+#loupeImage footer{flex:none;padding:14px 20px;max-height:19dvh;overflow:auto;border-top:1px solid var(--filet);font-size:.96rem;line-height:1.5}
+#loupeImage strong{display:block;color:var(--vert)}
+#loupeImage img:not(.decoupe){height:auto}
+@media(max-width:480px){
+ .pupitre{gap:4px}
+ .pupitre button:first-child{min-width:65px}
+ .enTeteFigure,.planche figcaption{padding:10px 12px}
+ #loupeImage header{gap:4px;padding:6px}
+ #loupeImage footer{padding:9px 12px}
+}
+@media print{.enTeteFigure,.pupitre,.film>a{display:none}.film{break-inside:avoid}}
 @media(max-width:1150px){
  #corps{grid-template-columns:100%;max-width:846px}
  #reperes{position:static;max-height:none;border:0;padding:0 0 30px}
