@@ -2,6 +2,7 @@
 
 import argparse
 import hashlib
+from pathlib import Path
 import json
 import re
 from urllib.parse import unquote, urlsplit
@@ -25,6 +26,7 @@ def verifier_libelles_svg(pg):
         *sorted(lecture.LIVRES.glob("*.svg")),
         *sorted((root / "assets").glob("*.svg")),
         root / "cover.svg",
+        *sorted((lecture.collection.SORTIE / "schemas").glob("*.svg")),
     ]
     for fichier in dessins:
         pg.goto(fichier.as_uri())
@@ -159,6 +161,11 @@ def parcourir_pages(browser):
               const corps=document.getElementById("contenu");
               if(!corps.childElementCount||corps.scrollWidth>corps.clientWidth+2||
                  document.documentElement.scrollWidth>innerWidth)throw Error(cible);
+              const attendus=Number(!!p.schema)+Object.keys(p.lectures||{}).length+(p.flux||[]).filter(b=>b[0]==="svg").length;
+              const explications=corps.querySelectorAll("figure .raisonnement");
+              if(explications.length!==attendus)throw Error(cible+" · explications");
+              for(const detail of explications)detail.open=true;
+              if(corps.scrollWidth>corps.clientWidth+2)throw Error(cible+" · largeur");
               bilan.pages++;
               bilan.formules+=corps.querySelectorAll("math").length;
               bilan.tableaux+=corps.querySelectorAll("table").length;
@@ -214,6 +221,121 @@ def verifier_illustrations(catalogue):
                     assert img.convert("RGB").tobytes() == gif.convert("RGB").tobytes()
                 compte += 1
     print(len(dessins), "dessins et", compte, "étapes vérifiés")
+
+
+def verifier_lectures(catalogue):
+    """Les explications suivent leur figure dans le lecteur et dans les PDF."""
+    guides = catalogue["maths"]["lectures"]
+    initiaux = json.loads((lecture.LIVRES / "raisonner_avec_les_illustrations_fr.json").read_text(encoding="utf-8"))
+    nouveaux = {}
+    volumes = set()
+    grands = set()
+    for ident, livre in catalogue.items():
+        for page in livre["pages"]:
+            if "schema" not in page:
+                continue
+            dessin = page["schema"]
+            chemin = Path(dessin["chemin"])
+            assert chemin.parent == Path("schemas") and chemin.name not in nouveaux
+            svg = ElementTree.parse(lecture.collection.SORTIE / chemin)
+            guide = guides[chemin.name]
+            assert svg.findtext("{*}title") == guide["question"]
+            assert svg.findtext("{*}desc") == dessin["description"] == guide["raisonnement"]
+            assert 0 <= dessin["apres"] < len(page["flux"])
+            if dessin.get("detaille"):
+                assert svg.getroot().get("viewBox") == "0 0 640 460"
+                grands.add((ident, page["n"]))
+            nouveaux[chemin.name] = guide
+            volumes.add(ident)
+    assert volumes == set(catalogue) and len(nouveaux) == 25
+    assert grands == {
+        ("parcours", 31), ("idees", 16), ("reseaux", 63), ("reseaux", 101),
+        ("ia", 23), ("ensi", 13), ("maths", 177), ("maths", 194), ("maths", 200),
+    }
+    assert not initiaux.keys() & nouveaux.keys()
+    assert guides == {**initiaux, **nouveaux} and len(guides) == 127
+    assert all(f["question"].endswith(" ?") and f["raisonnement"] and f["prolongement"] for f in guides.values())
+    extraits = json.loads((lecture.LIVRES / "lectures_des_schemas_integres_fr.json").read_text(encoding="utf-8"))
+    total_notes = total_extraits = 0
+    for ident, livre in catalogue.items():
+        assert extraits[ident]
+        fichier = lecture.LIVRES / Path(livre["pdf"]).name
+        with pdf.open(fichier) as doc:
+            for page, fiche in zip(doc, livre["pages"], strict=True):
+                for i, guide in fiche.get("lectures", {}).items():
+                    source = extraits[ident][str(fiche["n"]) + "." + i]
+                    assert fiche["flux"][int(i)][0] == "visuel"
+                    assert all(guide[cle] == source[cle] for cle in ("question", "raisonnement"))
+                    total_extraits += 1
+                noms = [Path(b[1]).name for b in fiche.get("flux", []) if b[0] == "svg"]
+                notes = sorted(
+                    (a.rect.y0, a.info["content"]) for a in page.annots()
+                    if a.info["title"] == "Lire la figure"
+                )
+                for nom, (_, texte) in zip(noms, notes, strict=True):
+                    assert texte == "\n\n".join(guides[nom][cle] for cle in ("question", "raisonnement", "prolongement"))
+                    total_notes += 1
+    assert total_notes == 93 and total_extraits == sum(map(len, extraits.values())) == 164
+    print(total_notes, "notes PDF et", total_extraits, "lectures intégrées vérifiées")
+
+
+def examiner_cahier(pg):
+    url = (lecture.collection.SORTIE / "index.html").as_uri()
+    pg.set_viewport_size(dict(width=320, height=800))
+    pg.goto(url)
+    pg.click("#rayon + .lienCahier")
+    pg.wait_for_selector("article")
+    assert pg.locator("article").count() == 127
+    assert pg.locator("#theme1 article.bref").count() == 16
+    assert pg.locator("#raisonnements article").count() == 9
+    assert pg.locator(".essai").count() == 4
+    for nom, valeur, extrait in [
+        ("palmares_et_inversion_des_taux", "50", "47,5 %"),
+        ("file_attente_deux_lectures_du_cumul", "3", "30 Mbit"),
+        ("markov_point_fixe_et_trajectoires", "0.5", "seul départ"),
+        ("svm_couronne_des_desaccords", "2.24", "s’accordent"),
+    ]:
+        essai = pg.locator("#" + nom + "_fr .essai")
+        curseur = essai.locator("input")
+        avant = curseur.input_value()
+        curseur.fill(valeur)
+        assert extrait in essai.locator("output").inner_text()
+        assert pg.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        essai.locator("button").press("Enter")
+        assert curseur.input_value() == avant
+    assert pg.locator("article details[open]").count() == 0
+    assert pg.evaluate("Array.from(document.images).every(i=>i.naturalWidth && i.alt)")
+    pg.click("#reponses")
+    assert pg.locator("article details[open]").count() == 127
+    assert pg.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    pg.click("#reponses")
+    assert pg.locator("article details[open]").count() == 0
+    pg.click('#regression_droite_heures_creuses_fr a[href*="p=171"]')
+    pg.wait_for_selector("#contenu .planche .questionFigure")
+    assert "40" in pg.locator("#contenu .planche img").first.get_attribute("alt")
+    for ident, n in [("maths", 171), ("idees", 9), ("reseaux", 478), ("ia", 73), ("ensi", 15), ("parcours", 34)]:
+        pg.goto(f"{url}#v={ident}&p={n}")
+        pg.wait_for_function("n=>document.getElementById('numero').value===String(n)", arg=n)
+        bloc = pg.locator("#contenu figure .raisonnement").first
+        assert not bloc.locator("p").first.is_visible()
+        bloc.locator("summary").press("Enter")
+        assert bloc.locator("p").first.is_visible()
+        assert pg.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        bloc.locator("summary").press("Space")
+        assert not bloc.locator("p").first.is_visible()
+    pg.goto(url + "#v=maths&p=177")
+    ouvrir = pg.locator(".schemaDetaille .ouvrirImage")
+    ouvrir.press("Enter")
+    pg.wait_for_function("document.querySelector('#loupeImage img')?.naturalWidth===640")
+    pg.keyboard.press("Escape")
+    assert ouvrir.evaluate("e=>document.activeElement===e")
+    pg.goto(url + "#v=maths&p=232")
+    pg.wait_for_selector(".schemaBref .ouvrirImage")
+    pg.click(".schemaBref .ouvrirImage")
+    pg.wait_for_function("document.querySelector('#loupeImage img')?.naturalWidth===440")
+    pg.keyboard.press("Escape")
+    assert pg.locator(".schemaBref .ouvrirImage").evaluate("e=>document.activeElement===e")
+    print("Cahier et questions des six volumes accessibles au clavier, hors ligne")
 
 
 def manipuler_illustrations(pg):
@@ -324,6 +446,7 @@ def verifier():
     catalogue = json.loads(html.split('id="donnees">')[1].split("</script>")[0])
     verifier_collection(catalogue, books)
     verifier_illustrations(catalogue)
+    verifier_lectures(catalogue)
     data = catalogue["maths"]
     manifest = books[lecture.GUIDE]
     assert (
@@ -424,6 +547,7 @@ def navigateur():
             verifier_libelles_svg(pg)
             parcourir_pages(browser)
             bibliotheque(pg)
+            examiner_cahier(pg)
             manipuler_illustrations(pg)
             pg.goto(ancien + "#p=2")
             pg.wait_for_selector("#contenu .chapitre")

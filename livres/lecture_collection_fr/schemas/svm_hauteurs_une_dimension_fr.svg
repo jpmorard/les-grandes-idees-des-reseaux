@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="440" height="196" viewBox="0 0 440 196" role="img" aria-labelledby="titre explication">
+<title id="titre">Faut-il dessiner tout l’espace pour trouver le seuil horizontal ?</title>
+<desc id="explication">Reportez les deux hauteurs sur un seul axe. Entre 1 et 9, le milieu 5 est à quatre unités de chaque classe.</desc>
+<rect width="440" height="196" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="220" y="25" text-anchor="middle" fill="#15344b" font-size="18" font-weight="700">Hauteur calculée · z = x² + y²</text>
+<circle cx="83" cy="87" r="10" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<text x="83" y="62" text-anchor="middle" fill="#00665e" font-size="18" font-weight="700">z = 1</text>
+<text x="83" y="137" text-anchor="middle" fill="#00665e" font-size="18" font-weight="700">Disque</text>
+<path d="M357 75 l12 12 l-12 12 l-12 -12 Z" fill="none" stroke="#244f95" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="357" y="62" text-anchor="middle" fill="#244f95" font-size="18" font-weight="700">z = 9</text>
+<text x="357" y="137" text-anchor="middle" fill="#244f95" font-size="18" font-weight="700">Losange</text>
+<path d="M100 87 L340 87" fill="none" stroke="#496679" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M220 45 L220 143" fill="none" stroke="#a23e17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="152" y="78" text-anchor="middle" fill="#496679" font-size="18" font-weight="700">4</text>
+<text x="288" y="78" text-anchor="middle" fill="#496679" font-size="18" font-weight="700">4</text>
+<rect x="157" y="151" width="126" height="36" rx="7" fill="#ffecdc"/>
+<text x="220.0" y="175" text-anchor="middle" fill="#a23e17" font-size="18" font-weight="700">Seuil 5</text>
+</g>
+</svg>

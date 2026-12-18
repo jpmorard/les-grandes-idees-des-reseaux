@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="440" height="196" viewBox="0 0 440 196" role="img" aria-labelledby="titre explication">
+<title id="titre">Quelle observation prouve que le service a été rendu ?</title>
+<desc id="explication">Chaque ligne associe un test et sa portée. Seule la dernière constate que l’annonce attendue est arrivée à temps.</desc>
+<rect width="440" height="196" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<path d="M24 26 L24 73" fill="none" stroke="#496679" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<circle cx="24" cy="26" r="12" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<text x="24" y="32" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">1</text>
+<text x="46" y="32" text-anchor="start" fill="#00665e" font-size="17" font-weight="700">Accès accepté</text>
+<path d="M199 26 L222 26" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M213.0 21.0 L222 26 L213.0 31.0" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="233" y="8" width="201" height="36" rx="7" fill="#e0f3ef"/>
+<text x="333.5" y="32" text-anchor="middle" fill="#00665e" font-size="18" font-weight="700">Terminal reconnu</text>
+<path d="M24 73 L24 120" fill="none" stroke="#496679" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<circle cx="24" cy="73" r="12" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<text x="24" y="79" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">2</text>
+<text x="46" y="79" text-anchor="start" fill="#00665e" font-size="17" font-weight="700">Adresse reçue</text>
+<path d="M199 73 L222 73" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M213.0 68.0 L222 73 L213.0 78.0" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="233" y="55" width="201" height="36" rx="7" fill="#e0f3ef"/>
+<text x="333.5" y="79" text-anchor="middle" fill="#00665e" font-size="18" font-weight="700">Session ouverte</text>
+<path d="M24 120 L24 167" fill="none" stroke="#496679" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<circle cx="24" cy="120" r="12" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<text x="24" y="126" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">3</text>
+<text x="46" y="126" text-anchor="start" fill="#00665e" font-size="17" font-weight="700">Serveur joint</text>
+<path d="M199 120 L222 120" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M213.0 115.0 L222 120 L213.0 125.0" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="233" y="102" width="201" height="36" rx="7" fill="#e0f3ef"/>
+<text x="333.5" y="126" text-anchor="middle" fill="#00665e" font-size="18" font-weight="700">Échange réussi</text>
+<circle cx="24" cy="167" r="12" fill="#244f95" stroke="#244f95" stroke-width="2.5"/>
+<text x="24" y="173" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">4</text>
+<text x="46" y="173" text-anchor="start" fill="#244f95" font-size="17" font-weight="700">Annonce à temps</text>
+<path d="M199 167 L222 167" fill="none" stroke="#244f95" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M213.0 162.0 L222 167 L213.0 172.0" fill="none" stroke="#244f95" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="233" y="149" width="201" height="36" rx="7" fill="#eff4f8"/>
+<text x="333.5" y="173" text-anchor="middle" fill="#244f95" font-size="18" font-weight="700">Besoin satisfait</text>
+</g>
+</svg>

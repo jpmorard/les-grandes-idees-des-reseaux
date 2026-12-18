@@ -6,6 +6,8 @@ Par Jean-Pierre Morard. Publication mise à jour le 15 décembre 2026.
 
 Quatre livres composent le parcours principal. Le guide mathématique et le complément ENSI peuvent se lire séparément.
 
+[Raisonner avec les illustrations](lecture_collection_fr/raisonner_avec_les_illustrations_fr.html) rassemble 127 questions par thème. Les [neuf raisonnements en images](lecture_collection_fr/raisonner_avec_les_illustrations_fr.html#raisonnements) montrent notamment comment une file se forme et pourquoi deux classements peuvent se contredire. Quatre expériences permettent de faire varier les hypothèses. Les [16 petits schémas](lecture_collection_fr/raisonner_avec_les_illustrations_fr.html#theme1) des six volumes se lisent aussi séparément. Chaque dessin s’ouvre en grand et renvoie à sa page. Proposez une réponse avant de déplier le raisonnement. À l’impression, toutes les réponses apparaissent. Dans le [lecteur web](lecture_collection_fr/index.html), retrouvez aussi les questions au fil des six volumes. Les points d’interrogation en marge des figures des PDF ouvrent une note dans les lecteurs qui prennent en charge les annotations.
+
 Cliquez sur une couverture pour télécharger le PDF. Ouvrez ensuite le fichier dans votre lecteur PDF.
 
 <table>

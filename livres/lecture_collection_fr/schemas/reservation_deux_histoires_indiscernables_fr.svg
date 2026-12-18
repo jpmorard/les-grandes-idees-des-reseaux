@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="640" height="460" viewBox="0 0 640 460" role="img" aria-labelledby="titre explication">
+<title id="titre">Le silence du serveur indique-t-il si la réservation a été faite ?</title>
+<desc id="explication">Cachez la colonne du serveur dans les deux chronologies. Le client a envoyé la même demande et n’a rien reçu. À gauche la réservation reste à faire. À droite elle existe déjà. Aucun raisonnement fondé sur ce seul silence ne permet de trancher.</desc>
+<rect width="640" height="460" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="16" y="29" text-anchor="start" fill="#15344b" font-size="22" font-weight="700">Même silence du côté du client</text>
+<text x="620" y="29" text-anchor="end" fill="#496679" font-size="17" font-weight="700">Temps ↓</text>
+<rect x="12" y="49" width="296" height="322" rx="7" fill="#eff4f8"/>
+<text x="160" y="77" text-anchor="middle" fill="#15344b" font-size="20" font-weight="700">Demande perdue</text>
+<text x="60" y="110" text-anchor="middle" fill="#496679" font-size="17" font-weight="700">Client</text>
+<path d="M60 121 L60 333" fill="none" stroke="#496679" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="259" y="110" text-anchor="middle" fill="#496679" font-size="17" font-weight="700">Serveur</text>
+<path d="M259 121 L259 333" fill="none" stroke="#496679" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="156" y="136" text-anchor="middle" fill="#00665e" font-size="16" font-weight="700">Requête 42</text>
+<path d="M60 134 L178 156" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M170.1 149.4 L178 156 L168.2 159.3" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M179 165 L193 151" fill="none" stroke="#a23e17" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M179 151 L193 165" fill="none" stroke="#a23e17" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M36 242 L284 242" fill="none" stroke="#a23e17" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<rect x="88" y="228" width="145" height="28" rx="7" fill="#ffecdc"/>
+<text x="160" y="248" text-anchor="middle" fill="#a23e17" font-size="16" font-weight="700">Délai écoulé</text>
+<text x="162" y="278" text-anchor="middle" fill="#00665e" font-size="16" font-weight="700">Même n° 42</text>
+<path d="M60 274 L259 308" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M251.0 301.6 L259 308 L249.3 311.4" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="259" cy="310" r="5" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<text x="160" y="354" text-anchor="middle" fill="#00665e" font-size="18" font-weight="700">Le serveur réserve.</text>
+<rect x="332" y="49" width="296" height="322" rx="7" fill="#eff4f8"/>
+<text x="480" y="77" text-anchor="middle" fill="#15344b" font-size="20" font-weight="700">Réponse perdue</text>
+<text x="380" y="110" text-anchor="middle" fill="#496679" font-size="17" font-weight="700">Client</text>
+<path d="M380 121 L380 333" fill="none" stroke="#496679" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="579" y="110" text-anchor="middle" fill="#496679" font-size="17" font-weight="700">Serveur</text>
+<path d="M579 121 L579 333" fill="none" stroke="#496679" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="476" y="136" text-anchor="middle" fill="#00665e" font-size="16" font-weight="700">Requête 42</text>
+<path d="M380 134 L579 170" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M571.0 163.5 L579 170 L569.3 173.3" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="579" cy="175" r="6" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<text x="567" y="187" text-anchor="end" fill="#00665e" font-size="16" font-weight="700">1 réservation</text>
+<path d="M579 195 L466 220" fill="none" stroke="#244f95" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M475.9 222.9 L466 220 L473.7 213.2" fill="none" stroke="#244f95" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M451 229 L465 215" fill="none" stroke="#a23e17" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M451 215 L465 229" fill="none" stroke="#a23e17" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M356 242 L604 242" fill="none" stroke="#a23e17" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<rect x="408" y="228" width="145" height="28" rx="7" fill="#ffecdc"/>
+<text x="480" y="248" text-anchor="middle" fill="#a23e17" font-size="16" font-weight="700">Délai écoulé</text>
+<text x="482" y="278" text-anchor="middle" fill="#00665e" font-size="16" font-weight="700">Même n° 42</text>
+<path d="M380 274 L579 308" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M571.0 301.6 L579 308 L569.3 311.4" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="579" cy="310" r="5" fill="#ffffff" stroke="#00665e" stroke-width="2.5"/>
+<text x="480" y="354" text-anchor="middle" fill="#00665e" font-size="18" font-weight="700">Il retrouve le résultat.</text>
+<rect x="8" y="382" width="624" height="72" rx="10" fill="#e0f3ef"/>
+<text x="320" y="411" text-anchor="middle" fill="#00665e" font-size="21" font-weight="700">Une seule réservation dans les deux cas</text>
+<text x="320" y="438" text-anchor="middle" fill="#15344b" font-size="18" font-weight="400">Le serveur conserve le numéro 42 et son résultat en une seule opération.</text>
+</g>
+</svg>

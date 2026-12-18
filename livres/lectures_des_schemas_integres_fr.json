@@ -1,0 +1,834 @@
+{
+  "parcours": {
+    "27.0": {
+      "empreinte": "2879134507e8027d",
+      "question": "Quel problème concret relie les dates de cette chronologie ?",
+      "raisonnement": "Partez du partage des photos, de la musique et des vidéos. Pour chaque étape, repérez les appareils qui doivent pouvoir se comprendre."
+    },
+    "34.3": {
+      "empreinte": "eb7d57c736c44290",
+      "question": "Peut-on comparer directement les effectifs de 1994 et 2000 ?",
+      "raisonnement": "La colonne de droite change la lecture du tableau. Un total arrondi et un décompte en équivalents temps plein demandent une vérification du périmètre avant tout calcul."
+    },
+    "36.9": {
+      "empreinte": "87e843e34bf7e1cb",
+      "question": "Que révèle la partie commune des sigles RF-SOI et FD-SOI ?",
+      "raisonnement": "Isolez le nom du support, puis les qualificatifs. Le premier renvoie à un domaine d’usage, le second à une propriété du transistor."
+    }
+  },
+  "idees": {
+    "6.9": {
+      "empreinte": "5ff1cd30516e5c76",
+      "question": "Où une phrase peut-elle se dégrader avant d’atteindre son public ?",
+      "raisonnement": "Suivez la voix jusqu’au microphone puis une seule liaison à la fois. Un défaut de captation se propage même si tous les paquets arrivent."
+    },
+    "9.3": {
+      "empreinte": "39751f379851a031",
+      "question": "Des arrivées identiques prouvent-elles que les délais sont identiques ?",
+      "raisonnement": "Le troisième paquet arrive à 90 ms dans les deux cas. Il est parti à 60 ms dans A et à 40 ms dans B. Son trajet a donc duré 30 ou 50 ms."
+    },
+    "17.6": {
+      "empreinte": "f6dd52879708cad3",
+      "question": "Que prouve la première confirmation du réseau ?",
+      "raisonnement": "Le terminal a été reconnu. Pour vérifier le service, il faut encore suivre la session, l’adresse obtenue et la communication avec la destination."
+    }
+  },
+  "reseaux": {
+    "15.0": {
+      "empreinte": "18ee1231fc6ddb04",
+      "question": "À quel moment perd-on de l’information ?",
+      "raisonnement": "Refaites d’abord le trajet inverse avec tous les détails de Haar. Supprimez ensuite un détail. Deux données initiales différentes peuvent alors donner la même reconstruction."
+    },
+    "21.0": {
+      "empreinte": "30e4626e69e34b88",
+      "question": "Un symbole transporte-t-il toujours un bit ?",
+      "raisonnement": "Étiquetez quatre symboles avec 00, 01, 10 et 11. À cadence égale, ce choix représente deux bits par symbole avant le codage de protection."
+    },
+    "32.6": {
+      "empreinte": "90d6fe0b8ff802ce",
+      "question": "Réparer un paquet et étendre la portée d’un accès répondent-ils au même problème ?",
+      "raisonnement": "Repérez ce qui manque au récepteur dans chaque cas. Récupérer une donnée effacée suppose que suffisamment d’information ait franchi la liaison."
+    },
+    "35.0": {
+      "empreinte": "298e41ed1a275f7e",
+      "question": "Quel maillon faut-il comparer entre le pneu et la sonde spatiale ?",
+      "raisonnement": "Suivez le signal de sa source jusqu’au récepteur. Distance, puissance et bruit changent ensemble. Aucune de ces grandeurs seule ne décrit la qualité de réception."
+    },
+    "39.0": {
+      "empreinte": "2c60fc10506d22d7",
+      "question": "Que mesure-t-on pour tracer une droite ou un cercle ?",
+      "raisonnement": "Une direction fixe une demi-droite. Une distance fixe un cercle dans le plan. Deux cercles peuvent encore laisser deux positions possibles."
+    },
+    "40.0": {
+      "empreinte": "5a3470fedd05dd78",
+      "question": "Que faut-il transmettre pour rendre une mesure interprétable ?",
+      "raisonnement": "Distinguez la grandeur observée, la façon de la coder et le support qui transporte ce code. Un nombre reçu sans unité ni date peut rester inutilisable."
+    },
+    "58.0": {
+      "empreinte": "a5c5611a2a43b105",
+      "question": "Que gagne la voix avec un tampon plus grand ?",
+      "raisonnement": "Décalez l’instant de lecture. Des paquets auparavant tardifs deviennent utilisables, mais tous les sons sont alors joués plus tard."
+    },
+    "65.2": {
+      "empreinte": "ddb77b6f9b5b7bd7",
+      "question": "Quand la file commence-t-elle à croître ?",
+      "raisonnement": "Comptez les arrivées et retranchez au plus trois départs par tour. Un seul paquet excédentaire à chaque tour laisse dix paquets après dix tours en partant de zéro."
+    },
+    "72.0": {
+      "empreinte": "a6635eaeb7b321f8",
+      "question": "Pourquoi un terminal prêt à émettre doit-il encore attendre ?",
+      "raisonnement": "Repérez son créneau dans le calendrier partagé. Un paquet arrivé juste après ce créneau attend le prochain, même si sa durée de transmission est courte."
+    },
+    "83.4": {
+      "empreinte": "0e04ae4775721bda",
+      "question": "Quelle adresse faut-il trouver pour franchir le premier lien ?",
+      "raisonnement": "Distinguez la destination IP du prochain saut. Pour une destination distante, la requête ARP porte sur la passerelle du réseau local."
+    },
+    "86.12": {
+      "empreinte": "0f9de53be6686ce4",
+      "question": "Comment joindre un service dont les instances changent ?",
+      "raisonnement": "Suivez séparément le nom, l’adresse virtuelle et l’instance qui répond. Le dernier élément peut changer pendant que les deux premiers restent stables."
+    },
+    "89.9": {
+      "empreinte": "5042325a2ae8bf08",
+      "question": "Pourquoi diffuser une question destinée à un seul hôte ?",
+      "raisonnement": "Au départ, A ignore l’adresse matérielle de B. La question atteint le segment local. La réponse permet ensuite de viser directement B."
+    },
+    "92.13": {
+      "empreinte": "4df25ee420509b12",
+      "question": "Que devient la découverte si une instance disparaît ?",
+      "raisonnement": "Suivez la mise à jour depuis l’orchestrateur, puis la réponse au client. Pendant le délai de mise à jour, une ancienne adresse peut encore être annoncée."
+    },
+    "99.9": {
+      "empreinte": "f2a9e834466f8731",
+      "question": "Quel détour fait baisser le coût de A à D ?",
+      "raisonnement": "Par B puis C, les coûts s’ajoutent en 2 + 1 + 2 = 5. Compter les sauts aurait écarté ce trajet à trois liens."
+    },
+    "102.2": {
+      "empreinte": "ede48440b6571a63",
+      "question": "Que désigne exactement un sommet de la carte ?",
+      "raisonnement": "Remplacez mentalement un routeur par un réseau entier. Le même trait cache alors des délais et des pannes internes que la carte ne permet plus d’étudier."
+    },
+    "104.0": {
+      "empreinte": "8e8263b12af9f853",
+      "question": "Quelle opération faut-il effectuer avant de comparer deux chemins ?",
+      "raisonnement": "Composez les étapes de chacun. Pour des délais, additionnez les contributions. Pour la capacité d’une chaîne, relevez le lien le plus contraignant."
+    },
+    "121.12": {
+      "empreinte": "07f53b693fa0c09d",
+      "question": "Comment livrer un message sans chemin continu de bout en bout ?",
+      "raisonnement": "Le drone reçoit le message à 9 h et contacte la base à 9 h 20. Il doit conserver les données pendant les vingt minutes qui séparent les contacts."
+    },
+    "125.11": {
+      "empreinte": "6c9668412013b49b",
+      "question": "Quand la retransmission aggrave-t-elle la perte ?",
+      "raisonnement": "Partez de la charge, suivez les files puis les pertes. Si les retransmissions reviennent aussitôt sur le même lien saturé, elles renforcent la charge initiale."
+    },
+    "130.0": {
+      "empreinte": "b975fbe8e827853e",
+      "question": "Que se passe-t-il si la capacité chute juste après son estimation ?",
+      "raisonnement": "Suivez la consigne jusqu’au codec. Tant que la nouvelle estimation ne lui est pas parvenue, il peut continuer à produire plus de données que le lien ne peut en transporter."
+    },
+    "147.0": {
+      "empreinte": "e04ea5235cce6940",
+      "question": "À quelle étape le client sait-il à qui il parle ?",
+      "raisonnement": "Distinguez l’échange de paramètres de la vérification de l’identité. Le choix de clés à lui seul ne relie pas encore le correspondant au nom demandé."
+    },
+    "167.0": {
+      "empreinte": "de3f6e12505ec42b",
+      "question": "Qui choisit l’instance qui répondra ?",
+      "raisonnement": "Suivez les décisions successives de résolution et de routage. Deux clients recevant la même adresse peuvent encore atteindre des instances différentes."
+    },
+    "171.0": {
+      "empreinte": "c8a8abbd1c1aa64e",
+      "question": "Pourquoi l’état souhaité et l’état observé sont-ils séparés ?",
+      "raisonnement": "Suivez une action jusqu’au système puis attendez une nouvelle observation. La commande envoyée ne suffit pas à démontrer que l’état a changé."
+    },
+    "176.6": {
+      "empreinte": "10fbfda69876920f",
+      "question": "Sur quelle branche faut-il dupliquer le message ?",
+      "raisonnement": "Remontez des récepteurs à leur dernier tronçon commun. Une seule copie y suffit si le routeur peut ensuite en envoyer une dans chaque branche utile."
+    },
+    "189.17": {
+      "empreinte": "732580c50b0b1353",
+      "question": "Deux liens protègent-ils de deux pannes indépendantes ?",
+      "raisonnement": "Masquez le conduit physique. Les deux liens disparaissent ensemble. Il faut vérifier le trajet réel avant de compter les secours."
+    },
+    "212.0": {
+      "empreinte": "da8796c5dcc2dc42",
+      "question": "Quatre tâches divisent-elles la durée par quatre ?",
+      "raisonnement": "Repérez le dernier travail qui se termine. Même avec assez de machines, une tâche longue et les transferts peuvent fixer la durée de l’ensemble."
+    },
+    "215.10": {
+      "empreinte": "ff2ab90d1bd50ed9",
+      "question": "Quelle flèche transporte les paquets des utilisateurs ?",
+      "raisonnement": "Suivez le plan de données de routeur en routeur. Remontez vers le contrôle pour comprendre la décision et vers la gestion pour retrouver la consigne."
+    },
+    "223.9": {
+      "empreinte": "6a06c990ee2e85e6",
+      "question": "Où revenir si la simulation contredit l’intention ?",
+      "raisonnement": "Suivez la flèche de correction. La modification du modèle oblige à vérifier de nouveau les hypothèses avant de déployer le changement."
+    },
+    "229.18": {
+      "empreinte": "9a142330575d76a8",
+      "question": "À quoi reconnaît-on une boucle réellement fermée ?",
+      "raisonnement": "Après l’action, cherchez la mesure de son effet. Sans cette nouvelle observation, on ne sait toujours pas si la décision a résolu le problème."
+    },
+    "265.6": {
+      "empreinte": "66ed3cc8239cfa85",
+      "question": "Quel maillon peut encore bloquer le service si le terminal fonctionne ?",
+      "raisonnement": "Parcourez la chaîne en nommant pour chaque frontière une mesure et la personne capable de l’interpréter. Le premier écart localise le contrôle suivant."
+    },
+    "281.3": {
+      "empreinte": "210f7ec5334487da",
+      "question": "Pourquoi compter les relais ne suffit-il pas pour choisir une architecture ?",
+      "raisonnement": "Repérez où chaque solution doit trouver de l’énergie et un point haut. Un emplacement indispensable et indisponible peut éliminer une chaîne entière."
+    },
+    "286.0": {
+      "empreinte": "6031a44121ffe300",
+      "question": "Que conserve-t-on quand le moyen principal disparaît ?",
+      "raisonnement": "Parcourez les solutions de repli avec un seul message indispensable. Vérifiez à chaque étape s’il peut encore arriver à temps."
+    },
+    "289.7": {
+      "empreinte": "1bb87901a35c9434",
+      "question": "Couper un chemin de couplage supprime-t-il toute perturbation ?",
+      "raisonnement": "Partez de l’émetteur et rejoignez le récepteur par chaque chemin dessiné. Un trajet résiduel suffit à expliquer une perturbation persistante."
+    },
+    "291.7": {
+      "empreinte": "6cfa87a5cab27bb6",
+      "question": "Pourquoi l’écart de fréquence ne suffit-il pas ?",
+      "raisonnement": "Comparez le niveau du signal utile à celui qui atteint l’entrée du récepteur. Un signal très puissant hors du canal peut déjà perturber le traitement."
+    },
+    "295.0": {
+      "empreinte": "79102bf87326a28b",
+      "question": "Quelle couche permet de vérifier les précédentes ?",
+      "raisonnement": "Remontez depuis les essais jusqu’aux hypothèses d’implantation et de filtrage. Une vérification globale seule ne dit pas quelle hypothèse a échoué."
+    },
+    "297.0": {
+      "empreinte": "55dc47549a0e036a",
+      "question": "Pourquoi examiner les deux sens d’une paire d’équipements ?",
+      "raisonnement": "Intervertissez la source et le récepteur dans la matrice. Les puissances et les sensibilités changent de rôle. Les deux cases peuvent donner des résultats différents."
+    },
+    "305.14": {
+      "empreinte": "db4c0db690928400",
+      "question": "Sur quel relais reporter la capacité la plus exigeante ?",
+      "raisonnement": "Suivez le trafic jusqu’au premier tronçon qui ne peut plus le porter. Renforcer uniquement le tronçon suivant laisse la même limite de bout en bout."
+    },
+    "316.0": {
+      "empreinte": "cb47549b1c280cd4",
+      "question": "Une preuve de faisabilité suffit-elle à valider un produit ?",
+      "raisonnement": "Sur les trois axes, une expérience technique ne lève qu’une famille d’incertitudes. Le besoin du marché et l’usage du produit réclament chacun leur essai."
+    },
+    "318.7": {
+      "empreinte": "cd83584eecf6f3f1",
+      "question": "Pourquoi fermer une piste peut-il être un progrès ?",
+      "raisonnement": "Une expérience courte peut réfuter une hypothèse coûteuse. La place libérée permet d’explorer une autre piste en gardant la connaissance acquise."
+    },
+    "341.7": {
+      "empreinte": "33f67fd98facfc43",
+      "question": "Quel essai choisir si la question porte sur une file réelle ?",
+      "raisonnement": "Repérez ce qui est simulé et ce qui est effectivement mesuré. Une courbe calculée à partir d’une loi supposée ne valide pas cette loi."
+    },
+    "357.6": {
+      "empreinte": "250b8f84a9f7e5de",
+      "question": "Quelle observation contraindrait à réviser le modèle ?",
+      "raisonnement": "Suivez la boucle dans le sens du retour. Un écart reproductible sur des données réservées oblige à réexaminer hypothèses, mesures ou domaine de validité."
+    },
+    "372.0": {
+      "empreinte": "9b644e557fe9dd2f",
+      "question": "Pourquoi conserver plusieurs niveaux de banc d’essai ?",
+      "raisonnement": "Repérez à quel niveau apparaissent les effets radio réels. Comparez alors deux essais identiques sur les autres paramètres pour isoler leur contribution."
+    },
+    "477.0": {
+      "empreinte": "75f79f396a584403",
+      "question": "Le service est-il revenu dès la réception de l’avis de panne ?",
+      "raisonnement": "L’avis arrive à 12 ms. Les activations ont lieu à 13 et 20 ms. Le paquet reçu à 28 ms atteste la livraison de ce paquet, sans dater la toute première reprise possible."
+    },
+    "478.0": {
+      "empreinte": "c34ad85b332322b2",
+      "question": "Deux chemins peuvent-ils accepter chacun 2 Mbit/s de plus ?",
+      "raisonnement": "Le tronçon commun ne dispose que de 10 − 7 = 3 Mbit/s libres. La demande cumulée de 4 Mbit/s dépasse cette marge de 1 Mbit/s."
+    },
+    "479.0": {
+      "empreinte": "5997c2dd64d19d37",
+      "question": "Sur combien de cibles peut-on comparer les erreurs ?",
+      "raisonnement": "Les deux prévisions existent ensemble pour 20 cibles sur 100. Il faut comparer les erreurs sur ces vingt cas puis rendre compte séparément des quatre-vingts absences."
+    }
+  },
+  "ensi": {
+    "15.6": {
+      "empreinte": "e126f001aaa01d7a",
+      "question": "Pourquoi commencer le tracé par deux points exacts et une tangente ?",
+      "raisonnement": "L’origine, le point d’abscisse 1 et la tangente horizontale fixent des repères sûrs. Les valeurs numériques affinent le dessin. Les signes des dérivées établissent les variations et la convexité."
+    }
+  },
+  "ia": {
+    "10.0": {
+      "empreinte": "aebed212fdb0df62",
+      "question": "À quel moment faut-il arrêter de choisir ?",
+      "raisonnement": "Suivez les données de validation jusqu’au choix du modèle. Après cette décision, ouvrez le lot de test. Si le score vous fait changer de règle, ce lot a servi au choix."
+    },
+    "11.0": {
+      "empreinte": "0d0a53075a5e9b7d",
+      "question": "Huit réponses justes sur dix suffisent-elles à établir la fiabilité du score ?",
+      "raisonnement": "Le groupe illustré donne bien 80 %. Recommencez sur d’autres groupes de même confiance pour mesurer la variabilité de cette fréquence."
+    },
+    "12.0": {
+      "empreinte": "ea4751f1c90ad694",
+      "question": "Qu’obtiendrait un modèle qui ne signale jamais la classe rare ?",
+      "raisonnement": "Il réussirait sur toute la majorité. Comptez ensuite les cas rares retrouvés. Ce second nombre tombe à zéro dès que la règle reste toujours silencieuse."
+    },
+    "16.0": {
+      "empreinte": "9eb10f8c77b5333b",
+      "question": "Quelle différence y a-t-il entre un nuage serré et un nuage centré ?",
+      "raisonnement": "Regardez successivement l’étalement et la distance du centre à la cible. Un appareil peut produire des mesures très proches les unes des autres et toutes décalées."
+    },
+    "17.10": {
+      "empreinte": "3f95945ae32b5872",
+      "question": "Quelle part de l’erreur un nouvel apprentissage pourrait-il réduire ?",
+      "raisonnement": "Fixez l’entrée et changez le jeu d’apprentissage. Les prévisions qui se déplacent révèlent la variance. Leur décalage moyen révèle le biais. Une part du bruit demeure."
+    },
+    "18.1": {
+      "empreinte": "d100eabcd7b29fba",
+      "question": "Pourquoi le meilleur réglage peut-il se trouver entre deux extrêmes ?",
+      "raisonnement": "Suivez séparément la dispersion des modèles et l’erreur due à une règle trop rigide. Repérez le compromis sur les données de validation."
+    },
+    "20.0": {
+      "empreinte": "0524aa7f7bb6e342",
+      "question": "Que risque-t-on en choisissant toujours la variante qui mène aujourd’hui ?",
+      "raisonnement": "La variante moins essayée reste mal connue. Distinguez la moyenne affichée du nombre d’essais qui la soutient."
+    },
+    "21.7": {
+      "empreinte": "e41fe136e47ebfa2",
+      "question": "Une action proposée est-elle nécessairement exécutée ?",
+      "raisonnement": "Suivez la proposition de la politique jusqu’au contrôle des contraintes. Pour comprendre la récompense observée, retrouvez l’action effectivement appliquée."
+    },
+    "22.10": {
+      "empreinte": "8822d133c834665b",
+      "question": "Quelles probabilités doivent totaliser 1 ?",
+      "raisonnement": "Partez de D. Les deux sorties valent 0,9 et 0,1. Depuis I, elles valent 0,4 et 0,6. Additionner les arrivées mélangerait deux situations initiales."
+    },
+    "23.0": {
+      "empreinte": "5c8e63a5deda2876",
+      "question": "Comment obtient-on 85 % de disponibilité au deuxième pas ?",
+      "raisonnement": "Comptez les deux chemins qui arrivent en D. Depuis D au départ, on obtient 0,9 × 0,9 + 0,1 × 0,4 = 0,85."
+    },
+    "24.4": {
+      "empreinte": "bf0e3734ec5da6be",
+      "question": "Quelle récompense disparaît en premier quand on réduit le facteur d’actualisation ?",
+      "raisonnement": "Comparez les puissances successives de γ. Les récompenses lointaines perdent le plus de poids. À zéro, seule la prochaine subsiste."
+    },
+    "29.0": {
+      "empreinte": "b8965e0d6eb76f42",
+      "question": "Pourquoi tracer deux réseaux dans l’apprentissage de la valeur ?",
+      "raisonnement": "Repérez celui qui produit la prévision modifiée à chaque mise à jour et celui qui fournit la cible. Garder la cible fixe quelque temps limite les déplacements simultanés."
+    },
+    "37.6": {
+      "empreinte": "46556bd42b08ddd3",
+      "question": "Que représente une ligne avant le premier échange sur le graphe ?",
+      "raisonnement": "Isolez un sommet et lisez ses deux caractéristiques. Une capacité en Mbit/s et un pourcentage de charge demandent des échelles explicites avant leur combinaison."
+    },
+    "42.0": {
+      "empreinte": "d342ce07fd492bf1",
+      "question": "Les trois décompositions répondent-elles à la même question ?",
+      "raisonnement": "Lisez d’abord ce que représente chaque matrice. Une direction dominante des mesures, une anomalie isolée et un mode de transmission s’interprètent différemment."
+    },
+    "44.0": {
+      "empreinte": "a8ca22e34bbaab09",
+      "question": "Comment lire le gain maximal sans calculer toutes les images du cercle ?",
+      "raisonnement": "À échelle identique, suivez le rayon qui devient le grand demi-axe de l’ellipse. Sa longueur finale donne l’étirement maximal d’un vecteur unitaire."
+    },
+    "49.5": {
+      "empreinte": "546dc6178d941ff7",
+      "question": "Pourquoi l’aire sous le débit donne-t-elle un volume ?",
+      "raisonnement": "Prenez une tranche de temps. Un débit en Mbit/s multiplié par une durée en secondes donne des Mbit. Additionnez ces tranches."
+    },
+    "51.0": {
+      "empreinte": "33764d2adf4a83db",
+      "question": "Que représentent les deux pics dans la vue en fréquences ?",
+      "raisonnement": "Associez chaque composante oscillante à une fréquence et une amplitude. Leur somme dans le temps peut s’annuler localement alors que les deux composantes sont présentes."
+    },
+    "51.3": {
+      "empreinte": "21f03959439ea9ee",
+      "question": "Où faut-il regarder pour juger l’approximation de Taylor ?",
+      "raisonnement": "Commencez au point de développement puis éloignez-vous dans les deux sens. La coïncidence près du point ne donne aucune garantie à grande distance."
+    },
+    "59.6": {
+      "empreinte": "4a4032288edd8c89",
+      "question": "Pourquoi un même modèle peut-il figurer dans plusieurs cases ?",
+      "raisonnement": "Choisissez une tâche puis distinguez les cibles disponibles, la structure des observations et le critère choisi. Ces questions peuvent recevoir des réponses simultanées."
+    },
+    "61.0": {
+      "empreinte": "8915b73b72a2ed88",
+      "question": "Que manque-t-il une fois les deux racines connues ?",
+      "raisonnement": "Les facteurs x + 2 et x − 1 fixent les zéros. Le point d’abscisse nulle donne −2a = −1 et fixe l’échelle a = 1/2."
+    },
+    "62.2": {
+      "empreinte": "1739366e7beb65ba",
+      "question": "Pourquoi le tracé de la trajectoire fait-il intervenir deux équations ?",
+      "raisonnement": "Fixez un instant et lisez les deux coordonnées correspondantes. Faire varier le temps construit la courbe. Combiner des valeurs prises à des instants différents créerait un faux point."
+    },
+    "64.6": {
+      "empreinte": "16b3574b4eacd02a",
+      "question": "Que reste-t-il d’incertain après avoir observé les données ?",
+      "raisonnement": "Suivez d’abord la révision des coefficients puis la prévision d’une nouvelle valeur. À l’incertitude sur la droite s’ajoute celle de l’observation future."
+    },
+    "66.1": {
+      "empreinte": "3c7f382add104497",
+      "question": "Que vient corriger le terme ajouté à chaque étape ?",
+      "raisonnement": "Comparez la prévision existante et sa correction. Le facteur η règle la fraction ajoutée. À η nul, même un bon correcteur ne modifie rien."
+    },
+    "69.0": {
+      "empreinte": "e8b75aa68f068e28",
+      "question": "Quelles frontières changent lorsque les points restent fixes ?",
+      "raisonnement": "Choisissez un point proche du bord d’un groupe et retrouvez-le dans les quatre panneaux. La forme admise pour les groupes et le traitement des points isolés modifient son affectation."
+    },
+    "73.0": {
+      "empreinte": "d3a8d6929872a8f7",
+      "question": "Pourquoi le gradient final vaut-il 12 alors que la perte vaut 4 ?",
+      "raisonnement": "Suivez les valeurs de gauche à droite, puis multipliez les pentes au retour. Le produit 4 × 1 × 3 mesure la sensibilité de la perte au poids."
+    },
+    "75.7": {
+      "empreinte": "8f2ed14dfddfdbba",
+      "question": "Comment distinguer la pente de la distance parcourue ?",
+      "raisonnement": "Le gradient fixe la direction locale de plus forte hausse. Le signe moins inverse le sens et le pas multiplie la longueur du déplacement."
+    },
+    "77.0": {
+      "empreinte": "5d929b73fed6fe0a",
+      "question": "Un bon regroupement garantit-il une bonne reconstruction ?",
+      "raisonnement": "Comparez deux points distincts affectés au même groupe. S’ils partagent un seul représentant, le décodage perd la différence qui les séparait."
+    },
+    "78.4": {
+      "empreinte": "44a36095f66d5327",
+      "question": "Quelle donnée doit reconstruire le second étage ?",
+      "raisonnement": "Repérez la sortie du premier encodeur. Elle sert d’entrée au suivant. Une bonne reconstruction de ce code ne restitue pas les détails déjà perdus."
+    },
+    "79.7": {
+      "empreinte": "6c7225de89006052",
+      "question": "Quelle différence l’axe principal risque-t-il de masquer ?",
+      "raisonnement": "Projetez les points sur cet axe et cherchez ceux qui se confondent. Leur écart perpendiculaire peut être utile même s’il contribue peu à la variance."
+    },
+    "82.0": {
+      "empreinte": "08cab32e4a295d65",
+      "question": "Pourquoi la hauteur d’une cloche ne donne-t-elle pas une probabilité ?",
+      "raisonnement": "Délimitez deux bornes puis observez la surface comprise entre elles. Réduire leur distance fait tendre cette aire vers zéro même au sommet de la cloche."
+    },
+    "83.0": {
+      "empreinte": "f36195c2d8155294",
+      "question": "Quelle part de la loi normale se situe entre un et deux écarts-types du centre ?",
+      "raisonnement": "Les zones sont emboîtées. Retranchez 68,3 % de 95,4 %. On obtient environ 27,1 % pour les deux bandes réunies."
+    },
+    "84.0": {
+      "empreinte": "f0a4804f83a0b032",
+      "question": "Pourquoi le minimum se rapproche-t-il de zéro ?",
+      "raisonnement": "La pénalité augmente avec la taille du coefficient. Additionnez à chaque abscisse le coût des erreurs et celui de la pénalité avant de chercher le minimum."
+    },
+    "87.0": {
+      "empreinte": "cfba9b5b9a50a0ce",
+      "question": "Quel changement du score satisfait un réseau et contrarie l’autre ?",
+      "raisonnement": "Fixez un exemple généré. Le générateur cherche à le faire accepter comme réel, tandis que le discriminateur apprend à en reconnaître l’origine."
+    },
+    "89.6": {
+      "empreinte": "bd506e2d2d17306d",
+      "question": "Que conserve-t-on quand la fenêtre se déplace ?",
+      "raisonnement": "Suivez un coefficient du filtre. Il multiplie une nouvelle valeur à chaque décalage, tout en gardant la même position relative dans la fenêtre."
+    },
+    "91.1": {
+      "empreinte": "a60df4f15e556782",
+      "question": "Quelle information temporelle reste visible dans l’entrée du réseau ?",
+      "raisonnement": "Suivez une courte portion du son jusqu’à sa colonne dans la représentation temps-fréquence. Un motif prolongé traverse plusieurs colonnes."
+    },
+    "93.9": {
+      "empreinte": "ece65267f803642a",
+      "question": "Pourquoi la matrice des scores possède-t-elle quinze cases ?",
+      "raisonnement": "Chacune des trois requêtes rencontre cinq clés. Les deux composantes communes sont multipliées puis additionnées pour donner un seul score par paire."
+    },
+    "94.4": {
+      "empreinte": "9b1404da28e79dbd",
+      "question": "Un score élevé est-il déjà une probabilité ?",
+      "raisonnement": "Suivez une position jusqu’à la normalisation. Son poids dépend des autres scores. Ajouter la même constante à tous laisse leurs probabilités inchangées."
+    },
+    "95.3": {
+      "empreinte": "d2d4e286cc38361c",
+      "question": "Quelle partie de l’architecture détermine ce que le modèle peut consulter ?",
+      "raisonnement": "Inspectez les positions rendues accessibles par le masque. Pour prédire la suite, laisser voir un mot futur transformerait la tâche."
+    },
+    "98.0": {
+      "empreinte": "3199fd7c2c78b032",
+      "question": "Quelle étape du calcul peut-on vérifier sans le modèle ?",
+      "raisonnement": "Repartez des données fictives et des unités, puis refaites une opération. Une justification fluide peut accompagner une valeur incompatible avec ces unités."
+    },
+    "99.0": {
+      "empreinte": "11ef848b804908a0",
+      "question": "Quelles relations l’architecture rend-elle faciles à exprimer ?",
+      "raisonnement": "Suivez les connexions accessibles à une entrée. Comparez ensuite cette structure au critère optimisé. La fonction de perte et les connexions jouent deux rôles distincts."
+    },
+    "103.6": {
+      "empreinte": "d60a15b51401c804",
+      "question": "Pourquoi retrouver le même seuil sur les deux courbes ?",
+      "raisonnement": "Fixez le seuil et reconstituez les mêmes décisions. La courbe ROC rapporte les fausses alertes aux négatifs, la précision rapporte les vrais positifs aux alertes."
+    },
+    "105.1": {
+      "empreinte": "9b6712828119e1cd",
+      "question": "À quel endroit une erreur peut-elle devenir une cible ?",
+      "raisonnement": "Suivez une prédiction provisoire jusqu’au nouvel entraînement. Une erreur conservée dans ces cibles risque d’être renforcée au tour suivant."
+    },
+    "108.0": {
+      "empreinte": "44ff19e2541e185a",
+      "question": "Quel objet doit-on mesurer pour savoir si l’IA aide le réseau ?",
+      "raisonnement": "Identifiez ce que chaque flèche transforme et qui en reçoit le résultat. Le score du modèle et la qualité du service rendu aux utilisateurs demandent des mesures distinctes."
+    },
+    "109.4": {
+      "empreinte": "62a76b7fff767eb0",
+      "question": "Dans quel sens circule le service entre l’IA et la radio ?",
+      "raisonnement": "Repérez si le modèle améliore la radio, utilise ses ressources de calcul ou les partage avec elle. Le premier bénéficiaire détermine la mesure pertinente."
+    },
+    "121.8": {
+      "empreinte": "27d7c12cbb446656",
+      "question": "Qu’est-ce qui reste constant pendant les échanges locaux ?",
+      "raisonnement": "Additionnez les trois valeurs de chaque ligne. Les sommes valent 6, même quand les écarts diminuent. Si les trois valeurs coïncident, chacune doit valoir 2."
+    },
+    "130.0": {
+      "empreinte": "a3e6e50e38ef2bed",
+      "question": "Comment relier l’intention de départ au résultat final ?",
+      "raisonnement": "Choisissez une exigence et suivez-la jusqu’à un résultat mesurable. Une étape sans critère observable ne permet pas de confirmer que l’exigence est satisfaite."
+    },
+    "132.0": {
+      "empreinte": "73ec5215a9c484ba",
+      "question": "Quelle comparaison est possible entre les applications présentées ?",
+      "raisonnement": "Repérez l’entrée, le résultat et l’unité de chaque essai. Utiliser un même environnement ne rend pas deux temps de calcul directement comparables."
+    },
+    "136.0": {
+      "empreinte": "90bab86c6ef2e647",
+      "question": "Que permet de retrouver une branche de l’arbre de contrôle ?",
+      "raisonnement": "Partez d’un résultat et remontez vers ses entrées et les contrôles exécutés. Une branche prévue mais sans résultat enregistré laisse une vérification ouverte."
+    },
+    "145.0": {
+      "empreinte": "6a49736ed4df5bc0",
+      "question": "Que désigne la route dans chacun des deux dessins ?",
+      "raisonnement": "Suivez ce qui se déplace, puis nommez la ressource consommée à chaque étape. Un même vocabulaire de chemin peut recouvrir des contraintes différentes."
+    },
+    "148.0": {
+      "empreinte": "2143a7902baee9ed",
+      "question": "À quelle étape les résultats des agents doivent-ils être rapprochés ?",
+      "raisonnement": "Repérez les tâches indépendantes puis le premier résultat qui en dépend. Ce point de jonction exige un contrôle de cohérence avant la suite."
+    },
+    "157.1": {
+      "empreinte": "06b77a6038f9757f",
+      "question": "Où la recommandation devient-elle une action sur le réseau ?",
+      "raisonnement": "Repérez le contrôle situé entre décision proposée et exécution. Pour établir l’effet réel, il faut encore lire une mesure postérieure à l’action."
+    },
+    "166.0": {
+      "empreinte": "d2e2dbacc54abc72",
+      "question": "Pourquoi la durée parallèle dépend-elle de la branche la plus lente ?",
+      "raisonnement": "Les branches démarrent ensemble et la suite attend leur achèvement. Le maximum est une durée idéale. Des ressources communes peuvent allonger cette attente."
+    },
+    "168.5": {
+      "empreinte": "8bff780017e7ec98",
+      "question": "Que change une intervention par rapport à une simple observation ?",
+      "raisonnement": "Repérez les flèches qui entrent dans la variable fixée. L’intervention remplace le mécanisme qui la produisait. Observer sa valeur conserve les causes en amont."
+    },
+    "171.1": {
+      "empreinte": "b0f8aaa3cb9817b6",
+      "question": "Où se perd le lien entre un résultat et sa mesure d’origine ?",
+      "raisonnement": "Choisissez une sortie puis remontez jusqu’aux observations. À chaque transformation, repérez les regroupements et les colonnes supprimées."
+    }
+  },
+  "maths": {
+    "7.1": {
+      "empreinte": "7f5d470b13e86ed9",
+      "question": "Quelle lettre change pendant l’addition ?",
+      "raisonnement": "Donnez à i les valeurs 1, 2 et 3. Les termes correspondants valent 2, 3 et 4. La borne reste fixe pendant que l’indice avance."
+    },
+    "7.8": {
+      "empreinte": "f271009de9f51bf2",
+      "question": "Comment vérifier le nombre de termes d’une somme ?",
+      "raisonnement": "Comptez les deux bornes lorsqu’elles sont incluses. De 1 à 3, il y a trois termes, même si la différence des bornes vaut deux."
+    },
+    "9.1": {
+      "empreinte": "f439dd3bf95ece75",
+      "question": "Pourquoi retenir le point de croisement ?",
+      "raisonnement": "Pour x = 3 et y = 1, la somme vaut 4 et la différence 2. Un point pris ailleurs sur la première droite ne satisferait que la première équation."
+    },
+    "9.3": {
+      "empreinte": "e778a5096307cd8c",
+      "question": "Où retrouver les deux équations dans la matrice ?",
+      "raisonnement": "Multipliez la première ligne par la colonne des inconnues. Répétez sur la seconde. Chaque ligne doit redonner le membre gauche d’une équation."
+    },
+    "9.6": {
+      "empreinte": "e482139cefaead35",
+      "question": "Que vérifie le déterminant dans ce dessin ?",
+      "raisonnement": "La valeur −2 est non nulle. Les deux lignes sont indépendantes. Les deux équations déterminent donc un seul point."
+    },
+    "11.2": {
+      "empreinte": "a35e034921531ad7",
+      "question": "Pourquoi le pied de la projection a-t-il deux coordonnées égales ?",
+      "raisonnement": "Il se trouve sur la diagonale. Le résidu vaut (0,5 ; −0,5). Son produit scalaire avec (1, 1) est nul, ce qui vérifie la perpendicularité."
+    },
+    "12.8": {
+      "empreinte": "a4b9aaadc1813620",
+      "question": "Comment vérifier le sens du trajet inverse ?",
+      "raisonnement": "Prenez le logarithme de l’exponentielle d’un nombre. Vous retrouvez le nombre de départ. Dans l’autre sens, vérifiez d’abord que l’entrée du logarithme est positive."
+    },
+    "14.1": {
+      "empreinte": "e14c17e2c5eb3d6f",
+      "question": "Quel point correspond au sommet du sinus ?",
+      "raisonnement": "À l’angle π/2, la hauteur du point vaut 1. Sur le cercle complexe, ce même point est i. Un quart de tour relie ainsi les deux dessins."
+    },
+    "18.3": {
+      "empreinte": "293b802d88080e12",
+      "question": "Qu’est-ce qui tend vers zéro dans cette construction ?",
+      "raisonnement": "Chaque terme est la moitié du précédent. Distinguez le dernier terme ajouté, de plus en plus petit, de la somme des termes déjà ajoutés."
+    },
+    "18.5": {
+      "empreinte": "774bf700dd016b88",
+      "question": "Pourquoi les sommes se rapprochent-elles de 2 sans l’atteindre ?",
+      "raisonnement": "Au départ, il manque 1. Chaque addition comble la moitié de ce qui manque. Après un nombre fini d’étapes, un écart positif subsiste."
+    },
+    "19.3": {
+      "empreinte": "2204d3c0e582b618",
+      "question": "Pourquoi la tangente passe-t-elle par (2, 4) avec une pente de 4 ?",
+      "raisonnement": "Le carré de 2 fixe la hauteur. La dérivée 2x en 2 donne la pente. Ces deux valeurs coïncident ici. Recommencez en 3 pour les distinguer."
+    },
+    "21.1": {
+      "empreinte": "822e6726c52ba9f2",
+      "question": "Comment une petite variation de w traverse-t-elle les deux étapes ?",
+      "raisonnement": "La première opération multiplie la variation par 2. Au point 3, le carré la multiplie localement par 6. La pente composée vaut 12."
+    },
+    "22.2": {
+      "empreinte": "c220a754c3e17583",
+      "question": "Dans quel sens faut-il lire les flèches pour corriger le poids ?",
+      "raisonnement": "Le calcul direct donne la perte 4. Au retour, le produit des dérivées locales 4 × 1 × 3 donne la sensibilité 12."
+    },
+    "24.1": {
+      "empreinte": "3fe85a4517249c92",
+      "question": "Que multiplie-t-on avant d’ajouter les petites contributions ?",
+      "raisonnement": "Chaque tranche associe un débit et une durée. Le produit donne un volume. La somme approche l’intégrale lorsque les tranches deviennent plus fines."
+    },
+    "24.3": {
+      "empreinte": "3a38b01f909866dd",
+      "question": "Pourquoi la courbe du volume continue-t-elle de monter quand le débit baisse ?",
+      "raisonnement": "Un débit positif, même décroissant, ajoute encore du volume. La pente du volume diminue avant que le volume cesse d’augmenter."
+    },
+    "27.3": {
+      "empreinte": "2e68bb7eedecef7e",
+      "question": "Où retrouver le signal rapide sur le graphique de droite ?",
+      "raisonnement": "En une seconde, la composante rapide effectue trois oscillations. Elle correspond à la raie de 3 Hz. La composante lente effectue un seul tour."
+    },
+    "28.3": {
+      "empreinte": "fd9e00652ed9de66",
+      "question": "Quelle coordonnée donne le minimum et laquelle donne le réglage ?",
+      "raisonnement": "Lisez d’abord l’abscisse du point le plus bas. C’est le réglage recherché. Son ordonnée donne le coût minimal obtenu avec ce réglage."
+    },
+    "34.1": {
+      "empreinte": "5b16ff38bb75bd8d",
+      "question": "Une densité égale à 2 est-elle possible ?",
+      "raisonnement": "Sur une largeur de 0,5 seconde, une hauteur de 2 par seconde donne une aire totale de 1. La normalisation porte sur cette aire."
+    },
+    "34.3": {
+      "empreinte": "7e1bc19f994b9f5f",
+      "question": "Pourquoi l’aire de gauche égale-t-elle une différence de hauteurs à droite ?",
+      "raisonnement": "La courbe de droite cumule les probabilités. Retrancher la valeur 0,2 de la valeur 0,4 isole la masse de l’intervalle, soit 0,2."
+    },
+    "35.5": {
+      "empreinte": "7e4c6f9ddf4cb524",
+      "question": "Quand peut-on multiplier les probabilités des observations ?",
+      "raisonnement": "Déroulez le produit terme à terme. Pour des observations indépendantes conditionnellement au paramètre, les probabilités individuelles suffisent. Une cause commune peut invalider ce calcul."
+    },
+    "36.3": {
+      "empreinte": "8dbe3095a34806ba",
+      "question": "Pourquoi faut-il quatre fois plus de mesures pour diviser l’incertitude par deux ?",
+      "raisonnement": "Avec des observations indépendantes de même loi, l’écart-type de la moyenne vaut 10/√n ms. Il passe de 1 à 0,5 ms entre 100 et 400 mesures."
+    },
+    "37.12": {
+      "empreinte": "65b7330726870f15",
+      "question": "Pourquoi changer d’unité de comptage déplace-t-il les proportions ?",
+      "raisonnement": "Distinguez le tirage d’un routeur, d’un utilisateur et d’une unité de trafic. Un équipement très chargé pèse davantage dans le troisième calcul."
+    },
+    "38.4": {
+      "empreinte": "c18318fa4485faba",
+      "question": "Quelle part de la variance capture le premier axe ?",
+      "raisonnement": "Les variances des deux axes valent 4,5 et 0,5. Le premier conserve 4,5 sur 5, soit 90 %. Repérez ensuite les écarts visibles seulement sur le second."
+    },
+    "39.3": {
+      "empreinte": "250cbed79761b302",
+      "question": "Quelle direction le canal amplifie-t-il le plus ?",
+      "raisonnement": "Le rayon horizontal passe de 1 à 3, le vertical reste à 1. Le cercle devient une ellipse. Le gain dépend donc de la direction d’entrée."
+    },
+    "42.4": {
+      "empreinte": "bdec1c727d372ff8",
+      "question": "Pourquoi un million de mesures laissent-elles la moyenne à 14 ms ?",
+      "raisonnement": "Augmenter le nombre de mesures dans la même période resserre l’estimation de cette période. Le journal complet inclut aussi les périodes absentes et donne 26 ms."
+    },
+    "43.4": {
+      "empreinte": "2d5c4fb011996362",
+      "question": "Que peut-on conclure sans connaître le sort des paquets manquants ?",
+      "raisonnement": "Comparez les cas extrêmes. Aucune perte supplémentaire laisse 4 %. Vingt pertes supplémentaires portent le total à 24 %. Un taux unique demanderait une hypothèse."
+    },
+    "44.4": {
+      "empreinte": "b633a4ce241a6eba",
+      "question": "Comment retrouver la moyenne de la journée étudiée ?",
+      "raisonnement": "Pondérez les moyennes des deux régimes avec les 40 % de pointe de la journée. Les 10 % de la collecte brute et les 50 % d’une autre journée répondent à deux questions différentes."
+    },
+    "45.4": {
+      "empreinte": "9f4d87fa4669a242",
+      "question": "Pourquoi répéter l’entraînement sur plusieurs échantillons ?",
+      "raisonnement": "À entrée fixée, comparez les prévisions de 14, 18 et 22 ms. Leur étalement montre la sensibilité aux données, avant même de connaître la bonne réponse."
+    },
+    "46.4": {
+      "empreinte": "5c3239d4741497e9",
+      "question": "Peut-on attribuer les 12 ms gagnées au seul ajout du routeur ?",
+      "raisonnement": "Le scénario sans ajout donne déjà 44 ms au lieu de 50. Par rapport à ce scénario, l’écart observé tombe à 6 ms. L’interprétation dépend de sa crédibilité."
+    },
+    "47.4": {
+      "empreinte": "16d8476fb4cac16d",
+      "question": "Quel déplacement peut-on expliquer par la composition du trafic ?",
+      "raisonnement": "À taux constants par groupe, le taux global passe déjà de 7 à 17 %. Il reste six points à expliquer pour atteindre les 23 % observés."
+    },
+    "51.4": {
+      "empreinte": "6b44a0f8fbdd665d",
+      "question": "La fréquence doit-elle se rapprocher de 10 % à chaque paquet ?",
+      "raisonnement": "À 1 000 paquets, la fréquence vaut 9,60 %. À 10 000, elle vaut 10,13 %. Elle peut franchir la valeur de 10 % et s’en écarter de nouveau au paquet suivant."
+    },
+    "52.4": {
+      "empreinte": "4a2cd0d0d519b2e2",
+      "question": "Comment deux délais possibles produisent-ils une courbe presque en cloche ?",
+      "raisonnement": "Comptez les requêtes lentes dans chaque lot. Avec 64 requêtes au lieu de quatre, la moyenne peut prendre davantage de valeurs et les combinaisons centrales dominent."
+    },
+    "53.4": {
+      "empreinte": "848b13d732551ea1",
+      "question": "Quelles barres faut-il compter pour neuf victoires ou davantage ?",
+      "raisonnement": "Retenez les barres 9 et 10. Sous l’hypothèse de chances égales et indépendantes, elles rassemblent 10 + 1 issues sur 1 024 pour le test unilatéral."
+    },
+    "54.4": {
+      "empreinte": "e2c2e176b374736c",
+      "question": "Quelle différence les résumés numériques du quartet masquent-ils ?",
+      "raisonnement": "Comparez la forme des nuages. Cherchez une courbure, puis un point isolé capable à lui seul d’orienter la droite."
+    },
+    "55.4": {
+      "empreinte": "1c2f6d52a2194cdb",
+      "question": "Comment une moyenne de 30 ms est-elle possible avec une seule requête lente ?",
+      "raisonnement": "Le tirage avec remise peut sélectionner quatre fois la même requête lente. Cette combinaison n’apparaît qu’une fois parmi les 256 tirages ordonnés."
+    },
+    "56.4": {
+      "empreinte": "76a75883da0938fa",
+      "question": "Pourquoi le graphique est-il symétrique autour de zéro ?",
+      "raisonnement": "Intervertir les noms des deux groupes change le signe de la différence et conserve son amplitude. Chaque répartition possède donc une répartition opposée."
+    },
+    "65.1": {
+      "empreinte": "a9caca3e2a92697b",
+      "question": "Par quel calcul commencer dans l’objectif complet ?",
+      "raisonnement": "Fixez une observation et calculez sa prévision puis sa perte. Rassemblez ensuite les pertes. La minimisation porte sur les paramètres communs à toutes les observations."
+    },
+    "66.15": {
+      "empreinte": "fb2cfce79522aed8",
+      "question": "Pourquoi une action est-elle reliée à l’état suivant ?",
+      "raisonnement": "Elle peut modifier les récompenses encore accessibles après ce pas. Le retour actualisé additionne ces conséquences en donnant moins de poids aux plus éloignées."
+    },
+    "66.19": {
+      "empreinte": "22e7546eaa044413",
+      "question": "Quelles positions participent réellement à la perte ?",
+      "raisonnement": "Repérez l’ensemble sur lequel porte la somme. Une position peut servir de contexte sans être elle-même une cible à prédire."
+    },
+    "68.4": {
+      "empreinte": "578f768d872a8ed2",
+      "question": "Pourquoi le pas de 1 échoue-t-il malgré une direction correcte ?",
+      "raisonnement": "La cible vaut 20 ms. De 0 à 40 puis de 40 à 0, la distance reste de 20 ms. Le pas de 0,5 atteint directement le milieu."
+    },
+    "71.1": {
+      "empreinte": "83ea32673a439ec3",
+      "question": "Quelle branche s’active si A vaut 1 et B vaut 0 ?",
+      "raisonnement": "La différence A − B vaut 1, l’autre vaut −1 et sa ReLU donne 0. En inversant les entrées, les rôles changent tandis que le désaccord reste égal à 1."
+    },
+    "76.1": {
+      "empreinte": "9ce5fc146ac59aa2",
+      "question": "Que prouve la diminution de 0,6931 à 0,0668 ?",
+      "raisonnement": "Le critère mesuré sur les quatre cas diminue au fil des tours. Pour juger la généralisation à une autre situation, il faudrait définir cette situation et la tester."
+    },
+    "79.2": {
+      "empreinte": "29fe099069f4022c",
+      "question": "Pourquoi les corrélations ne suffisent-elles pas à classer les modèles ?",
+      "raisonnement": "Comparez les scores de test à corrélations identiques. Une dépendance qui implique simultanément plusieurs variables peut échapper aux comparaisons deux à deux."
+    },
+    "82.3": {
+      "empreinte": "d68089277211f53a",
+      "question": "Quelle fréquence correspond aux dix marques ?",
+      "raisonnement": "Huit réponses correctes sur dix donnent 80 %. Une réponse correcte de moins suffirait à déplacer la fréquence de dix points. Le groupe est petit."
+    },
+    "87.2": {
+      "empreinte": "19dc8e0885d31863",
+      "question": "Pourquoi la marge augmente-t-elle brusquement puis diminue-t-elle lentement ?",
+      "raisonnement": "L’erreur de 8 ms dépasse le rayon de 5 ms, qui monte à 6,8. Les erreurs de 6 et 3 ms restent ensuite à l’intérieur. Chaque succès retire 0,2 ms."
+    },
+    "94.2": {
+      "empreinte": "8db48cbb07d868e2",
+      "question": "À quel instant le cumul atteint-il 8 ms ?",
+      "raisonnement": "Suivez les niveaux 0, 0, 1, 4, 8 et 11. Le cinquième atteint le seuil. Si la règle exige de le dépasser strictement, elle attend le sixième."
+    },
+    "97.2": {
+      "empreinte": "34fd50be451d2f28",
+      "question": "Quel modèle peut-on éliminer sans donner de prix à l’énergie ?",
+      "raisonnement": "A consomme 1 Wh contre 2 pour C et commet une erreur de 4 contre 5 Mbit/s. A améliore les deux critères. Les autres compromis demandent une préférence."
+    },
+    "99.1": {
+      "empreinte": "a8238d1f662eb9e5",
+      "question": "Que change un déplacement du filtre d’une case ?",
+      "raisonnement": "La seconde mesure de la première fenêtre devient la première de la suivante. Les coefficients sont réutilisés et les observations voisines participent à plusieurs sorties."
+    },
+    "100.1": {
+      "empreinte": "c3610a005a75a60f",
+      "question": "Pourquoi une même forme peut-elle être reconnue à deux endroits ?",
+      "raisonnement": "Décalez la fenêtre avec la forme. Si les valeurs locales restent identiques, les mêmes coefficients produisent la même réponse, sous réserve du traitement des bords."
+    },
+    "101.3": {
+      "empreinte": "38cc030ab3a354e9",
+      "question": "Le relais le plus chargé est-il toujours celui qui a le plus de voisins ?",
+      "raisonnement": "Le relais central porte ici 5 et possède deux voisins. Changer sa charge ne modifie aucun lien. Le degré et la charge décrivent deux propriétés indépendamment modifiables."
+    },
+    "101.6": {
+      "empreinte": "7801511e1872bd03",
+      "question": "Pourquoi le premier relais reçoit-il une somme de 5 et le second de 4 ?",
+      "raisonnement": "Le premier ne voit que la charge 5 du centre. Le centre additionne les deux charges de 2. Le produit par la matrice d’adjacence rassemble les voisins."
+    },
+    "102.4": {
+      "empreinte": "3d1286d9ed5b5ffc",
+      "question": "Pourquoi la disponibilité tombe-t-elle à 85 % après deux pas ?",
+      "raisonnement": "Il y a deux façons d’être disponible au retour. Rester disponible donne 0,9 × 0,9. Revenir après une interruption ajoute 0,1 × 0,4."
+    },
+    "105.3": {
+      "empreinte": "cf5b11d6bab230a4",
+      "question": "Quelle courbe satisfait à la fois le départ et l’équation ?",
+      "raisonnement": "La courbe nulle satisfait l’équation mais manque la valeur initiale. L’exponentielle de −2t part du bon point mais décroît trop vite. Celle de −t respecte les deux."
+    },
+    "105.6": {
+      "empreinte": "2b015763f977bb19",
+      "question": "Pourquoi prévoir deux termes dans la perte ?",
+      "raisonnement": "L’un vérifie le comportement le long de la courbe, l’autre fixe le départ. Annuler un seul terme laisse possible une courbe incompatible avec l’autre exigence."
+    },
+    "107.2": {
+      "empreinte": "ab0714c8f5f882b4",
+      "question": "Pourquoi le produit scalaire ne garde-t-il aucun indice ?",
+      "raisonnement": "L’indice commun parcourt les deux positions. La somme 2 × 4 + 3 × 1 donne 11. Toutes les positions ont été utilisées et le résultat est un nombre."
+    },
+    "107.4": {
+      "empreinte": "eddab64a700713b3",
+      "question": "Quels indices fixent la forme du résultat ?",
+      "raisonnement": "Fixez i et j pour choisir une case. Faites varier k dans la somme. Les deux premiers indices restent libres et désignent les lignes et les colonnes."
+    },
+    "116.2": {
+      "empreinte": "1329f9f904249604",
+      "question": "Où intervient la température dans le calcul ?",
+      "raisonnement": "La division par une température positive modifie les écarts avant la normalisation. Elle conserve l’ordre des scores tout en changeant les probabilités."
+    },
+    "116.5": {
+      "empreinte": "0d9cc8fb6ef86651",
+      "question": "Le choix le plus probable change-t-il entre les trois températures ?",
+      "raisonnement": "A reste en tête. Sa probabilité passe de 76,2 à 45,3 %. Le tirage devient moins prévisible même si le premier choix du classement reste identique."
+    },
+    "157.7": {
+      "empreinte": "2cd4077993eeab3a",
+      "question": "Pourquoi le résultat reste-t-il positif quand on inverse les capteurs ?",
+      "raisonnement": "Avec 0,7 et 0,2, une seule branche fournit 0,5. En inversant les capteurs, l’autre prend le relais. Leur somme mesure la valeur absolue de l’écart."
+    }
+  }
+}

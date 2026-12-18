@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="440" height="196" viewBox="0 0 440 196" role="img" aria-labelledby="titre explication">
+<title id="titre">Pourquoi lire les deux premiers extraits ?</title>
+<desc id="explication">Les pages 192 et 194 ont les deux mots recherchés et le même score de 0,82 environ. Chacune apporte un argument différent.</desc>
+<rect width="440" height="196" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="121" y="25" text-anchor="middle" fill="#00665e" font-size="18" font-weight="700">Mots en commun</text>
+<text x="354" y="25" text-anchor="middle" fill="#244f95" font-size="18" font-weight="700">Cosinus</text>
+<text x="15" y="58" text-anchor="start" fill="#15344b" font-size="17" font-weight="700">p. 192</text>
+<circle cx="115" cy="52" r="7" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<circle cx="146" cy="52" r="7" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<rect x="193" y="43" width="156" height="18" rx="3" fill="#eff4f8"/>
+<rect x="193" y="43" width="127.37" height="18" rx="3" fill="#244f95"/>
+<text x="427" y="58" text-anchor="end" fill="#244f95" font-size="17" font-weight="700">0,82</text>
+<text x="15" y="97" text-anchor="start" fill="#15344b" font-size="17" font-weight="700">p. 194</text>
+<circle cx="115" cy="91" r="7" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<circle cx="146" cy="91" r="7" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<rect x="193" y="82" width="156" height="18" rx="3" fill="#eff4f8"/>
+<rect x="193" y="82" width="127.37" height="18" rx="3" fill="#244f95"/>
+<text x="427" y="97" text-anchor="end" fill="#244f95" font-size="17" font-weight="700">0,82</text>
+<text x="15" y="136" text-anchor="start" fill="#15344b" font-size="17" font-weight="700">p. 173</text>
+<circle cx="115" cy="130" r="7" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<circle cx="146" cy="130" r="7" fill="#ffffff" stroke="#00665e" stroke-width="2.5"/>
+<rect x="193" y="121" width="156" height="18" rx="3" fill="#eff4f8"/>
+<rect x="193" y="121" width="78.0" height="18" rx="3" fill="#244f95"/>
+<text x="427" y="136" text-anchor="end" fill="#244f95" font-size="17" font-weight="700">0,50</text>
+<text x="15" y="175" text-anchor="start" fill="#15344b" font-size="17" font-weight="700">p. 193</text>
+<circle cx="115" cy="169" r="7" fill="#ffffff" stroke="#00665e" stroke-width="2.5"/>
+<circle cx="146" cy="169" r="7" fill="#ffffff" stroke="#00665e" stroke-width="2.5"/>
+<rect x="193" y="160" width="156" height="18" rx="3" fill="#eff4f8"/>
+<text x="427" y="175" text-anchor="end" fill="#244f95" font-size="17" font-weight="700">0,00</text>
+</g>
+</svg>

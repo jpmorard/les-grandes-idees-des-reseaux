@@ -1,0 +1,512 @@
+{
+  "abstention_repondre_ou_faire_verifier_fr.svg": {
+    "question": "Le groupe A compte dix cases. A-t-on observé neuf succès ?",
+    "raisonnement": "Si le score de 0,9 est bien calibré, on attend en moyenne 10 × 0,9 = 9 succès. Chaque case représente une question, quelle que soit la réponse.",
+    "prolongement": "Pour vérifier le score, relevez les réponses correctes sur de nombreux groupes comparables."
+  },
+  "acp_quatre_capteurs_signal_commun_et_alerte_fr.svg": {
+    "question": "Quel incident échappe à la moyenne des quatre capteurs ?",
+    "raisonnement": "À droite, A gagne 1 et B perd 1. Les variations se compensent. La moyenne reste fixe alors que l’écart entre A et B augmente de 2.",
+    "prolongement": "Une alarme fondée sur la seule moyenne laisserait passer cet incident."
+  },
+  "apprentissage_actif_quatre_regles_deux_questions_fr.svg": {
+    "question": "Après avoir demandé 010, faut-il demander 101 ou 011 ?",
+    "raisonnement": "Chaque réponse à 101 inverse celle de 010. La colonne 011 départage A et B, ainsi que C et D.",
+    "prolongement": "Si la première réponse est 0, il reste A et B. Tous deux donnent 1 pour 101. Quelle réponse à 011 désigne B ?"
+  },
+  "architecture_5g_nsa_sa_fr.svg": {
+    "question": "L’antenne 5G permet-elle d’identifier le cœur du réseau ?",
+    "raisonnement": "Suivez les traits jusqu’en bas. À gauche, la station principale LTE mène au cœur 4G. À droite, la station 5G rejoint le cœur 5G.",
+    "prolongement": "L’icône 5G du téléphone ne suffit donc pas à distinguer ces deux architectures."
+  },
+  "cache_cles_valeurs_requetes_fr.svg": {
+    "question": "Pourquoi les trois requêtes occupent-elles 72 Mio ?",
+    "raisonnement": "Chaque requête conserve deux blocs de 12 Mio, un pour les clés et un pour les valeurs. Trois fois 24 Mio donnent 72 Mio.",
+    "prolongement": "Si les requêtes partagent un préfixe et que le logiciel le stocke une seule fois, le total diminue."
+  },
+  "comptages_et_loi_binomiale_fr.svg": {
+    "question": "Pourquoi un échec est-il plus probable que zéro échec ?",
+    "raisonnement": "L’unique échec peut survenir à quatre positions. Ces quatre possibilités réunies pèsent 108/256, contre 81/256 pour zéro échec.",
+    "prolongement": "Même le résultat le plus probable survient ici moins d’une fois sur deux."
+  },
+  "compter_les_alternances_de_deux_suites_binaires_fr.svg": {
+    "question": "Que perd-on en comptant seulement les zéros et les uns ?",
+    "raisonnement": "Les suites ont chacune six zéros et six uns. En suivant les voisins, on compte onze changements dans A et trois dans B.",
+    "prolongement": "Lisez chaque suite de droite à gauche. Le nombre de changements reste le même. Ce second résumé perd lui aussi de l’information."
+  },
+  "compteur_modulo_huit_fr.svg": {
+    "question": "Comment avancer de trois crans et afficher un nombre plus petit ?",
+    "raisonnement": "Suivez les flèches de 6 à 7, de 7 à 0, puis de 0 à 1. Trois bits permettent seulement huit affichages.",
+    "prolongement": "Parti de 6, le compteur afficherait aussi 1 après onze crans. L’écran ne garde pas le nombre de tours."
+  },
+  "consultation_question_sources_reponse_fr.svg": {
+    "question": "Deux références suffisent-elles à justifier la réponse ?",
+    "raisonnement": "Suivez la flèche de retour vers les pages 192 et 194. Pour chaque argument sur les carrés, retrouvez l’extrait qui l’établit et relevez ses hypothèses.",
+    "prolongement": "Un extrait peut traiter du bon sujet sans établir la conclusion qu’on lui attribue."
+  },
+  "courbes_de_lumiere_et_tri_par_symetrie_fr.svg": {
+    "question": "Comment distinguer deux pics qui culminent à 4 ?",
+    "raisonnement": "Comparez les voisins du sommet. Dans A, ils valent 2 et 2. Dans B, ils valent 1 et 3. Seul le premier pic est symétrique.",
+    "prolongement": "Les deux séries ont la même somme et le même maximum. Ces deux résumés effacent la différence de forme."
+  },
+  "debruitage_du_huit_et_erreur_de_lecture_fr.svg": {
+    "question": "Quel 8 reste lisible si une barre s’allume à partir de 0,5 ?",
+    "raisonnement": "Dans A, la barre centrale vaut 0,49 et s’éteint. Le 8 devient un 0. Dans B, les sept barres valent 0,75 et le 8 reste lisible.",
+    "prolongement": "Pourtant A minimise ici la somme des carrés des erreurs entre les deux propositions. Une seule barre peut changer le chiffre."
+  },
+  "delai_ou_alerte_fr.svg": {
+    "question": "L’alerte indique-t-elle de combien le seuil a été dépassé ?",
+    "raisonnement": "Les délais de 16 et 15 ms donnent tous deux 1. Pourtant, le premier dépasse le seuil de 2 ms et le second de 1 ms.",
+    "prolongement": "Avec les seules étiquettes, on ne peut plus reconstituer le délai maximal."
+  },
+  "descente_du_gradient_ecart_a_la_cible_fr.svg": {
+    "question": "Passer de l’autre côté de la cible indique-t-il un échec ?",
+    "raisonnement": "Avec un pas de 0,75, le signe change à chaque étape et l’écart absolu diminue de moitié. En quatre étapes, il passe de 20 à 1,25 ms.",
+    "prolongement": "Avec un pas de 1, le signe change aussi, mais l’écart reste de 20 ms. Regardez l’amplitude."
+  },
+  "deux_bases_un_vecteur_fr.svg": {
+    "question": "Pourquoi le même point porte-t-il les coordonnées (3, 1) puis (2, 1) ?",
+    "raisonnement": "Suivez les flèches. Deux pas de (1, 1) puis un pas de (1, −1) donnent (2, 2) + (1, −1) = (3, 1).",
+    "prolongement": "Les nouveaux pas ont une longueur de √2. En calculant directement √(2² + 1²), on oublierait cette échelle."
+  },
+  "deux_chemins_vers_un_message_fidele_fr.svg": {
+    "question": "Une consigne déformée au premier relais peut-elle arriver intacte ?",
+    "raisonnement": "Sur 400 consignes déformées, 35 % sont corrigées, soit 140 en moyenne. Elles rejoignent les 9 024 consignes restées fidèles.",
+    "prolongement": "Ne compter que les consignes fidèles aux deux relais ferait oublier ces 140 corrections."
+  },
+  "deux_decoupages_des_mesures_par_routeur_fr.svg": {
+    "question": "Quel découpage teste le modèle sur des routeurs inconnus ?",
+    "raisonnement": "Dans la seconde ligne, toutes les mesures de B et de D vont au test. Le modèle apprend seulement sur A et C.",
+    "prolongement": "Dans la première ligne, reconnaître un routeur déjà vu peut suffire pour retrouver son délai."
+  },
+  "deux_decoupages_un_texte_meme_probabilite_fr.svg": {
+    "question": "Découper le texte en davantage de jetons le rend-il moins probable ?",
+    "raisonnement": "Pour A, le produit vaut ¼ × ¼ = 1/16. Pour B, quatre facteurs de ½ donnent aussi 1/16. Les deux découpages se valent ici.",
+    "prolongement": "Comparer seulement ½ à ¼ donnerait l’avantage à B en oubliant qu’il faut quatre prédictions."
+  },
+  "dispersion_et_erreur_en_test_fr.svg": {
+    "question": "Les deux moyennes suffisent-elles pour calculer l’erreur de prévision ?",
+    "raisonnement": "Associez 8 à 10 et 12 à 12. Les erreurs absolues valent 2 et 0 ms. Croisez les paires et elles deviennent 4 et 2 ms.",
+    "prolongement": "Les moyennes restent à 10 et 11 ms, mais l’erreur absolue moyenne passe de 1 à 3 ms."
+  },
+  "dix_chiffres_sur_sept_segments_fr.svg": {
+    "question": "Peut-on reconnaître un chiffre en comptant ses barres allumées ?",
+    "raisonnement": "Le 2, le 3 et le 5 ont chacun trois barres horizontales et deux verticales. La position des verticales les distingue.",
+    "prolongement": "Même en comptant séparément les deux orientations, on confond encore ces trois chiffres."
+  },
+  "erreur_du_modele_selon_la_part_de_pointe_fr.svg": {
+    "question": "Comment l’erreur moyenne peut-elle augmenter sans changer la droite ?",
+    "raisonnement": "Sur dix requêtes, quatre en pointe donnent 4 × 18 ÷ 10 = 7,2 ms d’erreur moyenne. Avec cinq en pointe, on atteint 9 ms.",
+    "prolongement": "Pour comparer deux modèles, essayez-les sur la même proportion de requêtes en pointe."
+  },
+  "esperance_equilibre_pondere_fr.svg": {
+    "question": "Pourquoi la moyenne vaut-elle 5 alors qu’aucune mesure ne vaut 5 ?",
+    "raisonnement": "Autour de 5, la mesure 2 donne un écart de −3. Les trois mesures à 6 donnent chacune +1. La somme des écarts est nulle.",
+    "prolongement": "Déplacez la mesure 2 jusqu’à 0. La moyenne descend à 4,5 alors que trois mesures sur quatre restent à 6."
+  },
+  "flux_chance_de_detection_fr.svg": {
+    "question": "Prélever 1 % des paquets garantit-il de voir un flux de cent paquets ?",
+    "raisonnement": "Avec des tirages indépendants, la probabilité de tout manquer vaut 0,99¹⁰⁰, soit 36,6 %. Il reste 63,4 % de chances de voir le flux.",
+    "prolongement": "Un prélèvement systématique tous les cent paquets obéit à une autre règle."
+  },
+  "flux_deux_populations_fr.svg": {
+    "question": "Quelle chance a-t-on de tirer le gros flux dans chaque urne ?",
+    "raisonnement": "Il possède un billet sur cent dans l’urne des flux et 901 sur 1 000 dans celle des paquets. Sa probabilité passe de 1 % à 90,1 %.",
+    "prolongement": "Un échantillon de paquets surreprésente les gros flux si l’on veut décrire le flux moyen."
+  },
+  "flux_deux_scores_fr.svg": {
+    "question": "Comment réussir sur 99 % des flux et échouer sur 90,1 % des paquets ?",
+    "raisonnement": "La règle « toujours court » classe bien 99 petits flux. Son unique erreur porte sur le gros flux, qui transporte 901 des 1 000 paquets.",
+    "prolongement": "Si l’objectif est de repérer les gros flux, la règle en détecte zéro sur un."
+  },
+  "flux_fuite_entre_lots_fr.svg": {
+    "question": "Le test porte-t-il sur des communications inconnues ?",
+    "raisonnement": "En haut, les flux A et C figurent dans les deux lots. En bas, toutes les données d’un même flux restent ensemble.",
+    "prolongement": "Un modèle qui reconnaît A et C peut réussir le premier test et échouer sur un nouveau flux."
+  },
+  "fusion_biais_et_precision_fr.svg": {
+    "question": "Une mesure supplémentaire peut-elle dégrader l’estimation ?",
+    "raisonnement": "La fusion réduit la variance de 4 à 3,2. Mais le biais ajoute 1,44 à l’erreur quadratique moyenne, qui atteint 4,64.",
+    "prolongement": "Avec ce biais, la sonde A seule donne une erreur plus faible. Quel biais au carré annulerait exactement le gain de 0,8 ?"
+  },
+  "fusion_branchement_et_laplacien_fr.svg": {
+    "question": "Les trois débits mesurés sont-ils compatibles ?",
+    "raisonnement": "Les branches indiquent 63 + 45 = 108 Mbit/s pour une entrée de 100 Mbit/s. En régime stationnaire sans autre apport, il manque une explication pour 8 Mbit/s.",
+    "prolongement": "Avant d’accuser une sonde, vérifiez l’intervalle de mesure et le contenu initial des files d’attente."
+  },
+  "fusion_sondes_en_serie_fr.svg": {
+    "question": "Quelle sonde mérite le plus de poids ?",
+    "raisonnement": "L’écart-type de A est deux fois plus petit. Sa variance est donc quatre fois plus faible que celle de B. Des erreurs indépendantes et sans biais donnent l’avantage à A.",
+    "prolongement": "Une sonde peut être très régulière et donner systématiquement 5 Mbit/s de trop."
+  },
+  "fusion_variance_minimale_fr.svg": {
+    "question": "Pourquoi le minimum est-il proche de la sonde A ?",
+    "raisonnement": "En donnant 80 % du poids à A et 20 % à B, on obtient une variance de 3,2. À parts égales, elle vaut 5.",
+    "prolongement": "Si les sondes subissent les mêmes perturbations, il faut aussi tenir compte de la corrélation de leurs erreurs."
+  },
+  "gradient_direction_pas_fr.svg": {
+    "question": "Que change un pas deux fois plus grand ?",
+    "raisonnement": "Les deux flèches partent du même point. Les déplacements de 0,08 et 0,04 deviennent 0,16 et 0,08. La direction reste la même.",
+    "prolongement": "Prolongez la flèche. Un pas trop grand peut faire dépasser le minimum."
+  },
+  "gradients_de_deux_lots_de_tailles_differentes_fr.svg": {
+    "question": "Faut-il donner le même poids aux deux machines ?",
+    "raisonnement": "La moyenne des deux messages vaut 1. Celle des quatre observations vaut (4 − 2 − 2 − 2) / 4 = −0,5. Le signe change.",
+    "prolongement": "Pour retrouver la moyenne globale, il faut connaître l’effectif de chaque lot."
+  },
+  "hyperloglog_estimation_fr.svg": {
+    "question": "Quels registres contribuent le plus à la somme ?",
+    "raisonnement": "Les quatre registres de rang 2 apportent 1 à la somme. Ceux de rang 5 apportent seulement 0,125.",
+    "prolongement": "Augmenter un rang d’une unité divise sa contribution par deux. Trois unités donnent un rapport de huit."
+  },
+  "hyperloglog_registres_fr.svg": {
+    "question": "Pourquoi le troisième passage laisse-t-il le tableau intact ?",
+    "raisonnement": "A propose de nouveau le rang 2 à l’adresse 01. Entre les deux passages de A, B y a inscrit 4. Le maximum de 4 et 2 reste 4.",
+    "prolongement": "Un nouvel identifiant de rang 3 à la même adresse laisserait aussi le résumé inchangé. Le tableau ne suffit pas à reconnaître un doublon."
+  },
+  "hyperloglog_union_et_memoire_fr.svg": {
+    "question": "Que se passe-t-il si le même site transmet deux fois son résumé ?",
+    "raisonnement": "Chaque case conserve le plus grand rang reçu. Reprendre le maximum avec les mêmes valeurs laisse 3, 4, 1 et 2 inchangés.",
+    "prolongement": "Cette fusion suppose que les deux sites calculent les empreintes et numérotent les cases de la même façon."
+  },
+  "hyperloglog_zeros_initiaux_fr.svg": {
+    "question": "Pourquoi les quatre arrivées ne donnent-elles que trois éléments distincts ?",
+    "raisonnement": "A apparaît deux fois avec les mêmes bits. B et C sont les deux autres entrées. On compte donc A, B et C une seule fois.",
+    "prolongement": "Deux entrées différentes peuvent partager un début d’empreinte. Repérez le premier bit qui distingue A de B."
+  },
+  "independance_et_correlation_de_pearson_fr.svg": {
+    "question": "Que sait-on de Y quand X vaut un demi ?",
+    "raisonnement": "À gauche, cinq valeurs restent possibles. À droite, la parabole impose Y = 1/4. Pourtant les deux corrélations sont nulles.",
+    "prolongement": "Une corrélation nulle peut masquer une relation qui permet de prévoir Y exactement."
+  },
+  "jacobienne_deux_sorties_fr.svg": {
+    "question": "Quelle sortie réagit le plus à une petite hausse de u ?",
+    "raisonnement": "Dans la première colonne, les pentes valent 1 et 2. Si u augmente de 0,1 et que v reste à 2, les sorties augmentent de 0,1 et 0,2.",
+    "prolongement": "Pour le produit uv, la pente par rapport à u vaut v. Prenez v = 0,5 et l’ordre des sensibilités s’inverse."
+  },
+  "k_moyennes_et_probabilites_de_groupe_fr.svg": {
+    "question": "À 7 ms, pourquoi la lettre A peut-elle être trompeuse ?",
+    "raisonnement": "Les deux centres sont à 1 ms. Les k-moyennes attribuent A par convention. Le mélange donne ici 50 % à chaque groupe.",
+    "prolongement": "Deux groupes de fréquences ou de dispersions différentes peuvent avoir des probabilités inégales à mi-chemin."
+  },
+  "markov_alternance_periodique_fr.svg": {
+    "question": "Une répartition stable finit-elle toujours par être atteinte ?",
+    "raisonnement": "La ligne à 0,5 reste fixe. L’autre alterne entre 0 et 1 sans jamais s’en rapprocher.",
+    "prolongement": "La moyenne de deux étapes successives vaut 0,5, même lorsque la probabilité à chaque étape continue d’osciller."
+  },
+  "minimum_et_borne_duale_fr.svg": {
+    "question": "Pourquoi le point de contact prouve-t-il que le minimum est atteint ?",
+    "raisonnement": "La borne garantit un coût au moins égal à 1/3. Les poids 2/3 et 1/3 respectent la contrainte et atteignent ce coût.",
+    "prolongement": "Si la courbe restait au-dessus de la borne, celle-ci ne suffirait plus à certifier le meilleur réglage."
+  },
+  "minimum_sous_contrainte_fr.svg": {
+    "question": "Pourquoi s’arrêter à 4 alors que le coût baisse encore ?",
+    "raisonnement": "La zone autorisée se termine à 4. Le coût décroît jusque-là. Le sommet de la parabole, en 6, est hors du domaine.",
+    "prolongement": "Si la limite passait de 4 à 7, le minimum serait en 6, à l’intérieur du domaine."
+  },
+  "ml_solution_notation_en.svg": {
+    "question": "D’où vient l’information qui permet de corriger le modèle ?",
+    "raisonnement": "En apprentissage supervisé, les exemples portent une cible. Pour un texte, un jeton de la séquence peut fournir lui-même la cible.",
+    "prolongement": "Avec les mêmes données, prédire un jeton et découvrir des groupes conduisent à deux apprentissages différents."
+  },
+  "normes_vecteur_triangle_fr.svg": {
+    "question": "Comment deux distances au même point peuvent-elles valoir 7 et 5 ?",
+    "raisonnement": "Le trajet par les côtés mesure 3 + 4 = 7. La diagonale mesure √(3² + 4²) = 5. Chaque calcul correspond à un trajet différent.",
+    "prolongement": "Si les déplacements sont autorisés uniquement le long des axes, la diagonale est impraticable."
+  },
+  "noyau_gaussien_variance_pres_et_loin_du_capteur_fr.svg": {
+    "question": "Jusqu’où une mesure renseigne-t-elle sur son voisinage ?",
+    "raisonnement": "La covariance vaut 1 au capteur, 0,5 au point voisin et presque zéro au point éloigné. L’influence de la mesure diminue ici avec la distance.",
+    "prolongement": "Une covariance proche de zéro laisse ouverte la question de la valeur réelle au point éloigné."
+  },
+  "partager_huit_distances_autour_d_un_pivot_fr.svg": {
+    "question": "Peut-on trouver le rang de E sans trier les huit distances ?",
+    "raisonnement": "Seules B, D et H ont une distance inférieure à 0,28. E occupe donc le quatrième rang, quel que soit l’ordre des trois premières.",
+    "prolongement": "Si H valait aussi 0,28, il faudrait préciser comment départager les ex æquo."
+  },
+  "pearson_dependance_alarme_fr.svg": {
+    "question": "Pourquoi la corrélation manque-t-elle une alarme parfaitement prévisible ?",
+    "raisonnement": "Les écarts −1 et +1 déclenchent tous deux l’alarme. Leurs contributions opposées s’annulent. Les deux écarts nuls restent sans alarme.",
+    "prolongement": "Remplacez l’écart par sa valeur absolue. Sur ces quatre observations, elle reproduit exactement l’alarme."
+  },
+  "pente_secante_tangente_fr.svg": {
+    "question": "Pourquoi la sécante donne-t-elle 5 et la tangente 4 ?",
+    "raisonnement": "Entre 2 et 3, le carré augmente de 9 − 4 = 5. Entre 2 et 2,1, la pente moyenne vaut déjà 4,1. Elle se rapproche de 4.",
+    "prolongement": "Diviser par un intervalle nul est impossible. On étudie les pentes quand l’intervalle se resserre."
+  },
+  "prevision_debit_references_fr.svg": {
+    "question": "Comment comparer le modèle à la prévision fondée sur la veille ?",
+    "raisonnement": "À chaque minute, mesurez l’écart vertical de chaque prévision au débit observé. Additionnez les quatre écarts absolus de chaque méthode.",
+    "prolongement": "Si seul le pic de débit importe, comparez aussi les erreurs à cet instant. Le classement peut changer."
+  },
+  "probabilites_conditionnelles_alarmes_fr.svg": {
+    "question": "Comment les mêmes six incidents peuvent-ils donner 30 % et 75 % ?",
+    "raisonnement": "Parmi les 20 alarmes, 6 signalent un incident. Parmi les 8 incidents, 6 déclenchent une alarme. La question change le dénominateur.",
+    "prolongement": "Pour compter les incidents manqués, partez des 8 incidents. Les seules alarmes ne révèlent jamais les deux oublis."
+  },
+  "projection_acp_deux_points_fr.svg": {
+    "question": "Pourquoi A et B se confondent-ils après projection ?",
+    "raisonnement": "Leurs coordonnées ont la même somme, 3. L’axe diagonal conserve cette somme et projette les deux points au même endroit, avec 1,5 sur chaque coordonnée.",
+    "prolongement": "L’autre axe révèle quel capteur dépasse l’autre. Supprimer cet axe fait disparaître cette information."
+  },
+  "quatre_et_cinq_relais_en_anneau_fr.svg": {
+    "question": "Que se passe-t-il si chaque relais prend la moyenne de ses deux voisins ?",
+    "raisonnement": "À quatre relais, les 0 deviennent des 4 et les 4 des 0. La moyenne reste à 2 °C, mais les valeurs oscillent.",
+    "prolongement": "Insérez E entre D et A. Les voisins de A valent désormais 2 et 4 °C. Au tour suivant, A affiche 3 °C."
+  },
+  "rag_tournoi_huit_passages_par_distance_fr.svg": {
+    "question": "Le finaliste battu est-il le deuxième passage le plus proche ?",
+    "raisonnement": "B gagne avec 0,11 devant H à 0,23. Pourtant, D à 0,17 a déjà perdu contre B en demi-finale.",
+    "prolongement": "Pour trouver le deuxième, comparez tous les passages qui ont perdu directement contre B."
+  },
+  "rang_centile_delai_fr.svg": {
+    "question": "Pourquoi dix retards font-ils échouer A au rang 95 ?",
+    "raisonnement": "Les dix retards de A occupent les rangs 91 à 100. Chez B, seul le dernier délai dépasse 50 ms.",
+    "prolongement": "Avec exactement cinq retards, le premier serait au rang 96. Le rang 95 respecterait encore le seuil."
+  },
+  "regression_droite_heures_creuses_fr.svg": {
+    "question": "À quelle charge la droite cesse-t-elle de s’appuyer sur des mesures ?",
+    "raisonnement": "Les quatre points pleins vont de 10 à 40 %. À 80 %, le point creux représente les 26 ms prévues en prolongeant la droite en pointillé.",
+    "prolongement": "Une file d’attente peut se former en pointe. Il faut mesurer le délai à forte charge pour vérifier la prévision."
+  },
+  "regression_erreurs_par_regime_fr.svg": {
+    "question": "Quelle collecte choisir si les requêtes en pointe deviennent rares ?",
+    "raisonnement": "En pointe, élargir la collecte réduit l’erreur de 18 à 2,43 ms. En heures creuses, elle passe de 0 à 3,57 ms.",
+    "prolongement": "Avec 10 % de requêtes en pointe, l’erreur moyenne vaut 1,8 ms pour la droite de nuit et environ 3,46 ms pour l’autre. Le classement s’inverse."
+  },
+  "regression_mesure_influente_fr.svg": {
+    "question": "Comment une erreur de saisie de 20 ms déplace-t-elle la prévision de 38 ms ?",
+    "raisonnement": "À 40 % de charge, saisir 38 au lieu de 18 fait pivoter la droite. À 80 %, elle prévoit alors 64 ms au lieu de 26.",
+    "prolongement": "Vérifiez la saisie avant d’écarter le point. Une mesure atypique peut révéler un changement réel."
+  },
+  "regression_previsions_en_pointe_fr.svg": {
+    "question": "L’erreur de la droite de nuit reste-t-elle constante quand la charge augmente ?",
+    "raisonnement": "À 60 % de charge, la droite sous-estime le délai de 12 ms. À 80 %, elle prévoit 26 ms pour 50 ms mesurées, soit 24 ms de moins.",
+    "prolongement": "Ces deux écarts n’établissent pas que le suivant va encore doubler. Il faudrait mesurer le délai à la charge visée."
+  },
+  "regression_ridge_deux_solutions_exactes_fr.svg": {
+    "question": "Comment choisir entre deux jeux de coefficients qui donnent la même lecture ?",
+    "raisonnement": "Les carrés des coefficients totalisent 1 pour le premier jeu et 0,25 + 0,09 + 0,16 = 0,50 pour le second. À erreur égale, ridge préfère le second.",
+    "prolongement": "Une nouvelle observation pourrait départager les deux jeux sur la qualité de leurs prévisions."
+  },
+  "relu_valeur_absolue_fr.svg": {
+    "question": "Pourquoi deux demi-droites suffisent-elles pour retrouver la valeur absolue ?",
+    "raisonnement": "Pour x = −3, ReLU(x) donne 0 et ReLU(−x) donne 3. Pour x = 3, les rôles s’inversent. La somme vaut 3 dans les deux cas.",
+    "prolongement": "Une fois les deux sorties additionnées, pouvez-vous retrouver le signe de x ?"
+  },
+  "retropropagation_erreur_fr.svg": {
+    "question": "Pourquoi le premier poids reçoit-il un gradient deux fois plus grand en valeur absolue ?",
+    "raisonnement": "L’erreur −2 traverse un poids de 3 et devient −6. Les entrées 2 et 1 multiplient ensuite ce signal et donnent −12 et −6.",
+    "prolongement": "Si l’entrée de la ReLU était strictement négative, son gradient couperait ce chemin de retour."
+  },
+  "ridge_et_lasso_sur_deux_colonnes_identiques_fr.svg": {
+    "question": "Pourquoi le lasso peut-il ramener un coefficient exactement à zéro ?",
+    "raisonnement": "Les sommets du losange sont sur les axes. Si le meilleur point est un sommet, une de ses deux coordonnées vaut zéro.",
+    "prolongement": "Un point au milieu d’un côté peut avoir deux coordonnées non nulles. Le lasso ne supprime pas toujours une variable."
+  },
+  "risque_d_une_classe_sans_fausse_alerte_fr.svg": {
+    "question": "Que signifie l’absence de signal après une seule suite ?",
+    "raisonnement": "Dans le cas étudié, 99,4 % des essais restent silencieux après une suite. Après 510 suites indépendantes, il en reste environ 5 %.",
+    "prolongement": "Si les 510 suites étaient des copies de la première, leur répétition n’apporterait aucune information."
+  },
+  "scores_validation_mauna_loa_fr.svg": {
+    "question": "Le meilleur modèle change-t-il entre les deux années de validation ?",
+    "raisonnement": "B a la barre la plus courte en 2019 et en 2020. Son erreur absolue moyenne passe de 0,783 à 0,186 partie par million.",
+    "prolongement": "Deux années ont servi à choisir B. Réservez une année ultérieure pour évaluer ce choix."
+  },
+  "six_apprentissages_et_une_validation_independante_fr.svg": {
+    "question": "Pourquoi garder le test fermé si les six règles ont déjà été comparées ?",
+    "raisonnement": "La validation sert à choisir la meilleure des six règles. Une règle peut gagner parce que les exemples de ce lot lui sont favorables.",
+    "prolongement": "Si vous modifiez la règle après avoir vu son score de test, ce lot participe à son tour au choix."
+  },
+  "six_delais_deux_departs_des_k_moyennes_fr.svg": {
+    "question": "Les délais de 6 et 7 ms rejoignent-ils le même groupe dans les deux essais ?",
+    "raisonnement": "Les centres de départ ont pour milieux 3,5 ms et 9,5 ms. Les délais de 6 et 7 ms passent donc du groupe de droite à celui de gauche.",
+    "prolongement": "Les deux classements peuvent se stabiliser. Comparez alors les sommes des carrés des distances aux centres."
+  },
+  "sommes_de_deux_des_denombrement_et_frequences_fr.svg": {
+    "question": "Pourquoi la somme 7 est-elle plus probable que la somme 8 ?",
+    "raisonnement": "La diagonale du 7 compte six cases et celle du 8 en compte cinq. Avec deux dés équilibrés et indépendants, chaque case vaut 1 chance sur 36.",
+    "prolongement": "Si les dés étaient truqués, il faudrait connaître la probabilité de chaque case avant d’additionner les chances."
+  },
+  "sondage_deux_strates_une_seule_population_fr.svg": {
+    "question": "Pourquoi consacrer la moitié des mesures à seulement 20 % du trafic ?",
+    "raisonnement": "La pointe est quatre fois moins fréquente et son écart-type quatre fois plus grand. Les produits 0,8 × 2 et 0,2 × 8 sont égaux.",
+    "prolongement": "Pour estimer le délai moyen du trafic, redonnez aux deux moyennes leurs poids réels de 80 % et 20 %."
+  },
+  "spanuq_incertitude_par_affirmation_fr.svg": {
+    "question": "Quel fragment de la réponse faut-il vérifier en premier ?",
+    "raisonnement": "La réponse entière reçoit un score de 0,52. Le découpage fait ressortir « 1901 » à 0,81, loin devant les deux autres fragments.",
+    "prolongement": "Un score d’incertitude élevé indique où chercher. Il faut consulter une source pour vérifier la date."
+  },
+  "surapprentissage_capteur_fr.svg": {
+    "question": "Qu’apprend-on en regardant le point central de la seconde série ?",
+    "raisonnement": "Au centre, la première mesure vaut 3 et la seconde vaut 1. La parabole reproduit le premier pic. La constante à 2 se trompe de 1 dans les deux cas.",
+    "prolongement": "Le pic pourrait être un accident de mesure. D’autres séries aideraient à savoir s’il se répète."
+  },
+  "svd_approximation_de_rang_un_et_residu_fr.svg": {
+    "question": "Comment conserver 90 % de la somme des carrés et perdre toute la diagonale ?",
+    "raisonnement": "Au rang 1, les quatre cases valent 1,5. Elles conservent 4 × 1,5² = 9 sur 10, mais tout le contraste se trouve dans le résidu.",
+    "prolongement": "Pour repérer la diagonale, il faudrait conserver précisément le contraste que cette approximation élimine."
+  },
+  "svm_anneaux_non_separables_fr.svg": {
+    "question": "Pourquoi aucune droite ne peut-elle séparer les disques des losanges ?",
+    "raisonnement": "Reliez deux points opposés de chaque groupe. Les deux segments passent par le centre. Une séparation stricte placerait ce centre des deux côtés à la fois.",
+    "prolongement": "Comparez plutôt la distance de chaque point au centre. Quelle frontière correspond à une distance fixe ?"
+  },
+  "svm_marge_et_cercle_fr.svg": {
+    "question": "Pourquoi le plan de hauteur 5 devient-il un cercle dans le dessin initial ?",
+    "raisonnement": "La hauteur vaut x² + y². Les points à hauteur 5 sont donc à distance √5 du centre. A donne 2 et B donne 8, de part et d’autre du seuil.",
+    "prolongement": "Le point (1, 2) donne exactement 5. Il faut préciser comment classer un point situé sur la frontière."
+  },
+  "svm_plan_troisieme_dimension_fr.svg": {
+    "question": "Pourquoi choisir la hauteur 5 alors que plusieurs plans séparent les anneaux ?",
+    "raisonnement": "Les disques montent à 1 et les losanges à 9. Le plan à 5 laisse un écart de 4 de chaque côté, le plus grand minimum possible pour un plan horizontal.",
+    "prolongement": "Un plan à 2 sépare aussi les groupes, mais un déplacement vertical de 1 suffit à l’atteindre depuis le niveau bas."
+  },
+  "svm_produit_scalaire_noyau_fr.svg": {
+    "question": "Comment le noyau donne-t-il 9 alors que le produit scalaire initial vaut zéro ?",
+    "raisonnement": "Les coordonnées ajoutées valent 1 et 9. Leur produit ajoute 9 au produit scalaire initial. Le noyau calcule cette contribution à partir des entrées.",
+    "prolongement": "Ajouter une même constante à tous les points leur donnerait la même hauteur. Les anneaux resteraient inséparables par un plan."
+  },
+  "temps_transmission_debit_fr.svg": {
+    "question": "Pourquoi doubler le débit divise-t-il ici le temps de transmission par deux ?",
+    "raisonnement": "Chaque ligne représente les mêmes 12 000 bits. À 2 millions de bits par seconde, leur transmission dure 0,006 seconde, soit 6 ms.",
+    "prolongement": "Ajoutez 10 ms de propagation. En passant de 1 à 2 Mbit/s, le délai total passe de 22 à 16 ms."
+  },
+  "transformer_blocs_pagination_fr.svg": {
+    "question": "Combien de places restent inutilisées pour ces trois séquences ?",
+    "raisonnement": "Deux blocs de seize places réservent 32 positions par séquence. Après 17, 31 et 32 jetons, il reste respectivement 15, 1 et 0 places, soit un bloc entier au total.",
+    "prolongement": "Ces places se trouvent dans deux séquences différentes. Peut-on les attribuer telles quelles à une quatrième séquence ?"
+  },
+  "transformer_cout_incremental_fr.svg": {
+    "question": "Faut-il refaire les huit premières lignes pour ajouter trois jetons ?",
+    "raisonnement": "Les nouvelles requêtes comparent leurs clés accessibles, soit 9 + 10 + 11 = 30 scores. Les lignes précédentes conservent leurs résultats grâce au masque causal.",
+    "prolongement": "Le cache évite de recalculer les anciennes clés. Chaque ligne nouvelle doit encore les lire."
+  },
+  "transformer_decodage_fr.svg": {
+    "question": "Pourquoi quatre étapes de décodage suffisent-elles pour produire cinq jetons ?",
+    "raisonnement": "Le dernier état du préremplissage fournit déjà le premier jeton. Les quatre étapes suivantes produisent les jetons 2 à 5.",
+    "prolongement": "Pour chronométrer une réponse, distinguez l’attente du premier jeton du temps entre deux jetons suivants."
+  },
+  "transformer_echelle_scores_fr.svg": {
+    "question": "Diviser les deux scores par huit change-t-il la position gagnante ?",
+    "raisonnement": "Le premier reste en tête. Son poids passe de 99,97 % à 73,11 %. En réduisant l’écart des scores, on donne davantage de poids à la seconde position.",
+    "prolongement": "Conserver le classement ne garantit donc pas la même moyenne des valeurs."
+  },
+  "transformer_masque_causal_fr.svg": {
+    "question": "Combien de cases peut-on lire dans un carré de quatre positions ?",
+    "raisonnement": "Chaque ligne voit ses prédécesseurs et elle-même. Le triangle contient 1 + 2 + 3 + 4 = 10 cases accessibles sur 16.",
+    "prolongement": "Si la première ligne lisait la deuxième clé, elle pourrait utiliser le jeton qu’elle doit prédire."
+  },
+  "transformer_masque_suffixe_fr.svg": {
+    "question": "Pourquoi la première ligne du fragment peut-elle lire quatre clés ?",
+    "raisonnement": "La requête Q4 arrive après trois positions déjà traitées. Elle peut lire K1 à K4. Q5 peut en lire cinq. Repartir de 1 masquerait trois clés utiles à chacune.",
+    "prolongement": "Décaler le masque dans l’autre sens pourrait dévoiler une position future. Vérifiez la dernière clé visible de chaque ligne."
+  },
+  "transformer_memoire_architectures_fr.svg": {
+    "question": "À longueur égale, quelle partie du cache diminue avec le partage ?",
+    "raisonnement": "Passer de 32 à 8 têtes de clés et valeurs divise le volume par quatre, de 4 à 1 Gio. Une seule tête demande 128 Mio.",
+    "prolongement": "Le rapport porte sur les clés et valeurs. Les poids du modèle et la mémoire de travail s’ajoutent au total."
+  },
+  "transformer_multi_tetes_fr.svg": {
+    "question": "Où passent les 32 colonnes produites par les quatre têtes ?",
+    "raisonnement": "Chaque tête rend huit colonnes. Les juxtaposer donne 3 × 32. Le produit par la matrice 32 × 24 fournit 3 × 24.",
+    "prolongement": "Le nombre de positions reste égal à trois. Confondre lignes et colonnes changerait le sens de la projection."
+  },
+  "transformer_octets_par_couche_fr.svg": {
+    "question": "Quel facteur risque-t-on d’oublier dans le calcul des octets ?",
+    "raisonnement": "Huit têtes de 128 composantes à deux octets donnent 2 048 octets pour les clés. Les valeurs en occupent autant. Une position coûte donc 4 Kio dans cette couche.",
+    "prolongement": "Multipliez ensuite par le nombre de couches et de positions conservées. Les 4 Kio ne couvrent qu’une seule case de ce calcul."
+  },
+  "transformer_paire_ajoutee_fr.svg": {
+    "question": "La nouvelle paire fournit-elle à elle seule la majorité du poids ?",
+    "raisonnement": "La paire 4 reçoit 4/10, le plus grand poids individuel. Les trois précédentes réunissent (1 + 3 + 2)/10 = 6/10.",
+    "prolongement": "La contribution à la sortie dépend aussi des vecteurs de valeurs. Un grand poids peut multiplier une valeur nulle."
+  },
+  "transformer_partage_tetes_fr.svg": {
+    "question": "Quelles requêtes partagent leurs clés sans devenir identiques ?",
+    "raisonnement": "Dans la ligne GQA, Q1 et Q2 lisent KV1. Q3 et Q4 lisent KV2. Les quatre requêtes gardent chacune leur propre vecteur.",
+    "prolongement": "Deux requêtes différentes peuvent attribuer des poids différents aux mêmes clés."
+  },
+  "transformer_poids_et_sorties_fr.svg": {
+    "question": "Pourquoi la troisième sortie se trouve-t-elle entre 4 et 10 ?",
+    "raisonnement": "Les poids positifs totalisent 1. La moyenne pondérée vaut (1 × 6 + 3 × 10 + 2 × 4) / 6 = 22/3. Elle reste entre la plus petite et la plus grande valeur.",
+    "prolongement": "Si un poids devenait négatif, la somme des poids pourrait rester égale à 1 sans garantir cet encadrement."
+  },
+  "transformer_prefixe_commun_fr.svg": {
+    "question": "Pourquoi partager la moitié de chaque conversation ne divise-t-il pas la mémoire par deux ?",
+    "raisonnement": "Quatre préfixes deviennent un seul bloc. Trois blocs de 512 Mio disparaissent. Les quatre suites distinctes restent, soit cinq blocs et 2,5 Gio au total.",
+    "prolongement": "Le gain exige que les préfixes puissent réellement réutiliser les mêmes états calculés."
+  },
+  "transformer_projections_qkv_fr.svg": {
+    "question": "Pourquoi projeter trois fois les mêmes jetons ?",
+    "raisonnement": "Suivez une ligne de X. La requête indique ce qu’elle cherche, les clés servent à comparer les positions et les valeurs fournissent le contenu à combiner.",
+    "prolongement": "Changer seulement les valeurs préserve les scores calculés avec les requêtes et les clés, mais peut changer la sortie."
+  },
+  "transformer_softmax_blocs_fr.svg": {
+    "question": "Peut-on additionner directement les deux résultats partiels ?",
+    "raisonnement": "Ramenez le second bloc à l’échelle du premier. Le dénominateur devient 4/3 + 2/3 = 2 et le numérateur 12 + 8/3 = 44/3. Le quotient vaut 22/3.",
+    "prolongement": "Modifier seulement le dénominateur déformerait la moyenne. Le même facteur doit multiplier les deux sommes du bloc."
+  },
+  "transport_de_deux_masses_sur_un_axe_des_delais_fr.svg": {
+    "question": "Quel appariement minimise la distance totale parcourue ?",
+    "raisonnement": "Dans le même ordre, on parcourt 1 + 10 = 11 ms. En croisant les trajets, on parcourt 40 + 29 = 69 ms. Les points de départ et d’arrivée sont identiques.",
+    "prolongement": "Les moyennes de départ et d’arrivée ne révèlent pas les détours de chaque trajet."
+  },
+  "trois_points_et_deux_regles_compatibles_fr.svg": {
+    "question": "Les trois observations imposent-elles la valeur suivante ?",
+    "raisonnement": "Les deux règles passent par les trois points. En 3, l’une prévoit 3 et l’autre 9. Privilégier la droite pour sa simplicité introduit un biais inductif.",
+    "prolongement": "C’est le problème de la généralisation. Une mesure en 3 pourrait départager ces règles, sans déterminer à elle seule toutes les valeurs futures."
+  },
+  "validation_temporelle_co2_fr.svg": {
+    "question": "Pourquoi déplacer la frontière d’apprentissage vers la droite ?",
+    "raisonnement": "Pour prévoir 2019, on s’arrête en 2018. Pour prévoir 2020, on peut intégrer 2019. Chaque essai reproduit l’information disponible à la date de prévision.",
+    "prolongement": "Utiliser 2021 pour choisir le modèle lui retirerait son rôle de test indépendant du choix."
+  },
+  "xor_quatre_couples_fr.svg": {
+    "question": "Pourquoi une seule droite échoue-t-elle sur les quatre coins du carré ?",
+    "raisonnement": "Reliez les deux coins de chaque classe. Les diagonales se coupent. Leur centre commun ne peut appartenir à deux demi-plans strictement séparés.",
+    "prolongement": "Ajoutez le produit xy. Pour des entrées binaires, le score x + y − 2xy vaut 1 exactement quand les entrées diffèrent."
+  },
+  "innovation_portefeuille_dix_pistes_renouvellement_fr.svg": {
+    "question": "Comment le portefeuille reste-t-il à dix pistes quand un essai s’arrête ?",
+    "raisonnement": "Suivez un emplacement. La décision d’arrêter une piste libère une place pour une autre. Le nombre de pistes actives reste fixe, leur contenu change.",
+    "prolongement": "Compter seulement les pistes achevées ferait perdre les enseignements des essais interrompus."
+  },
+  "innovation_risques_marche_produit_technologie_3d_fr.svg": {
+    "question": "Une réussite technique suffit-elle à réduire tous les risques ?",
+    "raisonnement": "Suivez l’axe de la technologie jusqu’à l’origine, sans bouger sur les deux autres. Les hypothèses sur le produit et sur le marché restent à éprouver.",
+    "prolongement": "Ces axes qualitatifs servent à distinguer les essais à mener. La longueur d’une diagonale ne donne aucune probabilité d’échec."
+  },
+  "ml_svd_rpca_mimo_map.svg": {
+    "question": "Une petite composante peut-elle contenir une information décisive ?",
+    "raisonnement": "Suivez les branches de la carte. La réduction de dimension privilégie les directions dominantes. La séparation entre faible rang et anomalies réserve une place aux écarts localisés.",
+    "prolongement": "Un petit résidu peut signaler une panne. Vérifiez ce que la tâche demande de préserver avant de choisir combien de composantes garder."
+  },
+  "cover.svg": {
+    "question": "Quels chemins restent possibles si un relais disparaît ?",
+    "raisonnement": "Choisissez les deux extrémités du message et masquez un relais du doigt. Essayez de les relier à nouveau, puis repérez les tronçons communs aux deux chemins.",
+    "prolongement": "Deux itinéraires qui empruntent le même équipement peuvent tomber en panne ensemble. Le dessin ne précise ni capacité ni délai."
+  },
+  "svm_des_anneaux_au_plan_separateur_fr.gif": {
+    "question": "À quel moment un plan horizontal peut-il séparer les deux anneaux ?",
+    "raisonnement": "Arrêtez l’image au départ, puis à mi-course. Dès que les hauteurs diffèrent, on peut intercaler un plan. À la fin, la hauteur 5 équilibre les deux écarts à 4.",
+    "prolongement": "Revenez à la première image. La séparation vient de la hauteur calculée à partir de x et y. Tourner la vue ne crée aucune information supplémentaire."
+  },
+  "k_moyennes_deux_initialisations_six_delais_fr.gif": {
+    "question": "Deux départs stables donnent-ils le même coût final ?",
+    "raisonnement": "Mettez en pause quand les centres cessent de bouger. Repérez où vont les délais de 6 et 7 ms. Le second partage réduit davantage la somme des carrés des distances.",
+    "prolongement": "Un centre immobile prouve que cette mise à jour ne change plus le groupe. Un autre départ peut encore donner un meilleur résultat."
+  },
+  "acp_rotation_de_l_axe_et_variance_projetee_fr.gif": {
+    "question": "À quel angle l’axe conserve-t-il le plus de variance ?",
+    "raisonnement": "Comparez les projections à −45°, 0° et 45°. La part conservée passe de 10 % à 50 % puis à 90 %. À 45°, les projections sont les plus dispersées.",
+    "prolongement": "L’axe perpendiculaire porte les 10 % restants. Vérifiez si un écart important pour le diagnostic s’y cache."
+  },
+  "echantillonnage_precision_et_biais_de_collecte_fr.gif": {
+    "question": "Davantage de mesures rapprochent-elles toujours la moyenne de 16 ms ?",
+    "raisonnement": "Observez le centre puis la largeur des nuages. La nuit seule, les moyennes se resserrent autour de 10 ms. L’écart à la cible reste de 6 ms.",
+    "prolongement": "Pour corriger le biais de collecte, il faut aussi observer les périodes absentes et tenir compte de leur fréquence."
+  }
+}

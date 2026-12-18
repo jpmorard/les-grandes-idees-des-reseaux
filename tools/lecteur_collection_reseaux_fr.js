@@ -136,9 +136,13 @@ function jaquette(id,i){
  sub.split("|").map((t,j)=>texte(55+titre.length*24+j*14,12.4,t,"Arial,sans-serif")).join("")+'<g transform="translate(0 11) scale(1 .91)">'+art+'</g>'+
  texte(271,10,"Jean-Pierre Morard","Arial,sans-serif")+'</svg>'
 }
+function lienCahier(){
+ return lien("raisonner_avec_les_illustrations_fr.html","Raisonner avec les illustrations · "+Object.keys(lecturesFigures).length+" questions","lienCahier")
+}
 function accueil(){
  if($("rayon").children.length)return;
  globe();
+ $("rayon").after(lienCahier());
  $("nombre").textContent=livres.reduce((a,b)=>a+b.pages.length,0).toLocaleString("fr-FR")+" pages";
  livres.forEach((v,i)=>{
   const div=element("div",undefined,"tome"),a=lien(adresse(v.id,2),undefined,"couverture");
@@ -177,7 +181,7 @@ function correspondances(id,requete,seulement=false,partie=0){
   }
   let rang=0,extrait="";
   if(q&&!numero&&!defi){
-   if(!index.has(p))index.set(p,[normalise(p.t),normalise(p.txt),normalise([...(p.carte||[]),catalogue[id].figures?.[p.n]?.titre||""].join(" "))]);
+   if(!index.has(p))index.set(p,[normalise(p.t),normalise(p.txt),normalise([...(p.carte||[]),catalogue[id].figures?.[p.n]?.titre||"",texteFigures(id,p)].join(" "))]);
    const [titre,texte,aide]=index.get(p);
    if(question?!titre.startsWith("q"+Number(question[1])+" "):mots.some(m=>!titre.includes(m)&&!texte.includes(m)&&!aide.includes(m)))continue;
    rang=question||titre.includes(q)?0:mots.every(m=>titre.includes(m))?1:texte.includes(q)?2:3;
@@ -410,8 +414,28 @@ function agrandir(vue,titre,description){
  changer(0);zone.scrollTo(0,0);
  zone.focus({preventScroll:true})
 }
-function illustration(source,label,box,titre){
+const lecturesFigures=catalogue.maths.lectures;
+const guideImage=source=>lecturesFigures[source.split("/").pop()];
+function texteFigures(id,p){
+ const guides=Object.values(p.lectures||{});
+ if(p.schema)guides.push(guideImage(p.schema.chemin));
+ for(const [type,src] of p.flux||[])if(type==="svg")guides.push(guideImage(src));
+ if(id==="maths")for(const film of catalogue.maths.animations)if(film.page===p.n)guides.push(guideImage(film.gif));
+ return guides.flatMap(guide=>Object.values(guide)).join(" ")
+}
+function raisonnement(guide){
+ const pli=element("details",undefined,"raisonnement");
+ const titre=element("summary","Voir le raisonnement");
+ const corps=element("div");
+ corps.append(element("p",guide.raisonnement));
+ if(guide.prolongement)corps.append(element("p",guide.prolongement,"prolongement"));
+ pli.append(titre,corps);
+ pli.ontoggle=()=>{titre.textContent=pli.open?"Masquer le raisonnement":"Voir le raisonnement"};
+ return pli
+}
+function illustration(source,label,box,titre,guide){
  const schema=source.endsWith(".svg");
+ if(schema)guide=guideImage(source);
  function image(){
   const cadre=element("span",undefined,"visuel"),img=element("img");
   img.alt=label;
@@ -439,9 +463,14 @@ function illustration(source,label,box,titre){
   loupe.insertAdjacentHTML("afterbegin",'<svg aria-hidden="true"><use href="#loupe"/></svg>');
   entete.append(element("span","FIGURE  ·  P. "+page),loupe);
   bouton.prepend(entete);
-  const caption=element("figcaption",label);
-  fig.append(caption)
+  if(!guide)fig.append(element("figcaption",label))
  }else if(!box)fig.append(element("figcaption",label));
+ if(guide){
+  if(!schema)fig.classList.add("extraitGuide");
+  fig.prepend(element("div",guide.question,"questionFigure"));
+  const caption=element("figcaption");
+  caption.append(raisonnement(guide));fig.append(caption)
+ }
  return fig
 }
 // Les étapes sont les images exactes des GIF, avec leurs durées d’origine.
@@ -467,6 +496,7 @@ function repereFilm(id,k,n){
 }
 function animation(id){
  const [,titre,consigne]=films[id],{images,gif}=catalogue.maths.animations[id];
+ const guide=guideImage(gif);
  const bloc=element("section",undefined,"film"),photo=element("img");
  const commandes=element("div",undefined,"pupitre"),curseur=element("input"),position=element("span");
  const explication=element("p",undefined,"indice"),cadre=element("button",undefined,"arretImage");
@@ -517,7 +547,7 @@ function animation(id){
  };
  commandes.append(jouer,avant,curseur,apres,position);
  const ouvrir=lien(gif,"Ouvrir le GIF");
- bloc.append(element("h2",titre),element("p",consigne),cadre,commandes,explication,ouvrir);
+ bloc.append(element("h2",titre),element("p",consigne),cadre,commandes,explication,raisonnement(guide),ouvrir);
  montrer(0);
  return bloc
 }
@@ -550,7 +580,7 @@ function sommaire(v,dest){
   dest.append(element("h2","Trois parcours à votre rythme"));
   for(const [n,t] of [[3,"Reprendre les bases · I à III"],[30,"Analyser des données · III à VI"],[65,"Lire un article d’IA · V à IX"],[153,"Tester sa lecture"]])dest.append(chapitre(n,t))
  }
- dest.append(element("h2","Sommaire"));
+ dest.append(lienCahier(),element("h2","Sommaire"));
  for(const [i,n] of debuts.entries()){
   if(n<=2)continue;
   const suivant=debuts[i+1]||v.pages.length+1;
@@ -572,7 +602,7 @@ function lectureWeb(v,p){
   dest.append(illustration(v.couverture,v.titre),chapitre(2,"Ouvrir le sommaire"));return
  }
  let liste;
- for(const [type,a,b,c,d,alt] of p.flux){
+ for(const [indice,[type,a,b,c,d,alt]] of p.flux.entries()){
   if(type!=="li")liste=null;
   switch(type){
    case "p":case "note":case "legende":dest.append(paragraphe(a,type));break;
@@ -601,7 +631,7 @@ function lectureWeb(v,p){
     const eq=element("div",undefined,"formule");eq.append(mathml(a));eq.tabIndex=0;
     eq.setAttribute("aria-label","Formule mathématique");dest.append(eq);break
    }
-   case "visuel":dest.append(illustration(p.image,alt||"Formule originale, page "+p.n,[a,b,c,d]));break;
+   case "visuel":dest.append(illustration(p.image,alt||"Formule originale, page "+p.n,[a,b,c,d],null,p.lectures?.[indice]));break;
    case "svg":dest.append(illustration(a,b,null,c));break;
    case "ref":{
     const ref=element("section",undefined,"reference");
@@ -615,6 +645,13 @@ function lectureWeb(v,p){
     dest.append(ligne);break
    }
    case "lien":dest.append(chapitre(a,b));break
+  }
+  if(p.schema?.apres===indice){
+   const {chemin,description}=p.schema;
+   const dessin=illustration(chemin,description,null,guideImage(chemin).question);
+   dessin.classList.add(p.schema.detaille?"schemaDetaille":"schemaBref");
+   dest.append(dessin);
+   liste=null
   }
  }
  if(volume==="maths"){

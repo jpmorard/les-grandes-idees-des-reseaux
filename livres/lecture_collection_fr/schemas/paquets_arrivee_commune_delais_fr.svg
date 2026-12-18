@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="440" height="196" viewBox="0 0 440 196" role="img" aria-labelledby="titre explication">
+<title id="titre">Deux paquets arrivés ensemble ont-ils eu le même délai ?</title>
+<desc id="explication">Le troisième paquet arrive à 90 ms dans les deux cas. Parti à 60 ms dans A, il a passé 30 ms en route. Parti à 40 ms dans B, il a mis 50 ms.</desc>
+<rect width="440" height="196" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="220" y="24" text-anchor="middle" fill="#15344b" font-size="18" font-weight="700">Troisième paquet · temps en ms</text>
+<path d="M49 58 L49 163" fill="none" stroke="#bdccd6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="49" y="49" text-anchor="middle" fill="#496679" font-size="16" font-weight="700">0</text>
+<path d="M209 58 L209 163" fill="none" stroke="#bdccd6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="209" y="49" text-anchor="middle" fill="#496679" font-size="16" font-weight="700">40</text>
+<path d="M289 58 L289 163" fill="none" stroke="#bdccd6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="289" y="49" text-anchor="middle" fill="#496679" font-size="16" font-weight="700">60</text>
+<path d="M409 58 L409 163" fill="none" stroke="#bdccd6" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="409" y="49" text-anchor="middle" fill="#496679" font-size="16" font-weight="700">90</text>
+<text x="22" y="87" text-anchor="middle" fill="#00665e" font-size="18" font-weight="700">A</text>
+<path d="M49 81 L409 81" fill="none" stroke="#acc2d1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="289" cy="81" r="5" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<path d="M289 81 L409 81" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M400.0 76.0 L409 81 L400.0 86.0" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="349.0" y="72" text-anchor="middle" fill="#00665e" font-size="18" font-weight="700">30 ms</text>
+<text x="274" y="87" text-anchor="end" fill="#00665e" font-size="17" font-weight="700">Départ</text>
+<text x="22" y="144" text-anchor="middle" fill="#a23e17" font-size="18" font-weight="700">B</text>
+<path d="M49 138 L409 138" fill="none" stroke="#acc2d1" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="209" cy="138" r="5" fill="#a23e17" stroke="#a23e17" stroke-width="2.5"/>
+<path d="M209 138 L409 138" fill="none" stroke="#a23e17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M400.0 133.0 L409 138 L400.0 143.0" fill="none" stroke="#a23e17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="309.0" y="129" text-anchor="middle" fill="#a23e17" font-size="18" font-weight="700">50 ms</text>
+<text x="194" y="144" text-anchor="end" fill="#a23e17" font-size="17" font-weight="700">Départ</text>
+<text x="409" y="185" text-anchor="end" fill="#244f95" font-size="18" font-weight="700">Même arrivée</text>
+</g>
+</svg>

@@ -47,8 +47,8 @@
     {
       "pdf": "Reseaux_Concevoir_experimenter_et_verifier_fr.pdf",
       "pages": 479,
-      "bytes": 5863170,
-      "sha256": "705387ae4c2686cfa177506f209af09f8bfb2ef423216c7721ccee84130d554d",
+      "bytes": 5864008,
+      "sha256": "0fb540b46269aeb9612eb7dc8cc8f93d6c0f10ad54bc887963b468f0e8b25473",
       "source_sha256": "7c91e0f81807464f512d41998b6b7494dea689e633bd576bbd67160849e8367e",
       "relative_pdf_links": 37,
       "embedded_files": 0,
@@ -131,8 +131,8 @@
     {
       "pdf": "IA_pour_les_reseaux_De_la_question_a_la_solution_fr.pdf",
       "pages": 224,
-      "bytes": 4383961,
-      "sha256": "fd5a3d38baa98fcc8ef71e96ffc2b2a7e0e5b95e6cd6e7b169a0cf2d267f50e8",
+      "bytes": 4384764,
+      "sha256": "85779518352318ce49afd4aaf63c840927adbeb0eccb67c4e6d14f29bf947cba",
       "source_sha256": "e0810b81439a248afce977484cc8e211bc67c4c2e528444d09a43e10afe9e731",
       "relative_pdf_links": 28,
       "embedded_files": 0,
@@ -166,7 +166,7 @@
         "base_commit": "549c4360831b0a418ff6034a90c347b3f0267913",
         "base_pdf_sha256": "fcedcd82d00a4294b93f8a93f803cf86efbba5a76948199ad12401dcd3ea7cc9",
         "generator": "tools/assembler_guide_mathematiques_ia_fr.py",
-        "generator_sha256": "68022736480d939094cbcff86782f9a2ca220865b5cea851d0316c7027b29d03"
+        "generator_sha256": "db3c60b91ecf94052d5448390a5f870ae169e13985bf7e4c3faadf1a151046d1"
       }
     },
     {
@@ -192,8 +192,8 @@
     {
       "pdf": "Lire_les_mathematiques_de_l_IA_Notations_et_premiers_articles_fr.pdf",
       "pages": 300,
-      "bytes": 6109674,
-      "sha256": "1776f808906a8d59931f7e21448f07cfe4fc8dac1b0aa348d78aea910a8a73a3",
+      "bytes": 6271010,
+      "sha256": "f8dd0e15d7ddff1a1eaa6fc95701a47f2a46f79bcba35119035510ba5ffc7cb1",
       "source_sha256": "4add291a7556142c35c94052d7a375b3184192e6585329f35fb55153597c9a73",
       "relative_pdf_links": 18,
       "embedded_files": 145,
@@ -465,7 +465,7 @@
         "base_commit": "549c4360831b0a418ff6034a90c347b3f0267913",
         "base_pdf_sha256": "68f6cf1285e13c91f2032893444fe6d26017818e0a064869bfa5b62851e6f8e0",
         "generator": "tools/assembler_guide_mathematiques_ia_fr.py",
-        "generator_sha256": "68022736480d939094cbcff86782f9a2ca220865b5cea851d0316c7027b29d03"
+        "generator_sha256": "db3c60b91ecf94052d5448390a5f870ae169e13985bf7e4c3faadf1a151046d1"
       },
       "figures_svg": [
         {
@@ -641,7 +641,7 @@
         {
           "page": 171,
           "path": "regression_droite_heures_creuses_fr.svg",
-          "sha256": "e2f30ab68e8007ce97e45d2c39a21f7900e693f0fdcf3e5eb4f6be4ea96eb663"
+          "sha256": "dfe5b26d424740743b6bb714c20c20dbcdf068755a8b5059f0811cf47302569d"
         },
         {
           "page": 172,
@@ -751,7 +751,7 @@
         {
           "page": 199,
           "path": "jacobienne_deux_sorties_fr.svg",
-          "sha256": "209d901c2b4055ca8b436ea3c6e3cda8663e1fbafd483bfd6a4f20d2b0eda656"
+          "sha256": "8c8e234af1df5ada45aa95e3b36c19a4e38a04dbe5648dc60cb023abd8864499"
         },
         {
           "page": 203,
@@ -1070,7 +1070,7 @@
           "sources": [
             {
               "path": "regression_lineaire_qualite_echantillon_fr.md",
-              "sha256": "4f8f40480513980430814ef937ae75273804991e1adea5bce730243145cf8bea"
+              "sha256": "3efaff990ec33e99801a58b4b5a0f9b5ffee7d2aba5be7195b7db8f22edc3875"
             },
             {
               "path": "tp_regression_lineaire_qualite_echantillon_fr.ipynb",
@@ -1797,7 +1797,7 @@
       },
       "learning_assessment": {
         "path": "parcours_agilab_mathematiques_ia_fr.json",
-        "sha256": "2d9371f6d11aa582c468aeb08159b868102e5f4572b7752860036ef0e97cdcf8",
+        "sha256": "c08941a5948cdc083b77fe3c203d3f46bfb7bf4b672dd72e8285a0c7c55c6044",
         "table": "exercices_agilab_mathematiques_ia_fr.csv",
         "table_sha256": "e588f2d59ea38923048cd3c7b81b62c257e99756b0bcc3e594045238a3f31318",
         "generator": "banque_agilab_mathematiques_ia_fr.py",

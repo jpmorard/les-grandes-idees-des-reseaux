@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raisonner avec les illustrations · Les Grandes Idées des Réseaux</title>
+<style>
+*{box-sizing:border-box}
+body{max-width:51rem;margin:auto;padding:2rem max(1rem,3vw) 5rem;background:#fff;color:#152f43;font:1.04rem/1.6 system-ui,sans-serif}
+a,summary{color:#00665f;font-weight:600;text-underline-offset:.2em}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.18;text-wrap:balance}
+h1{font-size:clamp(2.2rem,6vw,3.8rem);margin:.6em 0}
+h2{font-size:2rem;border-top:3px solid #00665f;padding-top:1rem;margin-top:3rem}
+h3{font-size:1.42rem;margin:.9rem 0}
+nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:.5rem;margin-block:1.4rem}
+nav a,button,summary{background:#e8f4f1;border-radius:.35rem;padding:.65rem 1rem}
+nav a{text-decoration:none}
+button,summary{font:inherit;font-weight:600;color:#005c56;cursor:pointer}
+button{border:1px solid currentColor}
+:focus-visible{outline:3px solid #aa461f;outline-offset:3px}
+article{margin-bottom:2.4rem;border-bottom:1px solid #cededf;padding-bottom:1.6rem;break-inside:avoid}
+img{display:block;width:100%;height:auto;max-height:70vh;object-fit:contain}
+.bref img{max-width:30rem;margin:auto}
+details{margin:.75rem 0 1rem}
+details p:last-child{border-left:3px solid #a34a24;padding-left:1em}
+section{scroll-margin:1rem}
+.essai{background:#f1f5f9;border-inline-start:4px solid #244f95;margin:.85em 0;padding:.85rem 1rem}
+.essai label,.essai output{display:block}
+.essai strong{color:#244f95;white-space:nowrap}
+.essai input{display:block;accent-color:#00665f;width:100%;margin:.3rem 0;height:2rem}
+.essai output{white-space:pre-line;font-variant-numeric:tabular-nums}
+.essai button{font-size:.92em;margin-top:.7em;padding:.35rem .7rem}
+#raisonnements img{max-height:none}
+@media print{
+ .essai{display:none}
+ #raisonnements img{max-height:43vh}
+ body{font-size:11pt;padding:0}
+ nav,summary,button,a[href="#debut"],header>a,article>a:last-child{display:none}
+ h2,h3{break-after:avoid}
+ img{max-height:37vh}details::details-content{content-visibility:visible}
+ article{margin:0 0 1em;padding:0}details p{margin-block:.5em}
+}
+</style></head>
+<body id="debut"><header><a href="index.html">← Les Grandes Idées des Réseaux</a>
+<h1>Raisonner avec les illustrations</h1>
+<p>__NOMBRE__ questions pour apprendre à lire une figure. Cherchez d’abord un indice dans le dessin. Ouvrez ensuite le raisonnement et voyez ce qui change si l’on modifie une hypothèse.</p>
+<nav aria-label="Thèmes">__THEMES__</nav>
+<button type="button" id="reponses" hidden>Déplier les réponses</button>
+</header><main>__SECTIONS__</main>
+<script>
+const bouton=document.getElementById("reponses"),fiches=[...document.querySelectorAll("details")];
+bouton.hidden=false;
+function actualiser(){
+ bouton.textContent=fiches.every(f=>f.open)?"Replier les réponses":"Déplier les réponses"
+}
+for(const f of fiches)f.addEventListener("toggle",actualiser);
+bouton.onclick=()=>{const ouvrir=!fiches.every(f=>f.open);for(const f of fiches)f.open=ouvrir};
+let etat;
+window.addEventListener("beforeprint",()=>{etat=fiches.map(f=>f.open);for(const f of fiches)f.open=true});
+window.addEventListener("afterprint",()=>{if(etat)fiches.forEach((f,i)=>f.open=etat[i]);etat=null});
+// Le dessin garde l’exemple du livre. Les curseurs font varier une hypothèse.
+const nombre=new Intl.NumberFormat("fr-FR",{maximumFractionDigits:4});
+const fr=x=>nombre.format(x);
+function essayer(id,nom,min,max,pas,initial,unite,resultat){
+ const carte=document.getElementById(id);
+ const zone=document.createElement("div"),titre=document.createElement("label");
+ const curseur=document.createElement("input"),valeur=document.createElement("strong");
+ const sortie=document.createElement("output"),retour=document.createElement("button");
+ zone.className="essai";
+ titre.htmlFor=curseur.id=id+"-valeur";
+ titre.append(nom+" ",valeur);
+ Object.assign(curseur,{type:"range",min,max,step:pas,value:initial});
+ sortie.setAttribute("for",curseur.id);
+ retour.type="button";retour.textContent="Revenir à l’exemple";
+ function calcul(){
+  const x=curseur.valueAsNumber;
+  valeur.textContent=fr(x)+unite;
+  curseur.setAttribute("aria-valuetext",valeur.textContent);
+  sortie.textContent=resultat(x)
+ }
+ curseur.oninput=calcul;
+ retour.onclick=()=>{curseur.value=initial;calcul()};
+ calcul();
+ zone.append(titre,curseur,sortie,retour);
+ carte.querySelector("details").before(zone)
+}
+essayer("palmares_et_inversion_des_taux_fr","Part d’élèves aux bases solides en A",0,100,1,80," %",x=>{
+ const a=20+.55*x,b=25+.55*(100-x);
+ return "En B, la part complémentaire vaut "+(100-x)+" %. Taux d’admission attendus avec les mêmes taux par groupe \nA  "+fr(a)+" %     B  "+fr(b)+" %\n"+(a>b?"A passe devant B au total.":"B garde l’avantage au total.")
+});
+essayer("file_attente_deux_lectures_du_cumul_fr","Instant de lecture",0,6,.1,2," s",t=>{
+ const entre=30*Math.min(2,t),sorti=10*t,file=entre-sorti;
+ return fr(entre)+" Mbit entrés et "+fr(sorti)+" Mbit sortis. Il reste "+fr(file)+" Mbit.\nUn bit qui arrive maintenant attendrait "+fr(file/10)+" s."
+});
+essayer("markov_point_fixe_et_trajectoires_fr","Probabilité initiale de disponibilité",0,1,.05,0,"",d=>{
+ function suite(f){let x=d;return Array.from({length:5},()=>{const v=fr(x);x=f(x);return v}).join(" → ")}
+ return "À gauche   "+suite(x=>.4+.5*x)+"\nÀ droite     "+suite(x=>1-x)+"\n"+(d===.5?"À droite, vous avez trouvé le seul départ qui reste fixe.":"À droite, deux valeurs alternent.")
+});
+essayer("svm_couronne_des_desaccords_fr","Rayon du signal",1,3,.01,2.1,"",r=>{
+ const classe=(v,s)=>v<s?"faible":v>s?"fort":"sur la frontière";
+ const a=classe(r,2),b=classe(r*r,5);
+ return "Avec le rayon "+fr(r)+" face à 2, le signal est "+a+".\nAvec la hauteur "+fr(r*r)+" face à 5, le signal est "+b+".\n"+(r===2?"Le premier seuil exige une convention.":a===b?"Les règles s’accordent.":"Vous êtes dans la couronne de désaccord.")
+});
+</script></body></html>

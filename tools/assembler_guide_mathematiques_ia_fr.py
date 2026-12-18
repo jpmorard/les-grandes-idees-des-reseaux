@@ -445,6 +445,32 @@ def project(d):
     return outline
 
 
+def annoter_figures(doc, planches):
+    """Placer une question et sa discussion en marge, sans déplacer le texte."""
+    lectures = json.loads((BOOKS / "raisonner_avec_les_illustrations_fr.json").read_text(encoding="utf-8"))
+    par_page = {}
+    for numero, fichier in planches:
+        par_page.setdefault(numero, []).append(fichier)
+    for numero, noms in par_page.items():
+        page = doc[numero - 1]
+        cadres = sorted(
+            (pdf.Rect(box) * page.transformation_matrix
+             for _, _, parent, box in page.get_xobjects()
+             if not parent and pdf.Rect(box).width > 350 and pdf.Rect(box).height > 45),
+            key=lambda cadre: cadre.y0,
+        )
+        for cadre, nom in zip(cadres, noms, strict=True):
+            guide = lectures[nom]
+            contenu = "\n\n".join(guide[k] for k in ("question", "raisonnement", "prolongement"))
+            note = page.add_text_annot((cadre.x0 - 27, cadre.y0 + 2), contenu, icon="Help")
+            note.set_info(title="Lire la figure", subject=guide["question"])
+            note.set_colors(stroke=(0.62, 0.88, 0.81))
+            note.set_flags(note.flags & ~pdf.PDF_ANNOT_IS_PRINT)
+            note.update()
+            assert note.rect.x0 >= 0 and note.rect.x1 < cadre.x0
+            assert not page.get_text("words", clip=note.rect)
+
+
 def guide(d):
     for lo, hi, name in LABS:
         content = (BOOKS / name).read_bytes()
@@ -819,6 +845,14 @@ def guide(d):
                     (r,) = p.search_for(name)
                     p.insert_link({"kind": pdf.LINK_URI, "from": r, "uri": WEB + name})
     proof.atlas.encadres(d, BOOKS, arch, line, prereq.read(BOOKS))
+    planches = [(arch.PAGE[n], f) for n, _, f in FIGURES]
+    planches.extend((arch.PAGE[n], f) for n, f in tr.FIGURES + DIAGRAMS)
+    planches.extend((arch.PAGE[n], f) for n, f in zip((154, 155, 159), PROJECT_SVG))
+    planches.extend([
+        (40, "projection_acp_deux_points_fr.svg"),
+        (41, "independance_et_correlation_de_pearson_fr.svg"),
+    ])
+    annoter_figures(d, planches)
     return d.tobytes(garbage=4, deflate=True, no_new_id=True)
 
 
@@ -1035,6 +1069,9 @@ def build():
         is_guide = name.startswith("Lire_")
         with pdf.open(stream=raw, filetype="pdf") as src:
             actualiser_complements(src, book)
+            if not is_guide:
+                ajout = book["figure_supplement"]
+                annoter_figures(src, [(ajout["pdf_page"], ajout["figure"]["path"])])
             if name.startswith("Reseaux_"):
                 data = src.tobytes(
                     garbage=3, deflate=True, no_new_id=True, use_objstms=1

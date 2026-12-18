@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="440" height="196" viewBox="0 0 440 196" role="img" aria-labelledby="titre explication">
+<title id="titre">Comment communiquer sans liaison continue ?</title>
+<desc id="explication">Le drone reçoit le message à 9 h et le livre à 9 h 20. Sa mémoire relie deux contacts séparés dans le temps.</desc>
+<rect width="440" height="196" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="32" y="32" text-anchor="start" fill="#00665e" font-size="21" font-weight="700">9 h</text>
+<text x="408" y="32" text-anchor="end" fill="#00665e" font-size="21" font-weight="700">9 h 20</text>
+<text x="220" y="65" text-anchor="middle" fill="#244f95" font-size="18" font-weight="700">20 min en mémoire</text>
+<path d="M61 93 L377 93" fill="none" stroke="#244f95" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<path d="M61 145 L61 94" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M56.0 103.0 L61 94 L66.0 103.0" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M377 94 L377 145" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M382.0 136.0 L377 145 L372.0 136.0" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="40" y="73" width="42" height="31" rx="4" fill="#eff4f8"/>
+<path d="M41 75 l20 16 l20 -16" fill="none" stroke="#244f95" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M40 104 L82 104" fill="none" stroke="#244f95" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="356" y="73" width="42" height="31" rx="4" fill="#eff4f8"/>
+<path d="M357 75 l20 16 l20 -16" fill="none" stroke="#244f95" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M356 104 L398 104" fill="none" stroke="#244f95" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="220" y="122" text-anchor="middle" fill="#496679" font-size="18" font-weight="700">Trajet du drone</text>
+<rect x="5" y="151" width="112" height="36" rx="7" fill="#e0f3ef"/>
+<text x="61.0" y="175" text-anchor="middle" fill="#00665e" font-size="18" font-weight="700">Capteur</text>
+<rect x="321" y="151" width="112" height="36" rx="7" fill="#e0f3ef"/>
+<text x="377.0" y="175" text-anchor="middle" fill="#00665e" font-size="18" font-weight="700">Base</text>
+</g>
+</svg>

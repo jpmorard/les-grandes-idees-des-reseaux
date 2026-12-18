@@ -1,10 +1,10 @@
 # Une droite parfaite à trois heures du matin
 
-La sonde d’un routeur s’arrête à l’aube. Peut-on annoncer le délai de 18 heures à partir de ses relevés ? Gardons la même route, le même service et des paquets de même taille. Toutes les mesures de ce chapitre sont fictives.
+La sonde d’un routeur enregistre le trafic pendant la nuit et s’arrête à l’aube. Peut-on prévoir le délai à 18 heures ? Gardons la même route, le même service et des paquets de même taille. Toutes les mesures de ce chapitre sont fictives.
 
 On note x la charge offerte, en dizaines de points de pourcentage de la capacité du lien. Ainsi x = 3 désigne 30 %. Le délai moyen y sur chaque fenêtre se mesure en millisecondes (ms). La nuit, on relève les couples (1, 12), (2, 14), (3, 16) et (4, 18).
 
-![Les quatre mesures nocturnes suivent une droite. La zone de pointe reste vide.](regression_droite_heures_creuses_fr.svg)
+![Les points pleins indiquent les mesures de nuit, de 10 à 40 % de charge. Le point creux à 80 % représente une prévision.](regression_droite_heures_creuses_fr.svg)
 
 ## Ajuster la droite par les moindres carrés
 
@@ -14,9 +14,9 @@ Dans cette régression linéaire, on prédit y par ax + b. Le résidu est la mes
 
 ## À vous de prévoir
 
-Que donne la droite à 80 % de charge ? Quelle mesure de nuit justifie cette valeur ?
+À 80 % de charge, quel délai la droite prévoit-elle ? La sonde a-t-elle enregistré une charge aussi élevée pendant la nuit ?
 
-**Corrigé.** On obtient 2 × 8 + 10 = 26 ms. La charge la plus forte observée vaut 40 %. Au-delà, on extrapole. La nuit ne nous apprend pas comment la file d’attente évolue en pointe.
+**Corrigé.** On obtient 2 × 8 + 10 = 26 ms. La sonde a mesuré des charges de 10 à 40 %. À 80 %, on extrapole. Seule une mesure à cette charge permettrait de vérifier les 26 ms.
 
 [Manuel statistique du NIST · Régression et extrapolation](https://www.itl.nist.gov/div898/handbook/pmd/section1/pmd141.htm)
 

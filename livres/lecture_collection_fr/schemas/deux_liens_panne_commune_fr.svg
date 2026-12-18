@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="440" height="196" viewBox="0 0 440 196" role="img" aria-labelledby="titre explication">
+<title id="titre">Une coupure peut-elle interrompre deux liens ?</title>
+<desc id="explication">En haut, les deux liens traversent un seul conduit. En bas, couper un conduit laisse le second chemin disponible.</desc>
+<rect width="440" height="196" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="12" y="14" width="416" height="72" rx="7" fill="#eff4f8"/>
+<rect x="12" y="107" width="416" height="72" rx="7" fill="#e0f3ef"/>
+<circle cx="36" cy="50" r="9" fill="#15344b" stroke="#15344b" stroke-width="2.5"/>
+<circle cx="403" cy="50" r="9" fill="#15344b" stroke="#15344b" stroke-width="2.5"/>
+<path d="M46 50 L92 32 H347 L393 50" fill="none" stroke="#00665e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M46 50 L92 68 H347 L393 50" fill="none" stroke="#244f95" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="36" cy="143" r="9" fill="#15344b" stroke="#15344b" stroke-width="2.5"/>
+<circle cx="403" cy="143" r="9" fill="#15344b" stroke="#15344b" stroke-width="2.5"/>
+<path d="M46 143 L92 125 H347 L393 143" fill="none" stroke="#00665e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M46 143 L92 161 H347 L393 143" fill="none" stroke="#244f95" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="152" y="21" width="135" height="58" rx="7" fill="#ffecdc"/>
+<path d="M152 32 L287 32" fill="none" stroke="#00665e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M152 68 L287 68" fill="none" stroke="#244f95" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="219" y="56" text-anchor="middle" fill="#a23e17" font-size="17" font-weight="700">Un conduit</text>
+<path d="M310 22 L331 78 M331 22 L310 78" fill="none" stroke="#a23e17" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M310 114 L331 136 M331 114 L310 136" fill="none" stroke="#a23e17" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="219" y="149" text-anchor="middle" fill="#00665e" font-size="17" font-weight="700">Deux conduits</text>
+</g>
+</svg>

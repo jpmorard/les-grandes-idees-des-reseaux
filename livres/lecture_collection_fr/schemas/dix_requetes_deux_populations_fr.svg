@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="440" height="196" viewBox="0 0 440 196" role="img" aria-labelledby="titre explication">
+<title id="titre">Comment passer de 14 à 26 ms sans ralentir le réseau ?</title>
+<desc id="explication">Sur dix requêtes, remplacez trois délais de 10 ms par trois de 50 ms. Le total augmente de 120 ms, soit 12 ms de plus par requête.</desc>
+<rect width="440" height="196" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="17" y="26" text-anchor="start" fill="#00665e" font-size="19" font-weight="700">●  10 ms</text>
+<text x="147" y="26" text-anchor="start" fill="#a23e17" font-size="19" font-weight="700">■  50 ms</text>
+<text x="425" y="26" text-anchor="end" fill="#496679" font-size="17" font-weight="700">Moyenne</text>
+<text x="13" y="64" text-anchor="start" fill="#15344b" font-size="17" font-weight="700">Collecte</text>
+<text x="13" y="85" text-anchor="start" fill="#a23e17" font-size="17" font-weight="700">10 %</text>
+<rect x="98" y="60" width="17" height="17" rx="1" fill="#a23e17"/>
+<circle cx="129" cy="68" r="7" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<circle cx="152" cy="68" r="7" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<circle cx="175" cy="68" r="7" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<circle cx="198" cy="68" r="7" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<circle cx="221" cy="68" r="7" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<circle cx="244" cy="68" r="7" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<circle cx="267" cy="68" r="7" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<circle cx="290" cy="68" r="7" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<circle cx="313" cy="68" r="7" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<text x="425" y="75" text-anchor="end" fill="#244f95" font-size="21" font-weight="700">14 ms</text>
+<text x="13" y="139" text-anchor="start" fill="#15344b" font-size="17" font-weight="700">Trafic</text>
+<text x="13" y="160" text-anchor="start" fill="#a23e17" font-size="17" font-weight="700">40 %</text>
+<rect x="98" y="135" width="17" height="17" rx="1" fill="#a23e17"/>
+<rect x="121" y="135" width="17" height="17" rx="1" fill="#a23e17"/>
+<rect x="144" y="135" width="17" height="17" rx="1" fill="#a23e17"/>
+<rect x="167" y="135" width="17" height="17" rx="1" fill="#a23e17"/>
+<circle cx="198" cy="143" r="7" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<circle cx="221" cy="143" r="7" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<circle cx="244" cy="143" r="7" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<circle cx="267" cy="143" r="7" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<circle cx="290" cy="143" r="7" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<circle cx="313" cy="143" r="7" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<text x="425" y="150" text-anchor="end" fill="#244f95" font-size="21" font-weight="700">26 ms</text>
+<text x="220" y="187" text-anchor="middle" fill="#496679" font-size="16" font-weight="700">Une forme par requête</text>
+</g>
+</svg>

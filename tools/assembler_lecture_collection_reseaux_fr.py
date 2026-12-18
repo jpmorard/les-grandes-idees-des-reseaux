@@ -364,13 +364,146 @@ def raster(page):
 
 
 def etat():
-    if SORTIE.is_symlink() or (SORTIE / "pages").is_symlink():
+    if SORTIE.is_symlink() or any((SORTIE / nom).is_symlink() for nom in ("pages", "schemas")):
         raise ValueError("Le dossier de lecture doit être un dossier local.")
     return {
         f.relative_to(SORTIE).as_posix(): sha(f.read_bytes())
         for f in SORTIE.rglob("*")
         if f.is_file() and f.name != ".DS_Store"
     }
+
+
+def lectures_illustrees(volumes, sorties):
+    """Lier les questions à leur dessin et vérifier les extraits avant publication."""
+    guides = json.loads((LIVRES / "raisonner_avec_les_illustrations_fr.json").read_text(encoding="utf-8"))
+    extraits = json.loads((LIVRES / "lectures_des_schemas_integres_fr.json").read_text(encoding="utf-8"))
+    if __package__:
+        from .petits_schemas_raisonnement_fr import planches
+        from .planches_raisonnement_collection_fr import planches as demonstrations
+    else:
+        from petits_schemas_raisonnement_fr import planches
+        from planches_raisonnement_collection_fr import planches as demonstrations
+
+    emplacements = {}
+    ajouts = {}
+    grands = set()
+    for ident, numero, indice, nom, guide, contenu, *ancrage in (*demonstrations(), *planches()):
+        page = volumes[ident]["pages"][numero - 1]
+        assert nom not in guides and nom not in ajouts and "schema" not in page
+        assert page["n"] == numero and 0 <= indice < len(page["flux"])
+        chemin = "schemas/" + nom
+        description = ElementTree.fromstring(contenu).findtext("{*}desc")
+        sorties[chemin] = contenu
+        page["schema"] = dict(apres=indice, chemin=chemin, description=description)
+        if ancrage:
+            if ancrage[0] not in page["flux"][indice][-1]:
+                raise ValueError(f"Vérifier l’ancrage de {nom} dans {ident} p. {numero}")
+            page["schema"]["detaille"] = True
+            grands.add(nom)
+        emplacements[nom] = (ident, numero, chemin, description)
+        ajouts[nom] = guide
+    guides = {**ajouts, **guides}
+    for ident, volume in volumes.items():
+        for page in volume["pages"]:
+            for bloc in page.get("flux", []):
+                if bloc[0] == "svg":
+                    nom = Path(bloc[1]).name
+                    assert nom not in emplacements and nom in guides
+                    emplacements[nom] = (ident, page["n"], bloc[1], bloc[2])
+        for cle, fiche in extraits[ident].items():
+            numero, indice = map(int, cle.split("."))
+            page = volume["pages"][numero - 1]
+            bloc = page["flux"][indice]
+            empreinte = sha(json.dumps(bloc, ensure_ascii=False).encode())[:16]
+            if bloc[0] != "visuel" or empreinte != fiche["empreinte"]:
+                raise ValueError(f"Vérifier le schéma {ident} p. {numero}, bloc {indice}")
+            page.setdefault("lectures", {})[indice] = {
+                k: fiche[k] for k in ("question", "raisonnement")
+            }
+    for film, numero in zip(volumes["maths"]["animations"], (176, 239, 40, 259), strict=True):
+        nom = Path(film["gif"]).name
+        film["page"] = numero
+        emplacements[nom] = ("maths", numero, film["images"][-1][0], guides[nom]["raisonnement"])
+    for source in [*LIVRES.glob("*.svg"), *(LIVRES.parent / "assets").glob("*.svg"), LIVRES.parent / "cover.svg"]:
+        if source.name not in emplacements:
+            chemin = Path(os.path.relpath(source, SORTIE)).as_posix()
+            description = ElementTree.parse(source).findtext("{*}desc")
+            emplacements[source.name] = (None, None, chemin, description)
+    assert set(emplacements) == set(guides)
+    volumes["maths"]["lectures"] = guides
+    return cahier_illustre(guides, emplacements, grands)
+
+
+def cahier_illustre(guides, emplacements, grands):
+    """Un cahier imprimable avec renvois aux pages illustrées."""
+    from html import escape
+
+    def texte(s):
+        return escape(s).replace(" ?", " ?").replace(" %", " %")
+
+    groupes = {}
+    theme = "Raisonnements en images"
+    for nom, guide in guides.items():
+        ident, numero, chemin, description = emplacements[nom]
+        if nom in grands:
+            titre = theme
+        elif chemin.startswith("schemas/"):
+            titre = "Petits schémas des six volumes"
+        elif nom.endswith(".gif"):
+            titre = "Expériences animées"
+        elif not ident:
+            titre = "Cartes de la collection"
+        elif ident != "maths":
+            titre = "Réseaux et décisions"
+        elif nom.startswith("transformer_"):
+            titre = "Attention et mémoire"
+        elif numero < 42:
+            titre = "Calcul et géométrie"
+        elif numero < 110:
+            titre = "Probabilités et apprentissage"
+        elif numero < 171:
+            titre = "Modèles et prévisions"
+        elif numero < 191:
+            titre = "Expériences de réseau"
+        elif numero < 231:
+            titre = "Outils et preuves"
+        else:
+            titre = "Défis et prolongements"
+        renvoi = ""
+        if ident:
+            volume = {
+                "maths": "Mathématiques de l’IA", "ia": "IA pour les réseaux",
+                "reseaux": "Réseaux", "parcours": "Parcours d’un ingénieur",
+                "idees": "Treize idées", "ensi": "Mathématiques ENSI",
+            }[ident]
+            libelle = "Voir l’animation" if nom.endswith(".gif") else volume
+            renvoi = f'<a href="index.html#v={ident}&amp;p={numero}">{libelle} · p. {numero} ↗</a>'
+        langue = ' lang="en"' if nom.endswith("_en.svg") else ""
+        style = ' class="bref"' if chemin.startswith("schemas/") and nom not in grands else ""
+        article = (
+            f'<article id="{Path(nom).stem}"{style}><h3>{texte(guide["question"])}</h3>'
+            f'<a href="{escape(chemin)}"><img{langue} src="{escape(chemin)}" alt="{texte(description)}"></a>'
+            f'<details><summary>Voir le raisonnement</summary><p>{texte(guide["raisonnement"])}</p>'
+            f'<p>{texte(guide["prolongement"])}</p></details>{renvoi}</article>'
+        )
+        groupes.setdefault(titre, []).append((numero or 0, article))
+    sections, liens = [], []
+    # Préserver les anciens favoris #theme1, #theme2… et l’ordre des volumes.
+    i = 0
+    for titre, lignes in groupes.items():
+        if titre == theme:
+            ancre = "raisonnements"
+        else:
+            i += 1
+            ancre = f"theme{i}"
+            lignes.sort(key=lambda ligne: ligne[0])
+        liens.append(f'<a href="#{ancre}">{titre} · {len(lignes)}</a>')
+        contenu = "".join(article for _, article in lignes)
+        sections.append(f'<section id="{ancre}"><h2>{titre}</h2>{contenu}<a href="#debut">Retour aux thèmes ↑</a></section>')
+    modele = Path(__file__).with_name("raisonner_avec_les_illustrations_fr_modele.html").read_text(encoding="utf-8")
+    return (modele.replace("__NOMBRE__", str(len(guides)))
+            .replace("__THEMES__", "".join(liens))
+            .replace("__SECTIONS__", "".join(sections))).encode()
 
 
 def construire(livres, guide, modele, ecrire=False, recalcul=False):
@@ -427,6 +560,7 @@ def construire(livres, guide, modele, ecrire=False, recalcul=False):
         )
         volumes[ident] = v
         print(ident, len(v["pages"]), "pages", flush=True)
+    sorties["raisonner_avec_les_illustrations_fr.html"] = lectures_illustrees(volumes, sorties)
     data = json.dumps(volumes, ensure_ascii=False, separators=(",", ":")).replace(
         "<", r"\u003c"
     )
@@ -467,6 +601,8 @@ def construire(livres, guide, modele, ecrire=False, recalcul=False):
             if not SORTIE.exists():
                 os.rename(zone, SORTIE)
             else:
+                for dossier in ("pages", "schemas"):
+                    (SORTIE / dossier).mkdir(exist_ok=True)
                 for f in differences:
                     os.replace(zone / f, SORTIE / f)
     assert etat() == {nom: sha(b) for nom, b in sorties.items()}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="440" height="196" viewBox="0 0 440 196" role="img" aria-labelledby="titre explication">
+<title id="titre">Que manque-t-il pour vérifier les 26 ms ?</title>
+<desc id="explication">La sonde s’arrête à l’aube. La charge visée à 18 h atteint deux fois le maximum mesuré la nuit.</desc>
+<rect width="440" height="196" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="19" y="28" text-anchor="start" fill="#00665e" font-size="18" font-weight="700">Sonde en service</text>
+<text x="421" y="28" text-anchor="end" fill="#a23e17" font-size="18" font-weight="700">Prévision à vérifier</text>
+<rect x="12" y="48" width="188" height="69" rx="7" fill="#e0f3ef"/>
+<rect x="200" y="48" width="228" height="69" rx="7" fill="#ffecdc"/>
+<path d="M202 39 L202 125" fill="none" stroke="#15344b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="105" y="75" text-anchor="middle" fill="#00665e" font-size="20" font-weight="700">Nuit</text>
+<text x="105" y="100" text-anchor="middle" fill="#00665e" font-size="18" font-weight="700">10 à 40 %</text>
+<text x="316" y="75" text-anchor="middle" fill="#a23e17" font-size="20" font-weight="700">18 h</text>
+<text x="316" y="100" text-anchor="middle" fill="#a23e17" font-size="18" font-weight="700">80 %</text>
+<text x="202" y="145" text-anchor="middle" fill="#15344b" font-size="18" font-weight="700">Arrêt à l’aube</text>
+<text x="220" y="181" text-anchor="middle" fill="#244f95" font-size="18" font-weight="700">Charge maximale observée × 2</text>
+</g>
+</svg>

@@ -378,3 +378,28 @@ body:has(dialog[open]),body:has(.ouvert){overflow:hidden}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{.entete,#panneau,.barre,#reperes,.outilsLecture,#suite,#transcription,#lecture footer{display:none!important}#corps,#lecteur{display:block;padding:0}article{--mesure:12pt}.couverture{print-color-adjust:exact}body{color:black;background:white}}
+
+/* Une question avant le dessin, une justification que le lecteur peut dévoiler. */
+#contenu .extraitGuide{margin:1.35em 0;border:1px solid var(--filet);border-radius:11px;overflow:hidden;padding:0}
+#contenu .planche:has(.raisonnement) figcaption,.experience .planche:has(.raisonnement) figcaption,#contenu .extraitGuide figcaption{margin:0;padding:0;border:0;text-align:left}
+#contenu .extraitGuide:has(figcaption) .visuel{border:0;padding:0}
+.extraitGuide .ouvrirImage{padding:.75em 0;outline-offset:-3px}
+.questionFigure{display:block;text-align:left;background:var(--fond2);padding:14px 17px;font:600 1.08em/1.4 var(--titres);color:var(--texte);text-wrap:pretty}
+.raisonnement{border-top:1px solid var(--filet);font:1rem/1.6 var(--interface);text-align:left;color:var(--prose)}
+.raisonnement summary{display:flex;align-items:center;gap:.65em;list-style:none;padding:11px 17px;color:var(--vert);font-size:.94rem;outline-offset:-4px}
+.raisonnement summary:before{content:"+";font:500 1.22rem/1 var(--interface)}
+.raisonnement[open] summary:before{content:"−"}
+.raisonnement summary:hover,.raisonnement summary:focus-visible{background:var(--leger)}
+.raisonnement>div{padding:0 17px 15px}
+#contenu .raisonnement p,.experience .raisonnement p{font:inherit;margin:0;color:var(--prose)}
+#contenu .raisonnement .prolongement,.experience .raisonnement .prolongement{border-left:3px solid var(--chaud);margin-top:.7em;padding-left:.9em}
+.film .raisonnement{margin-top:1rem}
+.lienCahier{display:flex;justify-content:space-between;align-items:center;gap:12px;font:600 1rem/1.5 var(--interface);border:1px solid var(--filet);padding:13px 17px;border-radius:10px;margin:1.25rem 0;background:var(--fond2);color:var(--vert)}
+.lienCahier:after{content:"→";flex:none}
+.lienCahier:hover{background:var(--leger)}
+@media(max-width:520px){.questionFigure{padding:12px;font-size:1.06rem}.raisonnement summary,.raisonnement>div{padding-inline:12px}}
+@media print{.raisonnement summary,.lienCahier{display:none}.raisonnement::details-content{content-visibility:visible}}
+#contenu .planche.schemaDetaille .visuel{padding:0}
+#contenu .planche.schemaBref{max-width:34rem;margin:1.45em auto}
+#contenu .planche.schemaBref .visuel{padding:4px}
+#contenu .planche.schemaBref .questionFigure{font-size:1.1rem}

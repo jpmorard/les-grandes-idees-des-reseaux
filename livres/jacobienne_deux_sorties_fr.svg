@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="titre description">
 <title id="titre">Les quatre pentes</title>
-<desc id="description">À u égal à 1 et v égal à 2, la première ligne vaut 1,2 et la seconde vaut 2,1.</desc>
+<desc id="description">Au point (1, 2), chaque ligne correspond à une sortie. Pour u + 2v, les dérivées par rapport à u et à v valent respectivement 1 et 2. Pour le produit uv, elles valent 2 et 1.</desc>
 <rect x="0" y="0" width="1000" height="360" fill="#ffffff"/>
 <text x="52" y="54" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#10283f">Au point (1, 2)</text>
 <text x="554" y="54" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#10283f">Variation de la sortie</text>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="640" height="460" viewBox="0 0 640 460" role="img" aria-labelledby="titre explication">
+<title id="titre">Comment lire un volume en attente et un délai sur les mêmes courbes ?</title>
+<desc id="explication">Dans ce modèle continu, on suppose que la rafale dure deux secondes, puis s’arrête. À l’instant 2 s, 60 Mbit sont entrés et 20 sont sortis. Pour suivre le dernier bit, lisez horizontalement à partir de 60 Mbit. La sortie atteint ce cumul à 6 s.</desc>
+<rect width="640" height="460" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="16" y="29" text-anchor="start" fill="#15344b" font-size="22" font-weight="700">Une rafale de 30 Mbit/s pendant 2 s</text>
+<text x="622" y="29" text-anchor="end" fill="#244f95" font-size="18" font-weight="700">Sortie à 10 Mbit/s</text>
+<polygon points="84.00,313.00 250.00,82.00 582.00,82.00" fill="#e0f3ef" stroke="none" stroke-width="2"/>
+<path d="M84 313.0 L582 313.0" fill="none" stroke="#c8d8df" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="65" y="319.0" text-anchor="end" fill="#496679" font-size="17" font-weight="700">0</text>
+<path d="M84 236.0 L582 236.0" fill="none" stroke="#c8d8df" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="65" y="242.0" text-anchor="end" fill="#496679" font-size="17" font-weight="700">20</text>
+<path d="M84 159.0 L582 159.0" fill="none" stroke="#c8d8df" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="65" y="165.0" text-anchor="end" fill="#496679" font-size="17" font-weight="700">40</text>
+<path d="M84 82.0 L582 82.0" fill="none" stroke="#c8d8df" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="65" y="88.0" text-anchor="end" fill="#496679" font-size="17" font-weight="700">60</text>
+<path d="M84 313.0 L84 82.0" fill="none" stroke="#c8d8df" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="84" y="338.0" text-anchor="middle" fill="#496679" font-size="17" font-weight="700">0</text>
+<path d="M167 313.0 L167 82.0" fill="none" stroke="#c8d8df" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="167" y="338.0" text-anchor="middle" fill="#496679" font-size="17" font-weight="700">1</text>
+<path d="M250 313.0 L250 82.0" fill="none" stroke="#c8d8df" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="250" y="338.0" text-anchor="middle" fill="#496679" font-size="17" font-weight="700">2</text>
+<path d="M333 313.0 L333 82.0" fill="none" stroke="#c8d8df" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="333" y="338.0" text-anchor="middle" fill="#496679" font-size="17" font-weight="700">3</text>
+<path d="M416 313.0 L416 82.0" fill="none" stroke="#c8d8df" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="416" y="338.0" text-anchor="middle" fill="#496679" font-size="17" font-weight="700">4</text>
+<path d="M499 313.0 L499 82.0" fill="none" stroke="#c8d8df" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="499" y="338.0" text-anchor="middle" fill="#496679" font-size="17" font-weight="700">5</text>
+<path d="M582 313.0 L582 82.0" fill="none" stroke="#c8d8df" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="582" y="338.0" text-anchor="middle" fill="#496679" font-size="17" font-weight="700">6</text>
+<text x="20" y="61" text-anchor="start" fill="#496679" font-size="17" font-weight="700">Mbit cumulés</text>
+<text x="622" y="339" text-anchor="end" fill="#496679" font-size="17" font-weight="700">s</text>
+<path d="M84.00 313.00 L250.00 82.00 L582.00 82.00" fill="none" stroke="#00665e" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84.00 313.00 L582.00 82.00" fill="none" stroke="#244f95" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="364" y="65" text-anchor="middle" fill="#00665e" font-size="18" font-weight="700">Entrées</text>
+<text x="497" y="218" text-anchor="middle" fill="#244f95" font-size="18" font-weight="700">Sorties</text>
+<path d="M250 236.0 L250 82.0" fill="none" stroke="#a23e17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M245.0 91.0 L250 82.0 L255.0 91.0" fill="none" stroke="#a23e17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M250 96 L582 96" fill="none" stroke="#a23e17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M573.0 91.0 L582 96 L573.0 101.0" fill="none" stroke="#a23e17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M582 84 L582 104" fill="none" stroke="#a23e17" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="353" y="106" width="95" height="31" rx="7" fill="#ffecdc"/>
+<text x="400" y="128" text-anchor="middle" fill="#a23e17" font-size="19" font-weight="700">4 s</text>
+<text x="262" y="178" text-anchor="start" fill="#a23e17" font-size="18" font-weight="700">40 Mbit</text>
+<circle cx="250" cy="82.0" r="5" fill="#ffffff" stroke="#a23e17" stroke-width="2.5"/>
+<circle cx="250" cy="236.0" r="5" fill="#ffffff" stroke="#a23e17" stroke-width="2.5"/>
+<circle cx="582" cy="82.0" r="5" fill="#ffffff" stroke="#a23e17" stroke-width="2.5"/>
+<text x="320" y="366" text-anchor="middle" fill="#496679" font-size="17" font-weight="400">File vide au départ · service continu, dans l’ordre et sans perte</text>
+<rect x="8" y="382" width="624" height="72" rx="10" fill="#e0f3ef"/>
+<text x="320" y="411" text-anchor="middle" fill="#00665e" font-size="21" font-weight="700">À 2 s, il reste 60 − 20 = 40 Mbit à transmettre.</text>
+<text x="320" y="438" text-anchor="middle" fill="#15344b" font-size="18" font-weight="400">Le dernier bit sort à 6 s. Son attente vaut 40 ÷ 10 = 4 s.</text>
+</g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="440" height="196" viewBox="0 0 440 196" role="img" aria-labelledby="titre explication">
+<title id="titre">Comment lire une dérivée égale à un demi ?</title>
+<desc id="explication">Sur la tangente en (1, 1), avancer de 2h fait monter de h. Le rapport des deux accroissements vaut 1/2.</desc>
+<rect width="440" height="196" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="220" y="24" text-anchor="middle" fill="#15344b" font-size="18" font-weight="700">Autour du point (1, 1)</text>
+<path d="M45 154 L394 154" fill="none" stroke="#496679" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M45 154 L45 40" fill="none" stroke="#496679" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M55 144 L255 44" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="75" cy="134" r="5" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<circle cx="235" cy="54" r="5" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<path d="M75 134 L235 134" fill="none" stroke="#244f95" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M235 134 L235 54" fill="none" stroke="#a23e17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="155" y="124" text-anchor="middle" fill="#244f95" font-size="18" font-weight="700">+ 2h</text>
+<text x="249" y="101" text-anchor="start" fill="#a23e17" font-size="18" font-weight="700">+ h</text>
+<text x="103" y="65" text-anchor="middle" fill="#00665e" font-size="18" font-weight="700">Tangente</text>
+<rect x="301" y="72" width="128" height="36" rx="7" fill="#e0f3ef"/>
+<text x="365.0" y="96" text-anchor="middle" fill="#00665e" font-size="18" font-weight="700">Pente 1/2</text>
+<text x="220" y="184" text-anchor="middle" fill="#496679" font-size="16" font-weight="700">h &gt; 0 · sur la tangente</text>
+</g>
+</svg>

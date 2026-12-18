@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="440" height="196" viewBox="0 0 440 196" role="img" aria-labelledby="titre explication">
+<title id="titre">Peut-on admettre les deux flux en même temps ?</title>
+<desc id="explication">Chaque case représente 1 Mbit/s. Trois cases sont libres. Les deux demandes en prennent quatre, dont une au-delà de la capacité.</desc>
+<rect width="440" height="196" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="18" y="25" text-anchor="start" fill="#15344b" font-size="18" font-weight="700">Capacité du lien</text>
+<text x="367" y="25" text-anchor="end" fill="#15344b" font-size="18" font-weight="700">10 Mbit/s</text>
+<rect x="18" y="37" width="32" height="31" rx="4" fill="#496679"/>
+<rect x="53" y="37" width="32" height="31" rx="4" fill="#496679"/>
+<rect x="88" y="37" width="32" height="31" rx="4" fill="#496679"/>
+<rect x="123" y="37" width="32" height="31" rx="4" fill="#496679"/>
+<rect x="158" y="37" width="32" height="31" rx="4" fill="#496679"/>
+<rect x="193" y="37" width="32" height="31" rx="4" fill="#496679"/>
+<rect x="228" y="37" width="32" height="31" rx="4" fill="#496679"/>
+<rect x="263" y="37" width="32" height="31" rx="4" fill="#e0f3ef"/>
+<rect x="298" y="37" width="32" height="31" rx="4" fill="#e0f3ef"/>
+<rect x="333" y="37" width="32" height="31" rx="4" fill="#e0f3ef"/>
+<text x="138" y="91" text-anchor="middle" fill="#496679" font-size="18" font-weight="700">7 déjà utilisés</text>
+<text x="314" y="91" text-anchor="middle" fill="#00665e" font-size="18" font-weight="700">3 libres</text>
+<rect x="263" y="110" width="32" height="31" rx="4" fill="#244f95"/>
+<rect x="298" y="110" width="32" height="31" rx="4" fill="#244f95"/>
+<rect x="333" y="110" width="32" height="31" rx="4" fill="#a23e17"/>
+<rect x="368" y="110" width="32" height="31" rx="4" fill="#a23e17"/>
+<path d="M366 33 L366 153" fill="none" stroke="#15344b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="246" y="131" text-anchor="end" fill="#15344b" font-size="17" font-weight="700">Deux demandes de 2</text>
+<text x="296" y="165" text-anchor="middle" fill="#244f95" font-size="18" font-weight="700">A</text>
+<text x="392" y="165" text-anchor="middle" fill="#a23e17" font-size="18" font-weight="700">B</text>
+<text x="18" y="185" text-anchor="start" fill="#a23e17" font-size="19" font-weight="700">Il manque 1 Mbit/s</text>
+</g>
+</svg>

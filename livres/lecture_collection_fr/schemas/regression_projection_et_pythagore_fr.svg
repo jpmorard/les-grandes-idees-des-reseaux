@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="640" height="460" viewBox="0 0 640 460" role="img" aria-labelledby="titre explication">
+<title id="titre">Pourquoi aucune autre droite ne peut-elle réduire la somme des erreurs au carré ?</title>
+<desc id="explication">Les écarts verticaux −1, 2 et −1 ms deviennent les coordonnées d’un seul vecteur r. Sa somme est nulle et son produit scalaire avec (1, 2, 3) vaut −1 + 4 − 3 = 0. Il est donc perpendiculaire au plan des prévisions. Le triangle rectangle compare la meilleure droite à toute autre.</desc>
+<rect width="640" height="460" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="16" y="29" text-anchor="start" fill="#15344b" font-size="22" font-weight="700">Trois écarts verticaux, un seul vecteur</text>
+<text x="162" y="68" text-anchor="middle" fill="#496679" font-size="18" font-weight="700">Délai (ms) selon x</text>
+<text x="473" y="68" text-anchor="middle" fill="#496679" font-size="18" font-weight="700">Triplets de prévisions</text>
+<path d="M58 298 L258 298" fill="none" stroke="#c8d8df" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="42" y="304" text-anchor="end" fill="#496679" font-size="16" font-weight="700">10</text>
+<path d="M58 230 L258 230" fill="none" stroke="#c8d8df" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="42" y="236" text-anchor="end" fill="#496679" font-size="16" font-weight="700">12</text>
+<path d="M58 162 L258 162" fill="none" stroke="#c8d8df" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="42" y="168" text-anchor="end" fill="#496679" font-size="16" font-weight="700">14</text>
+<path d="M58 94 L258 94" fill="none" stroke="#c8d8df" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="42" y="100" text-anchor="end" fill="#496679" font-size="16" font-weight="700">16</text>
+<path d="M58.00 230.00 L258.00 94.00" fill="none" stroke="#244f95" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M58 264 L58 230" fill="none" stroke="#a23e17" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="58" cy="230" r="5" fill="#ffffff" stroke="#244f95" stroke-width="2.5"/>
+<circle cx="58" cy="264" r="6" fill="#a23e17" stroke="#a23e17" stroke-width="2.5"/>
+<text x="73" y="253.0" text-anchor="start" fill="#a23e17" font-size="17" font-weight="700">−1</text>
+<text x="58" y="321" text-anchor="middle" fill="#496679" font-size="17" font-weight="700">1</text>
+<path d="M158 94 L158 162" fill="none" stroke="#a23e17" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="158" cy="162" r="5" fill="#ffffff" stroke="#244f95" stroke-width="2.5"/>
+<circle cx="158" cy="94" r="6" fill="#a23e17" stroke="#a23e17" stroke-width="2.5"/>
+<text x="173" y="134.0" text-anchor="start" fill="#a23e17" font-size="17" font-weight="700">+2</text>
+<text x="158" y="321" text-anchor="middle" fill="#496679" font-size="17" font-weight="700">2</text>
+<path d="M258 128 L258 94" fill="none" stroke="#a23e17" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="258" cy="94" r="5" fill="#ffffff" stroke="#244f95" stroke-width="2.5"/>
+<circle cx="258" cy="128" r="6" fill="#a23e17" stroke="#a23e17" stroke-width="2.5"/>
+<text x="273" y="117.0" text-anchor="start" fill="#a23e17" font-size="17" font-weight="700">−1</text>
+<text x="258" y="321" text-anchor="middle" fill="#496679" font-size="17" font-weight="700">3</text>
+<text x="166" y="353" text-anchor="middle" fill="#244f95" font-size="18" font-weight="700">Droite   y = 2x + 10</text>
+<path d="M315 69 L315 356" fill="none" stroke="#c8d8df" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="327.00,302.00 395.00,202.00 624.00,202.00 556.00,302.00" fill="#e7eefb" stroke="#244f95" stroke-width="2"/>
+<text x="464" y="284" text-anchor="middle" fill="#244f95" font-size="17" font-weight="700">Plan des prévisions</text>
+<path d="M407 239 L407 122" fill="none" stroke="#a23e17" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M407 239 L551 239" fill="none" stroke="#244f95" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M407 122 L551 239" fill="none" stroke="#496679" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<path d="M407 225h14v14" fill="none" stroke="#15344b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="373" y="186" text-anchor="middle" fill="#a23e17" font-size="21" font-weight="700">r</text>
+<text x="474" y="230" text-anchor="middle" fill="#244f95" font-size="20" font-weight="700">h</text>
+<text x="532" y="173" text-anchor="middle" fill="#496679" font-size="19" font-weight="700">r − h</text>
+<circle cx="407" cy="122" r="6" fill="#a23e17" stroke="#a23e17" stroke-width="2.5"/>
+<circle cx="407" cy="239" r="5" fill="#ffffff" stroke="#244f95" stroke-width="2.5"/>
+<polygon points="551.00,231.00 559.00,239.00 551.00,247.00 543.00,239.00" fill="#ffffff" stroke="#244f95" stroke-width="2"/>
+<text x="473" y="106" text-anchor="middle" fill="#a23e17" font-size="18" font-weight="700">Mesures (11, 16, 15)</text>
+<text x="476" y="353" text-anchor="middle" fill="#244f95" font-size="18" font-weight="700">Projection (12, 14, 16)</text>
+<rect x="8" y="382" width="624" height="72" rx="10" fill="#e0f3ef"/>
+<text x="320" y="411" text-anchor="middle" fill="#00665e" font-size="21" font-weight="700">Pythagore donne   ‖r − h‖² = 6 + ‖h‖².</text>
+<text x="320" y="438" text-anchor="middle" fill="#15344b" font-size="18" font-weight="400">Changer de droite déplace le pied de h dans le plan. L’erreur augmente.</text>
+</g>
+</svg>

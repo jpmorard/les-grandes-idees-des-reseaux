@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="440" height="196" viewBox="0 0 440 196" role="img" aria-labelledby="titre explication">
+<title id="titre">Pourquoi la même erreur pèse-t-elle dix fois plus ?</title>
+<desc id="explication">Les deux cases foncées représentent la même erreur. Elles occupent 2 cases sur 20, soit 10 %, puis 2 sur 2, soit 100 %.</desc>
+<rect width="440" height="196" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="219" y="24" text-anchor="middle" fill="#15344b" font-size="18" font-weight="700">Une même erreur de 2 unités</text>
+<text x="84" y="64" text-anchor="end" fill="#15344b" font-size="18" font-weight="700">Sur 20</text>
+<rect x="99" y="44" width="10" height="26" rx="2" fill="#a23e17"/>
+<rect x="111" y="44" width="10" height="26" rx="2" fill="#a23e17"/>
+<rect x="123" y="44" width="10" height="26" rx="2" fill="#cad9e2"/>
+<rect x="135" y="44" width="10" height="26" rx="2" fill="#cad9e2"/>
+<rect x="147" y="44" width="10" height="26" rx="2" fill="#cad9e2"/>
+<rect x="159" y="44" width="10" height="26" rx="2" fill="#cad9e2"/>
+<rect x="171" y="44" width="10" height="26" rx="2" fill="#cad9e2"/>
+<rect x="183" y="44" width="10" height="26" rx="2" fill="#cad9e2"/>
+<rect x="195" y="44" width="10" height="26" rx="2" fill="#cad9e2"/>
+<rect x="207" y="44" width="10" height="26" rx="2" fill="#cad9e2"/>
+<rect x="219" y="44" width="10" height="26" rx="2" fill="#cad9e2"/>
+<rect x="231" y="44" width="10" height="26" rx="2" fill="#cad9e2"/>
+<rect x="243" y="44" width="10" height="26" rx="2" fill="#cad9e2"/>
+<rect x="255" y="44" width="10" height="26" rx="2" fill="#cad9e2"/>
+<rect x="267" y="44" width="10" height="26" rx="2" fill="#cad9e2"/>
+<rect x="279" y="44" width="10" height="26" rx="2" fill="#cad9e2"/>
+<rect x="291" y="44" width="10" height="26" rx="2" fill="#cad9e2"/>
+<rect x="303" y="44" width="10" height="26" rx="2" fill="#cad9e2"/>
+<rect x="315" y="44" width="10" height="26" rx="2" fill="#cad9e2"/>
+<rect x="327" y="44" width="10" height="26" rx="2" fill="#cad9e2"/>
+<text x="429" y="64" text-anchor="end" fill="#a23e17" font-size="20" font-weight="700">10 %</text>
+<text x="99" y="92" text-anchor="start" fill="#496679" font-size="16" font-weight="700">2 ÷ 20</text>
+<text x="84" y="140" text-anchor="end" fill="#15344b" font-size="18" font-weight="700">Sur 2</text>
+<rect x="99" y="120" width="10" height="26" rx="2" fill="#a23e17"/>
+<rect x="111" y="120" width="10" height="26" rx="2" fill="#a23e17"/>
+<text x="429" y="140" text-anchor="end" fill="#a23e17" font-size="20" font-weight="700">100 %</text>
+<text x="99" y="168" text-anchor="start" fill="#496679" font-size="16" font-weight="700">2 ÷ 2</text>
+</g>
+</svg>

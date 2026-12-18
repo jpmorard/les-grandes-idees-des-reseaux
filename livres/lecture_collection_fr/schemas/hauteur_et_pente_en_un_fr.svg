@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="440" height="196" viewBox="0 0 440 196" role="img" aria-labelledby="titre explication">
+<title id="titre">Que lit-on au point d’abscisse 1 ?</title>
+<desc id="explication">L’ordonnée de la courbe vaut ln 2. La tangente en pointillé monte d’une unité quand on avance d’une unité.</desc>
+<rect width="440" height="196" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="220" y="23" text-anchor="middle" fill="#15344b" font-size="18" font-weight="700">Tangente en 1 · pente 1</text>
+<path d="M33 161 L213 161" fill="none" stroke="#496679" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M33 161 L33 36" fill="none" stroke="#496679" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M33 161 L33.88 160.84 L34.76 160.63 L35.64 160.40 L36.52 160.15 L37.40 159.88 L38.28 159.59 L39.16 159.29 L40.04 158.98 L40.92 158.65 L41.80 158.31 L42.68 157.96 L43.56 157.60 L44.44 157.23 L45.32 156.85 L46.20 156.46 L47.08 156.06 L47.96 155.65 L48.84 155.24 L49.72 154.81 L50.60 154.38 L51.48 153.94 L52.36 153.49 L53.24 153.03 L54.12 152.57 L55.00 152.09 L55.88 151.61 L56.76 151.13 L57.64 150.63 L58.52 150.13 L59.40 149.62 L60.28 149.11 L61.16 148.59 L62.04 148.06 L62.92 147.52 L63.80 146.98 L64.68 146.43 L65.56 145.88 L66.44 145.32 L67.32 144.75 L68.20 144.18 L69.08 143.60 L69.96 143.01 L70.84 142.42 L71.72 141.82 L72.60 141.22 L73.48 140.61 L74.36 140.00 L75.24 139.38 L76.12 138.75 L77.00 138.12 L77.88 137.48 L78.76 136.84 L79.64 136.19 L80.52 135.54 L81.40 134.88 L82.28 134.21 L83.16 133.54 L84.04 132.86 L84.92 132.18 L85.80 131.50 L86.68 130.80 L87.56 130.11 L88.44 129.41 L89.32 128.70 L90.20 127.99 L91.08 127.27 L91.96 126.55 L92.84 125.82 L93.72 125.09 L94.60 124.35 L95.48 123.61 L96.36 122.86 L97.24 122.11 L98.12 121.35 L99.00 120.59 L99.88 119.82 L100.76 119.05 L101.64 118.27 L102.52 117.49 L103.40 116.70 L104.28 115.91 L105.16 115.11 L106.04 114.31 L106.92 113.51 L107.80 112.70 L108.68 111.88 L109.56 111.07 L110.44 110.24 L111.32 109.41 L112.20 108.58 L113.08 107.74 L113.96 106.90 L114.84 106.05 L115.72 105.20 L116.60 104.35 L117.48 103.49 L118.36 102.62 L119.24 101.75 L120.12 100.88 L121.00 100.00 L121.88 99.12 L122.76 98.23 L123.64 97.34 L124.52 96.45 L125.40 95.55 L126.28 94.64 L127.16 93.74 L128.04 92.82 L128.92 91.91 L129.80 90.99 L130.68 90.06 L131.56 89.13 L132.44 88.20 L133.32 87.26 L134.20 86.32 L135.08 85.37 L135.96 84.42 L136.84 83.46 L137.72 82.50 L138.60 81.54 L139.48 80.57 L140.36 79.60 L141.24 78.63 L142.12 77.65 L143.00 76.66 L143.88 75.67 L144.76 74.68 L145.64 73.69 L146.52 72.69 L147.40 71.68 L148.28 70.67 L149.16 69.66 L150.04 68.65 L150.92 67.63 L151.80 66.60 L152.68 65.57 L153.56 64.54 L154.44 63.50 L155.32 62.46 L156.20 61.42" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60.00304811072482 161 L173.8 47.20304811072482" fill="none" stroke="#a23e17" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<circle cx="121" cy="100.0" r="4" fill="#15344b" stroke="#15344b" stroke-width="2.5"/>
+<text x="18" y="180" text-anchor="middle" fill="#496679" font-size="16" font-weight="700">0</text>
+<text x="121" y="183" text-anchor="middle" fill="#496679" font-size="16" font-weight="700">1</text>
+<text x="310" y="78" text-anchor="middle" fill="#00665e" font-size="20" font-weight="700">F(1) = ln 2</text>
+<text x="310" y="116" text-anchor="middle" fill="#a23e17" font-size="20" font-weight="700">F′(1) = 1</text>
+<text x="310" y="151" text-anchor="middle" fill="#15344b" font-size="17" font-weight="700">Hauteur ≠ pente</text>
+</g>
+</svg>

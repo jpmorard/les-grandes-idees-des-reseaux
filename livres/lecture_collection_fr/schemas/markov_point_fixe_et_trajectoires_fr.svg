@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="640" height="460" viewBox="0 0 640 460" role="img" aria-labelledby="titre explication">
+<title id="titre">Un point fixe attire-t-il forcément les trajectoires ?</title>
+<desc id="explication">L’abscisse donne la probabilité d’être disponible maintenant, l’ordonnée celle du pas suivant. Partez d’une panne certaine. Allez verticalement jusqu’au trait bleu, puis horizontalement jusqu’à la diagonale pour recommencer. À gauche, la distance à 0,8 est divisée par deux à chaque tour.</desc>
+<rect width="640" height="460" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="16" y="29" text-anchor="start" fill="#15344b" font-size="22" font-weight="700">Deux lois pour la disponibilité au pas suivant</text>
+<text x="170" y="61" text-anchor="middle" fill="#15344b" font-size="21" font-weight="700">f(d) = 0,4 + 0,5 d</text>
+<rect x="62" y="83" width="216" height="216" rx="0" fill="#eff4f8"/>
+<path d="M62 299 L62 83" fill="none" stroke="#c8d8df" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M62 299 L278 299" fill="none" stroke="#c8d8df" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M170.0 299 L170.0 83" fill="none" stroke="#c8d8df" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M62 191.0 L278 191.0" fill="none" stroke="#c8d8df" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M278 299 L278 83" fill="none" stroke="#c8d8df" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M62 83 L278 83" fill="none" stroke="#c8d8df" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="47" y="90" text-anchor="middle" fill="#496679" font-size="16" font-weight="700">1</text>
+<text x="32" y="190" text-anchor="middle" fill="#496679" font-size="17" font-weight="700">f(d)</text>
+<text x="170" y="321" text-anchor="middle" fill="#496679" font-size="17" font-weight="700">d</text>
+<text x="62" y="320" text-anchor="middle" fill="#496679" font-size="16" font-weight="700">0</text>
+<text x="278" y="320" text-anchor="middle" fill="#496679" font-size="16" font-weight="700">1</text>
+<path d="M62 299 L278 83" fill="none" stroke="#496679" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<path d="M62 212.6 L278 104.6" fill="none" stroke="#244f95" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M62 299 L62 212.6" fill="none" stroke="#a23e17" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M62 299 L62.0 255.8" fill="none" stroke="#a23e17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M57.0 264.8 L62.0 255.8 L67.0 264.8" fill="none" stroke="#a23e17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M62 212.6 L148.4 212.6" fill="none" stroke="#a23e17" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M62 212.6 L105.2 212.6" fill="none" stroke="#a23e17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M96.2 207.6 L105.2 212.6 L96.2 217.6" fill="none" stroke="#a23e17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M148.4 212.6 L148.4 169.39999999999998" fill="none" stroke="#a23e17" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M148.4 212.6 L148.4 191.0" fill="none" stroke="#a23e17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M143.4 200.0 L148.4 191.0 L153.4 200.0" fill="none" stroke="#a23e17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M148.4 169.39999999999998 L191.60000000000002 169.39999999999998" fill="none" stroke="#a23e17" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M148.4 169.39999999999998 L170.0 169.39999999999998" fill="none" stroke="#a23e17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M161.0 164.4 L170.0 169.39999999999998 L161.0 174.4" fill="none" stroke="#a23e17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M191.60000000000002 169.39999999999998 L191.60000000000002 147.79999999999998" fill="none" stroke="#a23e17" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M191.60000000000002 147.79999999999998 L213.20000000000002 147.79999999999998" fill="none" stroke="#a23e17" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M213.20000000000002 147.79999999999998 L213.20000000000002 137.0" fill="none" stroke="#a23e17" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M213.20000000000002 137.0 L224.0 137.0" fill="none" stroke="#a23e17" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="234.8" cy="126.19999999999999" r="6" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<path d="M210 112 L227 121" fill="none" stroke="#00665e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="192" y="115" text-anchor="middle" fill="#00665e" font-size="18" font-weight="700">0,8</text>
+<text x="170" y="354" text-anchor="middle" fill="#a23e17" font-size="19" font-weight="700">0 → 0,4 → 0,6 → 0,7 → …</text>
+<text x="482" y="61" text-anchor="middle" fill="#15344b" font-size="21" font-weight="700">f(d) = 1 − d</text>
+<rect x="374" y="83" width="216" height="216" rx="0" fill="#eff4f8"/>
+<path d="M374 299 L374 83" fill="none" stroke="#c8d8df" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M374 299 L590 299" fill="none" stroke="#c8d8df" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M482.0 299 L482.0 83" fill="none" stroke="#c8d8df" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M374 191.0 L590 191.0" fill="none" stroke="#c8d8df" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M590 299 L590 83" fill="none" stroke="#c8d8df" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M374 83 L590 83" fill="none" stroke="#c8d8df" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="359" y="90" text-anchor="middle" fill="#496679" font-size="16" font-weight="700">1</text>
+<text x="344" y="190" text-anchor="middle" fill="#496679" font-size="17" font-weight="700">f(d)</text>
+<text x="482" y="321" text-anchor="middle" fill="#496679" font-size="17" font-weight="700">d</text>
+<text x="374" y="320" text-anchor="middle" fill="#496679" font-size="16" font-weight="700">0</text>
+<text x="590" y="320" text-anchor="middle" fill="#496679" font-size="16" font-weight="700">1</text>
+<path d="M374 299 L590 83" fill="none" stroke="#496679" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<path d="M374 83 L590 299" fill="none" stroke="#244f95" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M374 299 L374 83" fill="none" stroke="#a23e17" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M374 299 L374.0 191.0" fill="none" stroke="#a23e17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M369.0 200.0 L374.0 191.0 L379.0 200.0" fill="none" stroke="#a23e17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M374 83 L590 83" fill="none" stroke="#a23e17" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M374 83 L482.0 83.0" fill="none" stroke="#a23e17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M473.0 78.0 L482.0 83.0 L473.0 88.0" fill="none" stroke="#a23e17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M590 83 L590 299" fill="none" stroke="#a23e17" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M590 83 L590.0 191.0" fill="none" stroke="#a23e17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M595.0 182.0 L590.0 191.0 L585.0 182.0" fill="none" stroke="#a23e17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M590 299 L374 299" fill="none" stroke="#a23e17" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M590 299 L482.0 299.0" fill="none" stroke="#a23e17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M491.0 304.0 L482.0 299.0 L491.0 294.0" fill="none" stroke="#a23e17" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="482.0" cy="191.0" r="6" fill="#00665e" stroke="#00665e" stroke-width="2.5"/>
+<text x="513" y="196" text-anchor="middle" fill="#00665e" font-size="18" font-weight="700">0,5</text>
+<text x="482" y="354" text-anchor="middle" fill="#a23e17" font-size="19" font-weight="700">0 → 1 → 0 → 1 → …</text>
+<rect x="8" y="382" width="624" height="72" rx="10" fill="#e0f3ef"/>
+<text x="320" y="411" text-anchor="middle" fill="#00665e" font-size="21" font-weight="700">Sur la diagonale, la disponibilité reste la même.</text>
+<text x="320" y="438" text-anchor="middle" fill="#15344b" font-size="18" font-weight="400">Depuis 0, suivez les flèches. Seule la trajectoire de gauche converge.</text>
+</g>
+</svg>

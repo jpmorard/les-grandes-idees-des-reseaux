@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="640" height="460" viewBox="0 0 640 460" role="img" aria-labelledby="titre explication">
+<title id="titre">Pourquoi la rétropropagation lit-elle les colonnes de la jacobienne ?</title>
+<desc id="explication">Au point (2, 3), les erreurs valent 4 et 6. Pour u, remontez les deux chemins qui arrivent en haut à droite. La somme u + 2v contribue pour 4 × 1 et le produit uv pour 6 × 3. Les deux pentes viennent de la même colonne. Pour v, elles valent 2 et 2.</desc>
+<rect width="640" height="460" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="16" y="29" text-anchor="start" fill="#15344b" font-size="22" font-weight="700">Deux chemins remontent de la perte à chaque entrée</text>
+<text x="20" y="66" text-anchor="start" fill="#496679" font-size="18" font-weight="700">Erreurs</text>
+<text x="302" y="66" text-anchor="middle" fill="#496679" font-size="18" font-weight="700">Dérivées locales en (2, 3)</text>
+<text x="611" y="66" text-anchor="end" fill="#496679" font-size="18" font-weight="700">Gradient</text>
+<rect x="16" y="85" width="110" height="76" rx="7" fill="#eff4f8"/>
+<text x="71" y="115" text-anchor="middle" fill="#15344b" font-size="19" font-weight="700">u + 2v</text>
+<text x="71" y="145" text-anchor="middle" fill="#15344b" font-size="19" font-weight="700">e = 4</text>
+<rect x="16" y="250" width="110" height="76" rx="7" fill="#eff4f8"/>
+<text x="71" y="280" text-anchor="middle" fill="#15344b" font-size="19" font-weight="700">u × v</text>
+<text x="71" y="310" text-anchor="middle" fill="#15344b" font-size="19" font-weight="700">e = 6</text>
+<rect x="426" y="83" width="196" height="81" rx="7" fill="#e0f3ef"/>
+<text x="524" y="114" text-anchor="middle" fill="#15344b" font-size="18" font-weight="700">4 × 1 + 6 × 3</text>
+<text x="524" y="145" text-anchor="middle" fill="#00665e" font-size="21" font-weight="700">∂L/∂u = 22</text>
+<rect x="426" y="248" width="196" height="81" rx="7" fill="#e7eefb"/>
+<text x="524" y="279" text-anchor="middle" fill="#15344b" font-size="18" font-weight="700">4 × 2 + 6 × 2</text>
+<text x="524" y="310" text-anchor="middle" fill="#244f95" font-size="21" font-weight="700">∂L/∂v = 20</text>
+<path d="M130 113 L419 113" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M410.0 108.0 L419 113 L410.0 118.0" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M130 298 L419 298" fill="none" stroke="#244f95" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M410.0 293.0 L419 298 L410.0 303.0" fill="none" stroke="#244f95" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M130 276 L419 134" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M408.7 133.5 L419 134 L413.1 142.5" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M249 192 L300 218" fill="none" stroke="#ffffff" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M130 134 L419 276" fill="none" stroke="#244f95" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M413.1 267.5 L419 276 L408.7 276.5" fill="none" stroke="#244f95" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="252" y="98" width="44" height="30" rx="7" fill="#ffffff"/>
+<text x="274" y="119" text-anchor="middle" fill="#00665e" font-size="18" font-weight="700">× 1</text>
+<rect x="252" y="283" width="44" height="30" rx="7" fill="#ffffff"/>
+<text x="274" y="304" text-anchor="middle" fill="#244f95" font-size="18" font-weight="700">× 2</text>
+<rect x="169" y="231" width="44" height="30" rx="7" fill="#ffffff"/>
+<text x="191" y="252" text-anchor="middle" fill="#00665e" font-size="18" font-weight="700">× 3</text>
+<rect x="169" y="149" width="44" height="30" rx="7" fill="#ffffff"/>
+<text x="191" y="170" text-anchor="middle" fill="#244f95" font-size="18" font-weight="700">× 2</text>
+<text x="320" y="357" text-anchor="middle" fill="#15344b" font-size="17" font-weight="700">Pour chaque entrée, multipliez les pentes de sa colonne par les erreurs.</text>
+<rect x="8" y="382" width="624" height="72" rx="10" fill="#e0f3ef"/>
+<text x="320" y="411" text-anchor="middle" fill="#00665e" font-size="21" font-weight="700">Jᵀe = (22, 20)   alors que   Je = (16, 24).</text>
+<text x="320" y="438" text-anchor="middle" fill="#15344b" font-size="18" font-weight="400">Au point (1, 2), J est symétrique. Ce test seul aurait masqué l’erreur.</text>
+</g>
+</svg>

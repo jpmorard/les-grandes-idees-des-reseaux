@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="titre description">
-<title id="titre">La droite de nuit</title>
-<desc id="description">Les quatre mesures nocturnes suivent une droite. À 80 % de charge, le point creux indique une prévision. Il se situe hors de la plage mesurée.</desc>
+<title id="titre">De la mesure à l’extrapolation</title>
+<desc id="description">De 10 à 40 % de charge, les quatre points pleins indiquent les mesures de nuit. Au-delà de 40 %, la droite passe en pointillé. À 80 % de charge, le point creux indique une prévision. Il se situe hors de la plage mesurée.</desc>
 <rect x="0" y="0" width="1000" height="360" fill="#ffffff"/>
 <text x="23" y="31" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="bold" fill="#10283f">Délai (ms)</text>
 <rect x="320" y="45" width="256" height="255" fill="#fff1df"/>
@@ -33,12 +33,12 @@
 <text x="351" y="270" font-family="Helvetica, Arial, sans-serif" font-size="22.5" font-weight="bold" fill="#ab3d12">Zone sans mesure</text>
 <circle cx="576" cy="92" r="9" fill="#ffffff" stroke="#00645e" stroke-width="4"/>
 <text x="565" y="70" font-family="Helvetica, Arial, sans-serif" font-size="36" font-weight="bold" fill="#ab3d12">?</text>
-<text x="630" y="65" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#00645e">La nuit</text>
+<text x="630" y="65" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#00645e">Mesures de nuit</text>
 <text x="630" y="101" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#10283f">4 mesures de 10 à 40 %</text>
 <text x="630" y="137" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#10283f">Pente de 2 ms par pas</text>
 <text x="630" y="173" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#10283f">de 10 points de charge.</text>
 <path d="M 630 212 L 965 212" stroke="#b6c8d4" stroke-width="2" stroke-linejoin="round" fill="none"/>
-<text x="630" y="257" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#ab3d12">À 80 % de charge</text>
-<text x="630" y="295" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#10283f">La droite se prolonge</text>
-<text x="630" y="327" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#10283f">au-delà des mesures.</text>
+<text x="630" y="257" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#ab3d12">Prévision à 80 %</text>
+<text x="630" y="295" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#10283f">Le point creux indique</text>
+<text x="630" y="327" font-family="Helvetica, Arial, sans-serif" font-size="23" font-weight="normal" fill="#10283f">une extrapolation.</text>
 </svg>

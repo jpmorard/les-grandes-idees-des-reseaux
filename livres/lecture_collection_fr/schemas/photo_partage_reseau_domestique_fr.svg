@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="440" height="196" viewBox="0 0 440 196" role="img" aria-labelledby="titre explication">
+<title id="titre">Comment deux appareils partagent-ils une photo ?</title>
+<desc id="explication">L’image passe du téléphone à l’écran par le réseau domestique. Un accord entre appareils doit permettre de trouver et de lire le fichier.</desc>
+<rect width="440" height="196" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="16" y="36" width="74" height="106" rx="11" fill="#15344b"/>
+<rect x="22" y="43" width="62" height="84" rx="5" fill="#e0f3ef"/>
+<circle cx="53" cy="134" r="2" fill="#ffffff" stroke="#ffffff" stroke-width="2.5"/>
+<rect x="266" y="28" width="159" height="111" rx="7" fill="#15344b"/>
+<rect x="272" y="34" width="147" height="99" rx="3" fill="#e0f3ef"/>
+<path d="M345 139 L345 149" fill="none" stroke="#15344b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M318 150 L372 150" fill="none" stroke="#15344b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M30 96 l16 -20 l11 12 l7 -6 l9 14" fill="none" stroke="#00665e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="63" cy="71" r="3" fill="#a23e17" stroke="#a23e17" stroke-width="2.5"/>
+<path d="M300 101 l32 -40 l22 24 l14 -12 l18 28" fill="none" stroke="#00665e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="366" cy="51" r="6" fill="#a23e17" stroke="#a23e17" stroke-width="2.5"/>
+<text x="178" y="61" text-anchor="middle" fill="#244f95" font-size="18" font-weight="700">Une photo</text>
+<path d="M105 83 L250 83" fill="none" stroke="#244f95" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M241.0 78.0 L250 83 L241.0 88.0" fill="none" stroke="#244f95" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="178" y="112" text-anchor="middle" fill="#496679" font-size="17" font-weight="700">Réseau local</text>
+<text x="54" y="180" text-anchor="middle" fill="#15344b" font-size="18" font-weight="700">Source</text>
+<text x="345" y="180" text-anchor="middle" fill="#15344b" font-size="18" font-weight="700">Écran</text>
+</g>
+</svg>
