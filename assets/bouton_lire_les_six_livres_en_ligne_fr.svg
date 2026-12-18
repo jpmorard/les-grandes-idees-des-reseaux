@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="fr" width="424" height="74" viewBox="0 0 424 74" role="img" aria-labelledby="titre">
+  <title id="titre">Lire les six livres en ligne</title>
+  <rect x="1.5" y="1.5" width="421" height="71" rx="15" fill="#FBBF24" stroke="#071B30" stroke-width="3"/>
+  <g fill="none" stroke="#071B30" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M43 26c-5-4-12-5-19-4v27c7-1 14 0 19 4 5-4 12-5 19-4V22c-7-1-14 0-19 4Zm0 0v27"/>
+    <path d="M371 37h27m-11-11 11 11-11 11" stroke-width="4"/>
+  </g>
+  <text x="212" y="45" fill="#071B30" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="middle" textLength="270" lengthAdjust="spacingAndGlyphs">Lire les six livres en ligne</text>
+</svg>

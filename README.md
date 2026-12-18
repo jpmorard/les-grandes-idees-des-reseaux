@@ -1,6 +1,12 @@
 # Les Grandes Idées des Réseaux — livres, TP et code source
 
-**[Ouvrir la bibliothèque des six volumes](https://jpmorard.github.io/les-grandes-idees-des-reseaux/)** · [Consulter le guide de mathématiques](https://jpmorard.github.io/les-grandes-idees-des-reseaux/livres/lecture_collection_fr/index.html#v=maths&p=2) · [Lire hors connexion](lecture_web_collection_reseaux_fr.md)
+<p align="center">
+  <a href="https://jpmorard.github.io/les-grandes-idees-des-reseaux/livres/lecture_collection_fr/index.html"><img src="assets/bouton_lire_les_six_livres_en_ligne_fr.svg" width="424" alt="Lire les six livres en ligne"></a>
+</p>
+
+<p align="center">
+  <a href="https://jpmorard.github.io/les-grandes-idees-des-reseaux/livres/lecture_collection_fr/index.html#v=maths&amp;p=2">Consulter le guide de mathématiques</a> · <a href="lecture_web_collection_reseaux_fr.md">Lire hors connexion</a>
+</p>
 
 <p align="center"><a href="cover.svg"><img src="cover.svg" width="420" alt="Couverture générale de l’œuvre Les Grandes Idées des Réseaux"></a></p>
 
