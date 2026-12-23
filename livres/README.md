@@ -341,3 +341,7 @@ Schéma de Jean-Pierre Morard, adapté du [schéma AGILAB](https://github.com/Th
 [Travaux pratiques, notebooks et code source](../README.md) · [Empreintes SHA-256 des PDF](les_grandes_idees_des_reseaux_publication_fr.json).
 
 © Jean-Pierre Morard. Les livres sont diffusés sous [licence Creative Commons CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr), selon les mentions présentes dans chaque PDF. Les ressources citées conservent leurs propres licences.
+
+## Prolongement : Monte-Carlo et convergence
+
+[Cours](monte_carlo_et_convergence_fr.md) · [TP Monte-Carlo et Sobol](tp_monte_carlo_et_sobol_fr.ipynb) · [TP radio](tp_monte_carlo_radio_fr.ipynb) · [Script Dask](monte_carlo_distribue_fr.py) · [Schéma](monte_carlo_pi_fr.svg). À lire après les [statistiques par expérimentation](comprendre_les_statistiques_par_experimentation_fr.md).
