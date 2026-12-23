@@ -341,3 +341,13 @@ Schéma de Jean-Pierre Morard, adapté du [schéma AGILAB](https://github.com/Th
 [Travaux pratiques, notebooks et code source](../README.md) · [Empreintes SHA-256 des PDF](les_grandes_idees_des_reseaux_publication_fr.json).
 
 © Jean-Pierre Morard. Les livres sont diffusés sous [licence Creative Commons CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr), selon les mentions présentes dans chaque PDF. Les ressources citées conservent leurs propres licences.
+
+## Prolongements : inférence et décision en IA
+
+| Cours | Expérience |
+|---|---|
+| [Tokenisation et BPE](tokenisation_bpe_fr.md) | [Notebook](tp_tokenisation_bpe_fr.ipynb) |
+| [Décodage spéculatif](decodage_speculatif_fr.md) | [Notebook](tp_decodage_speculatif_fr.ipynb) |
+| [Décision sous incertitude](decision_agent_ia_fr.md) | [Notebook](tp_decision_agent_ia_fr.ipynb) |
+| [GPU et Roofline](performance_gpu_fr.md) | [Notebook](tp_performance_gpu_fr.ipynb) |
+| [Quantification](quantification_llm_fr.md) | [Notebook](tp_quantification_llm_fr.ipynb) |
