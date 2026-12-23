@@ -341,3 +341,7 @@ Schéma de Jean-Pierre Morard, adapté du [schéma AGILAB](https://github.com/Th
 [Travaux pratiques, notebooks et code source](../README.md) · [Empreintes SHA-256 des PDF](les_grandes_idees_des_reseaux_publication_fr.json).
 
 © Jean-Pierre Morard. Les livres sont diffusés sous [licence Creative Commons CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr), selon les mentions présentes dans chaque PDF. Les ressources citées conservent leurs propres licences.
+
+## Projet de septième volume : agents IA
+
+[De la prédiction à l’autonomie — Mathématiques, entraînement et orchestration des agents IA](de_la_prediction_a_l_autonomie_fr.md) · [TP imitation et interaction](tp_apprentissage_agentique_fr.ipynb). Première version textuelle, non encore publiée en PDF.
