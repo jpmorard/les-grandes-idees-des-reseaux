@@ -67,3 +67,7 @@ Exemple de récompense : succès vérifié moins coût des appels et du temps. L
 - [DeepSeek-R1](https://arxiv.org/abs/2501.12948)
 - [QMIX](https://arxiv.org/abs/1803.11485)
 - [VDN](https://arxiv.org/abs/1706.05296)
+
+## Approfondissements
+
+[Six axes scientifiques : Agentic RL, SFT, credit assignment, test-time compute, continual learning et lois d'échelle](approfondissements_autonomie_agentique_fr.md) · [TP horizon, budget et GAE](tp_horizon_et_budget_agentique_fr.ipynb).
