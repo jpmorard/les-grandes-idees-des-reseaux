@@ -83,3 +83,5 @@ Exemple de récompense : succès vérifié moins coût des appels et du temps. L
 ## Évaluation de l'autonomie apprise et programmée
 
 [Principes et protocole factoriel](autonomie_apprise_programmee_fr.md) · [TP](tp_autonomie_apprise_programmee_fr.ipynb).
+
+[Authentification statistique des images générées par IA](authentification_images_ia_fr.md).
