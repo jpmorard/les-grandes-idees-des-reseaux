@@ -200,6 +200,9 @@ Pour une première lecture, partez du schéma et prévoyez le résultat. Reprene
 | 211–214 | [Généraliser hors de l’échantillon](generalisation_et_validation_independante_fr.md) | [Séparer validation et test](tp_generalisation_et_validation_independante_fr.ipynb) | [Schéma](dispersion_et_erreur_en_test_fr.svg) |
 | 215–218 | [Consulter le guide avec le RAG](consultation_du_guide_par_rag_fr.md) | [Vérifier quatre extraits](tp_consultation_du_guide_par_rag_fr.ipynb) | [Schéma](consultation_question_sources_reponse_fr.svg) |
 
+**Prolongement — [De la jacobienne aux modèles génératifs](flots_normalisants_fr.md)** : changement de variable, RealNVP, flots continus et Flow Matching. [Notebook PyTorch](tp_flots_normalisants_fr.ipynb) · [Schéma](jacobienne_transformation_volume_fr.svg) · [Sources](flots_normalisants_sources_fr.md).
+
+
 Les sept notebooks se rejouent dans Jupyter avec Python 3.9 ou ultérieur. Les calculs utilisent la bibliothèque standard. Pour le dernier, la génération augmentée par la recherche documentaire (RAG) est décomposée en opérations vérifiables. L’atelier autonome assemble des extraits et accepte une fonction de génération facultative. Avec PyMuPDF installé et le guide 2.6 à côté du notebook, il compare aussi les citations au texte des pages.
 
 ## Consultation et entraînement
