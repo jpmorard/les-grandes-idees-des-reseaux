@@ -71,3 +71,5 @@ Exemple de récompense : succès vérifié moins coût des appels et du temps. L
 ## Approfondissements
 
 [Six axes scientifiques : Agentic RL, SFT, credit assignment, test-time compute, continual learning et lois d'échelle](approfondissements_autonomie_agentique_fr.md) · [TP horizon, budget et GAE](tp_horizon_et_budget_agentique_fr.ipynb).
+
+[Observer les représentations internes des LLM : RSA, dimension effective et interventions](representations_internes_llm_fr.md) · [TP](tp_representations_llm_fr.ipynb).
