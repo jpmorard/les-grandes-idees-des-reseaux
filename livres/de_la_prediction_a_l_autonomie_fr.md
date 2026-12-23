@@ -73,3 +73,9 @@ Exemple de récompense : succès vérifié moins coût des appels et du temps. L
 [Six axes scientifiques : Agentic RL, SFT, credit assignment, test-time compute, continual learning et lois d'échelle](approfondissements_autonomie_agentique_fr.md) · [TP horizon, budget et GAE](tp_horizon_et_budget_agentique_fr.ipynb).
 
 [Observer les représentations internes des LLM : RSA, dimension effective et interventions](representations_internes_llm_fr.md) · [TP](tp_representations_llm_fr.ipynb).
+
+## Compléments statistiques et évaluation
+
+- [Loi de Zipf et distribution des tokens](zipf_et_tokens_fr.md) · [TP](tp_zipf_et_tokens_fr.ipynb)
+- [Biais des LLM et équité des décisions agentiques](biais_et_evaluation_agents_fr.md) · [TP](tp_biais_et_evaluation_agents_fr.ipynb)
+- [Quantification vectorielle résiduelle et dépendances statistiques](rvq_et_information_mutuelle_fr.md) · [TP](tp_rvq_et_information_mutuelle_fr.ipynb)
