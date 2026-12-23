@@ -341,3 +341,15 @@ Schéma de Jean-Pierre Morard, adapté du [schéma AGILAB](https://github.com/Th
 [Travaux pratiques, notebooks et code source](../README.md) · [Empreintes SHA-256 des PDF](les_grandes_idees_des_reseaux_publication_fr.json).
 
 © Jean-Pierre Morard. Les livres sont diffusés sous [licence Creative Commons CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr), selon les mentions présentes dans chaque PDF. Les ressources citées conservent leurs propres licences.
+
+## Prolongements : signaux et architectures IA
+
+| Cours | Expérience |
+|---|---|
+| [SSM, S4 et Mamba](state_space_models_mamba_fr.md) | [Notebook](tp_state_space_models_mamba_fr.ipynb) |
+| [Harmoniques sphériques](harmoniques_spheriques_et_antennes_fr.md) | [Notebook](tp_harmoniques_spheriques_et_antennes_fr.ipynb) |
+| [Attention latente MLA](attention_latente_mla_fr.md) | [Notebook](tp_attention_latente_mla_fr.ipynb) |
+| [LayerNorm et RMSNorm](normalisation_layernorm_rmsnorm_fr.md) | [Notebook](tp_normalisation_layernorm_rmsnorm_fr.ipynb) |
+| [DFT et FFT](fourier_dft_fft_fr.md) | [Notebook](tp_fourier_dft_fft_fr.ipynb) |
+| [Interférences et battements](interferences_et_battements_fr.md) | [Notebook](tp_interferences_et_battements_fr.ipynb) |
+| [Autoencodeurs contractifs](autoencodeurs_contractifs_fr.md) | [Notebook](tp_autoencodeurs_contractifs_fr.ipynb) |
