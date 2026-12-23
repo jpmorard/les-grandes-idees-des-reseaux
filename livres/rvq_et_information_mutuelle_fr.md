@@ -1,0 +1,7 @@
+# Quantification vectorielle résiduelle et dépendances statistiques
+
+[TP](tp_rvq_et_information_mutuelle_fr.ipynb)
+
+La RVQ représente un vecteur x par une somme de codes. À l'étape j, choisir le code c_j le plus proche du résidu r_{j-1}, puis poser r_j=r_{j-1}-c_j. Avec K codes par étage et M étages, les indices coûtent idéalement M log2 K bits (ou M ceil(log2 K) en codage fixe), hors dictionnaires. Si chaque dictionnaire contient zéro, l'erreur ne peut augmenter avec les étapes. La RVQ est distincte de la quantification scalaire des poids.
+
+La covariance mesure une dépendance linéaire ; une covariance nulle n'implique pas l'indépendance. L'information mutuelle discrète $$I(X;Y)=\sum_{x,y}p(x,y)\log\frac{p(x,y)}{p(x)p(y)}$$ détecte aussi des dépendances non linéaires. Son estimation empirique est biaisée en échantillon fini ; le choix des classes influence le résultat. Utiliser des permutations des observations sous hypothèse d'échangeabilité et comparer la stabilité sur des partitions indépendantes. Pour des traces temporelles, préférer des permutations compatibles avec la dépendance temporelle. Applications proposées : compression des observations et diagnostic de dépendances entre actions et résultats, sans conclure à la causalité. [RVQ](https://github.com/jpmorard/Substack/blob/main/MLonLLMs/RVQ_explorations.ipynb) · [Covariance et information mutuelle](https://github.com/jpmorard/Substack/blob/main/DSUnpacked/covariance_and_mutualInformation.ipynb).
