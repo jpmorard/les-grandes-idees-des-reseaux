@@ -79,3 +79,7 @@ Exemple de récompense : succès vérifié moins coût des appels et du temps. L
 - [Loi de Zipf et distribution des tokens](zipf_et_tokens_fr.md) · [TP](tp_zipf_et_tokens_fr.ipynb)
 - [Biais des LLM et équité des décisions agentiques](biais_et_evaluation_agents_fr.md) · [TP](tp_biais_et_evaluation_agents_fr.ipynb)
 - [Quantification vectorielle résiduelle et dépendances statistiques](rvq_et_information_mutuelle_fr.md) · [TP](tp_rvq_et_information_mutuelle_fr.ipynb)
+
+## Évaluation de l'autonomie apprise et programmée
+
+[Principes et protocole factoriel](autonomie_apprise_programmee_fr.md) · [TP](tp_autonomie_apprise_programmee_fr.ipynb).
