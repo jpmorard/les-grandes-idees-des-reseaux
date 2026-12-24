@@ -1,6 +1,6 @@
 # Étude de synthèse : intelligence plurielle, distribuée et gouvernée
 
-Cette étude prolonge le chapitre 12 du [volume agents IA](de_la_prediction_a_l_autonomie_fr.md). Elle propose une architecture conceptuelle agrégeant Tokki, AGILAB et le RIP (Réseau d’Infrastructure Privé), administré par PiaOps (Plateforme IA opérationnelle). Elle ne décrit pas une intégration déjà opérationnelle. La présentation est volontairement générique : aucune topologie privée, adresse, configuration sensible ou procédure d'administration interne n'est publiée.
+Cette étude prolonge le chapitre 12 du [volume agents IA](de_la_prediction_a_l_autonomie_fr.md). Elle propose une architecture conceptuelle agrégeant Tokki (Token Killer), AGILAB et le RIP (Réseau d’Infrastructure Privé), administré par PiaOps (Plateforme IA opérationnelle). Elle ne décrit pas une intégration déjà opérationnelle. La présentation est volontairement générique : aucune topologie privée, adresse, configuration sensible ou procédure d'administration interne n'est publiée.
 
 ## Trois niveaux d'orchestration
 
