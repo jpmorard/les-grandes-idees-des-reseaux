@@ -1,6 +1,6 @@
 # Étude de synthèse : intelligence plurielle, distribuée et gouvernée
 
-Cette étude prolonge le chapitre 12 du [volume agents IA](de_la_prediction_a_l_autonomie_fr.md). Elle propose une architecture conceptuelle agrégeant Tokki, AGILAB et la BMN (administrée par PiaOps). Elle ne décrit pas une intégration déjà opérationnelle. La présentation est volontairement générique : aucune topologie privée, adresse, configuration sensible ou procédure d'administration interne n'est publiée.
+Cette étude prolonge le chapitre 12 du [volume agents IA](de_la_prediction_a_l_autonomie_fr.md). Elle propose une architecture conceptuelle agrégeant Tokki, AGILAB et la RIP (administrée par PiaOps). Elle ne décrit pas une intégration déjà opérationnelle. La présentation est volontairement générique : aucune topologie privée, adresse, configuration sensible ou procédure d'administration interne n'est publiée.
 
 ## Trois niveaux d'orchestration
 
@@ -8,7 +8,7 @@ Cette étude prolonge le chapitre 12 du [volume agents IA](de_la_prediction_a_l_
 |---|---|---|
 | Cognitif et agentique | Tokki | Objectifs, contexte, choix des modèles et outils, décisions |
 | Algorithmique et computationnel | AGILAB | Applications, données, parallélisme et allocation du calcul |
-| Infrastructurel | BMN / PiaOps | Configuration des ressources, services, sécurité et continuité |
+| Infrastructurel | RIP / PiaOps | Configuration des ressources, services, sécurité et continuité |
 
 ~~~mermaid
 flowchart TD
@@ -35,7 +35,7 @@ flowchart TD
       D <--> M
       D <--> P
     end
-    subgraph B[BMN / PiaOps — couche infrastructurelle]
+    subgraph B[RIP / PiaOps — couche infrastructurelle]
       I[Automatisation des opérations]
       S[Identité et confiance]
       V[Services et ressources]
@@ -66,4 +66,4 @@ Comparer les configurations sur les mêmes missions et ressources, en mesurant r
 
 ## Portée
 
-L'intelligence globale résulte de la coopération de mécanismes hétérogènes, appris ou programmés. La partie BMN s'appuie sur une consultation de sa documentation privée, sans reproduction de détails internes. Les interfaces entre les trois systèmes et le code local de Tokki n'ont pas été audités ; les flèches représentent des interfaces proposées, non des connexions vérifiées. Aucun résultat expérimental ni déploiement intégré n'est revendiqué.
+L'intelligence globale résulte de la coopération de mécanismes hétérogènes, appris ou programmés. La partie RIP s'appuie sur une consultation de sa documentation privée, sans reproduction de détails internes. Les interfaces entre les trois systèmes et le code local de Tokki n'ont pas été audités ; les flèches représentent des interfaces proposées, non des connexions vérifiées. Aucun résultat expérimental ni déploiement intégré n'est revendiqué.
