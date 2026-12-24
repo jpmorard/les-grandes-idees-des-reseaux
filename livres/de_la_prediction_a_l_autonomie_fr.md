@@ -49,7 +49,7 @@ Plusieurs politiques peuvent coopérer ou se concurrencer. L'environnement vu pa
 ## 12. Orchestration distribuée avec AGILAB
 Proposition d'architecture, non description d'une fonctionnalité déjà déployée : un orchestrateur construit un DAG, attribue les tâches à des workers Dask, conserve les résultats et vérifie les contraintes. Journaliser identifiant de tâche, version de politique, observation, action, résultat, latence, coût et verdict. Utiliser des clés d'idempotence, des checkpoints et des budgets. Les trajectoires peuvent alimenter une boucle SFT/RL distincte. Ne pas confondre accélération du calcul et amélioration de la politique.
 
-### Étude de synthèse : Tokki, AGILAB et BMN
+### Étude de synthèse : Tokki, AGILAB et RIP
 
 [Architecture d’intelligence plurielle, distribuée et gouvernée](intelligence_plurielle_distribuee_fr.md) : trois niveaux d’orchestration et dimensions transversales de confiance et de résilience.
 
